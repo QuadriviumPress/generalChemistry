@@ -299,7 +299,7 @@ def main():
     config = yaml.safe_load((ROOT / 'myst.yml').read_text())
     config['project']['toc'] = [{'file': 'index.md'}, {'title': 'Front matter', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('front/')]},
                                 {'title': 'Chapters', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('chapters/')]},
-                                {'title': 'Appendices and credits', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('appendices/')]}, {'file': 'SOURCES.md'}]
+                                {'title': 'Appendices and credits', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('appendices/')]}, {'file': 'SOURCES.md', 'searchable': False}]
     (ROOT / 'myst.yml').write_text(yaml.safe_dump(config, sort_keys=False, allow_unicode=True))
     apply_all(ROOT)
     print(f'Imported {len(entries)} pages and {len(manifest["assets"])} assets; {len(fallbacks)} upstream link defects recorded.')
