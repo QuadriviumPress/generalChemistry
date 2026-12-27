@@ -1,1 +1,10 @@
-{"search": {"ch-11-liquids": true}}
+{
+  "search": {
+    "ch-11-liquids": true,
+    "license": false,
+    "art-and-photo-credits": false,
+    "sources": false
+  },
+  "maxWebBytes": 262000000,
+  "maxExportBytes": 1000000
+}

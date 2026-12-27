@@ -28,6 +28,7 @@ project:
   - title: Front matter
     children:
     - file: front/license.md
+      searchable: false
     - file: front/preface.md
   - title: Chapters
     children:
@@ -67,7 +68,9 @@ project:
     - file: appendices/appendix-h-periodic-table-of-e.md
     - file: appendices/appendix-i-experimentally-meas.md
     - file: appendices/art-and-photo-credits.md
+      searchable: false
   - file: SOURCES.md
+    searchable: false
   numbering:
     headings: false
     equations: false
@@ -86,5 +89,7 @@ site:
     style: css/custom.css
     hide_authors: false
   nav:
+  - title: Book catalogue
+    url: https://quadriviumpress.github.io/
   - title: Sources & Attribution
     url: /SOURCES

@@ -4,7 +4,7 @@
 
 [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01) through [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05) introduced you to a wide variety of chemical substances and some of the most fundamental concepts in chemistry, including general descriptions of chemical bonding, mass relationships in chemical equations, and the energy changes associated with chemical reactions. You learned that the atoms of each element contain a unique number of positively charged protons in the nucleus and that a neutral atom has the same number of electrons as protons. You also learned that protons and neutrons constitute most of the mass of the atom and that electrons occupy most of the volume of an atom. These facts do not, however, explain the stoichiometries and the structures of chemical compounds; a deeper understanding of the electronic structure of atoms is required.
 
-![Labeled glowing vials of helium, neon, argon, krypton, and xenon, in that order](/images/replacements/noble-gas-discharge.jpg)
+![Labeled glowing vials of helium, neon, argon, krypton, and xenon, in that order](/images/replacements/noble-gas-discharge.avif)
 
 **Noble gases emitting light.** From left to right: helium (He), neon (Ne), argon (Ar), krypton (Kr), and xenon (Xe). An electrical discharge excites the low-pressure gas in each vial; the emitted light has a characteristic color.
 

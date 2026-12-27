@@ -531,7 +531,7 @@ As indicated in [Table 23.4 \"Some Properties of the Elements of Groups 3, 4, an
 
 Figure 23.4 Aqueous Solutions of Vanadium Ions in Oxidation States of +2 to +5
 
-![Four vanadium solutions, from left to right violet V(II), green V(III), blue V(IV), and yellow V(V)](/images/replacements/vanadium-oxidation-states.jpg)
+![Four vanadium solutions, from left to right violet V(II), green V(III), blue V(IV), and yellow V(V)](/images/replacements/vanadium-oxidation-states.avif)
 
 From left to right, the solutions contain vanadium in oxidation states +2, +3, +4, and +5. In acidic solution these correspond to hydrated V<sup>2+</sup> (violet), hydrated V<sup>3+</sup> (green), the vanadyl ion [VO]<sup>2+</sup> (blue), and [VO<sub>2</sub>]<sup>+</sup> (yellow). Different oxidation states give different electronic structures and characteristic solution colors.
 

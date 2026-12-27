@@ -1396,7 +1396,7 @@ Precipitation reactions can be used to recover silver from solutions used to dev
 
 ![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.jpg)
 
-![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.jpg)
+![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.avif)
 
 **Light-sensitive silver halides.** First photograph: silver bromide, the light-sensitive compound in photographic film, is a pale yellow solid. Second photograph: silver chloride, a closely related silver halide, on filter paper after exposure to light. The exposed solid has darkened, while a pale circular patch about the size of the coin shown remains lighter.
 

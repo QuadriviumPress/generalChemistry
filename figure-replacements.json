@@ -149,12 +149,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "9a1101a34ab59ac9b628a273b264427cc64beab5",
-            "sha256": "851414bc1f67af9e4f7d3cf6a7372847f3bb756907455a1655fcc1d432614ee4",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/sodium-acetate-crystallization.jpg"
+            "sha256": "c2e7b30e681ca0d6a56a8daa92425483d5f88fc2c1c62a5b9d3c46733611d0de",
+            "changes": "Web derivative resized to at most 1600 pixels wide and encoded as AVIF by scripts/web-photos.mjs.",
+            "path": "images/replacements/sodium-acetate-crystallization.avif",
+            "original_path": "images/replacements/sodium-acetate-crystallization.jpg",
+            "original_sha256": "851414bc1f67af9e4f7d3cf6a7372847f3bb756907455a1655fcc1d432614ee4"
           }
         ],
-        "markdown": "![White sodium acetate crystals in four shallow dishes](/images/replacements/sodium-acetate-crystallization.jpg)\n\nCrystalline sodium acetate in shallow dishes. Crystallization converts dissolved sodium acetate into solid crystals.\n\n*Photograph credits:* [Kristalizacija.jpg](https://commons.wikimedia.org/wiki/File:Kristalizacija.jpg), Taki Jo ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
+        "markdown": "![White sodium acetate crystals in four shallow dishes](/images/replacements/sodium-acetate-crystallization.avif)\n\nCrystalline sodium acetate in shallow dishes. Crystallization converts dissolved sodium acetate into solid crystals.\n\n*Photograph credits:* [Kristalizacija.jpg](https://commons.wikimedia.org/wiki/File:Kristalizacija.jpg), Taki Jo ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
       },
       "next_step": "Installed; included in verification and automatic re-import application."
     },
@@ -764,12 +766,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "048e4e93386e1ce2adc4d2ebcf21c683f0b68eda",
-            "sha256": "ffd6f250640d0e72233a2c3352effaf98766ff7c1fd6d62831f17a59302f0e61",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/silver-chloride-light.jpg"
+            "sha256": "5bc326e2c697e6ad97ef295b67dc6c460595696e56281ab520e3b0f32aa34bfe",
+            "changes": "Web derivative resized to at most 1600 pixels wide and encoded as AVIF by scripts/web-photos.mjs.",
+            "path": "images/replacements/silver-chloride-light.avif",
+            "original_path": "images/replacements/silver-chloride-light.jpg",
+            "original_sha256": "ffd6f250640d0e72233a2c3352effaf98766ff7c1fd6d62831f17a59302f0e61"
           }
         ],
-        "markdown": "![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.jpg)\n\n![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.jpg)\n\n**Light-sensitive silver halides.** First photograph: silver bromide, the light-sensitive compound in photographic film, is a pale yellow solid. Second photograph: silver chloride, a closely related silver halide, on filter paper after exposure to light. The exposed solid has darkened, while a pale circular patch about the size of the coin shown remains lighter.\n\n*Photograph credits:* [AgBr Sample.jpg](https://commons.wikimedia.org/wiki/File:AgBr_Sample.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Silver chloride decomposes.JPG](https://commons.wikimedia.org/wiki/File:Silver_chloride_decomposes.JPG), GOKLuLe 盧樂 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); scaled down, without cropping or retouching."
+        "markdown": "![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.jpg)\n\n![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.avif)\n\n**Light-sensitive silver halides.** First photograph: silver bromide, the light-sensitive compound in photographic film, is a pale yellow solid. Second photograph: silver chloride, a closely related silver halide, on filter paper after exposure to light. The exposed solid has darkened, while a pale circular patch about the size of the coin shown remains lighter.\n\n*Photograph credits:* [AgBr Sample.jpg](https://commons.wikimedia.org/wiki/File:AgBr_Sample.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Silver chloride decomposes.JPG](https://commons.wikimedia.org/wiki/File:Silver_chloride_decomposes.JPG), GOKLuLe 盧樂 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); scaled down, without cropping or retouching."
       }
     },
     {
@@ -1035,13 +1039,15 @@
             "license_url": "https://creativecommons.org/licenses/by/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "a1f09b756942c82f4ca633539505144103a2d485",
-            "sha256": "5f7379c72d1d881ec61ad28e5b462f73c83a342d436ba220a8ffe569b9190a8d",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/noble-gas-discharge.jpg",
-            "creator_as_listed": "New work Alchemist-hp (talk) www.pse-mendelejew.de); original single images: Jurii, http://images-of-elements.com."
+            "sha256": "6533a293b392890380f424e3f291a57f2bc3e91bdf0395098ddf2ac899222314",
+            "changes": "Web derivative resized to at most 1600 pixels wide and encoded as AVIF by scripts/web-photos.mjs.",
+            "path": "images/replacements/noble-gas-discharge.avif",
+            "creator_as_listed": "New work Alchemist-hp (talk) www.pse-mendelejew.de); original single images: Jurii, http://images-of-elements.com.",
+            "original_path": "images/replacements/noble-gas-discharge.jpg",
+            "original_sha256": "5f7379c72d1d881ec61ad28e5b462f73c83a342d436ba220a8ffe569b9190a8d"
           }
         ],
-        "markdown": "![Labeled glowing vials of helium, neon, argon, krypton, and xenon, in that order](/images/replacements/noble-gas-discharge.jpg)\n\n**Noble gases emitting light.** From left to right: helium (He), neon (Ne), argon (Ar), krypton (Kr), and xenon (Xe). An electrical discharge excites the low-pressure gas in each vial; the emitted light has a characteristic color.\n\n*Photograph credits:* [Glowing noble gases.jpg](https://commons.wikimedia.org/wiki/File:Glowing_noble_gases.jpg), Alchemist-hp (composite); Jurii / images-of-elements.com (original photographs) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
+        "markdown": "![Labeled glowing vials of helium, neon, argon, krypton, and xenon, in that order](/images/replacements/noble-gas-discharge.avif)\n\n**Noble gases emitting light.** From left to right: helium (He), neon (Ne), argon (Ar), krypton (Kr), and xenon (Xe). An electrical discharge excites the low-pressure gas in each vial; the emitted light has a characteristic color.\n\n*Photograph credits:* [Glowing noble gases.jpg](https://commons.wikimedia.org/wiki/File:Glowing_noble_gases.jpg), Alchemist-hp (composite); Jurii / images-of-elements.com (original photographs) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
       }
     },
     {
@@ -2525,12 +2531,14 @@
             "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
             "retrieved": "2026-10-30",
             "source_sha1": "d32e43e70de5a491d02d7830abcc490c25301672",
-            "sha256": "212445939bb6bb7363e53e4f4074b94cf8a6afc2b88655403ffd15d9e861385a",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/vanadium-oxidation-states.jpg"
+            "sha256": "16cbf7cd3e87d996b3d007826c5c19869e9852d4333f875e7f6fe5931968a20c",
+            "changes": "Web derivative resized to at most 1600 pixels wide and encoded as AVIF by scripts/web-photos.mjs.",
+            "path": "images/replacements/vanadium-oxidation-states.avif",
+            "original_path": "images/replacements/vanadium-oxidation-states.jpg",
+            "original_sha256": "212445939bb6bb7363e53e4f4074b94cf8a6afc2b88655403ffd15d9e861385a"
           }
         ],
-        "markdown": "![Four vanadium solutions, from left to right violet V(II), green V(III), blue V(IV), and yellow V(V)](/images/replacements/vanadium-oxidation-states.jpg)\n\nFrom left to right, the solutions contain vanadium in oxidation states +2, +3, +4, and +5. In acidic solution these correspond to hydrated V<sup>2+</sup> (violet), hydrated V<sup>3+</sup> (green), the vanadyl ion [VO]<sup>2+</sup> (blue), and [VO<sub>2</sub>]<sup>+</sup> (yellow). Different oxidation states give different electronic structures and characteristic solution colors.\n\n*Photograph credits:* [Vanadiumoxidationstates.jpg](https://commons.wikimedia.org/wiki/File:Vanadiumoxidationstates.jpg), Steffen Kristensen ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self))."
+        "markdown": "![Four vanadium solutions, from left to right violet V(II), green V(III), blue V(IV), and yellow V(V)](/images/replacements/vanadium-oxidation-states.avif)\n\nFrom left to right, the solutions contain vanadium in oxidation states +2, +3, +4, and +5. In acidic solution these correspond to hydrated V<sup>2+</sup> (violet), hydrated V<sup>3+</sup> (green), the vanadyl ion [VO]<sup>2+</sup> (blue), and [VO<sub>2</sub>]<sup>+</sup> (yellow). Different oxidation states give different electronic structures and characteristic solution colors.\n\n*Photograph credits:* [Vanadiumoxidationstates.jpg](https://commons.wikimedia.org/wiki/File:Vanadiumoxidationstates.jpg), Steffen Kristensen ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self))."
       }
     },
     {

@@ -271,7 +271,7 @@ Crystallization[^chem-23] separates mixtures based on differences in *solubility
 
 Figure 1.9 The Crystallization of Sodium Acetate from a Concentrated Solution of Sodium Acetate in Water
 
-![White sodium acetate crystals in four shallow dishes](/images/replacements/sodium-acetate-crystallization.jpg)
+![White sodium acetate crystals in four shallow dishes](/images/replacements/sodium-acetate-crystallization.avif)
 
 Crystalline sodium acetate in shallow dishes. Crystallization converts dissolved sodium acetate into solid crystals.
 
