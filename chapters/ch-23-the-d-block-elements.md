@@ -2,6 +2,8 @@
 
 # Chapter 23 The *d*-Block Elements
 
+[Application Problems](#review-23-practice)
+
 [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21) and [Chapter 22 \"The \"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22) described the chemistry of the *s*-block and *p*-block elements. In this chapter, we survey the chemistry of the *d*-block elements, which are also called the *transition metals*. We again use valence electron configurations and periodic trends, as well as the principles of chemical bonding, thermodynamics, and kinetics, as tools to describe the properties and reactivity of these elements. Because all the *d*-block elements are metals, they do not have the extreme variability in chemistry that we saw among the elements of the *p* block. Instead, these elements exhibit significant horizontal and vertical similarities in chemistry, and all have a common set of characteristic properties due to partially filled *d* subshells.
 
 ![Titanium metal is light and corrosion resistant. The Guggenheim Museum in Bilbao, Spain, is the largest titanium-clad building in the world. The exterior is covered with 344,000 ft 2 of 0.016-in.-thick titanium pieces, each with a unique shape.](/images/section_27/ee19f2d7ffa3362e4d58cc26271497c5.jpg)
@@ -2732,6 +2734,7 @@ Proteins that contain one or more tightly bound metal ions are called **metallop
 
 ## 23.7 End-of-Chapter Material
 
+(review-23-practice)=
 ### Application Problems
 
 1.  Tungsten bronzes are semimetallic solids that are inert to strong acids and bases, lustrous, and good conductors of electricity; they are used in the production of bronze or metallic paints. These nonstoichiometric compounds have the general formula M<sub>*x*</sub>WO<sub>3</sub>, where M = Na, K, a group 2 metal, or a lanthanide and *x* \< 1. The properties of tungsten bronzes suggest that at least some of the tungsten atoms are in the +6 oxidation state. Given the high oxidation state, why do these solids conduct electricity?

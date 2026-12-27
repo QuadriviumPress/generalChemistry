@@ -2,6 +2,8 @@
 
 # Chapter 4 Reactions in Aqueous Solution
 
+[Application Problems](#review-04-practice)
+
 In [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), we described chemical reactions in general and introduced some techniques that are used to characterize them quantitatively. For the sake of simplicity, we discussed situations in which the reactants and the products of a given reaction were the only chemical species present. In reality, however, virtually every chemical reaction that takes place within and around us, such as the oxidation of foods to generate energy or the treatment of an upset stomach with an antacid tablet, occur *in solution*. In fact, many reactions must be carried out in solution and do not take place at all if the solid reactants are simply mixed.
 
 ![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.jpg)
@@ -3385,6 +3387,7 @@ Solution
 
 ## 4.11 End-of-Chapter Material
 
+(review-04-practice)=
 ### Application Problems
 
 *Please be sure you are familiar with the topics discussed in Essential Skills 3 ([Section 4.1 \"Aqueous Solutions\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s01)0) before proceeding to the Application Problems.Problems marked with a ♦ involve multiple concepts.*

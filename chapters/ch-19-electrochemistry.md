@@ -2,6 +2,8 @@
 
 # Chapter 19 Electrochemistry
 
+[Application Problems](#review-19-practice)
+
 In oxidation--reduction (redox) reactions, electrons are transferred from one species (the reductant) to another (the oxidant). This transfer of electrons provides a means for converting chemical energy to electrical energy or vice versa. The study of the relationship between electricity and chemical reactions is called electrochemistry[^chem-1], an area of chemistry we introduced in [Chapter 4 \"Reactions in Aqueous Solution\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04) and [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05). In this chapter, we describe electrochemical reactions in more depth and explore some of their applications.
 
 In the first three sections, we review redox reactions; describe how they can be used to generate an electrical potential, or *voltage*; and discuss factors that affect the magnitude of the potential. We then explore the relationships among the electrical potential, the change in free energy, and the equilibrium constant for a redox reaction, which are all measures of the thermodynamic driving force for a reaction. Finally, we examine two kinds of applications of electrochemical principles: (1) those in which a spontaneous reaction is used to provide electricity and (2) those in which electrical energy is used to drive a thermodynamically nonspontaneous reaction. By the end of this chapter, you will understand why different kinds of batteries are used in cars, flashlights, cameras, and portable computers; how rechargeable batteries operate; and why corrosion occurs and how to slow---if not prevent---it. You will also discover how metal objects can be plated with silver or chromium for protection; how silver polish removes tarnish; and how to calculate the amount of electricity needed to produce aluminum, chlorine, copper, and sodium on an industrial scale.
@@ -2985,6 +2987,7 @@ In **electrolysis**, an external voltage is applied to drive a nonspontaneous re
 
 ## 19.8 End-of-Chapter Material
 
+(review-19-practice)=
 ### Application Problems
 
 *Problems marked with a* ♦ *involve multiple concepts.*

@@ -2,6 +2,8 @@
 
 # Chapter 1 Introduction to Chemistry
 
+[Application Problems](#review-01-practice)
+
 As you begin your study of college chemistry, those of you who do not intend to become professional chemists may well wonder why you need to study chemistry. You will soon discover that a basic understanding of chemistry is useful in a wide range of disciplines and career paths. You will also discover that an understanding of chemistry helps you make informed decisions about many issues that affect you, your community, and your world. A major goal of this text is to demonstrate the importance of chemistry in your daily life and in our collective understanding of both the physical world we occupy and the biological realm of which we are a part. The objectives of this chapter are twofold: (1) to introduce the breadth, the importance, and some of the challenges of modern chemistry and (2) to present some of the fundamental concepts and definitions you will need to understand how chemists think and work.
 
 ![An atomic corral for electrons. A corral of 48 iron atoms (yellow-orange) on a smooth copper surface (cyan-purple) confines the electrons on the surface of the copper, producing a pattern of "ripples" in the distribution of the electrons. Scientists assembled the 713-picometer-diameter corral by individually positioning iron atoms with the tip of a](/images/section_05/d3d485378a41f65576293a139b3901a5.jpg)
@@ -2598,6 +2600,7 @@ Solution
 
 ## 1.10 End-of-Chapter Material
 
+(review-01-practice)=
 ### Application Problems
 
 *Please be sure you are familiar with the topics discussed in Essential Skills 1 ([Section 1.9 \"Essential Skills 1\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01-s09)) before proceeding to the Application Problems. Problems marked with a ♦ involve multiple concepts.*

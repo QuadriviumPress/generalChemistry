@@ -133,3 +133,5 @@ The two CC0 photographs by Kate7234 are displayed together in a responsive
 grid. The web edition uses AVIF derivatives (maximum width 1600 pixels,
 quality 60). The original JPEGs, their checksums and the source links are
 preserved in the repository and documented in figure-replacements.json (FR037).
+
+The web edition adds internal navigation links to existing chapter-end practice material. The importer preserves these links without changing the questions or answers.

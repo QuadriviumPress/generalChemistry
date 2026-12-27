@@ -2,6 +2,8 @@
 
 # Chapter 20 Nuclear Chemistry
 
+[Application Problems](#review-20-practice)
+
 Until now, you have studied chemical processes in which atoms share or transfer electrons to form new compounds, leaving the atomic nuclei largely unaffected. In this chapter, we examine some properties of the atomic nucleus and the changes that can occur in atomic nuclei.
 
 Nuclear reactions differ from other chemical processes in one critical way: in a nuclear reaction, the identities of the elements change. In addition, nuclear reactions are often accompanied by the release of enormous amounts of energy, as much as a *billion* times more than the energy released by chemical reactions. Moreover, the yields and rates of a nuclear reaction are generally unaffected by changes in temperature, pressure, or the presence of a catalyst.
@@ -2294,6 +2296,7 @@ By far the most abundant element in the universe is hydrogen. The fusion of hydr
 
 ## 20.7 End-of-Chapter Material
 
+(review-20-practice)=
 ### Application Problems
 
 1.  Until the 1940s, uranium glazes were popular on ceramic dishware. One brand, Fiestaware, had bright orange glazes that could contain up to 20% uranium by mass. Although this practice is less common today due to the negative association of radiation, it is still possible to buy Depression-era glassware that is quite radioactive. Aqueous solutions in contact with this "hot" glassware can reach uranium concentrations up to 10 ppm by mass. If 1.0 g of uranium undergoes 1.11 × 10<sup>7</sup> decays/s, each to an α particle with an energy of 4.03 MeV, what would be your exposure in rem and rad if you drank 1.0 L of water that had been sitting for an extended time in a Fiestaware pitcher? Assume that the water and contaminants are excreted only after 18 h and that you weigh 70.0 kg.

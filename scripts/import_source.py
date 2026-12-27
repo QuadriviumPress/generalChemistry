@@ -50,6 +50,17 @@ def clean_math(match):
     return value
 
 
+def add_review_links(text, path):
+    if path.parent.name != 'chapters':
+        return text
+    target = f'review-{path.name.split("-")[1]}-practice'
+    heading = '### Application Problems'
+    if text.count('\n' + heading + '\n') != 1:
+        raise ValueError(f'Check the chapter-end exercises in {path}')
+    text = text.replace('\n' + heading + '\n', f'\n({target})=\n{heading}\n')
+    return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n[Application Problems](#{target})', text, count=1, flags=re.M)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source', type=Path, help='Extracted upstream repository')
@@ -285,6 +296,7 @@ def main():
             text = '# ' + entry['title'] + '\n\n' + text
         target = ROOT / entry['file']
         target.parent.mkdir(parents=True, exist_ok=True)
+        text = add_review_links(text, target)
         target.write_text(text)
         archive = ROOT / 'source' / entry['source']
         archive.parent.mkdir(parents=True, exist_ok=True)

@@ -2,6 +2,8 @@
 
 # Chapter 5 Energy Changes in Chemical Reactions
 
+[Application Problems](#review-05-practice)
+
 In [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), [Section 3.3 \"Chemical Equations\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s03), you learned that applying a small amount of heat to solid ammonium dichromate initiates a vigorous reaction that produces chromium(III) oxide, nitrogen gas, and water vapor. These are not the only products of this reaction that interest chemists, however; the reaction also releases energy in the form of heat and light. So our description of this reaction was incomplete. A complete description of a chemical reaction includes not only the identity, amount, and chemical form of the reactants and products but also the quantity of energy produced or consumed. In combustion reactions, heat is always a product; in other reactions, heat may be produced or consumed.
 
 This chapter introduces you to thermochemistry[^chem-1], a branch of chemistry that describes the energy changes that occur during chemical reactions. In some situations, the energy produced by chemical reactions is actually of greater interest to chemists than the material products of the reaction. For example, the controlled combustion of organic molecules, primarily sugars and fats, within our cells provides the energy for physical activity, thought, and other complex chemical transformations that occur in our bodies. Similarly, our energy-intensive society extracts energy from the combustion of fossil fuels, such as coal, petroleum, and natural gas, to manufacture clothing and furniture, heat your home in winter and cool it in summer, and power the car or bus that gets you to class and to the movies. By the end of this chapter, you will know enough about thermochemistry to explain why ice cubes cool a glass of soda, how instant cold packs and hot packs work, and why swimming pools and waterbeds are heated. You will also understand what factors determine the caloric content of your diet and why even "nonpolluting" uses of fossil fuels may be affecting the environment.
@@ -2853,6 +2855,7 @@ The discrepancy between the two answers is attributable to rounding to the corre
 
 ## 5.7 End-of-Chapter Material
 
+(review-05-practice)=
 ### Application Problems
 
 *Please be sure you are familiar with the topics discussed in Essential Skills 4 ([Section 5.6 \"Essential Skills 4\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s06)) before proceeding to the Application Problems. Problems marked with a ♦ involve multiple concepts.*

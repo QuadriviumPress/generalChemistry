@@ -2,6 +2,8 @@
 
 # Chapter 22 The *p*-Block Elements
 
+[Application Problems](#review-22-practice)
+
 We continue our discussion of the chemistry of the main group elements with the *p* block of the periodic table. We will use the systematic approach developed in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), which is based on valence electron configurations and periodic trends in atomic properties, while applying the unifying principles of chemical bonding, thermodynamics, and kinetics. The line that divides metals from nonmetals in the periodic table crosses the *p* block diagonally. As a result, the differences between metallic and nonmetallic properties are evident within each group, even though all members of each group have the same valence electron configuration. The *p* block is the only portion of the periodic table where we encounter the inert-pair effect. Moreover, as with the *s*-block elements, the chemistry of the lightest member of each group in the *p* block differs sharply from that of its heavier congeners but is similar to that of the element immediately below and to the right of it in the next group. Thus diagonal similarities in chemistry are seen across the *p* block.
 
 ![An artist's sketch of tetragonal boron, showing the linked B 12 icosahedra. The artist, Roger Hayward, served as Linus Pauling's illustrator for several decades, most notably in The Architecture of Molecules , which was published by W. H. Freeman in 1964.](/images/section_26/b66f666e7dbe5b61189c511a21621fb6.jpg)
@@ -3001,6 +3003,7 @@ The noble gases have a closed-shell valence electron configuration. The ionizati
 
 ## 22.7 End-of-Chapter Material
 
+(review-22-practice)=
 ### Application Problems
 
 1.  Borax (Na<sub>2</sub>B<sub>4</sub>O<sub>5</sub>(OH)<sub>4</sub>·8H<sub>2</sub>O) is used as a flux during welding operations. As brass is heated during welding, for example, borax cleans the surface of Cu<sub>2</sub>O and prevents further oxidation of the fused metal. Explain why borax is effective at cleaning the surface and preventing surface oxidation.

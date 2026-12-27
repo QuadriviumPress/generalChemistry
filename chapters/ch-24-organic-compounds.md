@@ -2,6 +2,8 @@
 
 # Chapter 24 Organic Compounds
 
+[Application Problems](#review-24-practice)
+
 In [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), you were introduced to the major classes of *organic compounds*, covalent compounds composed primarily of carbon and hydrogen. Organic substances have been used throughout this text to illustrate the differences between ionic and covalent bonding and to demonstrate the intimate connection between the structures of compounds and their chemical reactivity. You learned, for example, that even though NaOH and alcohols (ROH) both have OH in their formula, NaOH is an ionic compound that dissociates completely in water to produce a basic solution containing Na<sup>+</sup> and OH<sup>−</sup> ions, whereas alcohols are covalent compounds that do not dissociate in water and instead form neutral aqueous solutions. You also learned that an amine (RNH<sub>2</sub>), with its lone pairs of electrons, is a base, whereas a carboxylic acid (RCO<sub>2</sub>H), with its dissociable proton, is an acid. (For more information on acids and bases, see [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), [Section 2.5 \"Acids and Bases\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s05).)
 
 ![The structure of a solid with a hybrid metal-organic framework. Organic and inorganic groups of the proper structure can be used to synthesize solids with very large pores (central sphere) that can accommodate a variety of small molecules. The rigid benzene rings are used as "props" to hold the metal units (carboxylate-bridged copper dimers) apart.](/images/section_28/1f8b8e628ecb94e02532802d5a2b0829.jpg)
@@ -1857,6 +1859,7 @@ The four major classes of organic compounds found in biology are proteins, carbo
 
 ## 24.7 End-of-Chapter Material
 
+(review-24-practice)=
 ### Application Problems
 
 1.  After exercise, the concentration of lactic acid increases in both muscle tissue and blood. In fact, it is responsible for muscle cramps that may develop after vigorous exercise. Using the structure of lactic acid shown here, draw the conformational isomers of lactic acid as viewed along the C2--C3 axis, where C3 is the carbon of the methyl group. Which would you predict to be the most stable conformation? Why?

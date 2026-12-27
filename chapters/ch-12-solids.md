@@ -2,6 +2,8 @@
 
 # Chapter 12 Solids
 
+[Application Problems](#review-12-practice)
+
 In this chapter, we turn our attention to the structures and properties of solids. The solid state is distinguished from the gas and liquid states by a rigid structure in which the component atoms, ions, or molecules are usually locked into place. In many solids, the components are arranged in extended three-dimensional patterns, producing a wide range of properties that can often be tailored to specific functions. Thus diamond, an allotrope of elemental carbon, is one of the hardest materials known, yet graphite, another allotrope of carbon, is a soft, slippery material used in pencil lead and as a lubricant. Metallic sodium is soft enough to be cut with a dull knife, but crystalline sodium chloride turns into a fine powder when struck with a hammer.
 
 Solids, also called *materials*, are so important in today's technology that the subdisciplines of solid-state chemistry and materials science are among the most active and exciting areas of modern chemical research. After presenting a basic survey of the structures of solids, we will examine how the properties of solids are determined by their composition and structure. We will also explore the principles underlying the electrical properties of metals, insulators, semiconductors (which are at the heart of the modern electronics industry), and superconductors. By the end of the chapter, you will know why some metals "remember" their shape after being bent and why ceramics are used in jet engines. You will also understand why carbon- or boron-fiber materials are used in high-performance golf clubs and tennis rackets, why nylon is used to make parachutes, and how solid electrolytes improve the performance of high-capacity batteries.
@@ -1994,6 +1996,7 @@ In designing a new generation of space shuttle, National Aeronautics and Space A
 
 ## 12.10 End-of-Chapter Material
 
+(review-12-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*

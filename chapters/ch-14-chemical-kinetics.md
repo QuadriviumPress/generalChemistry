@@ -2,6 +2,8 @@
 
 # Chapter 14 Chemical Kinetics
 
+[Application Problems](#review-14-practice)
+
 The gases, liquids, solids, and solutions that you learned to describe quantitatively in [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11), [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), and [Chapter 13 \"Solutions\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13), respectively, are systems whose chemical compositions do not change with time. Now we will present a quantitative description of a far more common situation in which the chemical composition of a system is *not* constant with time. An example of such a system is the stratosphere, where chemicals rising from the ground level initiate reactions that lead to decreases in the concentration of stratospheric ozone---the so-called ozone hole. (For more information about the ozone hole, see [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), [Section 3.6 \"Chemical Reactions in the Atmosphere\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s06).) Another example involves the production of polyethylene, in which the properties of the plastic are determined by the relative speeds of events that occur during the polymerization reaction. (For more information about the polymerization reaction, see [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), [Section 12.8 \"Polymeric Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s08).) The techniques you are about to learn will enable you to describe the speed of many such changes and predict how the composition of each system will change in response to changing conditions.
 
 ![The Belousov-Zhabotinsky reaction, a chemical reaction that oscillates in time and space. When a very thin layer of an acidic solution containing potassium bromate (KBrO 3 ), cerium ammonium nitrate \[(NH 4 ) 2 Ce(NO 3 ) 6 \], malonic acid (HO 2 CCH 2 CO 2 H), and an indicator is poured into a shallow dish, local fluctuations in the concentration of ](/images/section_18/72e8775ef3efa1557e28194dffe8b9e6.jpg)
@@ -3198,6 +3200,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 ## 14.9 End-of-Chapter Material
 
+(review-14-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*

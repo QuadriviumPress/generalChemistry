@@ -2,6 +2,8 @@
 
 # Chapter 8 Ionic versus Covalent Bonding
 
+[Application Problems](#review-08-practice)
+
 In [Chapter 7 \"The Periodic Table and Periodic Trends\"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07), we described the relationship between the chemical properties and reactivity of an element and its position in the periodic table. In this chapter and [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09), we describe the interactions that hold atoms together in chemical substances, and we examine the factors that determine how the atoms of a substance are arranged in space. Our goal is to understand how the properties of the component atoms in a chemical compound determine the structure and reactivity of the compound.
 
 The properties described in [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) and [Chapter 7 \"The Periodic Table and Periodic Trends\"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07) were properties of isolated atoms, yet most of the substances in our world consist of atoms held together in molecules, ionic compounds, or metallic solids. The properties of these substances depend on not only the characteristics of the component atoms but also how those atoms are bonded to one another.
@@ -2642,6 +2644,7 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
 ## 8.10 End-of-Chapter Material
 
+(review-08-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*

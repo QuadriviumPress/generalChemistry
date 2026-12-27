@@ -2,6 +2,8 @@
 
 # Chapter 10 Gases
 
+[Application Problems](#review-10-practice)
+
 In [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) through [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09) we focused on the *microscopic* properties of matter---the properties of individual atoms, ions, and molecules---and how the electronic structures of atoms and ions determine the stoichiometry and three-dimensional geometry of the compounds they form. We will now focus on *macroscopic* properties---the behavior of aggregates with large numbers of atoms, ions, or molecules. An understanding of macroscopic properties is central to an understanding of chemistry. Why, for example, are many substances gases under normal pressures and temperatures (1.0 atm, 25°C), whereas others are liquids or solids? We will examine each form of matter---gases, liquids, and solids---as well as the nature of the forces, such as hydrogen bonding and electrostatic interactions, that hold molecular and ionic compounds together in these three states.
 
 ![Hot-air balloons being prepared for flight. As the air inside each balloon is heated, the volume of the air increases, filling the balloon. The lower density of air in the balloons allows the balloons to ascend through a substance with higher density---the cooler air.](/images/section_14/f1612980ab80be121c826dc2a4d201ed.jpg)
@@ -2974,6 +2976,7 @@ Thus at a pH of 0.0, log\[HA\] = 4.8 and \[HA\] = 6.31 × 10<sup>4</sup> M
 
 ## 10.10 End-of-Chapter Material
 
+(review-10-practice)=
 ### Application Problems
 
 *Be sure you are familiar with the material in Essential Skills 5 ([Section 10.9 \"Essential Skills 5\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10-s09)) before proceeding to the Application Problems. Problems marked with a ♦ involve multiple concepts.*

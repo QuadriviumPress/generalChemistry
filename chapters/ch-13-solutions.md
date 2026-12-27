@@ -2,6 +2,8 @@
 
 # Chapter 13 Solutions
 
+[Application Problems](#review-13-practice)
+
 We explored the general properties of gases, liquids, and solids in [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11), and [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), respectively. Most of the discussion focused on pure substances containing a single kind of atom, molecule, or cation--anion pair. The substances we encounter in our daily lives, however, are usually mixtures rather than pure substances. Some are *heterogeneous mixtures*, which consist of at least two phases that are not uniformly dispersed on a microscopic scale; others are *homogeneous mixtures*, consisting of a single phase in which the components are uniformly distributed. (For more information about homogeneous mixtures, see [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01), [Section 1.3 \"A Description of Matter\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01-s03).) Homogeneous mixtures are also called solutions[^chem-1]; they include the air we breathe, the gas we use to cook and heat our homes, the water we drink, the gasoline or diesel fuel that powers engines, and the gold and silver jewelry we wear.
 
 ![Beads of oil in water. When a nonpolar liquid such as oil is dispersed in a polar solvent such as water, it does not dissolve, but forms spherical beads. Oil is insoluble in water because the intermolecular interactions within the solute (oil) and the solvent (water) are stronger than the intermolecular interactions between the solute and the solve](/images/section_17/e427a050f72e23b5532d65fbe448cba5.jpg)
@@ -2422,6 +2424,7 @@ A **suspension** is a heterogeneous mixture of particles of one substance distri
 
 ## 13.7 End-of-Chapter Material
 
+(review-13-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*

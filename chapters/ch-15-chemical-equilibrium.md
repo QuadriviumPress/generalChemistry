@@ -2,6 +2,8 @@
 
 # Chapter 15 Chemical Equilibrium
 
+[Application Problems](#review-15-practice)
+
 In [Chapter 14 \"Chemical Kinetics\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14), we discussed the principles of chemical kinetics, which deal with the *rate of change*, or how quickly a given chemical reaction occurs. We now turn our attention to the *extent* to which a reaction occurs and how reaction conditions affect the final concentrations of reactants and products. For most of the reactions that we have discussed so far, you may have assumed that once reactants are converted to products, they are likely to remain that way. In fact, however, virtually all chemical reactions are *reversible* to some extent. That is, an opposing reaction occurs in which the products react, to a greater or lesser degree, to re-form the reactants. Eventually, the forward and reverse reaction rates become the same, and the system reaches chemical equilibrium[^chem-1], the point at which the composition of the system no longer changes with time.
 
 ![A smoggy sunset in Shenzhen, China. The reaction of O 2 with N 2 at high temperature in an internal combustion engine produces small amounts of NO, which reacts with atmospheric O 2 to form NO 2 , an important component of smog. The reddish-brown color of NO 2 is responsible for the characteristic color of smog, as shown in this true-color photo.](/images/section_19/e4efdd13712b3d621790deb42ca6fe24.jpg)
@@ -2954,6 +2956,7 @@ Use the quadratic formula to solve for *x* in each equation. Report your answers
 
 ## 15.8 End-of-Chapter Material
 
+(review-15-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*

@@ -2,6 +2,8 @@
 
 # Chapter 7 The Periodic Table and Periodic Trends
 
+[Application Problems](#review-07-practice)
+
 In [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06), we presented the contemporary quantum mechanical model of the atom. In using this model to describe the electronic structures of the elements in order of increasing atomic number, we saw that periodic similarities in electron configuration correlate with periodic similarities in properties, which is the basis for the structure of the periodic table. For example, the noble gases have what is often called filled or closed-shell valence electron configurations. These closed shells are actually filled *s* and *p* subshells with a total of eight electrons, which are called *octets*; helium is an exception, with a closed 1*s* shell that has only two electrons. Because of their filled valence shells, the noble gases are generally unreactive. In contrast, the alkali metals have a single valence electron outside a closed shell and readily lose this electron to elements that require electrons to achieve an octet, such as the halogens. Thus because of their periodic similarities in electron configuration, atoms in the same column of the periodic table tend to form compounds with the same oxidation states and stoichiometries. [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) ended with the observation that, because all the elements in a column have the same valence electron configuration, the periodic table can be used to find the electron configuration of most of the elements at a glance.
 
 ![Crookes's Spiral Periodic Table, 1888. Created by Sir William Crookes (1832--1919), the spiral represents the relationships between the elements and the order of evolution of the elements from what he believed to be primal matter.](/images/section_11/2d64521f225ded2dd358b8036d0a3248.jpg)
@@ -2074,6 +2076,7 @@ Many of the elements in the periodic table are **essential trace elements** that
 
 ## 7.6 End-of-Chapter Material
 
+(review-07-practice)=
 ### Application Problems
 
 *Problems marked with a ♦ involve multiple concepts.*
