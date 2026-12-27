@@ -1392,11 +1392,18 @@ Equation 11.3
 
 Figure 11.18 The Sublimation of Solid Iodine
 
-![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.jpg)
-
-![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.jpg)
+`````{figure}
+````{grid} 1 1 2 2
+```{grid-item}
+![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.avif)
+```
+```{grid-item}
+![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.avif)
+```
+````
 
 First photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.
+`````
 
 *Photograph credits:* [Iodine sublimation- sublimation in process.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-_sublimation_in_process.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Iodine sublimation-resublimated Iodine.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-resublimated_Iodine.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).
 

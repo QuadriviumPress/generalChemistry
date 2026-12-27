@@ -113,6 +113,12 @@ def validate_ledger(root, manifest):
             if path.is_absolute() or '..' in path.parts or not asset['path'].startswith('images/replacements/'):
                 errors.append(f'Invalid replacement asset path: {entry["id"]}: {path}')
                 continue
+            if 'original_path' in asset:
+                original_path = path.with_suffix('.jpg')
+                archive = root / original_path
+                if (asset['original_path'] != str(original_path) or not archive.is_file()
+                        or hashlib.sha256(archive.read_bytes()).hexdigest() != asset['original_sha256']):
+                    errors.append(f'Missing or modified original photograph: {original_path}')
             target = root / path
             if not target.is_file() or hashlib.sha256(target.read_bytes()).hexdigest() != asset['sha256']:
                 errors.append(f'Missing or modified replacement asset: {path}')

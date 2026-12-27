@@ -175,3 +175,17 @@
 a {
   text-underline-offset: 0.15em;
 }
+
+/* Figure 11.18 pairs a portrait with a landscape photograph. */
+#src-averill-1-0-ch11-s05-s01-f01 + figure .myst-grid {
+  align-items: center;
+}
+
+@media print {
+  #src-averill-1-0-ch11-s05-s01-f01 + figure {
+    break-inside: avoid;
+  }
+  #src-averill-1-0-ch11-s05-s01-f01 + figure .myst-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

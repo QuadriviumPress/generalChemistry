@@ -34,3 +34,10 @@ npm run check
 The source's numbered problems, examples, and answer lists remain in their original order and grouping. Recasting them into individual exercise/solution pairs would imply associations not present in the source. Learning objectives, key takeaways, and source callouts become MyST admonitions; source glossary definitions and notes become footnotes. Equations, tables, and figure captions retain source numbers and linked source labels. Figures receive source-derived alternative text; uncaptioned illustrations use a chapter-based fallback. Add richer descriptions during editorial review.
 
 Preserve source attribution and third-party credits. Make editorial corrections in Markdown and document substantive changes in SOURCES.md. Rerunning the importer overwrites converted pages.
+
+## Figure 11.18
+
+Run `node scripts/iodine-images.mjs` to regenerate the two AVIF web images from
+the archived JPEGs. Review the images and update the derivative checksums in
+FR037 if the encoder output changes. Keep the originals and their checksums.
+The rendered check requires both photographs in one figure within 250 kB.

@@ -1506,9 +1506,11 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "retrieved": "2026-10-30",
             "source_sha1": "997d53d36323d80c18737fdfb95efa0edbac7ebd",
-            "sha256": "4e49a0728abf9f209c5294b23bea01a4907845ac60325782bcc10cbb552c51ac",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/iodine-sublimation.jpg"
+            "sha256": "87eb6a2d01af6e7cd7a8595fd6e8e4defef692f088d38dcb28030fe6fa913056",
+            "changes": "Web derivative generated from the archived JPEG by scripts/iodine-images.mjs.",
+            "path": "images/replacements/iodine-sublimation.avif",
+            "original_path": "images/replacements/iodine-sublimation.jpg",
+            "original_sha256": "4e49a0728abf9f209c5294b23bea01a4907845ac60325782bcc10cbb552c51ac"
           },
           {
             "title": "Iodine sublimation-resublimated Iodine.jpg",
@@ -1520,12 +1522,14 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "retrieved": "2026-10-30",
             "source_sha1": "5b843ba007c77151f2c834e7180e5b4358e6f64d",
-            "sha256": "0248cdda05cde187ece20863e1ca8dace80181a593e09c6cfa00c2cc76355fdf",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/iodine-deposition.jpg"
+            "sha256": "c67e3733b16547e10ef960e1352a3aa273b5ea73bf382a5daba275810867266a",
+            "changes": "Web derivative generated from the archived JPEG by scripts/iodine-images.mjs.",
+            "path": "images/replacements/iodine-deposition.avif",
+            "original_path": "images/replacements/iodine-deposition.jpg",
+            "original_sha256": "0248cdda05cde187ece20863e1ca8dace80181a593e09c6cfa00c2cc76355fdf"
           }
         ],
-        "markdown": "![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.jpg)\n\n![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.jpg)\n\nFirst photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.\n\n*Photograph credits:* [Iodine sublimation- sublimation in process.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-_sublimation_in_process.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Iodine sublimation-resublimated Iodine.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-resublimated_Iodine.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
+        "markdown": "`````{figure}\n````{grid} 1 1 2 2\n```{grid-item}\n![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.avif)\n```\n```{grid-item}\n![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.avif)\n```\n````\n\nFirst photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.\n`````\n\n*Photograph credits:* [Iodine sublimation- sublimation in process.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-_sublimation_in_process.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Iodine sublimation-resublimated Iodine.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-resublimated_Iodine.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
       }
     },
     {

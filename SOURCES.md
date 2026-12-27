@@ -126,3 +126,10 @@ The substantive editorial corrections are:
 | [19.2 Zn in CuSO4: one compartment](chapters/ch-19-electrochemistry.md) | [fig-19-02-zinc-copper-sulfate.svg](images/replacements/fig-19-02-zinc-copper-sulfate.svg) | Drew the single-compartment reaction and distinguished it from Figure 19.3; source caption retained. |
 | [Galvanic-cell unnumbered illustration](chapters/ch-19-electrochemistry.md) | [fig-19-galvanic-cell.svg](images/replacements/fig-19-galvanic-cell.svg) | Drew labeled Zn/Cu half-cells, electron flow, and salt-bridge ion migration; source caption retained. |
 | [19.8 Dichromate and iodide](chapters/ch-19-electrochemistry.md) | [fig-19-08-dichromate-iodide.svg](images/replacements/fig-19-08-dichromate-iodide.svg) | Removed "ions" after I<sub>2</sub>(aq); molecular iodine is not an ion. The balanced equation is left to Example 3. |
+
+### Figure 11.18 web images
+
+The two CC0 photographs by Kate7234 are displayed together in a responsive
+grid. The web edition uses AVIF derivatives (maximum width 1600 pixels,
+quality 60). The original JPEGs, their checksums and the source links are
+preserved in the repository and documented in figure-replacements.json (FR037).
