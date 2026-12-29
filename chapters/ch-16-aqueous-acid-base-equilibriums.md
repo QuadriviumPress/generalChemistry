@@ -817,7 +817,7 @@ In contrast, acetic acid is a weak acid, and water is a weak base. Consequently,
 
 Figure 16.3
 
-![Figure 16.3](/images/section_20/d98649471847a012b4ccef5481f06775.jpg)
+![Chemical equilibrium: CH₃CO₂H(aq) + H₂O(l) ⇌ H₃O⁺(aq) + CH₃CO₂⁻(aq), with the longer arrow pointing left.](/images/section_20/d98649471847a012b4ccef5481f06775.jpg)
 
  
 
@@ -825,7 +825,7 @@ Similarly, in the reaction of ammonia with water, the hydroxide ion is a strong 
 
 Figure 16.4
 
-![Figure 16.4](/images/section_20/1418edf1ed4c6e6213e768b770d4280b.jpg)
+![Chemical equilibrium: H₂O(l) + NH₃(aq) ⇌ NH₄⁺(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/1418edf1ed4c6e6213e768b770d4280b.jpg)
 
  
 
@@ -919,7 +919,7 @@ As you learned in [Chapter 4 \"Reactions in Aqueous Solution\"](/chapters/ch-04-
 
 Figure 16.5
 
-![Figure 16.5](/images/section_20/3f2430dc46ca197d55635a0334f5ae11.jpg)
+![Chemical equilibrium: H₂SO₄(aq) ⇌ HSO₄⁻(aq) + H⁺(aq), with the longer arrow pointing right and pKa = −2.](/images/section_20/3f2430dc46ca197d55635a0334f5ae11.jpg)
 
  
 
@@ -943,7 +943,7 @@ The hydrogen sulfate ion (HSO<sub>4</sub><sup>−</sup>) is both the conjugate b
 
 Figure 16.6
 
-![Figure 16.6](/images/section_20/d50e85974117226e513f9e559c0c6ced.jpg)
+![Chemical equilibrium: SO₄²⁻(aq) + H₂O(aq) ⇌ HSO₄⁻(aq) + OH⁻(aq), with the longer arrow pointing right.](/images/section_20/d50e85974117226e513f9e559c0c6ced.jpg)
 
  
 
@@ -951,7 +951,7 @@ Figure 16.6
 
 Figure 16.7
 
-![Figure 16.7](/images/section_20/860881f17b7e176a132c82b3816ae598.jpg)
+![Chemical equilibrium: HSO₄⁻(aq) + H₂O(aq) ⇌ H₂SO₄(aq) + OH⁻(aq), with the longer arrow pointing right.](/images/section_20/860881f17b7e176a132c82b3816ae598.jpg)
 
  
 
@@ -1012,7 +1012,7 @@ Now let\'s compare this behavior to the behavior of aqueous solutions of potassi
 
 Figure 16.8
 
-![Figure 16.8](/images/section_20/3915c7352e2c61241a7dfd8ef207a08c.jpg)
+![Chemical equilibrium: CN⁻(aq) + H₂O(l) ⇌ HCN(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/3915c7352e2c61241a7dfd8ef207a08c.jpg)
 
  
 
@@ -1020,7 +1020,7 @@ Figure 16.8
 
 Figure 16.9
 
-![Figure 16.9](/images/section_20/32e234e7e5427cf3447063e5de4989dc.jpg)
+![Chemical equilibrium: CH₃CO₂⁻(aq) + H₂O(l) ⇌ CH₃CO₂H(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/32e234e7e5427cf3447063e5de4989dc.jpg)
 
  
 
@@ -1032,13 +1032,13 @@ In contrast, the conjugate acid of a weak base should be a weak acid ([Figure 16
 
 Figure 16.10
 
-![Figure 16.10](/images/section_20/4a509d4d27b946cd643fc195142fbc2e.jpg)
+![Chemical equilibrium: NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/4a509d4d27b946cd643fc195142fbc2e.jpg)
 
  
 
 Figure 16.11
 
-![Figure 16.11](/images/section_20/533c2455e62e5e3ea775f43b4d0b2eeb.jpg)
+![Chemical equilibrium: C₅H₅NH⁺(aq) + H₂O(l) ⇌ C₅H₅N(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/533c2455e62e5e3ea775f43b4d0b2eeb.jpg)
 
  
 

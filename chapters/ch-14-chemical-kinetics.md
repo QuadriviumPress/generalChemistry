@@ -213,7 +213,7 @@ We can use [Equation 14.4](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-
 
 Figure 14.6
 
-![Figure 14.6](/images/section_18/f574f030712b50f72c75ab7b0ebcd468.jpg)
+![Chemical equation: acetylsalicylic acid, a benzene ring with COOH and OCOCH₃ groups, plus H₂O gives salicylic acid, with COOH and OH groups, plus acetic acid, CH₃COOH.](/images/section_18/f574f030712b50f72c75ab7b0ebcd468.jpg)
 
 Because salicylic acid is the actual substance that relieves pain and reduces fever and inflammation, a great deal of research has focused on understanding this reaction and the factors that affect its rate. Data for the hydrolysis of a sample of aspirin are in [Table 14.1 \"Data for Aspirin Hydrolysis in Aqueous Solution at pH 7.0 and 37°C\*\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s02-s01-s01-t01) and are shown in the graph in [Figure 14.7 \"The Hydrolysis of Aspirin\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s02-s01-s01-f01). These data were obtained by removing samples of the reaction mixture at the indicated times and analyzing them for the concentrations of the reactant (aspirin) and one of the products (salicylic acid).
 
@@ -802,7 +802,7 @@ A zeroth-order reaction that takes place in the human liver is the oxidation of 
 
 Figure 14.9
 
-![Figure 14.9](/images/section_18/785531089687cc9bbc00735ca534dd0d.jpg)
+![Chemical equation: ethanol, CH₃CH₂OH, plus NAD⁺ gives acetaldehyde, CH₃CHO, plus NADH plus H⁺. The arrow is labeled alcohol dehydrogenase.](/images/section_18/785531089687cc9bbc00735ca534dd0d.jpg)
 
  
 
@@ -863,7 +863,7 @@ Cisplatin, the first "inorganic" anticancer drug to be discovered, is unique in 
 
 Figure 14.11
 
-![Figure 14.11](/images/section_18/47fe3d59e619c98e0033bf2de2b23a1d.jpg)
+![Chemical equation: cisplatin, a platinum atom bonded to two NH₃ groups and two Cl atoms, plus H₂O gives a cation with charge 1+, in which one Cl is replaced by OH₂, plus Cl⁻.](/images/section_18/47fe3d59e619c98e0033bf2de2b23a1d.jpg)
 
 Both platinum compounds have four groups arranged in a square plane around a Pt(II) ion. The reaction shown in [Figure 14.11](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq04) is important because cisplatin, the form in which the drug is administered, is *not* the form in which the drug is active. Instead, at least one chloride ion must be replaced by water to produce a species that reacts with deoxyribonucleic acid (DNA) to prevent cell division and tumor growth. Consequently, the kinetics of the reaction in [Figure 14.11](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq04) have been studied extensively to find ways of maximizing the concentration of the active species.
 
@@ -1099,7 +1099,7 @@ Many cyclic organic compounds that contain two carbon--carbon double bonds under
 
 Figure 14.13  
 
-![Figure 14.13](/images/section_18/379cc92a34fcb89e4e20d305b1262646.jpg)
+![Structural equation: two red monomers, each a five-membered ring with one C=O, two methyl and two phenyl groups, join to form one colorless dimer. Color shows which atoms of the dimer come from each monomer.](/images/section_18/379cc92a34fcb89e4e20d305b1262646.jpg)
 
 For simplicity, we will refer to this reactant and product as "monomer" and "dimer," respectively.[^chem-17] Because the monomers are the same, the general equation for this reaction is 2A → product. This reaction represents an important class of organic reactions used in the pharmaceutical industry to prepare complex carbon skeletons for the synthesis of drugs. Like the first-order reactions studied previously, it can be analyzed using either the differential rate law ([Equation 14.22](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s03-eq01)) or the integrated rate law ([Equation 14.23](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s03-eq02)).
 

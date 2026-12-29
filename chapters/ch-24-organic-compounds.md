@@ -692,7 +692,7 @@ One type of nucleophilic substitution reaction is shown in [Equation 24.1](/chap
 
 Figure 24.12
 
-![Figure 24.12](/images/section_28/abafac0e4f240eb350733f750a96b8ef.jpg)
+![Reaction mechanism: OH⁻ attacks the partly positive carbon of CH₃Cl. In the negatively charged transition state, carbon is partly bonded to both HO and Cl. The products are CH₃OH and Cl⁻.](/images/section_28/abafac0e4f240eb350733f750a96b8ef.jpg)
 
  
 
@@ -718,7 +718,7 @@ Some reactions involve the removal, or "elimination," of adjacent atoms from a m
 
 Figure 24.13
 
-![Figure 24.13](/images/section_28/59090ef413518abfe13159ecc60b14ce.jpg)
+![Elimination reaction: a two-carbon chain with A on one CH₂ and B on the other gives CH₂=CH₂ plus A–B.](/images/section_28/59090ef413518abfe13159ecc60b14ce.jpg)
 
  
 
@@ -1347,7 +1347,7 @@ The nucleophilic oxygen atom of the alcohol attacks the electrophilic carbon ato
 
 Figure 24.18
 
-![Figure 24.18](/images/section_28/6e82f4f44e460973ed4469d06fc45d86.jpg)
+![Chemical equation: a protonated carboxylic acid, RC(OH)₂⁺, plus the alcohol R′OH loses H⁺ to give the ester RCO₂R′ plus H₂O.](/images/section_28/6e82f4f44e460973ed4469d06fc45d86.jpg)
 
  
 

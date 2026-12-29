@@ -72,7 +72,7 @@ Equation 22.5
 
 Thermal dehydration of Al(OH)<sub>3</sub> produces Al<sub>2</sub>O<sub>3</sub>, and metallic aluminum is obtained by the electrolytic reduction of Al<sub>2</sub>O<sub>3</sub> using the *Hall--Heroult process* described in [Chapter 19 \"Electrochemistry\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19). Of the group 13 elements, only aluminum is used on a large scale: for example, each Boeing 777 airplane is about 50% aluminum by mass.
 
-![Source: Thomas D. Kelly and Grecia R. Matos, "Historical Statistics for Mineral and Material Commodities in the United States," US Geological Survey Data Series 140 , 2010, accessed July 20, 2011, http://pubs.usgs.gov/ds/2005/140/ .](/images/section_26/05f4fa5a07c3518f83059a9716e63b4f.jpg)
+![Pie chart of US aluminum use in 2003, 6,129,000 metric tons in total: transportation 36%, containers and packaging 23%, construction 16%, consumer durables 7%, electrical 7%, machinery and equipment 7%, other 4%.](/images/section_26/05f4fa5a07c3518f83059a9716e63b4f.jpg)
 
 Source: Thomas D. Kelly and Grecia R. Matos, "Historical Statistics for Mineral and Material Commodities in the United States," *US Geological Survey Data Series 140*, 2010, accessed July 20, 2011, <http://pubs.usgs.gov/ds/2005/140/>.
 

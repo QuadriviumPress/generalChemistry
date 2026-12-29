@@ -168,7 +168,7 @@ Because it is somewhat cumbersome to describe any given galvanic cell in words, 
 
 Figure 19.4
 
-![Figure 19.4](/images/section_23/ad967decb98fbe3ead0614b0f65194c4.jpg)
+![Cell diagram: Zn(s) | Zn²⁺(aq, 1 M) || Cu²⁺(aq, 1 M) | Cu(s). Zinc is the anode and copper the cathode. Each single line marks a phase boundary, and the double line marks the salt bridge with its two phase boundaries.](/images/section_23/ad967decb98fbe3ead0614b0f65194c4.jpg)
 
  
 
@@ -2358,7 +2358,7 @@ The anodes in each cell of a rechargeable battery are plates or grids of lead co
 
 As the cell is discharged, a powder of PbSO<sub>4</sub> forms on the electrodes. Moreover, sulfuric acid is consumed and water is produced, decreasing the density of the electrolyte and providing a convenient way of monitoring the status of a battery by simply measuring the density of the electrolyte.
 
-![Source: Photo courtesy of Mitchclanky2008, http://www.flickr.com/photos/25597837@N05/2422765479/ .](/images/section_23/17a1d3b4e4120c76f0e59d8673a48fe0.jpg)
+![A hand holds a used AA alkaline battery with white, crusty deposits around one end.](/images/section_23/17a1d3b4e4120c76f0e59d8673a48fe0.jpg)
 
 Source: Photo courtesy of Mitchclanky2008, <http://www.flickr.com/photos/25597837@N05/2422765479/>.
 
