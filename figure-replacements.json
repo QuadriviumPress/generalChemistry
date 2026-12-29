@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "The 65 unavailable-image locations identified in the 2026-10-30 audit, plus two periodic-table figures (FR066 and FR067) replaced because their element names and atomic weights had been superseded. Original source files and checksums are retained.",
+  "scope": "The 65 unavailable-image locations identified in the 2026-10-30 audit, plus two periodic-table figures (FR066 and FR067) replaced because their element names and atomic weights had been superseded, and three figures (FR068 to FR070) redrawn because the source images contained errors. Original source files and checksums are retained.",
   "entries": [
     {
       "id": "FR001",
@@ -2752,6 +2752,105 @@
           }
         ],
         "markdown": "![Periodic table with IUPAC group numbers 1 to 18 and the older U.S. A and B numbers. Each cell shows the atomic number, symbol, and an abridged atomic mass. Alkali metals are purple, alkaline earth metals green, other metals teal, metalloids gold, nonmetals tan, halogens red, and noble gases dark blue. The lanthanides and actinides are in two rows below.](/images/replacements/fig-h-periodic-table.svg)\n\n*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)). Abridged atomic masses follow the [2024 standard atomic weights](https://ciaaw.org/atomic-weights.htm) of the IUPAC Commission on Isotopic Abundances and Atomic Weights. A bracketed value is the mass number of the longest-lived isotope."
+      }
+    },
+    {
+      "id": "FR068",
+      "figure": "16.6 Sulfate ion and water",
+      "markdown_file": "chapters/ch-16-aqueous-acid-base-equilibriums.md",
+      "original_asset": "images/section_20/d50e85974117226e513f9e559c0c6ced.jpg",
+      "original_sha256": "48aa86050bcd89f40ab306ffb7f6b66adb9ff7b09bc9fbb1446c64fa2a2dcc57",
+      "status": "installed",
+      "priority": "P2",
+      "route": "SVG",
+      "notes": "The source image is available but contained an error, so it was redrawn.",
+      "original_markdown": "![Figure 16.6](/images/section_20/d50e85974117226e513f9e559c0c6ced.jpg)",
+      "candidates": [],
+      "next_step": "Installed; included in verification and automatic re-import application.",
+      "replacement": {
+        "installed": "2026-12-29",
+        "review": "Rendered and visually checked for labels, arrow direction, and agreement with the text and alternative text.",
+        "editorial_change": "The longer equilibrium arrow pointed right, but the text says the equilibrium lies to the left (p*K*<sub>b</sub> of SO<sub>4</sub><sup>2−</sup> = 12.01). It now points left. Water is labeled (l) instead of (aq).",
+        "assets": [
+          {
+            "title": "Reaction of sulfate ion with water",
+            "creator": "General Chemistry (QuadriviumPress) contributors",
+            "origin": "original",
+            "license": "CC BY-NC-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+            "created": "2026-12-29",
+            "basis": "Surrounding text and the p*K* values it gives.",
+            "sha256": "06546f3884e38dc83fa8b77ca7c4c79f7df1211118f010ae53e972b5af29179c",
+            "path": "images/replacements/fig-16-06-sulfate-water.svg"
+          }
+        ],
+        "markdown": "![Chemical equilibrium: SO₄²⁻(aq) + H₂O(l) ⇌ HSO₄⁻(aq) + OH⁻(aq). The longer arrow points left, toward the reactants.](/images/replacements/fig-16-06-sulfate-water.svg)\n\n*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/))."
+      }
+    },
+    {
+      "id": "FR069",
+      "figure": "16.7 Hydrogen sulfate ion and water",
+      "markdown_file": "chapters/ch-16-aqueous-acid-base-equilibriums.md",
+      "original_asset": "images/section_20/860881f17b7e176a132c82b3816ae598.jpg",
+      "original_sha256": "736ba9c030344a0888e23e2c1be2aa1ba650ff343bba770e39f974aded11b86f",
+      "status": "installed",
+      "priority": "P2",
+      "route": "SVG",
+      "notes": "The source image is available but contained an error, so it was redrawn.",
+      "original_markdown": "![Figure 16.7](/images/section_20/860881f17b7e176a132c82b3816ae598.jpg)",
+      "candidates": [],
+      "next_step": "Installed; included in verification and automatic re-import application.",
+      "replacement": {
+        "installed": "2026-12-29",
+        "review": "Rendered and visually checked for labels, arrow direction, and agreement with the text and alternative text.",
+        "editorial_change": "The longer equilibrium arrow pointed right, but the text says the equilibrium lies almost completely to the left (p*K*<sub>b</sub> of HSO<sub>4</sub><sup>−</sup> = 16). It now points left. Water is labeled (l) instead of (aq).",
+        "assets": [
+          {
+            "title": "Reaction of hydrogen sulfate ion with water",
+            "creator": "General Chemistry (QuadriviumPress) contributors",
+            "origin": "original",
+            "license": "CC BY-NC-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+            "created": "2026-12-29",
+            "basis": "Surrounding text and the p*K* values it gives.",
+            "sha256": "4b4693cf9ef97f37eb29bdf194fb5f5f73fda941945b7de08de898269eb6c7c5",
+            "path": "images/replacements/fig-16-07-hydrogen-sulfate-water.svg"
+          }
+        ],
+        "markdown": "![Chemical equilibrium: HSO₄⁻(aq) + H₂O(l) ⇌ H₂SO₄(aq) + OH⁻(aq). The longer arrow points left, toward the reactants.](/images/replacements/fig-16-07-hydrogen-sulfate-water.svg)\n\n*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/))."
+      }
+    },
+    {
+      "id": "FR070",
+      "figure": "19.4 Cell diagram for the Zn/Cu cell",
+      "markdown_file": "chapters/ch-19-electrochemistry.md",
+      "original_asset": "images/section_23/ad967decb98fbe3ead0614b0f65194c4.jpg",
+      "original_sha256": "480100115adf5b4fd0bd8343f1df4117df24353348b32f122e9017822d13530a",
+      "status": "installed",
+      "priority": "P2",
+      "route": "SVG",
+      "notes": "The source image is available but contained an error, so it was redrawn.",
+      "original_markdown": "![Figure 19.4](/images/section_23/ad967decb98fbe3ead0614b0f65194c4.jpg)",
+      "candidates": [],
+      "next_step": "Installed; included in verification and automatic re-import application.",
+      "replacement": {
+        "installed": "2026-12-29",
+        "review": "Rendered and visually checked for labels, arrow direction, and agreement with the text and alternative text.",
+        "editorial_change": "The source image printed both concentrations as \"+ M\". They now read 1 M, as in Figure 19.3.",
+        "assets": [
+          {
+            "title": "Cell diagram for the Zn/Cu cell",
+            "creator": "General Chemistry (QuadriviumPress) contributors",
+            "origin": "original",
+            "license": "CC BY-NC-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+            "created": "2026-12-29",
+            "basis": "Surrounding text and Figure 19.3.",
+            "sha256": "fe92b6e555506b4ae4ae88da041e1db830e6d582aa6baad5055157a4624cde6e",
+            "path": "images/replacements/fig-19-04-cell-diagram.svg"
+          }
+        ],
+        "markdown": "![Cell diagram: Zn(s) | Zn²⁺(aq, 1 M) || Cu²⁺(aq, 1 M) | Cu(s). Zinc is the anode and copper the cathode. Each single line marks a phase boundary, and the double line marks the salt bridge with its two phase boundaries.](/images/replacements/fig-19-04-cell-diagram.svg)\n\n*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/))."
       }
     }
   ]

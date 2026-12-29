@@ -943,7 +943,9 @@ The hydrogen sulfate ion (HSO<sub>4</sub><sup>−</sup>) is both the conjugate b
 
 Figure 16.6
 
-![Chemical equilibrium: SO₄²⁻(aq) + H₂O(aq) ⇌ HSO₄⁻(aq) + OH⁻(aq), with the longer arrow pointing right.](/images/section_20/d50e85974117226e513f9e559c0c6ced.jpg)
+![Chemical equilibrium: SO₄²⁻(aq) + H₂O(l) ⇌ HSO₄⁻(aq) + OH⁻(aq). The longer arrow points left, toward the reactants.](/images/replacements/fig-16-06-sulfate-water.svg)
+
+*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)).
 
  
 
@@ -951,7 +953,9 @@ Figure 16.6
 
 Figure 16.7
 
-![Chemical equilibrium: HSO₄⁻(aq) + H₂O(aq) ⇌ H₂SO₄(aq) + OH⁻(aq), with the longer arrow pointing right.](/images/section_20/860881f17b7e176a132c82b3816ae598.jpg)
+![Chemical equilibrium: HSO₄⁻(aq) + H₂O(l) ⇌ H₂SO₄(aq) + OH⁻(aq). The longer arrow points left, toward the reactants.](/images/replacements/fig-16-07-hydrogen-sulfate-water.svg)
+
+*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)).
 
  
 

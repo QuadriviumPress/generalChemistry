@@ -168,7 +168,9 @@ Because it is somewhat cumbersome to describe any given galvanic cell in words, 
 
 Figure 19.4
 
-![Cell diagram: Zn(s) | Zn²⁺(aq, 1 M) || Cu²⁺(aq, 1 M) | Cu(s). Zinc is the anode and copper the cathode. Each single line marks a phase boundary, and the double line marks the salt bridge with its two phase boundaries.](/images/section_23/ad967decb98fbe3ead0614b0f65194c4.jpg)
+![Cell diagram: Zn(s) | Zn²⁺(aq, 1 M) || Cu²⁺(aq, 1 M) | Cu(s). Zinc is the anode and copper the cathode. Each single line marks a phase boundary, and the double line marks the salt bridge with its two phase boundaries.](/images/replacements/fig-19-04-cell-diagram.svg)
+
+*Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)).
 
  
 

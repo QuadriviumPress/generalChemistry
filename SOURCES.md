@@ -127,6 +127,16 @@ The substantive editorial corrections are:
 | [Galvanic-cell unnumbered illustration](chapters/ch-19-electrochemistry.md) | [fig-19-galvanic-cell.svg](images/replacements/fig-19-galvanic-cell.svg) | Drew labeled Zn/Cu half-cells, electron flow, and salt-bridge ion migration; source caption retained. |
 | [19.8 Dichromate and iodide](chapters/ch-19-electrochemistry.md) | [fig-19-08-dichromate-iodide.svg](images/replacements/fig-19-08-dichromate-iodide.svg) | Removed "ions" after I<sub>2</sub>(aq); molecular iodine is not an ion. The balanced equation is left to Example 3. |
 
+## Corrected source figures (2026-12-29)
+
+These source images were available but contained errors. They are redrawn for this edition; the originals and their checksums are retained.
+
+| Figure | Replacement | Correction |
+| --- | --- | --- |
+| [16.6 Sulfate ion and water](chapters/ch-16-aqueous-acid-base-equilibriums.md) | [fig-16-06-sulfate-water.svg](images/replacements/fig-16-06-sulfate-water.svg) | The longer equilibrium arrow pointed right, but the text says the equilibrium lies to the left (p*K*<sub>b</sub> of SO<sub>4</sub><sup>2−</sup> = 12.01). It now points left. Water is labeled (l) instead of (aq). |
+| [16.7 Hydrogen sulfate ion and water](chapters/ch-16-aqueous-acid-base-equilibriums.md) | [fig-16-07-hydrogen-sulfate-water.svg](images/replacements/fig-16-07-hydrogen-sulfate-water.svg) | The longer equilibrium arrow pointed right, but the text says the equilibrium lies almost completely to the left (p*K*<sub>b</sub> of HSO<sub>4</sub><sup>−</sup> = 16). It now points left. Water is labeled (l) instead of (aq). |
+| [19.4 Cell diagram for the Zn/Cu cell](chapters/ch-19-electrochemistry.md) | [fig-19-04-cell-diagram.svg](images/replacements/fig-19-04-cell-diagram.svg) | The source image printed both concentrations as "+ M". They now read 1 M, as in Figure 19.3. |
+
 ### Figure 11.18 web images
 
 The two CC0 photographs by Kate7234 are displayed together in a responsive
