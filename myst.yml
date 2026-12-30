@@ -18,6 +18,14 @@ project:
   - general chemistry
   - thermochemistry
   - open textbook
+  abbreviations:
+    SI: International System of Units
+    DNA: deoxyribonucleic acid
+    RNA: ribonucleic acid
+    ATP: adenosine triphosphate
+    STP: standard temperature and pressure
+    VSEPR: valence shell electron pair repulsion
+    UV: ultraviolet
   toc:
   - file: index.md
   - title: Front matter
@@ -74,6 +82,7 @@ project:
 site:
   title: General Chemistry
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg
