@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from source_archive import original_pages
 from urllib.parse import urlsplit
 
 LEDGER = 'figure-replacements.json'
@@ -70,6 +71,7 @@ def validate_ledger(root, manifest):
     ledger = read_ledger(root)
     errors, mappings, ids = [], set(), set()
     pages = {p['file']: p for p in manifest['pages']}
+    originals = original_pages(root)
     for entry in ledger['entries']:
         key = (entry['markdown_file'], entry['original_asset'])
         if entry['id'] in ids or key in mappings:
@@ -84,7 +86,7 @@ def validate_ledger(root, manifest):
         if page is None:
             errors.append(f'Unknown replacement chapter: {entry["id"]}')
             continue
-        original = root / 'source' / page['source']
+        original = originals / page['source']
         source_images = {'images/' + p for p in re.findall(r'<img\b[^>]*src="([^"]+)"', original.read_text())}
         if entry['original_asset'] not in source_images:
             errors.append(f'Replacement source does not belong to chapter: {entry["id"]}')

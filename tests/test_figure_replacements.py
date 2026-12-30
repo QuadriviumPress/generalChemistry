@@ -7,6 +7,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from zipfile import ZipFile
 from figure_replacements import NOTICE_SHA256, apply_entry, image_paths, validate_ledger
 
 
@@ -17,7 +18,8 @@ class FigureReplacementTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         for directory in ('source', 'chapters', 'images/replacements'):
             (self.root / directory).mkdir(parents=True)
-        (self.root / 'source/chapter.html').write_text('<img src="section_01/missing.jpg">')
+        with ZipFile(self.root / 'source/originals.zip', 'w') as archive:
+            archive.writestr('chapter.html', '<img src="section_01/missing.jpg">')
         asset = self.root / 'images/replacements/photo.jpg'
         asset.write_bytes(b'An independently sourced photograph')
         before = '![Unavailable figure](/images/section_01/missing.jpg)\n\nOld caption.'
@@ -68,7 +70,8 @@ class FigureReplacementTests(unittest.TestCase):
         self.assertTrue(any('source checksum mismatch' in e for e in self.validate()))
 
     def test_source_from_another_chapter_is_rejected(self):
-        (self.root / 'source/chapter.html').write_text('<img src="section_01/another.jpg">')
+        with ZipFile(self.root / 'source/originals.zip', 'w') as archive:
+            archive.writestr('chapter.html', '<img src="section_01/another.jpg">')
         self.assertTrue(any('does not belong to chapter' in e for e in self.validate()))
 
     def test_unavailable_notice_cannot_be_installed_as_a_replacement(self):

@@ -45,3 +45,10 @@ Importing overwrites converted Markdown. Normal builds use committed Markdown an
 Approved photograph and diagram replacements and their matching captions are reapplied automatically after import from `figure-replacements.json`. The ledger records original and replacement checksums, creators, component licenses, source revisions or diagram bases, and the status of all 65 locations identified in the audit. See [photograph replacement progress](docs/photograph-replacements.md) and [diagram replacements](docs/diagram-replacements.md). To reapply installed entries without importing, run `python3 scripts/figure_replacements.py`; conflicting edits stop with an error instead of being overwritten. Run `python3 -m unittest discover -s tests` to check this workflow.
 
 The original conversion preserved the source's scientific statements and historical data. Subsequent photograph and diagram replacements and their caption adaptations are documented in [SOURCES.md](SOURCES.md).
+
+## Original HTML
+
+`source/originals.zip` holds the combined pages and index recorded in
+`source/manifest.json`. Inspect a page with `unzip -p source/originals.zip index.html`.
+Edit the MyST files for this edition. The importer recreates the archive from
+the upstream checkout and still requires its original asset directories.

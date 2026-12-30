@@ -4,10 +4,12 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from source_archive import original_pages
 
 from figure_replacements import NOTICE_SHA256, image_paths, validate_ledger
 
 ROOT = Path(__file__).resolve().parents[1]
+originals = original_pages(ROOT)
 manifest = json.loads((ROOT / 'source/manifest.json').read_text())
 errors = []
 ledger, replacement_errors = validate_ledger(ROOT, manifest)
@@ -24,7 +26,7 @@ if {int(re.match(r'Chapter (\d+):', p['title'])[1]) for p in chapters} != set(ra
     errors.append('Chapter numbering is incomplete')
 
 for page in pages:
-    original = ROOT / 'source' / page['source']
+    original = originals / page['source']
     if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != page['source_sha256']:
         errors.append(f'Original source missing or modified: {original}')
     path = ROOT / page['file']
