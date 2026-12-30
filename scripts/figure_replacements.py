@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from source_archive import original_pages
+from web_images import displayed_sources
 from urllib.parse import urlsplit
 
 LEDGER = 'figure-replacements.json'
@@ -100,7 +101,7 @@ def validate_ledger(root, manifest):
         text = (root / entry['markdown_file']).read_text()
         if text.count(replacement['markdown']) != 1:
             errors.append(f'Approved replacement block missing or duplicated: {entry["id"]}')
-        if '/' + entry['original_asset'] in image_paths(text):
+        if '/' + entry['original_asset'] in displayed_sources(image_paths(text), manifest.get('web_assets', {})):
             errors.append(f'Replaced source notice still active: {entry["id"]}')
         assets = replacement['assets']
         if not assets:

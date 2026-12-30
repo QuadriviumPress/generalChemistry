@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 from source_archive import original_pages
+from web_images import displayed_sources, web_image_errors
 
 from figure_replacements import NOTICE_SHA256, image_paths, validate_ledger
 
@@ -14,6 +15,7 @@ manifest = json.loads((ROOT / 'source/manifest.json').read_text())
 errors = []
 ledger, replacement_errors = validate_ledger(ROOT, manifest)
 errors.extend(replacement_errors)
+errors.extend(web_image_errors(ROOT, manifest['web_assets']))
 replacements = {(e['markdown_file'], e['original_asset']): e['replacement']
                 for e in ledger['entries'] if e['status'] == 'installed'}
 unresolved_notices = set()
@@ -44,13 +46,13 @@ for page in pages:
                      if not image.startswith('shared/')]
     for image in source_images:
         replacement = replacements.get((page['file'], 'images/' + image))
-        active_images = image_paths(text)
+        active_images = displayed_sources(image_paths(text), manifest['web_assets'])
         if replacement:
             if not all('/' + asset['path'] in active_images for asset in replacement['assets']):
                 errors.append(f'Lost replacement for {image} in {path.name}')
         elif '/images/' + image not in active_images:
             errors.append(f'Lost figure {image} in {path.name}')
-    for image in image_paths(text):
+    for image in displayed_sources(image_paths(text), manifest['web_assets']):
         target = ROOT / image.lstrip('/')
         if target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == NOTICE_SHA256:
             unresolved_notices.add((page['file'], image))

@@ -13,3 +13,10 @@ Adapted by QuadriviumPress from Saylor Academy's 2012 HTML edition, version 1.0.
 ```
 
 Content is licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), subject to individual third-party notices. See [Sources and attribution](SOURCES.md) and [Licensing Information](front/license.md).
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->

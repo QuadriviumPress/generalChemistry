@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 from source_archive import preserve_pages
+from web_images import use_web_images
 import shutil
 from pathlib import Path
 from indexed_html import (
@@ -41,7 +42,7 @@ def main():
 
     referenced, fallbacks = rewrite_links(index, entries, UPSTREAM)
 
-    manifest = {'upstream': UPSTREAM, 'revision': REVISION, 'pages': [], 'assets': {},
+    manifest = {'upstream': UPSTREAM, 'revision': REVISION, 'pages': [], 'assets': {}, 'web_assets': {},
                 'source_link_fallbacks': fallbacks}
     for entry in entries:
         body = entry['body']
@@ -195,13 +196,16 @@ def main():
         print(f'Converted {entry["file"]}', flush=True)
 
     preserve_pages(ROOT, source, manifest)
-    (ROOT / 'source' / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     config = yaml.safe_load((ROOT / 'myst.yml').read_text())
     config['project']['toc'] = [{'file': 'index.md'}, {'title': 'Front matter', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('front/')]},
                                 {'title': 'Chapters', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('chapters/')]},
                                 {'title': 'Appendices and credits', 'children': [{'file': e['file']} for e in entries if e['file'].startswith('appendices/')]}, {'file': 'SOURCES.md', 'searchable': False}]
     (ROOT / 'myst.yml').write_text(yaml.safe_dump(config, sort_keys=False, allow_unicode=True))
     apply_all(ROOT)
+    for page in manifest['pages']:
+        path = ROOT / page['file']
+        path.write_text(use_web_images(ROOT, path.read_text(), manifest['web_assets']))
+    (ROOT / 'source' / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     print(f'Imported {len(entries)} pages and {len(manifest["assets"])} assets; {len(fallbacks)} upstream link defects recorded.')
 
 

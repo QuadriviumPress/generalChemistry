@@ -236,9 +236,11 @@
             "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
             "retrieved": "2026-10-30",
             "source_sha1": "f63bb5094841972d49648373d4ad05834e432187",
-            "sha256": "fca29a63ca16597dd07a146358c164062d8e64df5fa8cae6bce61f5c892035c9",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/copper-sulfate-pentahydrate.jpg"
+            "sha256": "6f93d0eb8f4b94ee028c7c1b1bb109c0a96f66252d49f5b7654552a3b6611072",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/copper-sulfate-pentahydrate.avif",
+            "original_path": "images/replacements/copper-sulfate-pentahydrate.jpg",
+            "original_sha256": "fca29a63ca16597dd07a146358c164062d8e64df5fa8cae6bce61f5c892035c9"
           },
           {
             "title": "Copper sulfate anhydrous.jpg",
@@ -250,12 +252,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "e4242957a3c6b6fff6cd1c181e63ea68379066eb",
-            "sha256": "90a80af97439180f491675ef2f57943e2530eb969d6dd232d8589300c03e8faf",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/copper-sulfate-anhydrous.jpg"
+            "sha256": "da1508ee77ec6c38043dc814f88889590ad3797324e9afd73525b81c79b3ddc3",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/copper-sulfate-anhydrous.avif",
+            "original_path": "images/replacements/copper-sulfate-anhydrous.jpg",
+            "original_sha256": "90a80af97439180f491675ef2f57943e2530eb969d6dd232d8589300c03e8faf"
           }
         ],
-        "markdown": "![Blue copper(II) sulfate pentahydrate](/images/replacements/copper-sulfate-pentahydrate.jpg)\n\n![White anhydrous copper(II) sulfate powder in a jar](/images/replacements/copper-sulfate-anhydrous.jpg)\n\nFirst photograph: blue CuSO<sub>4</sub>·5H<sub>2</sub>O. Second photograph: white anhydrous CuSO<sub>4</sub>. Heating the hydrate removes waters of hydration, changing the composition and color of the solid. The photographs show separate specimens.\n\n*Photograph credits:* [Copper(II)-sulfate-pentahydrate-sample.jpg](https://commons.wikimedia.org/wiki/File:Copper(II)-sulfate-pentahydrate-sample.jpg), Benjah-bmm27 ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self)); [Copper sulfate anhydrous.jpg](https://commons.wikimedia.org/wiki/File:Copper_sulfate_anhydrous.jpg), W. Oelen ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
+        "markdown": "![Blue copper(II) sulfate pentahydrate](/images/replacements/copper-sulfate-pentahydrate.avif)\n\n![White anhydrous copper(II) sulfate powder in a jar](/images/replacements/copper-sulfate-anhydrous.avif)\n\nFirst photograph: blue CuSO<sub>4</sub>·5H<sub>2</sub>O. Second photograph: white anhydrous CuSO<sub>4</sub>. Heating the hydrate removes waters of hydration, changing the composition and color of the solid. The photographs show separate specimens.\n\n*Photograph credits:* [Copper(II)-sulfate-pentahydrate-sample.jpg](https://commons.wikimedia.org/wiki/File:Copper(II)-sulfate-pentahydrate-sample.jpg), Benjah-bmm27 ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self)); [Copper sulfate anhydrous.jpg](https://commons.wikimedia.org/wiki/File:Copper_sulfate_anhydrous.jpg), W. Oelen ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
       },
       "next_step": "Installed; included in verification and automatic re-import application."
     },
@@ -294,12 +298,14 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "retrieved": "2026-10-30",
             "source_sha1": "ae82427b5bcb5fff4a1c3e8cff131fe6231d8d76",
-            "sha256": "bf6621001c89f6d87810b0c3aa18b140b81b7353501e4cde9122a8775f887c6b",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/sodium-metal.jpg"
+            "sha256": "0d846aa7b936c130313e14aed4788d38ad820c70d6b0c67df6f6a3db2dfbc314",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/sodium-metal.avif",
+            "original_path": "images/replacements/sodium-metal.jpg",
+            "original_sha256": "bf6621001c89f6d87810b0c3aa18b140b81b7353501e4cde9122a8775f887c6b"
           }
         ],
-        "markdown": "![Sodium metal on a watch glass with a shiny freshly cut surface](/images/replacements/sodium-metal.jpg)\n\n**Sodium metal.** A freshly cut surface is shiny; the older exposed surface is dull.\n\n*Photograph credits:* [Sodium sample.jpg](https://commons.wikimedia.org/wiki/File:Sodium_sample.jpg), Nefronus ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
+        "markdown": "![Sodium metal on a watch glass with a shiny freshly cut surface](/images/replacements/sodium-metal.avif)\n\n**Sodium metal.** A freshly cut surface is shiny; the older exposed surface is dull.\n\n*Photograph credits:* [Sodium sample.jpg](https://commons.wikimedia.org/wiki/File:Sodium_sample.jpg), Nefronus ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
       },
       "next_step": "Installed; included in verification and automatic re-import application."
     },
@@ -445,9 +451,11 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "retrieved": "2026-10-30",
             "source_sha1": "871ae14c1a100688b2a986db3138dfb205be5903",
-            "sha256": "2bd378c71e8213c3f88d5d80cefde22e44013249989d13d6344fd43a259c0422",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/galena.jpg"
+            "sha256": "cd799a522d458c38c7e7c72d8f7dd719456ccebf5b169641f20b283ce55003e8",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/galena.avif",
+            "original_path": "images/replacements/galena.jpg",
+            "original_sha256": "2bd378c71e8213c3f88d5d80cefde22e44013249989d13d6344fd43a259c0422"
           },
           {
             "title": "Lead-2.jpg",
@@ -459,12 +467,14 @@
             "license_url": "https://creativecommons.org/licenses/by/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "6622e552140af2d2d9607800b2a0d97e2f487177",
-            "sha256": "783769089c491548ed97d2e8d849ca43092e89b9d6cd0fc7fadafee52775715d",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/lead-metal.jpg"
+            "sha256": "868e44a4079270e59d4b11a0182013aef5f18b0b08c7e51468ee1516fa8a5071",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/lead-metal.avif",
+            "original_path": "images/replacements/lead-metal.jpg",
+            "original_sha256": "783769089c491548ed97d2e8d849ca43092e89b9d6cd0fc7fadafee52775715d"
           }
         ],
-        "markdown": "![Crystalline galena with cubic faces](/images/replacements/galena.jpg)\n\n![An ultrapure metallic lead bead](/images/replacements/lead-metal.jpg)\n\n**Galena and lead.** First photograph: crystalline galena (PbS), an important ore of lead. Second photograph: a bead of metallic lead. The ore and the metal have different compositions and physical properties.\n\n*Photograph credits:* [Galena (GeoDIL number - 1082).jpg](https://commons.wikimedia.org/wiki/File:Galena_(GeoDIL_number_-_1082).jpg), Nessa Eull ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Lead-2.jpg](https://commons.wikimedia.org/wiki/File:Lead-2.jpg), Chemical Elements ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
+        "markdown": "![Crystalline galena with cubic faces](/images/replacements/galena.avif)\n\n![An ultrapure metallic lead bead](/images/replacements/lead-metal.avif)\n\n**Galena and lead.** First photograph: crystalline galena (PbS), an important ore of lead. Second photograph: a bead of metallic lead. The ore and the metal have different compositions and physical properties.\n\n*Photograph credits:* [Galena (GeoDIL number - 1082).jpg](https://commons.wikimedia.org/wiki/File:Galena_(GeoDIL_number_-_1082).jpg), Nessa Eull ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Lead-2.jpg](https://commons.wikimedia.org/wiki/File:Lead-2.jpg), Chemical Elements ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
       },
       "next_step": "Installed; included in verification and automatic re-import application."
     },
@@ -537,12 +547,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "bbc1dce4f6251de7fd6511248ae6bed2d0283013",
-            "sha256": "a91db51cda70781398a6af18b87c6e5fec6cc352dc1317a39f95162ed99a32a0",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/mercury-iodide.jpg"
+            "sha256": "5428204654feaff8a7bed2c5d6ebf2fe9b3848589969afaf4d1eeb7bc48b161e",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/mercury-iodide.avif",
+            "original_path": "images/replacements/mercury-iodide.jpg",
+            "original_sha256": "a91db51cda70781398a6af18b87c6e5fec6cc352dc1317a39f95162ed99a32a0"
           }
         ],
-        "markdown": "![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.jpg)\n\n**Mercury(II) iodide (HgI<sub>2</sub>).** Mercury(II) iodide can form as a red precipitate when solutions containing Hg<sup>2+</sup> and I<sup>−</sup> are mixed. This photograph shows the isolated solid.\n\n*Photograph credits:* [Jodid rtuťnatý 1.jpg](https://commons.wikimedia.org/wiki/File:Jodid_rtu%C5%A5nat%C3%BD_1.jpg), David Rouzek ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
+        "markdown": "![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.avif)\n\n**Mercury(II) iodide (HgI<sub>2</sub>).** Mercury(II) iodide can form as a red precipitate when solutions containing Hg<sup>2+</sup> and I<sup>−</sup> are mixed. This photograph shows the isolated solid.\n\n*Photograph credits:* [Jodid rtuťnatý 1.jpg](https://commons.wikimedia.org/wiki/File:Jodid_rtu%C5%A5nat%C3%BD_1.jpg), David Rouzek ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
       }
     },
     {
@@ -752,9 +764,11 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "6bad6dd1121457e7fcb851b6fbf81700e3cd6dc5",
-            "sha256": "36bc86c2b3ff1631f2a59fea2654089b6c6b544b25df849b1b844146b54cb99e",
-            "changes": "Scaled from 1485 × 2365 to 264 × 420 pixels and re-encoded as JPEG; no cropping or retouching.",
-            "path": "images/replacements/silver-bromide.jpg"
+            "sha256": "860f982dd2e2ac24cd98215b70da8b007d1e4eda8c93b7efaa6bc5a4a8b1f200",
+            "changes": "Scaled from 1485 × 2365 to 264 × 420 pixels and re-encoded as JPEG; no cropping or retouching. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/silver-bromide.avif",
+            "original_path": "images/replacements/silver-bromide.jpg",
+            "original_sha256": "36bc86c2b3ff1631f2a59fea2654089b6c6b544b25df849b1b844146b54cb99e"
           },
           {
             "title": "Silver chloride decomposes.JPG",
@@ -773,7 +787,7 @@
             "original_sha256": "ffd6f250640d0e72233a2c3352effaf98766ff7c1fd6d62831f17a59302f0e61"
           }
         ],
-        "markdown": "![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.jpg)\n\n![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.avif)\n\n**Light-sensitive silver halides.** First photograph: silver bromide, the light-sensitive compound in photographic film, is a pale yellow solid. Second photograph: silver chloride, a closely related silver halide, on filter paper after exposure to light. The exposed solid has darkened, while a pale circular patch about the size of the coin shown remains lighter.\n\n*Photograph credits:* [AgBr Sample.jpg](https://commons.wikimedia.org/wiki/File:AgBr_Sample.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Silver chloride decomposes.JPG](https://commons.wikimedia.org/wiki/File:Silver_chloride_decomposes.JPG), GOKLuLe 盧樂 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); scaled down, without cropping or retouching."
+        "markdown": "![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.avif)\n\n![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.avif)\n\n**Light-sensitive silver halides.** First photograph: silver bromide, the light-sensitive compound in photographic film, is a pale yellow solid. Second photograph: silver chloride, a closely related silver halide, on filter paper after exposure to light. The exposed solid has darkened, while a pale circular patch about the size of the coin shown remains lighter.\n\n*Photograph credits:* [AgBr Sample.jpg](https://commons.wikimedia.org/wiki/File:AgBr_Sample.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Silver chloride decomposes.JPG](https://commons.wikimedia.org/wiki/File:Silver_chloride_decomposes.JPG), GOKLuLe 盧樂 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); scaled down, without cropping or retouching."
       }
     },
     {
@@ -1151,12 +1165,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "b09e78102f27b61ff8d7d96b25776f8059c200b8",
-            "sha256": "385128a9b87c26fa749c34d96a472a2c98a81344a9536d29a8ea059c27cd5a3a",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/potassium-water.jpg"
+            "sha256": "b5d969fa5ee704dac0cc6652eff1c9f15982ab41b30725233ea482ca0cc6b753",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/potassium-water.avif",
+            "original_path": "images/replacements/potassium-water.jpg",
+            "original_sha256": "385128a9b87c26fa749c34d96a472a2c98a81344a9536d29a8ea059c27cd5a3a"
           }
         ],
-        "markdown": "![Potassium reacting with water in a beaker, producing a lilac flame](/images/replacements/potassium-water.jpg)\n\n**Potassium reacting with water.** The reaction produces hydrogen and potassium hydroxide. Burning potassium vapor gives the flame its lilac color.\n\n*Photograph credits:* [Potassium & water 39.jpg](https://commons.wikimedia.org/wiki/File:Potassium_%26_water_39.jpg), Ozone aurora / Philip Evans ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
+        "markdown": "![Potassium reacting with water in a beaker, producing a lilac flame](/images/replacements/potassium-water.avif)\n\n**Potassium reacting with water.** The reaction produces hydrogen and potassium hydroxide. Burning potassium vapor gives the flame its lilac color.\n\n*Photograph credits:* [Potassium & water 39.jpg](https://commons.wikimedia.org/wiki/File:Potassium_%26_water_39.jpg), Ozone aurora / Philip Evans ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
       },
       "next_step": "Installed; included in verification and automatic re-import application."
     },
@@ -1229,12 +1245,14 @@
             "license_url": "https://creativecommons.org/licenses/by/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "2350203acd98b5adaf6982fe93f123730d2bc1fc",
-            "sha256": "cd1b42e668af1e4d02a8e46a2d88a71d80dd77d9c856b3392db7213fa60c7d38",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/liquid-oxygen-magnet-alt.jpg"
+            "sha256": "db90d142c531d96e515abfa2ed2b2220f86ffb5df6777346509817af30683624",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/liquid-oxygen-magnet-alt.avif",
+            "original_path": "images/replacements/liquid-oxygen-magnet-alt.jpg",
+            "original_sha256": "cd1b42e668af1e4d02a8e46a2d88a71d80dd77d9c856b3392db7213fa60c7d38"
           }
         ],
-        "markdown": "![Liquid oxygen held in the gap between two facing magnetic pole pieces](/images/replacements/liquid-oxygen-magnet-alt.jpg)\n\nLiquid O<sub>2</sub> is attracted into the gap between the poles of a magnet. The two unpaired electrons in each O<sub>2</sub> molecule make molecular oxygen paramagnetic.\n\n*Photograph credits:* [Liquid oxygen in a magnet 2.jpg](https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_magnet_2.jpg), Bob Burk, work supported by the National Science Foundation under grant numbers: 1246120, 1525057, and 1413739 ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
+        "markdown": "![Liquid oxygen held in the gap between two facing magnetic pole pieces](/images/replacements/liquid-oxygen-magnet-alt.avif)\n\nLiquid O<sub>2</sub> is attracted into the gap between the poles of a magnet. The two unpaired electrons in each O<sub>2</sub> molecule make molecular oxygen paramagnetic.\n\n*Photograph credits:* [Liquid oxygen in a magnet 2.jpg](https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_magnet_2.jpg), Bob Burk, work supported by the National Science Foundation under grant numbers: 1246120, 1525057, and 1413739 ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0))."
       }
     },
     {
@@ -1380,9 +1398,11 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "92ceec862061b4635af654b521baff5256a551bc",
-            "sha256": "daa4f336dd50019b3be7c4b506be7477bb42acd70212ae195e2c7f7ad1f3ea95",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/surface-tension-paperclip.jpg"
+            "sha256": "55609d45e5c8845a7f8f6cc08384a77fcd053b34809be172a9e139ccab8f8f7f",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/surface-tension-paperclip.avif",
+            "original_path": "images/replacements/surface-tension-paperclip.jpg",
+            "original_sha256": "daa4f336dd50019b3be7c4b506be7477bb42acd70212ae195e2c7f7ad1f3ea95"
           },
           {
             "title": "Water strider.jpg",
@@ -1394,12 +1414,14 @@
             "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
             "retrieved": "2026-10-30",
             "source_sha1": "dd7ca6cca669517dc2f3f03bf945bcb133323242",
-            "sha256": "7a81ad9bd39f150a20127ab3526c2a9e7cee2a4901bb7f5875b03b356720b717",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/water-strider.jpg"
+            "sha256": "a4df984eb8ed0d9daffeafaabe9861d7a8ad338b23335c65f27b9d46e6f0caf3",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/water-strider.avif",
+            "original_path": "images/replacements/water-strider.jpg",
+            "original_sha256": "7a81ad9bd39f150a20127ab3526c2a9e7cee2a4901bb7f5875b03b356720b717"
           }
         ],
-        "markdown": "![A metal paper clip supported at the surface of water](/images/replacements/surface-tension-paperclip.jpg)\n\n![A water strider standing on the water surface](/images/replacements/water-strider.jpg)\n\nFirst photograph: surface tension helps support a metal paper clip at the surface of water. Second photograph: a water strider supported at the water surface. These examples illustrate the effects of water's high surface tension.\n\n*Photograph credits:* [Surface Tension 01.jpg](https://commons.wikimedia.org/wiki/File:Surface_Tension_01.jpg), Kuebi Armin Kübelbeck ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); [Water strider.jpg](https://commons.wikimedia.org/wiki/File:Water_strider.jpg), TimVickers ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self))."
+        "markdown": "![A metal paper clip supported at the surface of water](/images/replacements/surface-tension-paperclip.avif)\n\n![A water strider standing on the water surface](/images/replacements/water-strider.avif)\n\nFirst photograph: surface tension helps support a metal paper clip at the surface of water. Second photograph: a water strider supported at the water surface. These examples illustrate the effects of water's high surface tension.\n\n*Photograph credits:* [Surface Tension 01.jpg](https://commons.wikimedia.org/wiki/File:Surface_Tension_01.jpg), Kuebi Armin Kübelbeck ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); [Water strider.jpg](https://commons.wikimedia.org/wiki/File:Water_strider.jpg), TimVickers ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self))."
       }
     },
     {
@@ -1535,7 +1557,7 @@
             "original_sha256": "0248cdda05cde187ece20863e1ca8dace80181a593e09c6cfa00c2cc76355fdf"
           }
         ],
-        "markdown": "`````{figure}\n````{grid} 1 1 2 2\n```{grid-item}\n![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.avif)\n```\n```{grid-item}\n![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.avif)\n```\n````\n\nFirst photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.\n`````\n\n*Photograph credits:* [Iodine sublimation- sublimation in process.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-_sublimation_in_process.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Iodine sublimation-resublimated Iodine.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-resublimated_Iodine.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
+        "markdown": "`````{figure}\n![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.avif)\n\n![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.avif)\n\nFirst photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.\n`````\n\n*Photograph credits:* [Iodine sublimation- sublimation in process.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-_sublimation_in_process.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)); [Iodine sublimation-resublimated Iodine.jpg](https://commons.wikimedia.org/wiki/File:Iodine_sublimation-resublimated_Iodine.jpg), Kate7234 ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
       }
     },
     {
@@ -1574,12 +1596,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "5f6c58b51efb5636f1c1c67b997a34343573ed9c",
-            "sha256": "85d3e510eedecb1cd0db81f6f3b123934eb0cde3e20888b01f225c8439887367",
-            "changes": "Scaled from 6944 × 9280 to 479 × 640 pixels and re-encoded as JPEG; no cropping or retouching.",
-            "path": "images/replacements/cholesteryl-benzoate.jpg"
+            "sha256": "47fb6479d33ce30cf9f9a532840b9d7339dabff4dbf31d185d80aff5d0622a8f",
+            "changes": "Scaled from 6944 × 9280 to 479 × 640 pixels and re-encoded as JPEG; no cropping or retouching. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/cholesteryl-benzoate.avif",
+            "original_path": "images/replacements/cholesteryl-benzoate.jpg",
+            "original_sha256": "85d3e510eedecb1cd0db81f6f3b123934eb0cde3e20888b01f225c8439887367"
           }
         ],
-        "markdown": "![A small vial of white cholesteryl benzoate powder on a laboratory balance pan](/images/replacements/cholesteryl-benzoate.jpg)\n\nA sample of cholesteryl benzoate, a white solid at room temperature. When it is heated above 145°C, it melts to the cholesteric liquid crystalline phase, an opaque, milky liquid. Above 179°C, it becomes an isotropic liquid through which images can be seen.\n\n*Photograph credit:* [Cholesteryl benzoát.jpg](https://commons.wikimedia.org/wiki/File:Cholesteryl_benzo%C3%A1t.jpg), Milda 444 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); scaled down, without cropping or retouching."
+        "markdown": "![A small vial of white cholesteryl benzoate powder on a laboratory balance pan](/images/replacements/cholesteryl-benzoate.avif)\n\nA sample of cholesteryl benzoate, a white solid at room temperature. When it is heated above 145°C, it melts to the cholesteric liquid crystalline phase, an opaque, milky liquid. Above 179°C, it becomes an isotropic liquid through which images can be seen.\n\n*Photograph credit:* [Cholesteryl benzoát.jpg](https://commons.wikimedia.org/wiki/File:Cholesteryl_benzo%C3%A1t.jpg), Milda 444 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); scaled down, without cropping or retouching."
       }
     },
     {
@@ -1761,12 +1785,14 @@
             "license_url": "https://creativecommons.org/licenses/by/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "c46c0b92713e488206a562124653a102d6adc2e2",
-            "sha256": "2d2d34237cf76d4dcc2099d23255b875d8b56bf8534e0f2488b739484604830e",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/glowstick-green.jpg"
+            "sha256": "8df5bd6b0ab17d98b88dd2c5639d66860a01d9214f5e8c22def56089f941dc74",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/glowstick-green.avif",
+            "original_path": "images/replacements/glowstick-green.jpg",
+            "original_sha256": "2d2d34237cf76d4dcc2099d23255b875d8b56bf8534e0f2488b739484604830e"
           }
         ],
-        "markdown": "![A green chemiluminescent light stick glowing against a black background](/images/replacements/glowstick-green.jpg)\n\nA chemiluminescent light stick. Its light comes from a chemical reaction, and at high temperature that reaction occurs more rapidly, producing more photons of light per unit time. Consequently, a light stick glows brighter in hot water than in ice water.\n\n*Photograph credit:* [Green glowstick on black background.JPG](https://commons.wikimedia.org/wiki/File:Green_glowstick_on_black_background.JPG), domdomegg ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0))."
+        "markdown": "![A green chemiluminescent light stick glowing against a black background](/images/replacements/glowstick-green.avif)\n\nA chemiluminescent light stick. Its light comes from a chemical reaction, and at high temperature that reaction occurs more rapidly, producing more photons of light per unit time. Consequently, a light stick glows brighter in hot water than in ice water.\n\n*Photograph credit:* [Green glowstick on black background.JPG](https://commons.wikimedia.org/wiki/File:Green_glowstick_on_black_background.JPG), domdomegg ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0))."
       }
     },
     {
@@ -2003,12 +2029,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "d67b06708270d8cf3d3b9eae8d37f3af89ad1187",
-            "sha256": "8599d81a63ccb5e9727261232bac2cfdd0b55fc23ed326555f1c5f62b6dbb5a4",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/red-cabbage-indicator.jpg"
+            "sha256": "c6942649804f145f696d861e6fb19c60ca7a98af2bed40e61d01648c56b4625d",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/red-cabbage-indicator.avif",
+            "original_path": "images/replacements/red-cabbage-indicator.jpg",
+            "original_sha256": "8599d81a63ccb5e9727261232bac2cfdd0b55fc23ed326555f1c5f62b6dbb5a4"
           }
         ],
-        "markdown": "![Seven red-cabbage indicator solutions changing from red through purple and green to yellow as pH increases from left to right](/images/replacements/red-cabbage-indicator.jpg)\n\nRed-cabbage juice contains pigments whose color depends on pH. In this series, pH increases from left to right and the color changes from red through purple and green to yellow. Exact pH values are not specified for the photographed samples.\n\n*Photograph credits:* [Red cabbage indicator.jpg](https://commons.wikimedia.org/wiki/File:Red_cabbage_indicator.jpg), Epaenurk ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
+        "markdown": "![Seven red-cabbage indicator solutions changing from red through purple and green to yellow as pH increases from left to right](/images/replacements/red-cabbage-indicator.avif)\n\nRed-cabbage juice contains pigments whose color depends on pH. In this series, pH increases from left to right and the color changes from red through purple and green to yellow. Exact pH values are not specified for the photographed samples.\n\n*Photograph credits:* [Red cabbage indicator.jpg](https://commons.wikimedia.org/wiki/File:Red_cabbage_indicator.jpg), Epaenurk ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
       }
     },
     {
@@ -2047,12 +2075,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
             "retrieved": "2026-10-30",
             "source_sha1": "d56f6c4d445267ba0dde1bf831e534e39d627bc2",
-            "sha256": "085672a74160e85ef30f320dc15dec365cdf3e3c98074abad2f0399ff88215af",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/ph-indicator-paper.jpg"
+            "sha256": "1988823415a747171502328de6c15d37542d1dabacf2bd68a2f4b48335942592",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/ph-indicator-paper.avif",
+            "original_path": "images/replacements/ph-indicator-paper.jpg",
+            "original_sha256": "085672a74160e85ef30f320dc15dec365cdf3e3c98074abad2f0399ff88215af"
           }
         ],
-        "markdown": "![An indicator strip with four colored pads compared with the matching printed pH reference chart](/images/replacements/ph-indicator-paper.jpg)\n\nAn indicator strip is compared with its matching pH reference chart. The combination of colors on the strip is used to estimate the pH of a solution.\n\n*Photograph credits:* [PH indicator paper.jpg](https://commons.wikimedia.org/wiki/File:PH_indicator_paper.jpg), Michael Krahe ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/))."
+        "markdown": "![An indicator strip with four colored pads compared with the matching printed pH reference chart](/images/replacements/ph-indicator-paper.avif)\n\nAn indicator strip is compared with its matching pH reference chart. The combination of colors on the strip is used to estimate the pH of a solution.\n\n*Photograph credits:* [PH indicator paper.jpg](https://commons.wikimedia.org/wiki/File:PH_indicator_paper.jpg), Michael Krahe ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/))."
       }
     },
     {
@@ -2091,12 +2121,14 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "retrieved": "2026-10-30",
             "source_sha1": "775e2f6c4d8dbd9a4c552370a1e885362f9d9d90",
-            "sha256": "6969de4a04495fab4a117bdadb4233a2462f8ba80a20c36a2b18de6dfd2710e1",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/calcite-double-refraction.jpg"
+            "sha256": "6693cab84f814439b81408c3b345084d0c7a4ddb50357e58811103d241f3af29",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/calcite-double-refraction.avif",
+            "original_path": "images/replacements/calcite-double-refraction.jpg",
+            "original_sha256": "6969de4a04495fab4a117bdadb4233a2462f8ba80a20c36a2b18de6dfd2710e1"
           }
         ],
-        "markdown": "![A transparent calcite crystal placed over a printed letter A, producing two offset images of the letter](/images/replacements/calcite-double-refraction.jpg)\n\n**Double refraction in calcite (CaCO<sub>3</sub>).** A transparent calcite crystal placed over a printed letter produces two offset images of that letter.\n\n*Photograph credits:* [Calcite and double refraction (GeoDIL number - 670).jpg](https://commons.wikimedia.org/wiki/File:Calcite_and_double_refraction_(GeoDIL_number_-_670).jpg), Twyla Baker ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
+        "markdown": "![A transparent calcite crystal placed over a printed letter A, producing two offset images of the letter](/images/replacements/calcite-double-refraction.avif)\n\n**Double refraction in calcite (CaCO<sub>3</sub>).** A transparent calcite crystal placed over a printed letter produces two offset images of that letter.\n\n*Photograph credits:* [Calcite and double refraction (GeoDIL number - 670).jpg](https://commons.wikimedia.org/wiki/File:Calcite_and_double_refraction_(GeoDIL_number_-_670).jpg), Twyla Baker ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en))."
       }
     },
     {
@@ -2399,12 +2431,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
             "retrieved": "2026-10-30",
             "source_sha1": "642ea516c70d9108dc2653cefb25bd11ff2bb80e",
-            "sha256": "e01106f84ab0f652c465070444f3bcd9ed87a72e170f546cde0dccbd9895c1a9",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/sodium-water.jpg"
+            "sha256": "a6698f0b6a564b7d8b56f29cb95a3fe494b01e39a0a49845b19a7a29fe90e9ec",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/sodium-water.avif",
+            "original_path": "images/replacements/sodium-water.jpg",
+            "original_sha256": "e01106f84ab0f652c465070444f3bcd9ed87a72e170f546cde0dccbd9895c1a9"
           }
         ],
-        "markdown": "![A vigorous sodium-water reaction with flames and a breaking glass vessel](/images/replacements/sodium-water.jpg)\n\nSodium reacts vigorously with water, producing sodium hydroxide and hydrogen gas. This frame records a demonstration in which the reaction breaks the glass vessel.\n\n*Photograph credits:* [Naatriumi reaktsioon veega purustab klaasist anuma.jpg](https://commons.wikimedia.org/wiki/File:Naatriumi_reaktsioon_veega_purustab_klaasist_anuma.jpg), Tavoromann ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
+        "markdown": "![A vigorous sodium-water reaction with flames and a breaking glass vessel](/images/replacements/sodium-water.avif)\n\nSodium reacts vigorously with water, producing sodium hydroxide and hydrogen gas. This frame records a demonstration in which the reaction breaks the glass vessel.\n\n*Photograph credits:* [Naatriumi reaktsioon veega purustab klaasist anuma.jpg](https://commons.wikimedia.org/wiki/File:Naatriumi_reaktsioon_veega_purustab_klaasist_anuma.jpg), Tavoromann ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
       }
     },
     {
@@ -2443,12 +2477,14 @@
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "retrieved": "2026-10-30",
             "source_sha1": "333955e514cbf6fd0b01f5dd0658eb26921e4d83",
-            "sha256": "fadcc5a4d6f467e91a586897ba1729341c9067f245adc158ff11d2a07f4f4a20",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/lithium-ammonia.jpg"
+            "sha256": "5ce264a82db99cf69b14e1935744f83a4664218660540f4b743c0db9194c5e67",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/lithium-ammonia.avif",
+            "original_path": "images/replacements/lithium-ammonia.jpg",
+            "original_sha256": "fadcc5a4d6f467e91a586897ba1729341c9067f245adc158ff11d2a07f4f4a20"
           }
         ],
-        "markdown": "![Lithium dissolved in liquid ammonia: a dark blue solution above and a bronze metallic-looking phase below](/images/replacements/lithium-ammonia.jpg)\n\nLithium dissolved in liquid ammonia. The upper photograph shows a blue solution; the lower photograph shows a bronze, metallic-looking phase. Solvated electrons account for the characteristic blue color of dilute alkali-metal solutions in liquid ammonia.\n\n*Photograph credits:* [Li-NH3.jpg](https://commons.wikimedia.org/wiki/File:Li-NH3.jpg), Joshua Judkins ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
+        "markdown": "![Lithium dissolved in liquid ammonia: a dark blue solution above and a bronze metallic-looking phase below](/images/replacements/lithium-ammonia.avif)\n\nLithium dissolved in liquid ammonia. The upper photograph shows a blue solution; the lower photograph shows a bronze, metallic-looking phase. Solvated electrons account for the characteristic blue color of dilute alkali-metal solutions in liquid ammonia.\n\n*Photograph credits:* [Li-NH3.jpg](https://commons.wikimedia.org/wiki/File:Li-NH3.jpg), Joshua Judkins ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
       }
     },
     {
@@ -2487,12 +2523,14 @@
             "license_url": "https://creativecommons.org/licenses/by/2.0",
             "retrieved": "2026-10-30",
             "source_sha1": "5d6d16addbc7cd8f65f4ff74b014c5d974d6c14e",
-            "sha256": "d5018a2dcb9dbee3b1461fb4bffd2a8521130538b69b28c257d871c6c01ee7cf",
-            "changes": "None; original file downloaded without modification.",
-            "path": "images/replacements/fluorite.jpg"
+            "sha256": "776ec3fe18306c5cb087f9da25ee4eb2191260877270eff57044585c07292d15",
+            "changes": "None; original file downloaded without modification. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
+            "path": "images/replacements/fluorite.avif",
+            "original_path": "images/replacements/fluorite.jpg",
+            "original_sha256": "d5018a2dcb9dbee3b1461fb4bffd2a8521130538b69b28c257d871c6c01ee7cf"
           }
         ],
-        "markdown": "![A transparent purple fluorite crystal with well-defined faces](/images/replacements/fluorite.jpg)\n\n**Fluorite (CaF<sub>2</sub>).** A purple crystal of the mineral fluorite.\n\n*Photograph credits:* [Fluorite crystal specimen.jpg](https://commons.wikimedia.org/wiki/File:Fluorite_crystal_specimen.jpg), Arenamontanus ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0))."
+        "markdown": "![A transparent purple fluorite crystal with well-defined faces](/images/replacements/fluorite.avif)\n\n**Fluorite (CaF<sub>2</sub>).** A purple crystal of the mineral fluorite.\n\n*Photograph credits:* [Fluorite crystal specimen.jpg](https://commons.wikimedia.org/wiki/File:Fluorite_crystal_specimen.jpg), Arenamontanus ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0))."
       }
     },
     {
@@ -2618,7 +2656,7 @@
             "license": "CC BY-SA 4.0",
             "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
             "created": "2026-10-30",
-            "changes": "Each photograph center-cropped to a 3:4 panel (the permanganate flask from the bottom edge), scaled to 320 × 420 pixels, and labeled with its oxidation state and species; no retouching. The recipe is in docs/photograph-replacements.md.",
+            "changes": "Each photograph center-cropped to a 3:4 panel (the permanganate flask from the bottom edge), scaled to 320 × 420 pixels, and labeled with its oxidation state and species; no retouching. The recipe is in docs/photograph-replacements.md. Web derivative resized to at most 1600 pixels wide and encoded as AVIF by myst-tools photos.",
             "components": [
               {
                 "title": "Manganese(II) sulfate (sat).jpg",
@@ -2681,11 +2719,13 @@
                 "changes": "Cropped and scaled into one labeled panel of the composite."
               }
             ],
-            "sha256": "53dfa85d788b761d36f0adfa607a9db0360a57cd2ee458a4f7e0d9b7b9863807",
-            "path": "images/replacements/manganese-oxidation-states.jpg"
+            "sha256": "211fa4b79ed00b1f19b714797261b6511dac9b1cce8fa1337252f9bef29a49b2",
+            "path": "images/replacements/manganese-oxidation-states.avif",
+            "original_path": "images/replacements/manganese-oxidation-states.jpg",
+            "original_sha256": "53dfa85d788b761d36f0adfa607a9db0360a57cd2ee458a4f7e0d9b7b9863807"
           }
         ],
-        "markdown": "![Five labeled photographs in a row: a flask of pale pink manganese(II) sulfate solution (+2), very dark brown Mn2O3 powder (+3), black MnO2 powder (+4), a beaker of green manganate solution (+6), and a flask of purple permanganate solution (+7)](/images/replacements/manganese-oxidation-states.jpg)\n\nLike vanadium, compounds of manganese in different oxidation states have different numbers of *d* electrons, which leads to compounds with different colors. From left to right: a saturated MnSO<sub>4</sub> solution, pale pink from the Mn<sup>2+</sup>(aq) ion; Mn<sub>2</sub>O<sub>3</sub>, which contains Mn(III), a very dark brown solid; MnO<sub>2</sub>, which contains Mn(IV), a black solid; and aqueous solutions of Mn(VI) and Mn(VII), which contain the green manganate ion \\[MnO<sub>4</sub>\\]<sup>2−</sup> and the purple permanganate ion \\[MnO<sub>4</sub>\\]<sup>−</sup>, respectively.\n\n*Photograph credits:* [Manganese(II) sulfate (sat).jpg](https://commons.wikimedia.org/wiki/File:Manganese(II)_sulfate_(sat).jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Manganese(III) oxide.jpg](https://commons.wikimedia.org/wiki/File:Manganese(III)_oxide.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Manganese-dioxide-sample.jpg](https://commons.wikimedia.org/wiki/File:Manganese-dioxide-sample.jpg), Benjah-bmm27 ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-user)); [Manganate.jpg](https://commons.wikimedia.org/wiki/File:Manganate.jpg), Choij ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self)); [KMnO4 in H2O.jpg](https://commons.wikimedia.org/wiki/File:KMnO4_in_H2O.jpg), David Mülheims ([CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)). Cropped, scaled, and labeled into one composite for this edition ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
+        "markdown": "![Five labeled photographs in a row: a flask of pale pink manganese(II) sulfate solution (+2), very dark brown Mn2O3 powder (+3), black MnO2 powder (+4), a beaker of green manganate solution (+6), and a flask of purple permanganate solution (+7)](/images/replacements/manganese-oxidation-states.avif)\n\nLike vanadium, compounds of manganese in different oxidation states have different numbers of *d* electrons, which leads to compounds with different colors. From left to right: a saturated MnSO<sub>4</sub> solution, pale pink from the Mn<sup>2+</sup>(aq) ion; Mn<sub>2</sub>O<sub>3</sub>, which contains Mn(III), a very dark brown solid; MnO<sub>2</sub>, which contains Mn(IV), a black solid; and aqueous solutions of Mn(VI) and Mn(VII), which contain the green manganate ion \\[MnO<sub>4</sub>\\]<sup>2−</sup> and the purple permanganate ion \\[MnO<sub>4</sub>\\]<sup>−</sup>, respectively.\n\n*Photograph credits:* [Manganese(II) sulfate (sat).jpg](https://commons.wikimedia.org/wiki/File:Manganese(II)_sulfate_(sat).jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Manganese(III) oxide.jpg](https://commons.wikimedia.org/wiki/File:Manganese(III)_oxide.jpg), Leiem ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Manganese-dioxide-sample.jpg](https://commons.wikimedia.org/wiki/File:Manganese-dioxide-sample.jpg), Benjah-bmm27 ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-user)); [Manganate.jpg](https://commons.wikimedia.org/wiki/File:Manganate.jpg), Choij ([Public domain](https://commons.wikimedia.org/wiki/Template:PD-self)); [KMnO4 in H2O.jpg](https://commons.wikimedia.org/wiki/File:KMnO4_in_H2O.jpg), David Mülheims ([CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)). Cropped, scaled, and labeled into one composite for this edition ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0))."
       }
     },
     {
