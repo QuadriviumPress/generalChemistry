@@ -6,7 +6,7 @@
 
 In [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), we described chemical reactions in general and introduced some techniques that are used to characterize them quantitatively. For the sake of simplicity, we discussed situations in which the reactants and the products of a given reaction were the only chemical species present. In reality, however, virtually every chemical reaction that takes place within and around us, such as the oxidation of foods to generate energy or the treatment of an upset stomach with an antacid tablet, occur *in solution*. In fact, many reactions must be carried out in solution and do not take place at all if the solid reactants are simply mixed.
 
-![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.jpg)
+![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.avif)
 
 **Mercury(II) iodide (HgI<sub>2</sub>).** Mercury(II) iodide can form as a red precipitate when solutions containing Hg<sup>2+</sup> and I<sup>−</sup> are mixed. This photograph shows the isolated solid.
 
@@ -38,7 +38,7 @@ As shown in [Figure 4.1 \"The Polar Nature of Water\"](/chapters/ch-04-reactions
 
 Figure 4.1 The Polar Nature of Water
 
-![Figure 4.1 The Polar Nature of Water](/images/section_08/36623f3efb10a376181db2ef4b5a4e4c.jpg)
+![Figure 4.1 The Polar Nature of Water](/images/section_08/36623f3efb10a376181db2ef4b5a4e4c.avif)
 
 Each water molecule consists of two hydrogen atoms bonded to an oxygen atom in a bent (V-shaped) structure. Because the oxygen atom attracts electrons more strongly than the hydrogen atoms do, the oxygen atom is partially negatively charged (2δ<sup>−</sup>; blue) and the hydrogen atoms are partially positively charged (δ<sup>+</sup>; red). For the molecule to have a net charge of zero, the partial negative charge on oxygen must be twice as large as the partial positive charge on each hydrogen.
 
@@ -48,7 +48,7 @@ Because of the asymmetric charge distribution in the water molecule, adjacent wa
 
 Figure 4.2 The Structure of Liquid Water
 
-![Figure 4.2 The Structure of Liquid Water](/images/section_08/9ba13fe0193c5d26b65b38fcad9bb631.jpg)
+![Figure 4.2 The Structure of Liquid Water](/images/section_08/9ba13fe0193c5d26b65b38fcad9bb631.avif)
 
 Two views of a water molecule are shown: (a) a ball-and-stick structure and (b) a space-filling model. Water molecules are held together by electrostatic attractions (dotted lines) between the partially negatively charged oxygen atom of one molecule and the partially positively charged hydrogen atoms on adjacent molecules. As a result, the water molecules in liquid water form transient networks with structures similar to that shown. Because the interactions between water molecules are continually breaking and reforming, liquid water does not have a single fixed structure.
 
@@ -66,7 +66,7 @@ where (aq) indicates that Na<sup>+</sup> and Cl<sup>−</sup> are hydrated ions.
 
 Figure 4.3 The Dissolution of Sodium Chloride in Water
 
-![Figure 4.3 The Dissolution of Sodium Chloride in Water](/images/section_08/c8f8e3a5c9fe175b453731a869ea429c.jpg)
+![Figure 4.3 The Dissolution of Sodium Chloride in Water](/images/section_08/c8f8e3a5c9fe175b453731a869ea429c.avif)
 
 An ionic solid such as sodium chloride dissolves in water because of the electrostatic attraction between the cations (Na<sup>+</sup>) and the partially negatively charged oxygen atoms of water molecules, and between the anions (Cl<sup>−</sup>) and the partially positively charged hydrogen atoms of water.
 
@@ -122,7 +122,7 @@ Ionic substances and carboxylic acids are electrolytes; alcohols, aldehydes, and
 
 ````````````
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/0025502f6c0287394fe6569a1035e446.jpg) ![General structure of an aldehyde and a ketone. Notice that both contain the C=O group.](/images/section_08/3eb8d6594aded8e8d63fca427360764d.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/0025502f6c0287394fe6569a1035e446.avif) ![General structure of an aldehyde and a ketone. Notice that both contain the C=O group.](/images/section_08/3eb8d6594aded8e8d63fca427360764d.avif)
 
 **General structure of an aldehyde and a ketone.** Notice that both contain the C=O group.
 
@@ -130,7 +130,7 @@ Ionic substances and carboxylic acids are electrolytes; alcohols, aldehydes, and
 
 Figure 4.5 The Difference between Soluble and Insoluble Compounds (a) and Strong, Weak, and Nonelectrolytes (b)
 
-![Figure 4.5 The Difference between Soluble and Insoluble Compounds (a) and Strong, Weak, and Nonelectrolytes (b)](/images/section_08/7e54d0c43e9597309aa9ecfdafbc69bb.jpg)
+![Figure 4.5 The Difference between Soluble and Insoluble Compounds (a) and Strong, Weak, and Nonelectrolytes (b)](/images/section_08/7e54d0c43e9597309aa9ecfdafbc69bb.avif)
 
 When a soluble compound dissolves, its constituent atoms, molecules, or ions disperse throughout the solvent. In contrast, the constituents of an insoluble compound remain associated with one another in the solid. A soluble compound is a strong electrolyte if it dissociates completely into ions, a weak electrolyte if it dissociates only slightly into ions, and a nonelectrolyte if it dissolves to produce only neutral molecules.
 
@@ -140,7 +140,7 @@ Predict whether each compound is a strong electrolyte, a weak electrolyte, or a 
 
 1.  formaldehyde
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/c17721528e0b75bde7b00b3deb83dabe.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/c17721528e0b75bde7b00b3deb83dabe.avif)
 
 2.  cesium chloride
 
@@ -165,7 +165,7 @@ Predict whether each compound is a strong electrolyte, a weak electrolyte, or a 
 
 1.  (CH<sub>3</sub>)<sub>2</sub>CHOH (2-propanol)
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/46eb65b7be278a0cd7b95b9e59b49ebb.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/46eb65b7be278a0cd7b95b9e59b49ebb.avif)
 
 2.  ammonium sulfate
 
@@ -442,13 +442,13 @@ To prepare a solution that contains a specified concentration of a substance, it
 
 Figure 4.6 Preparation of a Solution of Known Concentration Using a Solid Solute
 
-![Figure 4.6 Preparation of a Solution of Known Concentration Using a Solid Solute](/images/section_08/421a1cdc4a96997bd44d842d079b4e2e.jpg)
+![Figure 4.6 Preparation of a Solution of Known Concentration Using a Solid Solute](/images/section_08/421a1cdc4a96997bd44d842d079b4e2e.avif)
 
 (src-averill-1-0-ch04-s02-s02-f02)=
 
 Figure 4.7 Preparation of 250 mL of a Solution of (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> in Water
 
-![Figure 4.7 Preparation of 250 mL of a Solution of (NH 4 ) 2 Cr 2 O 7 in Water](/images/section_08/3d3c33730a0c1644e3166fa6be1a8b38.jpg)
+![Figure 4.7 Preparation of 250 mL of a Solution of (NH 4 ) 2 Cr 2 O 7 in Water](/images/section_08/3d3c33730a0c1644e3166fa6be1a8b38.avif)
 
 The solute occupies space in the solution, so less than 250 mL of water are needed to make 250 mL of solution.
 
@@ -535,7 +535,7 @@ where the subscripts *s* and *d* indicate the stock and dilute solutions, respec
 
 Figure 4.8 Preparation of a Solution of Known Concentration by Diluting a Stock Solution
 
-![Figure 4.8 Preparation of a Solution of Known Concentration by Diluting a Stock Solution](/images/section_08/d30bd057f60c6bf73ed4f18305fa177c.jpg)
+![Figure 4.8 Preparation of a Solution of Known Concentration by Diluting a Stock Solution](/images/section_08/d30bd057f60c6bf73ed4f18305fa177c.avif)
 
 \(a\) A volume (*V*<sub>s</sub>) containing the desired moles of solute (M<sub>s</sub>) is measured from a stock solution of known concentration. (b) The measured volume of stock solution is transferred to a second volumetric flask. (c) The measured volume in the second flask is then diluted with solvent up to the volumetric mark \[(*V*<sub>s</sub>)(M<sub>s</sub>) = (*V*<sub>d</sub>)(M<sub>d</sub>)\].
 
@@ -591,7 +591,7 @@ Thus 1 mol of ammonium dichromate formula units dissolves in water to produce 1 
 
 Figure 4.9 Dissolution of 1 mol of an Ionic Compound
 
-![Figure 4.9 Dissolution of 1 mol of an Ionic Compound](/images/section_08/11367b0b19bd6682f637472684716c36.jpg)
+![Figure 4.9 Dissolution of 1 mol of an Ionic Compound](/images/section_08/11367b0b19bd6682f637472684716c36.avif)
 
 In this case, dissolving 1 mol of (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> produces a solution that contains 1 mol of Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ions and 2 mol of NH<sub>4</sub><sup>+</sup> ions. (Water molecules are omitted from a molecular view of the solution for clarity.)
 
@@ -641,7 +641,7 @@ What are the concentrations of all species derived from the solutes in these aqu
 2.  0.17 M Na<sub>2</sub>SO<sub>4</sub>
 3.  0.50 M (CH<sub>3</sub>)<sub>2</sub>CO, commonly known as acetone
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/0bcbb4d4337db8029b9cebdbcc72a918.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/0bcbb4d4337db8029b9cebdbcc72a918.avif)
 
 **Answer:**
 
@@ -689,7 +689,7 @@ The **concentration** of a substance is the quantity of solute present in a give
 
     4.  Na<sub>2</sub>SO<sub>4</sub>
 
-        ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/4b8d2b1f623560048a737b8eb7a3ade4.jpg)
+        ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/4b8d2b1f623560048a737b8eb7a3ade4.avif)
 
 2.  Which of the representations shown in Problem 1 best corresponds to a 1 M aqueous solution of each compound? Justify your answers.
 
@@ -875,7 +875,7 @@ An expanded version of the flowchart for stoichiometric calculations illustrated
 
 Figure 4.10 An Expanded Flowchart for Stoichiometric Calculations
 
-![Figure 4.10 An Expanded Flowchart for Stoichiometric Calculations](/images/section_08/8953a852cb71edd011bf17d1b5ac0137.jpg)
+![Figure 4.10 An Expanded Flowchart for Stoichiometric Calculations](/images/section_08/8953a852cb71edd011bf17d1b5ac0137.avif)
 
 Either the masses or the volumes of solutions of reactants and products can be used to determine the amounts of other species in a balanced chemical equation.
 
@@ -907,7 +907,7 @@ What mass of gold would you expect to recover from 400.0 L of a 3.30 × 10<sup
 
 **A** The equation is balanced as written, so we can proceed to the stoichiometric calculation. We can adapt [Figure 4.10 \"An Expanded Flowchart for Stoichiometric Calculations\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s03-s01-f01) for this particular problem as follows:
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/39d6d188709bfb7c4d18e1acfa53bead.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/39d6d188709bfb7c4d18e1acfa53bead.avif)
 
 As indicated in the strategy, we start by calculating the number of moles of \[Au(CN)<sub>2</sub>\]<sup>−</sup> present in the solution from the volume and concentration of the \[Au(CN)<sub>2</sub>\]<sup>−</sup> solution:
 
@@ -991,7 +991,7 @@ Exercise
 
 The compound *para*-nitrophenol (molar mass = 139 g/mol) reacts with sodium hydroxide in aqueous solution to generate a yellow anion via the reaction
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/bd801d2d1ed1ad7537d0f525991c3d4f.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/bd801d2d1ed1ad7537d0f525991c3d4f.avif)
 
 Because the amount of *para*-nitrophenol is easily estimated from the intensity of the yellow color that results when excess NaOH is added, reactions that produce *para*-nitrophenol are commonly used to measure the activity of enzymes, the catalysts in biological systems. What volume of 0.105 M NaOH must be added to 50.0 mL of a solution containing 7.20 × 10<sup>−4</sup> g of *para*-nitrophenol to ensure that formation of the yellow anion is complete?
 
@@ -1303,7 +1303,7 @@ Just as important as predicting the product of a reaction is knowing when a chem
 
 Figure 4.12 The Effect of Mixing Aqueous KBr and NaCl Solutions
 
-![Figure 4.12 The Effect of Mixing Aqueous KBr and NaCl Solutions](/images/section_08/adbd8fed549bd5828cf9a1b37022a409.jpg)
+![Figure 4.12 The Effect of Mixing Aqueous KBr and NaCl Solutions](/images/section_08/adbd8fed549bd5828cf9a1b37022a409.avif)
 
 Because no net reaction occurs, the only effect is to dilute each solution with the other. (Water molecules are omitted from molecular views of the solutions for clarity.)
 
@@ -1330,7 +1330,7 @@ Using the information in [Table 4.2 \"Guidelines for Predicting the Solubility o
 
 1.  **A** Because barium chloride and lithium sulfate are strong electrolytes, each dissociates completely in water to give a solution that contains the constituent anions and cations. Mixing the two solutions *initially* gives an aqueous solution that contains Ba<sup>2+</sup>, Cl<sup>−</sup>, Li<sup>+</sup>, and SO<sub>4</sub><sup>2−</sup> ions. The only possible exchange reaction is to form LiCl and BaSO<sub>4</sub>:
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/5dbbb1d18888726f1e5e91515fad0baf.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/5dbbb1d18888726f1e5e91515fad0baf.avif)
 
      
 
@@ -1348,7 +1348,7 @@ Using the information in [Table 4.2 \"Guidelines for Predicting the Solubility o
 
 2.  **A** Rubidium hydroxide and cobalt(II) chloride are strong electrolytes, so when aqueous solutions of these compounds are mixed, the resulting solution initially contains Rb<sup>+</sup>, OH<sup>−</sup>, Co<sup>2+</sup>, and Cl<sup>−</sup> ions. The possible products of an exchange reaction are rubidium chloride and cobalt(II) hydroxide):
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/aab55731f2139c31ae9b878f4d8595a7.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/aab55731f2139c31ae9b878f4d8595a7.avif)
 
      
 
@@ -1358,7 +1358,7 @@ Using the information in [Table 4.2 \"Guidelines for Predicting the Solubility o
 
 3.  **A** When aqueous solutions of strontium bromide and aluminum nitrate are mixed, we initially obtain a solution that contains Sr<sup>2+</sup>, Br<sup>−</sup>, Al<sup>3+</sup>, and NO<sub>3</sub><sup>−</sup> ions. The two possible products from an exchange reaction are aluminum bromide and strontium nitrate:
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/7ba80415710a57eb955595c3d1403167.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/7ba80415710a57eb955595c3d1403167.avif)
 
      
 
@@ -1366,7 +1366,7 @@ Using the information in [Table 4.2 \"Guidelines for Predicting the Solubility o
 
 4.  **A** According to [Table 4.2 \"Guidelines for Predicting the Solubility of Ionic Compounds in Water\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s05-s01-t01), lead acetate is soluble (rule 3). Thus solid lead acetate dissolves in water to give Pb<sup>2+</sup> and CH<sub>3</sub>CO<sub>2</sub><sup>−</sup> ions. Because the solution also contains NH<sub>4</sub><sup>+</sup> and I<sup>−</sup> ions, the possible products of an exchange reaction are ammonium acetate and lead(II) iodide:
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/9487f39ed8994c2cac6d0c155f26cf0d.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/9487f39ed8994c2cac6d0c155f26cf0d.avif)
 
      
 
@@ -1396,7 +1396,7 @@ Using the information in [Table 4.2 \"Guidelines for Predicting the Solubility o
 
 Precipitation reactions can be used to recover silver from solutions used to develop conventional photographic film. Although largely supplanted by digital photography, conventional methods are often used for artistic purposes. Silver bromide is an off-white solid that turns black when exposed to light, which is due to the formation of small particles of silver metal. Black-and-white photography uses this reaction to capture images in shades of gray, with the darkest areas of the film corresponding to the areas that received the most light. The first step in film processing is to enhance the black/white contrast by using a developer to increase the amount of black. The developer is a reductant: because silver atoms catalyze the reduction reaction, grains of silver bromide that have already been partially reduced by exposure to light react with the reductant much more rapidly than unexposed grains.
 
-![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.jpg)
+![Pale yellow silver bromide powder in a capped glass vial](/images/replacements/silver-bromide.avif)
 
 ![Filter paper coated with silver chloride, darkened gray-black by light except for a pale circular patch, with a coin beside it](/images/replacements/silver-chloride-light.avif)
 
@@ -1410,7 +1410,7 @@ After the film is developed, any unexposed silver bromide must be removed by a p
 
 Figure 4.13 Outline of the Steps Involved in Producing a Black-and-White Photograph
 
-![Figure 4.13 Outline of the Steps Involved in Producing a Black-and-White Photograph](/images/section_08/6e7da8132bdacdb7159ddc6c380733cd.jpg)
+![Figure 4.13 Outline of the Steps Involved in Producing a Black-and-White Photograph](/images/section_08/6e7da8132bdacdb7159ddc6c380733cd.avif)
 
 ### Example 12
 
@@ -1496,7 +1496,7 @@ In a **precipitation reaction**, a subclass of exchange reactions, an insoluble 
 
     4.  1 M Ba(OH)<sub>2</sub> + 1 M H<sub>2</sub>SO<sub>4</sub>
 
-        ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/17865c51e9ff3ae92658aab9569490b7.jpg)
+        ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/17865c51e9ff3ae92658aab9569490b7.avif)
 
 4.  Which representation in Problem 3 best corresponds to an aqueous solution originally containing each of the following?
 
@@ -1545,7 +1545,7 @@ Acid--base reactions are essential in both biochemistry and industrial chemistry
 
 In [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), we defined **acids** as substances that dissolve in water to produce H<sup>+</sup> ions, whereas **bases** were defined as substances that dissolve in water to produce OH<sup>−</sup> ions. In fact, this is only one possible set of definitions. Although the general properties of acids and bases have been known for more than a thousand years, the definitions of *acid* and *base* have changed dramatically as scientists have learned more about them. In ancient times, an acid was any substance that had a sour taste (e.g., vinegar or lemon juice), caused consistent color changes in dyes derived from plants (e.g., turning blue litmus paper red), reacted with certain metals to produce hydrogen gas and a solution of a salt containing a metal cation, and dissolved carbonate salts such as limestone (CaCO<sub>3</sub>) with the evolution of carbon dioxide. In contrast, a base was any substance that had a bitter taste, felt slippery to the touch, and caused color changes in plant dyes that differed diametrically from the changes caused by acids (e.g., turning red litmus paper blue). Although these definitions were useful, they were entirely descriptive.
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/298e3ddea2364b36cf69c051da55bc50.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/298e3ddea2364b36cf69c051da55bc50.avif)
 
 #### The Arrhenius Definition of Acids and Bases
 
@@ -1599,7 +1599,7 @@ $$\left. \text{H}_{\text{2}}\text{PO}_{\text{4}}{}^{-}\text{(aq)}\rightleftharpo
 
 Equation 4.22
 
-$$\left. \text{HPO}_{\text{4}}{}^{2 -}\text{(aq)}\rightleftharpoons\text{H}^{\text{~+~}}\text{(aq)} + \text{PO}_{\text{4}}{}^{3 -}\text{(aq)} \right.$$ ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/d95110e7a409c83b43271399e9f04e43.jpg)
+$$\left. \text{HPO}_{\text{4}}{}^{2 -}\text{(aq)}\rightleftharpoons\text{H}^{\text{~+~}}\text{(aq)} + \text{PO}_{\text{4}}{}^{3 -}\text{(aq)} \right.$$ ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/d95110e7a409c83b43271399e9f04e43.avif)
 
 In chemical equations such as these, a double arrow is used to indicate that both the forward and reverse reactions occur simultaneously, so the forward reaction does not go to completion. Instead, the solution contains significant amounts of both reactants and products. Over time, the reaction reaches a state in which the concentration of each species in solution remains constant. The reaction is then said to be in equilibrium[^chem-28]. We will return to the concept of equilibrium in more detail in [Chapter 15 \"Chemical Equilibrium\"](/chapters/ch-15-chemical-equilibrium.md#src-averill-1-0-ch15).
 
@@ -1751,7 +1751,7 @@ $$\left. \underset{\begin{matrix}
 
 Technically, therefore, it is imprecise to describe the dissociation of a strong acid as producing H<sup>+</sup>(aq) ions, as we have been doing. The resulting H<sub>3</sub>O<sup>+</sup> ion, called the hydronium ion[^chem-33], is a more accurate representation of H<sup>+</sup>(aq). For the sake of brevity, however, in discussing acid dissociation reactions, we will often show the product as H<sup>+</sup>(aq) (as in [Equation 4.23](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s06-s03-eq01)) with the understanding that the product is actually the H<sub>3</sub>O<sup>+</sup>(aq) ion.
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/b27e57888fade7761c5830640684033a.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/b27e57888fade7761c5830640684033a.avif)
 
 Conversely, bases that do not contain the hydroxide ion accept a proton from water, so small amounts of OH<sup>−</sup> are produced, as in the following:
 
@@ -1883,7 +1883,7 @@ Write a balanced chemical equation for the reaction of solid sodium acetate with
 
 **Answer:** 2CH<sub>3</sub>CO<sub>2</sub>Na(s) + H<sub>2</sub>SO<sub>4</sub>(aq) → Na<sub>2</sub>SO<sub>4</sub>(aq) + 2CH<sub>3</sub>CO<sub>2</sub>H(aq)
 
-![Stomach acid. An antacid tablet reacts with 0.1 M HCl (the approximate concentration found in the human stomach).](/images/section_08/7065d0de97305399fe5dae6487b48aee.jpg)
+![Stomach acid. An antacid tablet reacts with 0.1 M HCl (the approximate concentration found in the human stomach).](/images/section_08/7065d0de97305399fe5dae6487b48aee.avif)
 
 **Stomach acid.** An antacid tablet reacts with 0.1 M HCl (the approximate concentration found in the human stomach).
 
@@ -2009,7 +2009,7 @@ Keep in mind that the pH scale is logarithmic, so a change of 1.0 in the pH of a
 
 Figure 4.15 A Plot of pH versus \[H<sup>+</sup>\] for Some Common Aqueous Solutions
 
-![Figure 4.15 A Plot of pH versus \[H + \] for Some Common Aqueous Solutions](/images/section_08/70d6ceaa9f293206350dcf96a651c5e9.jpg)
+![Figure 4.15 A Plot of pH versus \[H + \] for Some Common Aqueous Solutions](/images/section_08/70d6ceaa9f293206350dcf96a651c5e9.avif)
 
 Although many substances exist in a range of pH values (indicated in parentheses), they are plotted using typical values.
 
@@ -2363,7 +2363,7 @@ Concerns about the harmful effects of acid rain have led to strong pressure on i
 
 Figure 4.17 Schematic Diagram of a Wet Scrubber System
 
-![Figure 4.17 Schematic Diagram of a Wet Scrubber System](/images/section_08/0d91350080a9adc3d5391fea1fe8361d.jpg)
+![Figure 4.17 Schematic Diagram of a Wet Scrubber System](/images/section_08/0d91350080a9adc3d5391fea1fe8361d.avif)
 
 In coal-burning power plants, SO<sub>2</sub> can be removed ("scrubbed") from exhaust gases by its reaction with a lime (CaO) and water spray to produce calcium sulfite dihydrate (CaSO<sub>3</sub>·2H<sub>2</sub>O). Removing SO<sub>2</sub> from the gases prevents its conversion to SO<sub>3</sub> and subsequent reaction with rainwater (acid rain). Scrubbing systems are now commonly used to minimize the environmental effects of large-scale fossil fuel combustion.
 
@@ -2381,7 +2381,7 @@ Because CaSO<sub>4</sub> is sparingly soluble in water, the net result of this r
 
 Figure 4.18 Acid Rain Damage to a Statue of George Washington
 
-![Figure 4.18 Acid Rain Damage to a Statue of George Washington](/images/section_08/48f34caee678e5f862723ef602d2675f.jpg)
+![Figure 4.18 Acid Rain Damage to a Statue of George Washington](/images/section_08/48f34caee678e5f862723ef602d2675f.avif)
 
 Both marble and limestone consist of CaCO<sub>3</sub>, which reacts with acid rain in an acid--base reaction to produce CaSO<sub>4</sub>. Because CaSO<sub>4</sub> is somewhat soluble in water, significant damage to the structure can result.
 
@@ -2399,7 +2399,7 @@ The result is increased levels of Al<sup>3+</sup> ions in groundwater. Because t
 
 Figure 4.19 Acid Rain Damage to a Forest in the Czech Republic
 
-![Figure 4.19 Acid Rain Damage to a Forest in the Czech Republic](/images/section_08/21051fbeab32d6173cae0604187277ed.jpg)
+![Figure 4.19 Acid Rain Damage to a Forest in the Czech Republic](/images/section_08/21051fbeab32d6173cae0604187277ed.avif)
 
 Trees and many other plants are sensitive to aluminum and other metals in groundwater. Acid rain increases the concentration of Al<sup>3+</sup> in groundwater, thereby adversely affecting plant growth. Large sections of established forests have been severely damaged.
 
@@ -2709,7 +2709,7 @@ In subsequent steps, FeCl<sub>2</sub> undergoes oxidation to form a reddish-brow
 
 Figure 4.20 Rust Formation
 
-![Figure 4.20 Rust Formation](/images/section_08/a1821e16fd102a37cb6a5029132c9516.jpg)
+![Figure 4.20 Rust Formation](/images/section_08/a1821e16fd102a37cb6a5029132c9516.avif)
 
 The corrosion process involves an oxidation--reduction reaction in which metallic iron is converted to Fe(OH)<sub>3</sub>, a reddish-brown solid.
 
@@ -2775,7 +2775,7 @@ Pairwise reactions of this sort are the basis of the activity series[^chem-48] (
 
 Figure 4.22 The Activity Series
 
-![Figure 4.22 The Activity Series](/images/section_08/bc6148e2d176471fe6f7f1b70fe6ebb6.jpg)
+![Figure 4.22 The Activity Series](/images/section_08/bc6148e2d176471fe6f7f1b70fe6ebb6.avif)
 
 When using the activity series to predict the outcome of a reaction, keep in mind that *any element will reduce compounds of the elements below it in the series*. Because magnesium is above zinc in [Figure 4.22 \"The Activity Series\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s08-s02-s02-f01), magnesium metal will reduce zinc salts but not vice versa. Similarly, the precious metals are at the bottom of the activity series, so virtually any other metal will reduce precious metal salts to the pure precious metals. Hydrogen is included in the series, and the tendency of a metal to react with an acid is indicated by its position relative to hydrogen in the activity series. *Only those metals that lie above hydrogen in the activity series dissolve in acids to produce H*<sub>*2*</sub>*.* Because the precious metals lie below hydrogen, they do not dissolve in dilute acid and therefore do not corrode readily. Example 19 demonstrates how a familiarity with the activity series allows you to predict the products of many single-displacement reactions. We will return to the activity series when we discuss oxidation--reduction reactions in more detail in [Chapter 19 \"Electrochemistry\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19).
 
@@ -2813,7 +2813,7 @@ Using the activity series, predict what happens in each situation. If a reaction
 
     Lead(II) sulfate is the white solid that forms on corroded battery terminals.
 
-![Corroded battery terminals. The white solid is lead(II) sulfate, formed from the reaction of solid lead with a solution of sulfuric acid.](/images/section_08/19ed64d0a413643429e781853dacedcc.jpg)
+![Corroded battery terminals. The white solid is lead(II) sulfate, formed from the reaction of solid lead with a solution of sulfuric acid.](/images/section_08/19ed64d0a413643429e781853dacedcc.avif)
 
 **Corroded battery terminals.** The white solid is lead(II) sulfate, formed from the reaction of solid lead with a solution of sulfuric acid.
 
@@ -2945,7 +2945,7 @@ To determine the amounts or concentrations of substances present in a sample, ch
 
 The chemical nature of the species present in the unknown dictates which type of reaction is most appropriate and also how to determine the equivalence point. The volume of titrant added, its concentration, and the coefficients from the balanced chemical equation for the reaction allow us to calculate the total number of moles of the unknown in the original solution. Because we have measured the volume of the solution that contains the unknown, we can calculate the molarity of the unknown substance. This procedure is summarized graphically here:
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/8e572eeffd09d0f5f672974d30339c53.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/8e572eeffd09d0f5f672974d30339c53.avif)
 
 ### Example 20
 
@@ -3021,7 +3021,7 @@ Exercise
 
 Glutathione is a low-molecular-weight compound found in living cells that is produced naturally by the liver. Health-care providers give glutathione intravenously to prevent side effects of chemotherapy and to prevent kidney problems after heart bypass surgery. Its structure is as follows:
 
-![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/5390bc4683b39b9bb6777265dc7ccb05.jpg)
+![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/5390bc4683b39b9bb6777265dc7ccb05.avif)
 
 Glutathione is found in two forms: one abbreviated as GSH (indicating the presence of an --SH group) and the other as GSSG (the *disulfide* form, in which an S--S bond links two glutathione units). The GSH form is easily oxidized to GSSG by elemental iodine:
 
@@ -3035,7 +3035,7 @@ Adding small volumes of a 0.0031 M aqueous solution of I<sub>2</sub> to 194 mL o
 
 ### Standard Solutions
 
-![The reaction of KHP with NaOH. As with all acid-base reactions, a salt is formed.](/images/section_08/614be53b5c6a900640e46e8cd7f3a312.jpg)
+![The reaction of KHP with NaOH. As with all acid-base reactions, a salt is formed.](/images/section_08/614be53b5c6a900640e46e8cd7f3a312.avif)
 
 **The reaction of KHP with NaOH.** As with all acid-base reactions, a salt is formed.
 
@@ -3049,7 +3049,7 @@ Because most common acids and bases are not intensely colored, a small amount of
 
 The structure of vitamin C (ascorbic acid, a monoprotic acid) is as follows:
 
-![Ascorbic acid. The upper figure shows the three-dimensional representation of ascorbic acid. Hatched lines indicate bonds that are behind the plane of the paper, and wedged lines indicate bonds that are out of the plane of the paper.](/images/section_08/c6e5188d5089d9d676e9d9a918a729cb.jpg)
+![Ascorbic acid. The upper figure shows the three-dimensional representation of ascorbic acid. Hatched lines indicate bonds that are behind the plane of the paper, and wedged lines indicate bonds that are out of the plane of the paper.](/images/section_08/c6e5188d5089d9d676e9d9a918a729cb.avif)
 
 **Ascorbic acid.** The upper figure shows the three-dimensional representation of ascorbic acid. Hatched lines indicate bonds that are behind the plane of the paper, and wedged lines indicate bonds that are out of the plane of the paper.
 
@@ -3121,15 +3121,15 @@ The concentration of a species in solution can be determined by **quantitative a
 
 3.  Following are two graphs that illustrate how the pH of a solution varies during a titration. One graph corresponds to the titration of 100 mL 0.10 M acetic acid with 0.10 M NaOH, and the other corresponds to the titration of 100 mL 0.10 M NaOH with 0.10 M acetic acid. Which graph corresponds to which titration? Justify your answer.
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/1a112a9bbcfafba306b2e84493605154.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/1a112a9bbcfafba306b2e84493605154.avif)
 
 4.  Following are two graphs that illustrate how the pH of a solution varies during a titration. One graph corresponds to the titration of 100 mL 0.10 M ammonia with 0.10 M HCl, and the other corresponds to the titration of 100 mL 0.10 M NH<sub>4</sub>Cl with 0.10 M NaOH. Which graph corresponds to which titration? Justify your answer.
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/1a112a9bbcfafba306b2e84493605154.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/1a112a9bbcfafba306b2e84493605154.avif)
 
 5.  Following are two graphs that illustrate how the electrical conductivity of a solution varies during a titration. One graph corresponds to the titration of 100 mL 0.10 M Ba(OH)<sub>2</sub> with 0.10 M H<sub>2</sub>SO<sub>4</sub> , and the other corresponds to the titration of 100 mL of 0.10 M NaOH with 0.10 M H<sub>2</sub>SO<sub>4</sub>. Which graph corresponds to which titration? Justify your answer.
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/72b62a88108fb11c9c42586c198ca302.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/72b62a88108fb11c9c42586c198ca302.avif)
 
 ### Answers
 
@@ -3394,7 +3394,7 @@ Solution
 
 1.  ♦ Acetaminophen (molar mass = 151 g/mol) is an analgesic used as a substitute for aspirin. If a child's dose contains 80.0 mg of acetaminophen/5.00 mL of an ethanol-water solution, what is the molar concentration? Acetaminophen is frequently packaged as an ethanol-water solution rather than as an aqueous one. Why?
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/bc91bcd8c499df1d841d9c979e666d6c.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/bc91bcd8c499df1d841d9c979e666d6c.avif)
 
 2.  ♦ Lead may have been the first metal ever recovered from its ore by humans. Its cation (Pb<sup>2+</sup>) forms a precipitate with Cl<sup>−</sup> according to the following equation:
 
@@ -3484,7 +3484,7 @@ Solution
 
 12. Baking powder, which is a mixture of tartaric acid and sodium bicarbonate, is used in baking cakes and bread. Why does bread rise when you use baking powder? What type of reaction is involved?
 
-    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/dce04c5bb2ff48c48d6395cd94cf2c0c.jpg)
+    ![Chemical illustration from Chapter 4: Reactions in Aqueous Solution](/images/section_08/dce04c5bb2ff48c48d6395cd94cf2c0c.avif)
 
 13. An activity series exists for the halogens, which is based on the ease of *reducing* the diatomic halogen molecule (X<sub>2</sub>) to X<sup>−</sup>. Experimentally, it is found that fluorine is the easiest halogen to reduce (i.e., F<sub>2</sub> is the best oxidant), and iodine is the hardest halogen to reduce (i.e., I<sub>2</sub> is the worst oxidant). Consequently, the addition of any diatomic halogen, Y<sub>2</sub>, to solutions containing a halide ion (X<sup>−</sup>) that lies below Y in the periodic table will result in the reduction of Y<sub>2</sub> to Y<sup>−</sup> and the oxidation of X<sup>−</sup>. Describe what you would expect to occur when
 

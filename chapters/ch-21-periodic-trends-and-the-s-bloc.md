@@ -6,7 +6,7 @@
 
 In previous chapters, we used the principles of chemical bonding, thermodynamics, and kinetics to provide a conceptual framework for understanding the chemistry of the elements. Beginning in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), we use the periodic table to guide our discussion of the properties and reactions of the elements and the synthesis and uses of some of their commercially important compounds. We begin this chapter with a review of periodic trends as an introduction, and then we describe the chemistry of hydrogen and the other *s*-block elements. In [Chapter 22 \"The \"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22), we consider the chemistry of the *p*-block elements; [Chapter 23 \"The \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23) presents the transition metals, in which the *d*-subshell is being filled. In this chapter, you will learn why potassium chloride is used as a substitute for sodium chloride in a low-sodium diet, why cesium is used as a photosensor, why the heating elements in electric ranges are coated with magnesium oxide, and why exposure to a radioactive isotope of strontium is more dangerous for children than for adults.
 
-![Flame tests. Heating a compound in a very hot flame results in the formation of its component atoms in electronically excited states. When an excited atom decays to the ground state, it emits light ( Chapter 6 \"The Structure of Atoms\" ). Each element emits light at characteristic frequencies. Flame tests are used to identify many elements based on ](/images/section_25/2f94c3e18090b204f060469bad09f799.jpg)
+![Flame tests. Heating a compound in a very hot flame results in the formation of its component atoms in electronically excited states. When an excited atom decays to the ground state, it emits light ( Chapter 6 \"The Structure of Atoms\" ). Each element emits light at characteristic frequencies. Flame tests are used to identify many elements based on ](/images/section_25/2f94c3e18090b204f060469bad09f799.avif)
 
 **Flame tests.** Heating a compound in a very hot flame results in the formation of its component atoms in electronically excited states. When an excited atom decays to the ground state, it emits light ([Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06)). Each element emits light at characteristic frequencies. Flame tests are used to identify many elements based on the color of light emitted in the visible region of the electromagnetic spectrum. As shown here, sodium compounds produce an intense yellow light, whereas potassium compounds produce a crimson color.
 
@@ -30,7 +30,7 @@ The diagonal line in [Figure 21.1 \"Summary of Periodic Trends in Atomic Propert
 
 Figure 21.1 Summary of Periodic Trends in Atomic Properties
 
-![Figure 21.1 Summary of Periodic Trends in Atomic Properties](/images/section_25/8523f9967c194c0f4e2ecc28ecc4db84.jpg)
+![Figure 21.1 Summary of Periodic Trends in Atomic Properties](/images/section_25/8523f9967c194c0f4e2ecc28ecc4db84.avif)
 
 Ionization energies, the magnitude of electron affinities, and electronegativities generally increase from left to right and from bottom to top. In contrast, atomic size decreases from left to right and from bottom to top. Consequently, the elements in the upper right of the periodic table are the smallest and most electronegative; the elements in the bottom left are the largest and least electronegative. The semimetals lie along the diagonal line separating the metals from the nonmetals and exhibit intermediate properties.
 
@@ -56,7 +56,7 @@ Another important trend to note in main group chemistry is the chemical similari
 
 Figure 21.2 The Diagonal Effect
 
-![Figure 21.2 The Diagonal Effect](/images/section_25/618ac7439f940fc01bccd5ddbd2aa549.jpg)
+![Figure 21.2 The Diagonal Effect](/images/section_25/618ac7439f940fc01bccd5ddbd2aa549.avif)
 
 The properties of the lightest element in a group are often more similar to those of the element below and to the right in the periodic table. For instance, the chemistry of lithium is more similar to that of magnesium in group 2 than it is to the chemistry of sodium, the next member in group 1.
 
@@ -378,7 +378,7 @@ The 1*s*<sup>1</sup> electron configuration of hydrogen indicates a single valen
 
 Figure 21.3 Three Types of Bonding in Compounds of Hydrogen
 
-![Figure 21.3 Three Types of Bonding in Compounds of Hydrogen](/images/section_25/629b41e0ff64fc687190d02b7088a5da.jpg)
+![Figure 21.3 Three Types of Bonding in Compounds of Hydrogen](/images/section_25/629b41e0ff64fc687190d02b7088a5da.avif)
 
 Because of its 1*s*<sup>1</sup> electron configuration and the fact that the 1*s* orbital can accommodate no more than two electrons, hydrogen can (a) bond to other elements by losing an electron to form a proton, which can accept a pair of electrons from a more electronegative atom to form a *polar* covalent bond; (b) gain an electron from an electropositive metal to form a hydride ion, resulting in an ionic hydride; or (c) share its half-filled 1*s* orbital with a half-filled orbital on another atom to form a covalent or a polar covalent electron-pair bond.
 
@@ -388,7 +388,7 @@ Hydrogen can also act as a bridge between two atoms. One familiar example is the
 
 Figure 21.4 The Hydrogen Bond
 
-![Figure 21.4 The Hydrogen Bond](/images/section_25/4d20a2dbdd819f6bce1efc07c84db593.jpg)
+![Figure 21.4 The Hydrogen Bond](/images/section_25/4d20a2dbdd819f6bce1efc07c84db593.avif)
 
 The covalent bond between hydrogen and a very electronegative element, such as nitrogen, oxygen, or fluorine, is highly polar. The resulting partial positive charge on H allows it to interact with a lone pair of electrons on another atom to form a hydrogen bond, which is typically a linear arrangement of the three atoms, with the hydrogen atom placed asymmetrically between the two heavier atoms.
 
@@ -396,7 +396,7 @@ The covalent bond between hydrogen and a very electronegative element, such as n
 
 Figure 21.5 A Three-Center Bond Uses Two Electrons to Link Three Atoms
 
-![Figure 21.5 A Three-Center Bond Uses Two Electrons to Link Three Atoms](/images/section_25/07b3016eb6948fb9902164f66501d249.jpg)
+![Figure 21.5 A Three-Center Bond Uses Two Electrons to Link Three Atoms](/images/section_25/07b3016eb6948fb9902164f66501d249.avif)
 
 In the B--H--B unit shown, a hydride, with a filled 1*s* orbital, interacts simultaneously with empty *sp*<sup>3</sup> hybrids on the boron atoms of two BH<sub>3</sub> units to give three molecular orbitals. The two bonding electrons occupy the lowest-energy (σ) bonding orbital, thereby holding all three atoms together.
 
@@ -414,7 +414,7 @@ The first known preparation of elemental hydrogen was in 1671, when Robert Boyle
 
 Figure 21.6 The Explosive Properties of Hydrogen
 
-![Figure 21.6 The Explosive Properties of Hydrogen](/images/section_25/daebac8ad2f0612481232e2b309e918c.jpg)
+![Figure 21.6 The Explosive Properties of Hydrogen](/images/section_25/daebac8ad2f0612481232e2b309e918c.avif)
 
 When mixed with air and ignited by a spark, hydrogen gas can explode. The photograph shows the German dirigible *Hindenburg* on fire at Lakehurst, New Jersey, in 1937, after its hydrogen compartment was accidentally ignited as a consequence of an electrical discharge that caused the dirigible's flammable skin to catch fire.
 
@@ -600,7 +600,7 @@ Alkali metals are recovered from silicate ores in a multistep process that takes
 
 Figure 21.7 Isolating Lithium from Spodumene, a Lithium Silicate Ore
 
-![Figure 21.7 Isolating Lithium from Spodumene, a Lithium Silicate Ore](/images/section_25/d3438c200d57fc5996ac82c2f35c671c.jpg)
+![Figure 21.7 Isolating Lithium from Spodumene, a Lithium Silicate Ore](/images/section_25/d3438c200d57fc5996ac82c2f35c671c.avif)
 
 The key steps are acid leaching, basic precipitation of aluminum hydroxide, selective precipitation of insoluble lithium carbonate, conversion to lithium chloride, evaporation, and electrolysis. The other alkali metals and the alkaline earth metals are recovered from their ores by similar processes.
 
@@ -784,13 +784,13 @@ When excess chalcogen is used, however, a variety of products can be obtained th
 
 Figure 21.8 The Trisulfide Anion Is Responsible for the Deep Blue Color of Some Gemstones
 
-![Figure 21.8 The Trisulfide Anion Is Responsible for the Deep Blue Color of Some Gemstones](/images/section_25/c1d36ac3e46e7c19ac1899a99b1575bf.jpg)
+![Figure 21.8 The Trisulfide Anion Is Responsible for the Deep Blue Color of Some Gemstones](/images/section_25/c1d36ac3e46e7c19ac1899a99b1575bf.avif)
 
 \(a\) The rich blue color of lapis lazuli is due to small amounts of the normally unstable S<sub>3</sub><sup>−</sup> anion. (b) The aluminosilicate cages of the minerals (zeolites) that make up the matrix of blue ultramarine stabilize the reactive anion; excess Na<sup>+</sup> ions in the structure balance the negative charges on the zeolite framework and the S<sub>3</sub><sup>−</sup> anion.
 
 Reacting the alkali metals with oxygen, the lightest element in group 16, is more complex, and the stoichiometry of the product depends on both the metal:oxygen ratio and the size of the metal atom. For instance, when alkali metals burn in air, the observed products are Li<sub>2</sub>O (white), Na<sub>2</sub>O<sub>2</sub> (pale yellow), KO<sub>2</sub> (orange), RbO<sub>2</sub> (brown), and CsO<sub>2</sub> (orange). Only Li<sub>2</sub>O has the stoichiometry expected for a substance that contains two M<sup>+</sup> cations and one O<sup>2−</sup> ion. In contrast, Na<sub>2</sub>O<sub>2</sub> contains the O<sub>2</sub><sup>2−</sup> (peroxide) anion plus two Na<sup>+</sup> cations. The other three salts, with stoichiometry MO<sub>2</sub>, contain the M<sup>+</sup> cation and the O<sub>2</sub><sup>−</sup> (superoxide) ion. Because O<sup>2−</sup> is the smallest of the three oxygen anions, it forms a stable ionic lattice with the smallest alkali metal cation (Li<sup>+</sup>). In contrast, the larger alkali metals---potassium, rubidium, and cesium---react with oxygen in air to give the metal superoxides. Because the Na<sup>+</sup> cation is intermediate in size, sodium reacts with oxygen to form a compound with an intermediate stoichiometry: sodium peroxide. Under specific reaction conditions, however, it is possible to prepare the oxide, peroxide, and superoxide salts of all five alkali metals, except for lithium superoxide (LiO<sub>2</sub>).
 
-![A crystal of spodumene (LiAlSi 2 O 6 ). This mineral is one of the most important lithium ores.](/images/section_25/524bf5438de8f0de3b8e2af5c9b891fe.jpg)
+![A crystal of spodumene (LiAlSi 2 O 6 ). This mineral is one of the most important lithium ores.](/images/section_25/524bf5438de8f0de3b8e2af5c9b891fe.avif)
 
 **A crystal of spodumene (LiAlSi**<sub>**2**</sub>**O**<sub>**6**</sub>**).** This mineral is one of the most important lithium ores.
 
@@ -836,7 +836,7 @@ The alkali metals react with all group 14 elements, but the compositions and pro
 
 Equation 21.13
 
-2M(s) + 2C(s) → M<sub>2</sub>C<sub>2</sub>(s) ![The three-dimensional cage structure of the Si 4 4− ion in the ionic compound K 4 S 4 . The Si 4 4− ion is isoelectronic and isostructural with the P 4 molecule.](/images/section_25/5db26263da879b19c1b39c910cab3848.jpg)
+2M(s) + 2C(s) → M<sub>2</sub>C<sub>2</sub>(s) ![The three-dimensional cage structure of the Si 4 4− ion in the ionic compound K 4 S 4 . The Si 4 4− ion is isoelectronic and isostructural with the P 4 molecule.](/images/section_25/5db26263da879b19c1b39c910cab3848.avif)
 
 **The three-dimensional cage structure of the Si**<sub>**4**</sub><sup>**4−**</sup>**ion in the ionic compound K**<sub>**4**</sub>**S**<sub>**4**</sub>**.** The Si<sub>4</sub><sup>4−</sup> ion is isoelectronic and isostructural with the P<sub>4</sub> molecule.
 
@@ -854,7 +854,7 @@ The heavier alkali metals (K, Rb, and Cs) also react with carbon in the form of 
 
 Figure 21.9 Graphite Intercalation Compounds
 
-![Figure 21.9 Graphite Intercalation Compounds](/images/section_25/eb59f989d8512ae34d783b50b3e6a97b.jpg)
+![Figure 21.9 Graphite Intercalation Compounds](/images/section_25/eb59f989d8512ae34d783b50b3e6a97b.avif)
 
 Reacting graphite with alkali metals such as K, Rb, and Cs results in partial reduction of the graphite and insertion of layers of alkali metal cations between sets of *n* layers of carbon atoms. (a) In KC<sub>8</sub>, layers of K<sup>+</sup> ions are inserted between every pair of carbon layers, giving *n* = 1. (b) The stoichiometry and color of intercalation compounds depend on the number of layers of carbon atoms (*n*) between each layer of intercalated metal atoms. This schematic diagram illustrates the most common structures that have been observed.
 
@@ -876,7 +876,7 @@ Although lithium reacts rather slowly with water, sodium reacts quite vigorously
 
 Figure 21.10 Reacting Sodium with Water
 
-![A vigorous sodium-water reaction with flames and a breaking glass vessel](/images/replacements/sodium-water.jpg)
+![A vigorous sodium-water reaction with flames and a breaking glass vessel](/images/replacements/sodium-water.avif)
 
 Sodium reacts vigorously with water, producing sodium hydroxide and hydrogen gas. This frame records a demonstration in which the reaction breaks the glass vessel.
 
@@ -904,7 +904,7 @@ Soap is a mixture of the sodium and potassium salts of naturally occurring carbo
 
 Because of their low positive charge (+1) and relatively large ionic radii, alkali metal cations have only a weak tendency to react with simple Lewis bases to form metal complexes like those discussed in [Chapter 17 \"Solubility and Complexation Equilibriums\"](/chapters/ch-17-solubility-and-complexation-eq.md#src-averill-1-0-ch17). Complex formation is most significant for the smallest cation (Li<sup>+</sup>) and decreases with increasing radius. In aqueous solution, for example, Li<sup>+</sup> forms the tetrahedral \[Li(H<sub>2</sub>O)<sub>4</sub>\]<sup>+</sup> complex. In contrast, the larger alkali metal cations form octahedral \[M(H<sub>2</sub>O)<sub>6</sub>\]<sup>+</sup> complexes. Complex formation is primarily due to the electrostatic interaction of the metal cation with polar water molecules. Because of their high affinity for water, anhydrous salts that contain Li<sup>+</sup> and Na<sup>+</sup> ions (such as Na<sub>2</sub>SO<sub>4</sub>) are often used as *drying agents*. These compounds absorb trace amounts of water from nonaqueous solutions to form hydrated salts, which are then easily removed from the solution by filtration.
 
-![The tetrahedral \[Li(H 2 O) 4 \] + and octahedral \[Rb(H 2 O) 6 \] + complexes. The Li + ion is so small that it can accommodate only four water molecules around it, but the larger alkali metal cations tend to bind six water molecules.](/images/section_25/284eb7c1c82aaa4e6bfd02777c2f1580.jpg)
+![The tetrahedral \[Li(H 2 O) 4 \] + and octahedral \[Rb(H 2 O) 6 \] + complexes. The Li + ion is so small that it can accommodate only four water molecules around it, but the larger alkali metal cations tend to bind six water molecules.](/images/section_25/284eb7c1c82aaa4e6bfd02777c2f1580.avif)
 
 **The tetrahedral \[Li(H**<sub>**2**</sub>**O)**<sub>**4**</sub>**\]**<sup>**+**</sup>**and octahedral \[Rb(H**<sub>**2**</sub>**O)**<sub>**6**</sub>**\]**<sup>**+**</sup>**complexes.** The Li<sup>+</sup> ion is so small that it can accommodate only four water molecules around it, but the larger alkali metal cations tend to bind six water molecules.
 
@@ -926,7 +926,7 @@ A remarkable feature of the alkali metals is their ability to dissolve reversibl
 
 Equation 21.20
 
-$$\left. \text{M(s)~} + \text{~NH}_{3}\text{(l)}\rightarrow\frac{1}{2}\text{H}_{2}\text{(g)~} + \text{~M}^{+}\text{(am)~} + {\text{~NH}_{2}}^{-}\text{(am)} \right.$$ ![Solvated electrons. The presence of solvated electrons (e − , NH 3 ) in solutions of alkali metals in liquid ammonia is indicated by the intense color of the solution and its electrical conductivity.](/images/section_25/543dc3b90338364c329393c4726b2081.jpg)
+$$\left. \text{M(s)~} + \text{~NH}_{3}\text{(l)}\rightarrow\frac{1}{2}\text{H}_{2}\text{(g)~} + \text{~M}^{+}\text{(am)~} + {\text{~NH}_{2}}^{-}\text{(am)} \right.$$ ![Solvated electrons. The presence of solvated electrons (e − , NH 3 ) in solutions of alkali metals in liquid ammonia is indicated by the intense color of the solution and its electrical conductivity.](/images/section_25/543dc3b90338364c329393c4726b2081.avif)
 
 **Solvated electrons.** The presence of solvated electrons (e<sup>−</sup>, NH<sub>3</sub>) in solutions of alkali metals in liquid ammonia is indicated by the intense color of the solution and its electrical conductivity.
 
@@ -938,7 +938,7 @@ Solutions of alkali metals in liquid ammonia are intensely colored and good cond
 
 Figure 21.11 Alkali Metal--Liquid Ammonia Solutions
 
-![Lithium dissolved in liquid ammonia: a dark blue solution above and a bronze metallic-looking phase below](/images/replacements/lithium-ammonia.jpg)
+![Lithium dissolved in liquid ammonia: a dark blue solution above and a bronze metallic-looking phase below](/images/replacements/lithium-ammonia.avif)
 
 Lithium dissolved in liquid ammonia. The upper photograph shows a blue solution; the lower photograph shows a bronze, metallic-looking phase. Solvated electrons account for the characteristic blue color of dilute alkali-metal solutions in liquid ammonia.
 
@@ -954,7 +954,7 @@ Compounds that contain a metal covalently bonded to a carbon atom of an organic 
 
 Figure 21.12 The Tetrameric Structure of Methyllithium
 
-![Figure 21.12 The Tetrameric Structure of Methyllithium](/images/section_25/1774dcd7e2da49ed699b74feac1b8bed.jpg)
+![Figure 21.12 The Tetrameric Structure of Methyllithium](/images/section_25/1774dcd7e2da49ed699b74feac1b8bed.avif)
 
 Methyllithium is not an ionic compound; it exists as tetrameric (CH<sub>3</sub>Li)<sub>4</sub> molecules. The structure consists of a tetrahedral arrangement of four lithium atoms, with the carbon atom of a methyl group located above the middle of each triangular face of the tetrahedron. The carbon atoms thus bridge three lithium atoms to form four-center, two-electron bonds.
 
@@ -1203,7 +1203,7 @@ CaCl<sub>2</sub>(l) → Ca(l) + Cl<sub>2</sub>(g)
 
 The group 2 metal chlorides are obtained from a variety of sources. For example, BeCl<sub>2</sub> is produced by reacting HCl with beryllia (BeO), which is obtained from the semiprecious stone *beryl* \[Be<sub>3</sub>Al<sub>2</sub>(SiO<sub>3</sub>)<sub>6</sub>\].
 
-![A crystal of beryl. Beryl is a gemstone and an important source of beryllium.](/images/section_25/7ff664183bcc7fe3474378b0d1fcf8cd.jpg)
+![A crystal of beryl. Beryl is a gemstone and an important source of beryllium.](/images/section_25/7ff664183bcc7fe3474378b0d1fcf8cd.avif)
 
 **A crystal of beryl.** Beryl is a gemstone and an important source of beryllium.
 
@@ -1215,7 +1215,7 @@ Equation 21.23
 
 An early source of magnesium was an ore called *magnesite* (MgCO<sub>3</sub>) from the district of northern Greece called Magnesia. Strontium was obtained from *strontianite* (SrCO<sub>3</sub>) found in a lead mine in the town of Strontian in Scotland. The alkaline earth metals are somewhat easier to isolate from their ores, as compared to the alkali metals, because their carbonate and some sulfate and hydroxide salts are insoluble.
 
-![A crystal of strontianite. Both strontianite, one of the most important strontium ores, and strontium are named after the town of Strontian, Scotland, the location of one of the first mines for strontium ores.](/images/section_25/ae21b29f498d3297967c6d881fd2ee29.jpg)
+![A crystal of strontianite. Both strontianite, one of the most important strontium ores, and strontium are named after the town of Strontian, Scotland, the location of one of the first mines for strontium ores.](/images/section_25/ae21b29f498d3297967c6d881fd2ee29.avif)
 
 **A crystal of strontianite.** Both strontianite, one of the most important strontium ores, and strontium are named after the town of Strontian, Scotland, the location of one of the first mines for strontium ores.
 
@@ -1399,7 +1399,7 @@ All alkaline earth metals react vigorously with the halogens (group 17) to form 
 
 Equation 21.24
 
-BeCl<sub>2</sub>(s) + 2(CH<sub>3</sub>CH<sub>2</sub>)<sub>2</sub>O(l) → BeCl<sub>2</sub>\[O(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>\]<sub>2</sub>(soln) ![Solid beryllium chloride (BeCl 2 ). The solid has a polymeric, halide-bridged structure.](/images/section_25/ba5698d4d7aefffb3a9c6bb8b99ebbb4.jpg)
+BeCl<sub>2</sub>(s) + 2(CH<sub>3</sub>CH<sub>2</sub>)<sub>2</sub>O(l) → BeCl<sub>2</sub>\[O(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>\]<sub>2</sub>(soln) ![Solid beryllium chloride (BeCl 2 ). The solid has a polymeric, halide-bridged structure.](/images/section_25/ba5698d4d7aefffb3a9c6bb8b99ebbb4.avif)
 
 **Solid beryllium chloride (BeCl**<sub>**2**</sub>**).** The solid has a polymeric, halide-bridged structure.
 
@@ -1495,7 +1495,7 @@ TiCl<sub>4</sub>(l) + 2Mg(s) → Ti(s) + 2MgCl<sub>2</sub>(s)
 
 Figure 21.13 Magnesium Alloys Are Lightweight and Corrosion Resistant
 
-![Figure 21.13 Magnesium Alloys Are Lightweight and Corrosion Resistant](/images/section_25/de813394eef6bfc77ee50efbdc9e7a5d.jpg)
+![Figure 21.13 Magnesium Alloys Are Lightweight and Corrosion Resistant](/images/section_25/de813394eef6bfc77ee50efbdc9e7a5d.avif)
 
 Because magnesium is about five times lighter than steel and 50% lighter than aluminum, it was long considered the "material of the future," as shown in this 1950 concept Buick LeSabre sports car made almost entirely of magnesium and aluminum alloys. Modern aluminum alloys usually contain about 5% magnesium to improve their corrosion resistance and mechanical properties.
 
@@ -1737,7 +1737,7 @@ Some of the most important biological functions of the group 1 and group 2 metal
 
 Within cells, K<sup>+</sup> and Mg<sup>2+</sup> often activate particular enzymes by binding to specific, negatively charged sites in the enzyme structure. *Chlorophyll*, the green pigment used by all plants to absorb light and drive the process of *photosynthesis*, contains magnesium. During photosynthesis, CO<sub>2</sub> is reduced to form sugars such as glucose. The structure of the central portion of a chlorophyll molecule resembles a crown ether (part (a) in [Figure 13.7 \"Crown Ethers and Cryptands\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s02-s04-f02)) with four five-member nitrogen-containing rings linked together to form a large ring that provides a "hole" the proper size to tightly bind Mg<sup>2+</sup>.
 
-![The structure of the central core of chlorophyll, a magnesium complex present in all photosynthetic tissues. Note the resemblance to the crown ether complexes discussed in Chapter 13 \"Solutions\" .](/images/section_25/94b13deaec1968ceb02a32a4eb25babd.jpg)
+![The structure of the central core of chlorophyll, a magnesium complex present in all photosynthetic tissues. Note the resemblance to the crown ether complexes discussed in Chapter 13 \"Solutions\" .](/images/section_25/94b13deaec1968ceb02a32a4eb25babd.avif)
 
 **The structure of the central core of chlorophyll, a magnesium complex present in all photosynthetic tissues.** Note the resemblance to the crown ether complexes discussed in [Chapter 13 \"Solutions\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13).
 
@@ -1749,7 +1749,7 @@ Because the health of cells depends on maintaining the proper levels of cations 
 
 Figure 21.14 Valinomycin Is an Antibiotic That Functions Like an Ionophore
 
-![Figure 21.14 Valinomycin Is an Antibiotic That Functions Like an Ionophore](/images/section_25/0bc2b34b1c113d01c3115d9dde6fc167.jpg)
+![Figure 21.14 Valinomycin Is an Antibiotic That Functions Like an Ionophore](/images/section_25/0bc2b34b1c113d01c3115d9dde6fc167.avif)
 
 \(a\) This model of the structure of the K<sup>+</sup>--valinomycin complex, determined by x-ray diffraction, shows how the valinomycin molecule wraps itself around the K<sup>+</sup> ion, shielding it from the environment, in a manner reminiscent of a crown ether complex. (For more information on the crown ethers, see [Chapter 13 \"Solutions\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13), [Section 13.2 \"Solubility and Molecular Structure\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s02).) (b) Valinomycin kills bacteria by facilitating the transport of K<sup>+</sup> ions across the cell membrane, thereby disrupting the normal distribution of ions in the bacterium. At the surface of the membrane, valinomycin binds a K<sup>+</sup> ion. Because the hydrophobic exterior of the valinomycin molecule forms a "doughnut" that shields the positive charge of the metal ion, the K<sup>+</sup>--valinomycin complex is highly soluble in the nonpolar interior of the membrane. After the K<sup>+</sup>--valinomycin complex diffuses across the membrane to the interior of the cell, the K<sup>+</sup> ion is released, and the valinomycin is free to diffuse back to the other side of the membrane to bind another K<sup>+</sup> ion. Valinomycin thereby destroys the normal K<sup>+</sup> gradient across the membrane, killing the cell.
 

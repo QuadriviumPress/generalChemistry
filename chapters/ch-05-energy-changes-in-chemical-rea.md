@@ -8,7 +8,7 @@ In [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-
 
 This chapter introduces you to thermochemistry[^chem-1], a branch of chemistry that describes the energy changes that occur during chemical reactions. In some situations, the energy produced by chemical reactions is actually of greater interest to chemists than the material products of the reaction. For example, the controlled combustion of organic molecules, primarily sugars and fats, within our cells provides the energy for physical activity, thought, and other complex chemical transformations that occur in our bodies. Similarly, our energy-intensive society extracts energy from the combustion of fossil fuels, such as coal, petroleum, and natural gas, to manufacture clothing and furniture, heat your home in winter and cool it in summer, and power the car or bus that gets you to class and to the movies. By the end of this chapter, you will know enough about thermochemistry to explain why ice cubes cool a glass of soda, how instant cold packs and hot packs work, and why swimming pools and waterbeds are heated. You will also understand what factors determine the caloric content of your diet and why even "nonpolluting" uses of fossil fuels may be affecting the environment.
 
-![Thermodynamic spontaneity. The highly exothermic and dramatic thermite reaction is thermodynamically spontaneous. Reactants of aluminum and a metal oxide, usually iron, which are stable at room temperature, are ignited either in the presence of heat or by the reaction of potassium permanganate and glycerin. The resulting products are aluminum oxide](/images/section_09/883859190cf485ba5418110e96952004.jpg)
+![Thermodynamic spontaneity. The highly exothermic and dramatic thermite reaction is thermodynamically spontaneous. Reactants of aluminum and a metal oxide, usually iron, which are stable at room temperature, are ignited either in the presence of heat or by the reaction of potassium permanganate and glycerin. The resulting products are aluminum oxide](/images/section_09/883859190cf485ba5418110e96952004.avif)
 
 **Thermodynamic spontaneity.** The highly exothermic and dramatic thermite reaction is thermodynamically spontaneous. Reactants of aluminum and a metal oxide, usually iron, which are stable at room temperature, are ignited either in the presence of heat or by the reaction of potassium permanganate and glycerin. The resulting products are aluminum oxide, free and molten elemental metal, and a great deal of heat, which makes this an excellent method for on-site welding. Because this reaction has its own oxygen supply, it can be used for underwater welding as well.
 
@@ -33,7 +33,7 @@ The forms of energy include thermal energy, radiant energy, electrical energy, n
 
 Figure 5.1 Forms of Energy
 
-![Figure 5.1 Forms of Energy](/images/section_09/04b4f98587e12228da011e206633a6b5.jpg)
+![Figure 5.1 Forms of Energy](/images/section_09/04b4f98587e12228da011e206633a6b5.avif)
 
 \(a\) *Thermal energy* results from atomic and molecular motion; molten steel at 2000°C has a very high thermal energy content. (b) *Radiant energy* (e.g., from the sun) is the energy in light, microwaves, and radio waves. (c) Lightning is an example of *electrical energy*, which is due to the flow of electrically charged particles. (d) *Nuclear energy* is released when particles in the nucleus of the atom are rearranged. (e) *Chemical energy* results from the particular arrangement of atoms in a chemical compound; the heat and light produced in this reaction are due to energy released during the breaking and reforming of chemical bonds.
 
@@ -45,7 +45,7 @@ Energy can be converted from one form to another ([Figure 5.2 \"Interconversion 
 
 Figure 5.2 Interconversion of Forms of Energy
 
-![Figure 5.2 Interconversion of Forms of Energy](/images/section_09/a0d22f5e75d45b6d3a8e174c7fd1078b.jpg)
+![Figure 5.2 Interconversion of Forms of Energy](/images/section_09/a0d22f5e75d45b6d3a8e174c7fd1078b.avif)
 
 When a swimmer steps off the platform to dive into the water, potential energy is converted to kinetic energy. As the swimmer climbs back up to the top of the diving platform, chemical energy is converted to mechanical work.
 
@@ -79,7 +79,7 @@ $$\begin{matrix}
 
 Figure 5.3 An Example of Mechanical Work
 
-![Figure 5.3 An Example of Mechanical Work](/images/section_09/e8a623a85f15c38665020775b3df8095.jpg)
+![Figure 5.3 An Example of Mechanical Work](/images/section_09/e8a623a85f15c38665020775b3df8095.avif)
 
 One form of energy is mechanical work, the energy required to move an object of mass *m* a distance *d* when opposed by a force *F*, such as gravity.
 
@@ -108,7 +108,7 @@ Energy can be transferred only in the form of heat, work performed on or by an o
 
 Figure 5.4 Energy Transfer
 
-![Figure 5.4 Energy Transfer](/images/section_09/80b676a489a5e821726dd7f0d2a4f48a.jpg)
+![Figure 5.4 Energy Transfer](/images/section_09/80b676a489a5e821726dd7f0d2a4f48a.avif)
 
 Discharging a fully charged battery releases the same amount of energy whether the battery is used to run a fan (a) or illuminate a light bulb (b). In (a), most of the energy is used to perform work, which turns the blades of the fan and thus moves the air; only a small portion of the energy is released as heat by the electric motor. In (b), all the energy is released as heat and light; no work is done.
 
@@ -132,7 +132,7 @@ $$KE = \frac{1}{2}(1360\text{~kg)}\left( \frac{26.8\text{~m}}{\text{s}} \right)^
 
 Because all forms of energy can be interconverted, energy in any form can be expressed using the same units as kinetic energy. The SI unit of energy, the joule (J)[^chem-17],[^chem-18] is defined as 1 kilogram·meter<sup>2</sup>/second<sup>2</sup> (kg·m<sup>2</sup>/s<sup>2</sup>). Because a joule is such a small quantity of energy, chemists usually express energy in kilojoules (1 kJ = 10<sup>3</sup> J). For example, the kinetic energy of the 1360 kg car traveling at 26.8 m/s is 4.88 × 10<sup>5</sup> J or 4.88 × 10<sup>2</sup> kJ. It is important to remember that *the units of energy are the same regardless of the form of energy*, whether thermal, radiant, chemical, or any other form. Because heat and work result in changes in energy, their units must also be the same.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/14465abccda34c597d6106b06e6d87b7.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/14465abccda34c597d6106b06e6d87b7.avif)
 
 To demonstrate, let's calculate the potential energy of the same 1360 kg automobile if it were parked on the top level of a parking garage 36.6 m (120 ft) high. Its potential energy is equivalent to the amount of work required to raise the vehicle from street level to the top level of the parking garage, which is given by [Equation 5.1](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s01-s02-eq01) (*w* = *Fd*). According to [Equation 5.2](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s01-s02-eq02), the force (*F*) exerted by gravity on any object is equal to its mass (*m*, in this case, 1360 kg) times the acceleration (*a*) due to gravity (*g*, 9.81 m/s<sup>2</sup> at Earth's surface). The distance (*d*) is the height (*h*) above street level (in this case, 36.6 m). Thus the potential energy of the car is as follows:
 
@@ -144,13 +144,13 @@ $$\begin{array}{lll}
 {PE} & = & {Fd = mad = mgh} \\
 {PE} & = & {\text{(1360~kg)}\left( \frac{\text{9}\text{.81~m}}{\text{s}^{\text{2}}} \right)\text{(36}\text{.6~m)~} = \text{~4}\text{.88} \times \text{10}^{\text{5}}\,\frac{\text{kg} \cdot \text{m}^{\text{2}}}{\text{s}^{\text{2}}}} \\
  & = & {\text{4}\text{.88} \times \text{10}^{\text{5}}\text{~J~} = \text{~4}\text{.88} \times \text{10}^{\text{2}}\text{~kJ}}
-\end{array}$$ ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/1da5f0cd7ded86927c7166b30cb758e3.jpg)
+\end{array}$$ ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/1da5f0cd7ded86927c7166b30cb758e3.avif)
 
 The units of potential energy are the same as the units of kinetic energy. Notice that in this case the potential energy of the stationary automobile at the top of a 36.6 m high parking garage is the same as its kinetic energy at 60 mi/h. If the vehicle fell from the roof of the parking garage, its potential energy would be converted to kinetic energy, and it is reasonable to infer that the vehicle would be traveling at 60 mi/h just before it hit the ground, neglecting air resistance. After the car hit the ground, its potential and kinetic energy would both be zero.
 
 Potential energy is usually defined relative to an arbitrary standard position (in this case, the street was assigned an elevation of zero). As a result, we usually calculate only differences in potential energy: in this case, the difference between the potential energy of the car on the top level of the parking garage and the potential energy of the same car on the street at the base of the garage.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/c9bb0be7916167d699339d70d1f147c6.jpg) ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/9838d8b32ce5f09ae412ed755d45d88e.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/c9bb0be7916167d699339d70d1f147c6.avif) ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/9838d8b32ce5f09ae412ed755d45d88e.avif)
 
 A recent and spectacular example of the conversion of potential energy to kinetic energy was seen by the earthquake near the east coast of Honshu, Japan, on March 11, 2011. The magnitude 9.0 earthquake occurred along the Japan Trench subduction zone, the interface boundary between the Pacific and North American geological plates. During its westward movement, the Pacific plate became trapped under the North American plate, and its further movement was prevented. When there was sufficient potential energy to allow the Pacific plate to break free, approximately 7.1 × 10<sup>15</sup> kJ of potential energy was released as kinetic energy, the equivalent of 4.75 × 10<sup>8</sup> tn of TNT (trinitrotoluene) or 25,003 nuclear bombs. The island of Japan experienced the worst devastation in its history from the earthquake, resulting tsunami, and aftershocks. Historical records indicate that an earthquake of such force occurs in some region of the globe approximately every 1000 years. One such earthquake and resulting tsunami is speculated to have caused the destruction of the lost city of Atlantis, referred to by the ancient Greek philosopher Plato.
 
@@ -365,7 +365,7 @@ To study the flow of energy during a chemical reaction, we need to distinguish b
 
 Figure 5.5 A System and Its Surroundings
 
-![Figure 5.5 A System and Its Surroundings](/images/section_09/ddfd5dc289640638921ad7e80db57152.jpg)
+![Figure 5.5 A System and Its Surroundings](/images/section_09/ddfd5dc289640638921ad7e80db57152.avif)
 
 The system is that part of the universe we are interested in studying, such as a chemical reaction inside a flask. The surroundings are the rest of the universe, including the container in which the reaction is carried out.
 
@@ -377,7 +377,7 @@ The state of a system[^chem-26] is a complete description of a system at a given
 
 Figure 5.6 Elevation as an Example of a State Function
 
-![Figure 5.6 Elevation as an Example of a State Function](/images/section_09/c4edc2133cba844994fa308c6866479e.jpg)
+![Figure 5.6 Elevation as an Example of a State Function](/images/section_09/c4edc2133cba844994fa308c6866479e.avif)
 
 The change in elevation between state 1 (at the bottom of the parking garage) and state 2 (at the top level of the parking garage) is the same for both paths A and B; it does not depend on which path is taken from the bottom to the top. In contrast, the distance traveled and the work needed to reach the top do depend on which path is taken. Elevation is a state function, but distance and work are *not* state functions.
 
@@ -429,7 +429,7 @@ The negative sign associated with *PV* work done indicates that the system loses
 
 Figure 5.7 An Example of Work Performed by a Reaction Carried Out at Constant Pressure
 
-![Figure 5.7 An Example of Work Performed by a Reaction Carried Out at Constant Pressure](/images/section_09/f32c9a670a3afda9b3e50517f320098a.jpg)
+![Figure 5.7 An Example of Work Performed by a Reaction Carried Out at Constant Pressure](/images/section_09/f32c9a670a3afda9b3e50517f320098a.avif)
 
 \(a\) Initially, the system (a copper penny and concentrated nitric acid) is at atmospheric pressure. (b) When the penny is added to the nitric acid, the volume of NO<sub>2</sub> gas that is formed causes the piston to move upward to maintain the system at atmospheric pressure. In doing so, the system is performing work on its surroundings.
 
@@ -502,7 +502,7 @@ Bond breaking requires an input of energy; bond making releases energy.
 
 Figure 5.8 The Enthalpy of Reaction
 
-![Figure 5.8 The Enthalpy of Reaction](/images/section_09/e52b90c8fce4d2a5584f8d4c7442081e.jpg)
+![Figure 5.8 The Enthalpy of Reaction](/images/section_09/e52b90c8fce4d2a5584f8d4c7442081e.avif)
 
 Energy changes in chemical reactions are usually measured as changes in enthalpy. (a) If heat flows from a system to its surroundings, the enthalpy of the system decreases, Δ*H*<sub>rxn</sub> is negative, and the reaction is exothermic; it is energetically downhill. (b) Conversely, if heat flows from the surroundings to a system, the enthalpy of the system increases, Δ*H*<sub>rxn</sub> is positive, and the reaction is endothermic; it is energetically uphill.
 
@@ -616,7 +616,7 @@ The net reaction in part (d) in [Equation 5.22](/chapters/ch-05-energy-changes-i
 
 Figure 5.9 Energy Changes Accompanying the Thermite Reaction
 
-![Figure 5.9 Energy Changes Accompanying the Thermite Reaction](/images/section_09/e74491d8e968d0e6920192460d7edd69.jpg)
+![Figure 5.9 Energy Changes Accompanying the Thermite Reaction](/images/section_09/e74491d8e968d0e6920192460d7edd69.avif)
 
 Because enthalpy is a state function, the overall enthalpy change for the reaction of 2 mol of Al(s) with 1 mol of Fe<sub>2</sub>O<sub>3</sub>(s) is −851.1 kJ, whether the reaction occurs in a single step (Δ*H*<sub>4</sub>, shown on the left) or in three hypothetical steps (shown on the right) that involve the successive formation of solid Al<sub>2</sub>O<sub>3</sub> and liquid iron (Δ*H*<sub>1</sub>), solid iron at 1758°C (Δ*H*<sub>2</sub>), and solid iron at 25°C (Δ*H*<sub>3</sub>). Thus Δ*H*<sub>4</sub> = Δ*H*<sub>1</sub> + Δ*H*<sub>2</sub> + Δ*H*<sub>3</sub>, as stated by Hess's law.
 
@@ -799,7 +799,7 @@ The standard conditions[^chem-40] for which most thermochemical data are tabulat
 
 Figure 5.10 Elemental Carbon
 
-![Figure 5.10 Elemental Carbon](/images/section_09/cd447582d4e18c4c21bb829cf5a9ffcc.jpg)
+![Figure 5.10 Elemental Carbon](/images/section_09/cd447582d4e18c4c21bb829cf5a9ffcc.avif)
 
 Although graphite and diamond are both forms of elemental carbon, graphite is more stable at 1 atm pressure and 25°C than diamond is. Given enough time, diamond will revert to graphite under these conditions. Hence graphite is the standard state of carbon.
 
@@ -939,7 +939,7 @@ $$\begin{matrix}
 
 Figure 5.11 A Thermochemical Cycle for the Combustion of Glucose
 
-![Figure 5.11 A Thermochemical Cycle for the Combustion of Glucose](/images/section_09/1c4d89cee98b190213c43d3ee70ddc65.jpg)
+![Figure 5.11 A Thermochemical Cycle for the Combustion of Glucose](/images/section_09/1c4d89cee98b190213c43d3ee70ddc65.avif)
 
 Two hypothetical pathways are shown from the reactants to the products. The green arrow labeled $\Delta H_{\text{comb}}^{ο}$ indicates the combustion reaction. Alternatively, we could first convert the reactants to the elements via the reverse of the equations that define their standard enthalpies of formation (the upward arrow, labeled $\Delta H_{1}^{ο}$ and $\Delta H_{2}^{ο}$). Then we could convert the elements to the products via the equations used to define their standard enthalpies of formation (the downward arrows, labeled $\Delta H_{3}^{ο}$ and $\Delta H_{4}^{ο}$). Because enthalpy is a state function, $\Delta H_{\text{comb}}^{ο}$ is equal to the sum of the enthalpy changes $\Delta H_{1}^{ο} + \Delta H_{2}^{ο} + \Delta H_{3}^{ο} + \Delta H_{4}^{ο}\text{.}$
 
@@ -1013,7 +1013,7 @@ We can also measure the enthalpy change for another reaction, such as a combusti
 
 Beginning in 1923, tetraethyllead \[(C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb\] was used as an antiknock additive in gasoline in the United States. Its use was completely phased out in 1986 because of the health risks associated with chronic lead exposure. Tetraethyllead is a highly poisonous, colorless liquid that burns in air to give an orange flame with a green halo. The combustion products are CO<sub>2</sub>(g), H<sub>2</sub>O(l), and red PbO(s). What is the standard enthalpy of formation of tetraethyllead, given that $\Delta H_{\text{comb}}^{ο}$ is −19.29 kJ/g for the combustion of tetraethyllead and $\Delta H_{\text{f}}^{ο}$ of red PbO(s) is −219.0 kJ/mol?
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/e6cf56fe23fb6d436063bd026210203a.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/e6cf56fe23fb6d436063bd026210203a.avif)
 
 **Given:** reactant, products, and $\Delta H_{\text{comb}}^{ο}$ values
 
@@ -1281,14 +1281,14 @@ In chemistry, the small part of the universe that we are studying is the **syste
     1.  write an equation showing how the value of Δ*H*<sub>2</sub> could be determined if the values of Δ*H*<sub>1</sub> and Δ*H*<sub>3</sub> are known.
     2.  identify each step as being exothermic or endothermic.
 
-    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/ccc818dbe0de20afa1229afde7a86572.jpg)
+    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/ccc818dbe0de20afa1229afde7a86572.avif)
 
 3.  Based on the following energy diagram,
 
     1.  write an equation showing how the value of Δ*H*<sub>3</sub> could be determined if the values of Δ*H*<sub>1</sub> and Δ*H*<sub>2</sub> are known.
     2.  identify each step as being exothermic or endothermic.
 
-    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/56e6ee553aa03bd00d928b5f0d9b167c.jpg)
+    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/56e6ee553aa03bd00d928b5f0d9b167c.avif)
 
 4.  When a thermometer is suspended in an insulated thermos that contains a block of ice, the temperature recorded on the thermometer drops. Describe the direction of heat flow.
 
@@ -1601,7 +1601,7 @@ The high specific heat of liquid water has important implications for life on Ea
 
 Figure 5.13 The High Specific Heat of Liquid Water Has Major Effects on Climate
 
-![Figure 5.13 The High Specific Heat of Liquid Water Has Major Effects on Climate](/images/section_09/120065ad510e66743917fa0d4bfe064d.jpg)
+![Figure 5.13 The High Specific Heat of Liquid Water Has Major Effects on Climate](/images/section_09/120065ad510e66743917fa0d4bfe064d.avif)
 
 Regions that are near very large bodies of water, such as oceans or lakes, tend to have smaller temperature differences between summer and winter months than regions in the center of a continent. The contours on this map show the difference between January and July monthly mean surface temperatures (in degrees Celsius).
 
@@ -1609,7 +1609,7 @@ Regions that are near very large bodies of water, such as oceans or lakes, tend 
 
 A home solar energy storage unit uses 400 L of water for storing thermal energy. On a sunny day, the initial temperature of the water is 22.0°C. During the course of the day, the temperature of the water rises to 38.0°C as it circulates through the water wall. How much energy has been stored in the water? (The density of water at 22.0°C is 0.998 g/mL.)
 
-![Passive solar system. During the day (a), sunlight is absorbed by water circulating in the water wall. At night (b), heat stored in the water wall continues to warm the air inside the house.](/images/section_09/6c253c869de426289f1696bc9ca6acb1.jpg)
+![Passive solar system. During the day (a), sunlight is absorbed by water circulating in the water wall. At night (b), heat stored in the water wall continues to warm the air inside the house.](/images/section_09/6c253c869de426289f1696bc9ca6acb1.avif)
 
 **Passive solar system.** During the day (a), sunlight is absorbed by water circulating in the water wall. At night (b), heat stored in the water wall continues to warm the air inside the house.
 
@@ -1742,7 +1742,7 @@ The use of a constant-pressure calorimeter is illustrated in Example 9.
 
 Figure 5.14 A Coffee-Cup Calorimeter
 
-![Figure 5.14 A Coffee-Cup Calorimeter](/images/section_09/5047b4653a4f636b2de270dee1eb0d36.jpg)
+![Figure 5.14 A Coffee-Cup Calorimeter](/images/section_09/5047b4653a4f636b2de270dee1eb0d36.avif)
 
 This simplified version of a constant-pressure calorimeter consists of two Styrofoam cups nested and sealed with an insulated stopper to thermally isolate the system (the solution being studied) from the surroundings (the air and the laboratory bench). Two holes in the stopper allow the use of a thermometer to measure the temperature and a stirrer to mix the reactants.
 
@@ -1798,7 +1798,7 @@ Constant-pressure calorimeters are not very well suited for studying reactions i
 
 Figure 5.15 A Bomb Calorimeter
 
-![Figure 5.15 A Bomb Calorimeter](/images/section_09/c3f2def4f1ad04996c40999978baa644.jpg)
+![Figure 5.15 A Bomb Calorimeter](/images/section_09/c3f2def4f1ad04996c40999978baa644.avif)
 
 After the temperature of the water in the insulated container has reached a constant value, the combustion reaction is initiated by passing an electric current through a wire embedded in the sample. Because this calorimeter operates at constant volume, the heat released is not precisely the same as the enthalpy change for the reaction.
 
@@ -1816,7 +1816,7 @@ To measure the heat capacity of the calorimeter, we first burn a carefully weigh
 
 The combustion of 0.579 g of benzoic acid in a bomb calorimeter caused a 2.08°C increase in the temperature of the calorimeter. The chamber was then emptied and recharged with 1.732 g of glucose and excess oxygen. Ignition of the glucose resulted in a temperature increase of 3.64°C. What is the Δ*H*<sub>comb</sub> of glucose?
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/45b64385438be05b113a0e6ed545f68c.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/45b64385438be05b113a0e6ed545f68c.avif)
 
 **Given:** mass and Δ*T* for combustion of standard and sample
 
@@ -1852,7 +1852,7 @@ Exercise
 
 When 2.123 g of benzoic acid is ignited in a bomb calorimeter, a temperature increase of 4.75°C is observed. When 1.932 g of methylhydrazine (CH<sub>3</sub>NHNH<sub>2</sub>) is ignited in the same calorimeter, the temperature increase is 4.64°C. Calculate the Δ*H*<sub>comb</sub> of methylhydrazine, the fuel used in the maneuvering jets of the US space shuttle.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/4356f1f3c5947e2374f5514bf71e3d74.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/4356f1f3c5947e2374f5514bf71e3d74.avif)
 
 **Answer:** −1.30 × 10<sup>3</sup> kJ/mol
 
@@ -2006,11 +2006,11 @@ $$\begin{matrix}
 
 All three Δ*H* values are negative, and, by Hess's law, Δ*H*<sub>3</sub> = Δ*H*<sub>1</sub> + Δ*H*<sub>2</sub>. The magnitude of Δ*H*<sub>1</sub> must be less than Δ*H*<sub>3</sub>, the calorimetrically measured Δ*H*<sub>comb</sub> for a food. By producing urea rather than N<sub>2</sub>, therefore, humans are excreting some of the energy that was stored in their food.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/e46f6b56a8da5f5e4540a54c161cb6ff.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/e46f6b56a8da5f5e4540a54c161cb6ff.avif)
 
 Because of their different chemical compositions, foods vary widely in caloric content. As we saw in Example 5, for instance, a fatty acid such as palmitic acid produces about 39 kJ/g during combustion, while a sugar such as glucose produces 15.6 kJ/g. Fatty acids and sugars are the building blocks of fats and carbohydrates, respectively, two of the major sources of energy in the diet. Nutritionists typically assign average values of 38 kJ/g (about 9 Cal/g) and 17 kJ/g (about 4 Cal/g) for fats and carbohydrates, respectively, although the actual values for specific foods vary because of differences in composition. Proteins, the third major source of calories in the diet, vary as well. Proteins are composed of amino acids, which have the following general structure:
 
-![General structure of an amino acid. An amino acid contains an amine group (−NH 2 ) and a carboxylic acid group (−CO 2 H).](/images/section_09/70b42f8c0a8e5dfa00b4a37f9449dfe9.jpg)
+![General structure of an amino acid. An amino acid contains an amine group (−NH 2 ) and a carboxylic acid group (−CO 2 H).](/images/section_09/70b42f8c0a8e5dfa00b4a37f9449dfe9.avif)
 
 **General structure of an amino acid.** An amino acid contains an amine group (−NH<sub>2</sub>) and a carboxylic acid group (−CO<sub>2</sub>H).
 
@@ -2020,7 +2020,7 @@ In addition to their amine and carboxylic acid components, amino acids may conta
 
 Figure 5.16 The Structures of 10 Amino Acids
 
-![Figure 5.16 The Structures of 10 Amino Acids](/images/section_09/3c3079abf412e9471884f30f7f5fdf86.jpg)
+![Figure 5.16 The Structures of 10 Amino Acids](/images/section_09/3c3079abf412e9471884f30f7f5fdf86.avif)
 
 Essential amino acids in this group are indicated with an asterisk.
 
@@ -2028,7 +2028,7 @@ Essential amino acids in this group are indicated with an asterisk.
 
 Calculate the amount of available energy obtained from the biological oxidation of 1.000 g of alanine (an amino acid). Remember that the nitrogen-containing product is urea, not N<sub>2</sub>, so biological oxidation of alanine will yield *less* energy than will combustion. The value of Δ*H*<sub>comb</sub> for alanine is −1577 kJ/mol.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/ce2c3009d7dc9e7aa004b9955ecb8a7b.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/ce2c3009d7dc9e7aa004b9955ecb8a7b.avif)
 
 **Given:** amino acid and Δ*H*<sub>comb</sub> per mole
 
@@ -2082,7 +2082,7 @@ Exercise
 
 Calculate the energy released per gram from the oxidation of valine (an amino acid) to CO<sub>2</sub>, H<sub>2</sub>O, and urea. Report your answer to three significant figures. The value of Δ*H*<sub>comb</sub> for valine is −2922 kJ/mol.
 
-![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/3235af6568eaca930bf18a2290c6430a.jpg)
+![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/3235af6568eaca930bf18a2290c6430a.avif)
 
 **Answer:** −22.2 kJ/g (−5.31 Cal/g)
 
@@ -2326,7 +2326,7 @@ The nutritional **Calorie** is equivalent to 1 kcal (4.184 kJ). The caloric cont
 
 1.  Determine the amount of energy available from the biological oxidation of 1.50 g of leucine (an amino acid, Δ*H*<sub>comb</sub> = −3581.7 kJ/mol).
 
-    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/949d5e25c5f3fecbfa97313ad8874155.jpg)
+    ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/949d5e25c5f3fecbfa97313ad8874155.avif)
 
 2.  Calculate the energy released (in kilojoules) from the metabolism of 1.5 oz of vodka that is 62% water and 38% ethanol by volume, assuming that the total volume is equal to the sum of the volume of the two components. The density of ethanol is 0.824 g/mL. What is this enthalpy change in nutritional Calories?
 
@@ -2358,7 +2358,7 @@ A major reason for the huge consumption of energy by our society is the low *eff
 
 Figure 5.17 Electricity from Coal
 
-![Figure 5.17 Electricity from Coal](/images/section_09/9c60f0031161edce4231dfbb04225a80.jpg)
+![Figure 5.17 Electricity from Coal](/images/section_09/9c60f0031161edce4231dfbb04225a80.avif)
 
 A coal-powered electric power plant uses the combustion of coal to produce steam, which drives a turbine to produce electricity.
 
@@ -2370,7 +2370,7 @@ The total expenditure of energy in the world each year is about 3 × 10<sup>17
 
 Figure 5.18 Energy Consumption in the United States by Source, 2009
 
-![Figure 5.18 Energy Consumption in the United States by Source, 2009](/images/section_09/c01350e79fa89f1e495383b19dc6309b.jpg)
+![Figure 5.18 Energy Consumption in the United States by Source, 2009](/images/section_09/c01350e79fa89f1e495383b19dc6309b.avif)
 
 More than 80% of the total energy expended is provided by the combustion of fossil fuels, such as oil, coal, and natural gas.
 
@@ -2382,7 +2382,7 @@ Coal[^chem-52] is a complex solid material derived primarily from plants that di
 
 Figure 5.19 The Structures of Cellulose and Coal
 
-![Figure 5.19 The Structures of Cellulose and Coal](/images/section_09/ab24bce43562a3fdde45ffa8970dd31c.jpg)
+![Figure 5.19 The Structures of Cellulose and Coal](/images/section_09/ab24bce43562a3fdde45ffa8970dd31c.avif)
 
 \(a\) Cellulose consists of long chains of cyclic glucose molecules linked by hydrogen bonds. (b) When cellulose is subjected to high pressures and temperatures for long periods of time, water is eliminated, and bonds are formed between the rings, eventually producing coal. This drawing shows some of the common structural features of coal; note the presence of many different kinds of ring structures.
 
@@ -2475,7 +2475,7 @@ Peat, a precursor to coal, is the partially decayed remains of plants that grow 
 
 Figure 5.20 A Peat Bog
 
-![Figure 5.20 A Peat Bog](/images/section_09/cc6cfe66cff901de905dc5dd1603ed62.jpg)
+![Figure 5.20 A Peat Bog](/images/section_09/cc6cfe66cff901de905dc5dd1603ed62.avif)
 
 Peat is a smoky fuel that burns poorly and produces little heat, but it has been used as a fuel since ancient times.
 
@@ -2512,7 +2512,7 @@ $$\begin{matrix}
 
 Burning a small amount of coal or methane provides the energy consumed by these reactions. Unfortunately, methane produced by this process is currently significantly more expensive than natural gas. As supplies of natural gas become depleted, however, this coal-based process may well become competitive in cost.
 
-![Measuring crude oil. The standard industrial unit of measure for crude oil is the 42 gal barrel.](/images/section_09/47a2af05a22627d98b35dce123f0fe15.jpg)
+![Measuring crude oil. The standard industrial unit of measure for crude oil is the 42 gal barrel.](/images/section_09/47a2af05a22627d98b35dce123f0fe15.avif)
 
 **Measuring crude oil.** The standard industrial unit of measure for crude oil is the 42 gal barrel.
 
@@ -2572,7 +2572,7 @@ Even if carbon-based fuels could be burned with 100% efficiency, producing only 
 
 Figure 5.21 The Global Carbon Cycle
 
-![Figure 5.21 The Global Carbon Cycle](/images/section_09/7512770d9c759f8934f7dde0f292ed93.jpg)
+![Figure 5.21 The Global Carbon Cycle](/images/section_09/7512770d9c759f8934f7dde0f292ed93.avif)
 
 Most of Earth's carbon is found in the crust, where it is stored as calcium and magnesium carbonate in sedimentary rocks. The oceans also contain a large reservoir of carbon, primarily as the bicarbonate ion (HCO<sub>3</sub><sup>−</sup>). Green plants consume about 60 billion metric tons of carbon per year as CO<sub>2</sub> during photosynthesis, and about the same amount of carbon is released as CO<sub>2</sub> annually from animal and plant respiration and decay. The combustion of fossil fuels releases about 5.5 billion metric tons of carbon per year as CO<sub>2</sub>.
 
@@ -2580,7 +2580,7 @@ Most of Earth's carbon is found in the crust, where it is stored as calcium and 
 
 Figure 5.22 Changes in Atmospheric CO<sub>2</sub> Levels
 
-![Figure 5.22 Changes in Atmospheric CO 2 Levels](/images/section_09/28f88ff3861c4b6722425b0bf04b639a.jpg)
+![Figure 5.22 Changes in Atmospheric CO 2 Levels](/images/section_09/28f88ff3861c4b6722425b0bf04b639a.avif)
 
 \(a\) Average worldwide CO<sub>2</sub> levels have increased by about 30% since 1850. (b) Atmospheric CO<sub>2</sub> concentrations measured at Mauna Loa in Hawaii show seasonal variations caused by the removal of CO<sub>2</sub> from the atmosphere by green plants during the growing season along with a general increase in CO<sub>2</sub> levels.
 
@@ -2592,7 +2592,7 @@ The increasing levels of atmospheric CO<sub>2</sub> are of concern because CO<su
 
 Figure 5.23 The Greenhouse Effect
 
-![Figure 5.23 The Greenhouse Effect](/images/section_09/8d0689b1b77418332e8eda8064712d6b.jpg)
+![Figure 5.23 The Greenhouse Effect](/images/section_09/8d0689b1b77418332e8eda8064712d6b.avif)
 
 Thermal energy can be trapped in Earth's atmosphere by gases such as CO<sub>2</sub>, water vapor, methane, and chlorofluorocarbons before it can be radiated into space---like the effect of a greenhouse. It is not yet clear how large an increase in the temperature of Earth's surface can be attributed to this phenomenon.
 
@@ -2606,7 +2606,7 @@ The increase in CO<sub>2</sub> levels is only one of many trends that can affect
 
 Figure 5.24 Average Surface Temperature of Earth over the Past 400,000 Years
 
-![Figure 5.24 Average Surface Temperature of Earth over the Past 400,000 Years](/images/section_09/be8f10e4a8e71d95ba1d95595cde86f6.jpg)
+![Figure 5.24 Average Surface Temperature of Earth over the Past 400,000 Years](/images/section_09/be8f10e4a8e71d95ba1d95595cde86f6.avif)
 
 The dips correspond to glacial periods, and the peaks correspond to relatively short, warm interglacial periods. Because of these fluctuations, the statistical significance of the 0.5°C increase in average temperatures observed in the last century is open to question.
 
@@ -2739,7 +2739,7 @@ Lord Kelvin, working in Scotland, developed the Kelvin scale in 1848. His scale 
 
 Figure 5.25 A Comparison of the Fahrenheit, Celsius, and Kelvin Temperature Scales
 
-![Figure 5.25 A Comparison of the Fahrenheit, Celsius, and Kelvin Temperature Scales](/images/section_09/30d30716363272ea8a1c3c786271a701.jpg)
+![Figure 5.25 A Comparison of the Fahrenheit, Celsius, and Kelvin Temperature Scales](/images/section_09/30d30716363272ea8a1c3c786271a701.avif)
 
 Because the difference between the freezing point of water and the boiling point of water is 100° on both the Celsius and Kelvin scales, the size of a degree Celsius (°C) and a kelvin (K) are precisely the same. In contrast, both a degree Celsius and a kelvin are 9/5 the size of a degree Fahrenheit (°F).
 
@@ -2864,7 +2864,7 @@ The discrepancy between the two answers is attributable to rounding to the corre
 
 2.  During intense exercise, your body cannot provide enough oxygen to allow the complete combustion of glucose to carbon dioxide. Under these conditions, an alternative means of obtaining energy from glucose is used in which glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) is converted to lactic acid (C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>H). The equation for this reaction is as follows:
 
-    C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>H ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/3069bb7026c5b40c8bfc136fd4f0831b.jpg)
+    C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>H ![Chemical illustration from Chapter 5: Energy Changes in Chemical Reactions](/images/section_09/3069bb7026c5b40c8bfc136fd4f0831b.avif)
 
     1.  Calculate the energy yield for this reaction per mole of glucose.
     2.  How does this energy yield compare with that obtained per mole of glucose for the combustion reaction?

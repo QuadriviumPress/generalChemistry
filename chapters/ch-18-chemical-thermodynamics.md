@@ -8,7 +8,7 @@ Chemical reactions obey two fundamental laws. The first of these, the **law of c
 
 In [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05), you also learned about *thermochemistry*, the study of energy changes that occur during chemical reactions. Our goal in this chapter is to extend the concepts of thermochemistry to an exploration of thermodynamics[^chem-1] (from the Greek *thermo* and *dynamic*, meaning "heat" and "power," respectively), the study of the interrelationships among heat, work, and the energy content of a system at equilibrium. Thermodynamics tells chemists whether a particular reaction is energetically possible in the direction in which it is written, and it gives the composition of the reaction system at equilibrium. It does not, however, say anything about whether an energetically feasible reaction will *actually* occur as written, and it tells us nothing about the reaction rate or the pathway by which it will occur. The rate of a reaction and its pathway are described by chemical kinetics. (For more information on reaction rates and kinetics, see [Chapter 14 \"Chemical Kinetics\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14).)
 
-![The melting of ice is a thermodynamic process. When a cube of ice melts, there is a spontaneous and irreversible transfer of heat from a warm substance, the surrounding air, to a cold substance, the ice cube. The direction of heat flow in this process and the resulting increase in entropy illustrate the second law of thermodynamics.](/images/section_22/08c2ae94913b0c0ff5f2f51570f42a52.jpg)
+![The melting of ice is a thermodynamic process. When a cube of ice melts, there is a spontaneous and irreversible transfer of heat from a warm substance, the surrounding air, to a cold substance, the ice cube. The direction of heat flow in this process and the resulting increase in entropy illustrate the second law of thermodynamics.](/images/section_22/08c2ae94913b0c0ff5f2f51570f42a52.avif)
 
 **The melting of ice is a thermodynamic process.** When a cube of ice melts, there is a spontaneous and irreversible transfer of heat from a warm substance, the surrounding air, to a cold substance, the ice cube. The direction of heat flow in this process and the resulting increase in entropy illustrate the second law of thermodynamics.
 
@@ -39,7 +39,7 @@ In [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-c
 
 Figure 18.1 Altitude Is a State Function
 
-![Figure 18.1 Altitude Is a State Function](/images/section_22/1a0becf7580ac7c3ad14b8767bb2c7ee.jpg)
+![Figure 18.1 Altitude Is a State Function](/images/section_22/1a0becf7580ac7c3ad14b8767bb2c7ee.avif)
 
 When hiking up a mountain, a person may decide to take path A, which is almost vertical, or path B, which gradually winds up to the top. Regardless of the path taken, the net change in altitude going from the initial state (bottom of the climb) to the final state (top of the climb) is the same. Thus altitude is a state function.
 
@@ -61,7 +61,7 @@ The connections among work, heat, and energy were first described by Benjamin Th
 
 Figure 18.2 The Relationship between Heat and Work
 
-![Figure 18.2 The Relationship between Heat and Work](/images/section_22/9c1c1d1179148f5b75e8aa47443d635d.jpg)
+![Figure 18.2 The Relationship between Heat and Work](/images/section_22/9c1c1d1179148f5b75e8aa47443d635d.avif)
 
 In the 1780s, an American scientist named Benjamin Thompson, also known as Count Rumford, was hired by the Elector of Bavaria to supervise the manufacture of cannons. During the manufacturing process, teams of horses harnessed to a large-toothed wheel supplied the power needed to drill a hole several inches in diameter straight down the center of a solid brass or bronze cylinder, which was cooled by water. Based on his observations, Rumford became convinced that heat and work are equivalent ways of transferring energy.
 
@@ -81,7 +81,7 @@ Equation 18.3
 
 Figure 18.3 *PV* Work
 
-![Figure 18.3 PV Work](/images/section_22/b36c28640dbe9e375030203bd76e1e00.jpg)
+![Figure 18.3 PV Work](/images/section_22/b36c28640dbe9e375030203bd76e1e00.avif)
 
 Using a frictionless piston, if the external pressure is less than *P*<sub>int</sub> (a), the ideal gas inside the piston will expand, forcing the piston to perform work on its surroundings. The final volume (*V*<sub>f</sub>) will be greater than *V*<sub>i</sub>. Alternatively, if the external pressure is greater than *P*<sub>int</sub> (b), the gas will be compressed, and the surroundings will perform work on the system.
 
@@ -101,7 +101,7 @@ $$w = \left( \frac{F}{A} \right)_{\text{ext}}(\Delta V) = \frac{\text{newton}}{\
 
 Figure 18.4 Work Performed with a Change in Volume
 
-![Figure 18.4 Work Performed with a Change in Volume](/images/section_22/b47b25398b05c27b31c9824243dfa2e0.jpg)
+![Figure 18.4 Work Performed with a Change in Volume](/images/section_22/b47b25398b05c27b31c9824243dfa2e0.avif)
 
 The change in the volume (Δ*V*) of the cylinder housing a piston is Δ*V* = *A*Δ*h* as the piston moves. The work performed by the surroundings on the system as the piston moves inward is given by *w* = *P*<sub>ext</sub>Δ*V*.
 
@@ -135,7 +135,7 @@ Internal energy is a state function, whereas work is not.
 
 Figure 18.5 Work Is Not a State Function
 
-![Figure 18.5 Work Is Not a State Function](/images/section_22/0ab7f22b5655be982f1d70d39a3e3e12.jpg)
+![Figure 18.5 Work Is Not a State Function](/images/section_22/0ab7f22b5655be982f1d70d39a3e3e12.avif)
 
 In pathway A, the volume of a gas is initially increased while its pressure stays constant (step 1). Its pressure is then decreased while the volume remains constant (step 2). Pathway B reverses these steps. Although (*V*<sub>1</sub>, *P*<sub>1</sub>) and (*V*<sub>2</sub>, *P*<sub>2</sub>) are identical in both cases, the amount of work done (shaded area) depends on the pathway taken.
 
@@ -645,7 +645,7 @@ We can see how to calculate these kinds of probabilities for a chemical system b
 
 Figure 18.8 The Possible Microstates for a Sample of Four Gas Molecules in Two Bulbs of Equal Volume
 
-![Figure 18.8 The Possible Microstates for a Sample of Four Gas Molecules in Two Bulbs of Equal Volume](/images/section_22/16332a96c8e876b99cc7e54f47db2867.jpg)
+![Figure 18.8 The Possible Microstates for a Sample of Four Gas Molecules in Two Bulbs of Equal Volume](/images/section_22/16332a96c8e876b99cc7e54f47db2867.avif)
 
 There are 16 different ways to distribute four gas molecules between the bulbs, with each distribution corresponding to a particular microstate. Arrangements I and V each produce a single microstate with a probability of 1/16. This particular arrangement is so improbable that it is likely not observed. Arrangements II and IV each produce four microstates, with a probability of 4/16. Arrangement III, with half the gas molecules in each bulb, has a probability of 6/16. It is the one encompassing the most microstates, so it is the most probable.
 
@@ -665,7 +665,7 @@ Experiments show that the magnitude of Δ*S*<sub>vap</sub> is 80--90 J/(mol·K) 
 
 Figure 18.9 The Effect of Solution Formation on Entropy
 
-![Figure 18.9 The Effect of Solution Formation on Entropy](/images/section_22/b8c52b3c38b3bc645d4a6e8649a04f21.jpg)
+![Figure 18.9 The Effect of Solution Formation on Entropy](/images/section_22/b8c52b3c38b3bc645d4a6e8649a04f21.avif)
 
 Dissolving NaCl in water results in an increase in the entropy of the system. Each hydrated ion, however, forms an ordered arrangement with water molecules, which decreases the entropy of the system. The magnitude of the increase is greater than the magnitude of the decrease, so the overall entropy change for the formation of an NaCl solution is positive.
 
@@ -755,7 +755,7 @@ Thus no change in Δ*S*<sub>univ</sub> has occurred.
 
 Figure 18.10 Expansion of Gas at Constant Temperature
 
-![Figure 18.10 Expansion of Gas at Constant Temperature](/images/section_22/1e65b4a8cafffa18456c357e1ca95974.jpg)
+![Figure 18.10 Expansion of Gas at Constant Temperature](/images/section_22/1e65b4a8cafffa18456c357e1ca95974.avif)
 
 In the initial state (top), the temperatures of a gas and the surroundings are the same. During the reversible expansion of the gas, heat must be added to the gas to maintain a constant temperature. Thus the internal energy of the gas does not change, but work is performed on the surroundings. In the final state (bottom), the temperature of the surroundings is lower because the gas has absorbed heat from the surroundings during expansion.
 
@@ -771,7 +771,7 @@ $$\Delta S_{\text{fus}} = \frac{q_{\text{rev}}}{T} = \frac{\Delta H_{\text{fus}}
 
 Figure 18.11 Thermograms Showing That Heat Is Absorbed from the Surroundings When Ice Melts at 0°C
 
-![Figure 18.11 Thermograms Showing That Heat Is Absorbed from the Surroundings When Ice Melts at 0°C](/images/section_22/f23b4ca3c9202a6a98137966a0e9c520.jpg)
+![Figure 18.11 Thermograms Showing That Heat Is Absorbed from the Surroundings When Ice Melts at 0°C](/images/section_22/f23b4ca3c9202a6a98137966a0e9c520.avif)
 
 By convention, a thermogram shows cold regions in blue, warm regions in red, and thermally intermediate regions in green. When an ice cube (the system, dark blue) is placed on the corner of a square sample of low-density carbon foam with very high thermal conductivity, the temperature of the foam is lowered (going from red to green). As the ice melts, a temperature gradient appears, ranging from warm to very cold. An arrow indicates the direction of heat flow from the surroundings (red and green) to the ice cube. The amount of heat lost by the surroundings is the same as the amount gained by the ice, so the entropy of the universe does not change.
 
@@ -801,7 +801,7 @@ The numerators on the right side of [Equation 18.19](/chapters/ch-18-chemical-th
 
 Figure 18.12 Spontaneous Transfer of Heat from a Hot Substance to a Cold Substance
 
-![Figure 18.12 Spontaneous Transfer of Heat from a Hot Substance to a Cold Substance](/images/section_22/38a9391ec943f35f76c5118d7ffa13d4.jpg)
+![Figure 18.12 Spontaneous Transfer of Heat from a Hot Substance to a Cold Substance](/images/section_22/38a9391ec943f35f76c5118d7ffa13d4.avif)
 
 When molten lava flows into cold ocean water, so much heat is spontaneously transferred to the water that steam is produced.
 
@@ -1013,7 +1013,7 @@ The atoms, molecules, or ions that compose a chemical system can undergo several
 
 Figure 18.13 Molecular Motions
 
-![Figure 18.13 Molecular Motions](/images/section_22/6042f2292e2c4c0f403b608bd294af3f.jpg)
+![Figure 18.13 Molecular Motions](/images/section_22/6042f2292e2c4c0f403b608bd294af3f.avif)
 
 Vibrational, rotational, and translational motions of a carbon dioxide molecule are illustrated here. Only a perfectly ordered, crystalline substance at absolute zero would exhibit no molecular motion and have zero entropy. In practice, this is an unattainable ideal.
 
@@ -1107,7 +1107,7 @@ Table 18.1 Standard Molar Entropy Values of Selected Substances at 25°C
 
 Figure 18.14 A Generalized Plot of Entropy versus Temperature for a Single Substance
 
-![Figure 18.14 A Generalized Plot of Entropy versus Temperature for a Single Substance](/images/section_22/8bad6e4ce5fc3525a3b5538530398533.jpg)
+![Figure 18.14 A Generalized Plot of Entropy versus Temperature for a Single Substance](/images/section_22/8bad6e4ce5fc3525a3b5538530398533.avif)
 
 Absolute entropy increases steadily with increasing temperature until the melting point is reached, where it jumps suddenly as the substance undergoes a phase change from a highly ordered solid to a disordered liquid (Δ*S*<sub>fus</sub>). The entropy again increases steadily with increasing temperature until the boiling point is reached, where it jumps suddenly as the liquid undergoes a phase change to a highly disordered gas (Δ*S*<sub>vap</sub>).
 
@@ -1195,7 +1195,7 @@ We can use a thermodynamic cycle to calculate the entropy change when the phase 
 
 Figure 18.15 Two Forms of Elemental Sulfur and a Thermodynamic Cycle Showing the Transition from One to the Other
 
-![Figure 18.15 Two Forms of Elemental Sulfur and a Thermodynamic Cycle Showing the Transition from One to the Other](/images/section_22/13f703820796f96830ffbdb074383889.jpg)
+![Figure 18.15 Two Forms of Elemental Sulfur and a Thermodynamic Cycle Showing the Transition from One to the Other](/images/section_22/13f703820796f96830ffbdb074383889.avif)
 
 \(a\) Orthorhombic sulfur (S<sub>α</sub>) has a highly ordered structure in which the S<sub>8</sub> rings are stacked in a "crankshaft" arrangement. Monoclinic sulfur (S<sub>β</sub>) is also composed of S<sub>8</sub> rings but has a less-ordered structure. (b) At 368.5 K, S<sub>α</sub> undergoes a phase transition to S<sub>β</sub>. Although Δ*S*<sub>3</sub> cannot be measured directly, it can be calculated using the values shown in this thermodynamic cycle.
 
@@ -1398,7 +1398,7 @@ Thus Δ*G* = 0 at *T* = 373.15 K and 1 atm, which indicates that liquid water an
 
 Figure 18.16 Temperature Dependence of Δ*H* and *T*Δ*S* for the Vaporization of Water
 
-![Figure 18.16 Temperature Dependence of Δ H and T Δ S for the Vaporization of Water](/images/section_22/fe1815006be0d86076e42639ab129b81.jpg)
+![Figure 18.16 Temperature Dependence of Δ H and T Δ S for the Vaporization of Water](/images/section_22/fe1815006be0d86076e42639ab129b81.avif)
 
 Both Δ*H* and *T*Δ*S* are temperature dependent, but the lines have opposite slopes and cross at 373.15 K at 1 atm, where Δ*H* = *T*Δ*S*. Because Δ*G* = Δ*H* − *T*Δ*S*, at this temperature Δ*G* = 0, indicating that the liquid and vapor phases are in equilibrium. The normal boiling point of water is therefore 373.15 K. Above the normal boiling point, the *T*Δ*S* term is greater than Δ*H*, making Δ*G* \< 0; hence, liquid water evaporates spontaneously. Below the normal boiling point, the Δ*H* term is greater than *T*Δ*S*, making Δ*G* \> 0. Thus liquid water does not evaporate spontaneously, but water vapor spontaneously condenses to liquid.
 
@@ -2577,7 +2577,7 @@ Because a cell cannot violate the second law of thermodynamics, the only way it 
 
 Figure 18.17 Life and Entropy
 
-![Figure 18.17 Life and Entropy](/images/section_22/35393b221c5e9e0bebd1bb2cf0504ab3.jpg)
+![Figure 18.17 Life and Entropy](/images/section_22/35393b221c5e9e0bebd1bb2cf0504ab3.avif)
 
 A living cell is in a low-entropy, nonequilibrium state characterized by a high degree of structural organization. To maintain this state, a cell must release some of the energy it obtains from its environment as heat, thereby increasing *S*<sub>surr</sub> sufficiently that the second law of thermodynamics is not violated. In this example, the cell combines smaller components into larger, more ordered structures; the accompanying release of heat increases the entropy of the surrounding environment so that *S*<sub>univ</sub> \> 0.
 
@@ -2627,7 +2627,7 @@ Regardless of the identity of the substances from which an organism obtains ener
 
 Figure 18.18 ATP, the Universal Energy Currency of All Cells
 
-![Figure 18.18 ATP, the Universal Energy Currency of All Cells](/images/section_22/4c472e40bbb8daf25916b0c16b33db08.jpg)
+![Figure 18.18 ATP, the Universal Energy Currency of All Cells](/images/section_22/4c472e40bbb8daf25916b0c16b33db08.avif)
 
 The ATP molecule contains a nitrogen-containing base, a sugar, and three phosphate groups, as well as two high-energy phosphoric acid anhydride bonds.
 
@@ -2641,7 +2641,7 @@ NAD<sup>+</sup> + H<sup>+</sup> + 2e<sup>−</sup> → NADH
 
 Figure 18.19 NAD<sup>+</sup> and Its Reduced Form (NADH)
 
-![Figure 18.19 NAD + and Its Reduced Form (NADH)](/images/section_22/3cb8533019a71e9a540d14d7b44576b2.jpg)
+![Figure 18.19 NAD + and Its Reduced Form (NADH)](/images/section_22/3cb8533019a71e9a540d14d7b44576b2.avif)
 
 This electron carrier is used by biological systems to transfer electrons from one species to another. The oxidized form (NAD<sup>+</sup>) is reduced to NADH by energy-rich nutrients such as glucose, and the reduced form (NADH), is then oxidized to NAD<sup>+</sup> by O<sub>2</sub> during respiration.
 
@@ -2651,7 +2651,7 @@ Most organisms use NAD<sup>+</sup> to oxidize energy-rich nutrients such as gluc
 
 Figure 18.20 The ATP Cycle
 
-![Figure 18.20 The ATP Cycle](/images/section_22/4d63af61c4222e206af1bbb7ff53a6c5.jpg)
+![Figure 18.20 The ATP Cycle](/images/section_22/4d63af61c4222e206af1bbb7ff53a6c5.avif)
 
 The high-energy phosphoric acid anhydride bond in ATP stores energy released during the oxidation of nutrients. Hydrolysis of the high-energy bond in ATP releases energy, forming adenosine diphosphate (ADP) and phosphate.
 
@@ -2714,7 +2714,7 @@ How does the body store energy for the eventual production of ATP? Three primary
 
 Figure 18.21 Percentages of Forms of Energy Storage in Adult Humans
 
-![Figure 18.21 Percentages of Forms of Energy Storage in Adult Humans](/images/section_22/78804cc01878ffaaa106267751e3619e.jpg)
+![Figure 18.21 Percentages of Forms of Energy Storage in Adult Humans](/images/section_22/78804cc01878ffaaa106267751e3619e.avif)
 
 An average 70 kg adult stores about 6 × 10<sup>5</sup> kJ of energy in glucose, glycogen, protein, and fats. Fats are the most abundant and most efficient form for storing energy.
 

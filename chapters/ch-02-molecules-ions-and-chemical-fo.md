@@ -6,7 +6,7 @@
 
 [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01) introduced some of the fundamental concepts of chemistry, with particular attention to the basic properties of atoms and elements. These entities are the building blocks of all substances we encounter, yet most common substances do not consist of only pure elements or individual atoms. Instead, nearly all substances are chemical compounds or mixtures of chemical compounds. Although there are only 118 elements (of which about 90 occur naturally), millions of chemical compounds are known, with a tremendous range of physical and chemical properties. Consequently, the emphasis of modern chemistry (and this text) is on understanding the relationship between the structures and properties of chemical compounds.
 
-![Petroleum refining. Using chemicals, catalysts, heat, and pressure, a petroleum refinery will separate, combine, and rearrange the structure and bonding patterns of the basic carbon-hydrogen molecules found in crude oil. The final products include gasoline, paraffin, diesel fuel, lubricants, and bitumen.](/images/section_06/d69fda703387c778ca7425c9334038fd.jpg)
+![Petroleum refining. Using chemicals, catalysts, heat, and pressure, a petroleum refinery will separate, combine, and rearrange the structure and bonding patterns of the basic carbon-hydrogen molecules found in crude oil. The final products include gasoline, paraffin, diesel fuel, lubricants, and bitumen.](/images/section_06/d69fda703387c778ca7425c9334038fd.avif)
 
 **Petroleum refining.** Using chemicals, catalysts, heat, and pressure, a petroleum refinery will separate, combine, and rearrange the structure and bonding patterns of the basic carbon-hydrogen molecules found in crude oil. The final products include gasoline, paraffin, diesel fuel, lubricants, and bitumen.
 
@@ -42,7 +42,7 @@ Each covalent compound is represented by a molecular formula[^chem-10], which gi
 
 Figure 2.1 Elements That Exist as Covalent Molecules
 
-![Figure 2.1 Elements That Exist as Covalent Molecules](/images/section_06/2f12df6d0f8a28e11590f15fa3605a93.jpg)
+![Figure 2.1 Elements That Exist as Covalent Molecules](/images/section_06/2f12df6d0f8a28e11590f15fa3605a93.avif)
 
 \(a\) Several elements naturally exist as diatomic molecules, in which two atoms (E) are joined by one or more covalent bonds to form a molecule with the general formula E<sub>2</sub>. (b) A few elements naturally exist as polyatomic molecules, which contain more than two atoms. For example, phosphorus exists as P<sub>4</sub> tetrahedra---regular polyhedra with four triangular sides---with a phosphorus atom at each vertex. Elemental sulfur consists of a puckered ring of eight sulfur atoms connected by single bonds. Selenium is not shown due to the complexity of its structure.
 
@@ -110,7 +110,7 @@ The structural formula for H<sub>2</sub> can be drawn as H--H and that for I<sub
 
 Figure 2.2 Molecules That Contain Single, Double, and Triple Bonds
 
-![Figure 2.2 Molecules That Contain Single, Double, and Triple Bonds](/images/section_06/5766631f1404b63eaecc1d38d6c43d9e.jpg)
+![Figure 2.2 Molecules That Contain Single, Double, and Triple Bonds](/images/section_06/5766631f1404b63eaecc1d38d6c43d9e.avif)
 
 Hydrogen (H<sub>2</sub>) has a single bond between atoms. Oxygen (O<sub>2</sub>) has a double bond between atoms, indicated by two lines (=). Nitrogen (N<sub>2</sub>) has a triple bond between atoms, indicated by three lines (≡). Each bond represents an electron pair.
 
@@ -136,11 +136,11 @@ Table 2.1 The Number of Bonds That Selected Atoms Commonly Form to Other Atoms
 
 The structural formula for water can be drawn as follows:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a59845c4348fbc2b22322210ab4519ec.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a59845c4348fbc2b22322210ab4519ec.avif)
 
 Because the latter approximates the experimentally determined shape of the water molecule, it is more informative. Similarly, ammonia (NH<sub>3</sub>) and methane (CH<sub>4</sub>) are often written as planar molecules:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/45635424846f6efb69d5eac6f63db879.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/45635424846f6efb69d5eac6f63db879.avif)
 
 As shown in [Figure 2.3 \"The Three-Dimensional Structures of Water, Ammonia, and Methane\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s01-s02-f02), however, the actual three-dimensional structure of NH<sub>3</sub> looks like a pyramid with a triangular base of three hydrogen atoms. The structure of CH<sub>4</sub>, with four hydrogen atoms arranged around a central carbon atom as shown in [Figure 2.3 \"The Three-Dimensional Structures of Water, Ammonia, and Methane\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s01-s02-f02), is *tetrahedral*. That is, the hydrogen atoms are positioned at every other vertex of a cube. Many compounds---carbon compounds, in particular---have four bonded atoms arranged around a central atom to form a tetrahedron.
 
@@ -148,11 +148,11 @@ As shown in [Figure 2.3 \"The Three-Dimensional Structures of Water, Ammonia, an
 
 Figure 2.3 The Three-Dimensional Structures of Water, Ammonia, and Methane
 
-![Figure 2.3 The Three-Dimensional Structures of Water, Ammonia, and Methane](/images/section_06/11fbe2225c385fee2cc338ef799bfaf3.jpg)
+![Figure 2.3 The Three-Dimensional Structures of Water, Ammonia, and Methane](/images/section_06/11fbe2225c385fee2cc338ef799bfaf3.avif)
 
 \(a\) Water is a V-shaped molecule, in which all three atoms lie in a plane. (b) In contrast, ammonia has a pyramidal structure, in which the three hydrogen atoms form the base of the pyramid and the nitrogen atom is at the vertex. (c) The four hydrogen atoms of methane form a tetrahedron; the carbon atom lies in the center.
 
-![CH 4 . Methane has a three-dimensional, tetrahedral structure.](/images/section_06/3961f950a7dc8b36fbf5d3cf0132bf46.jpg)
+![CH 4 . Methane has a three-dimensional, tetrahedral structure.](/images/section_06/3961f950a7dc8b36fbf5d3cf0132bf46.avif)
 
 **CH**<sub>**4**</sub>**.** Methane has a three-dimensional, tetrahedral structure.
 
@@ -162,7 +162,7 @@ Figure 2.3 The Three-Dimensional Structures of Water, Ammonia, and Methane
 
 Figure 2.4 Different Ways of Representing the Structure of a Molecule
 
-![Figure 2.4 Different Ways of Representing the Structure of a Molecule](/images/section_06/7939b35e08b9a90a516f5021df7ca93a.jpg)
+![Figure 2.4 Different Ways of Representing the Structure of a Molecule](/images/section_06/7939b35e08b9a90a516f5021df7ca93a.avif)
 
 \(a\) The molecular formula for methanol gives only the number of each kind of atom present. (b) The structural formula shows which atoms are connected. (c) The ball-and-stick model shows the atoms as spheres and the bonds as sticks. (d) A perspective drawing (also called a *wedge-and-dash* representation) attempts to show the three-dimensional structure of the molecule. (e) The space-filling model shows the atoms in the molecule but not the bonds. (f) The condensed structural formula is by far the easiest and most common way to represent a molecule.
 
@@ -194,7 +194,7 @@ The molecular formula lists the elements in the molecule and the number of atoms
 2.  **A** Counting the atoms in ethylene glycol, we get six hydrogen atoms, two carbon atoms, and two oxygen atoms per molecule. The compound consists mostly of carbon and hydrogen atoms, so it is organic. **B** As with all organic compounds, C and H are written first in the molecular formula. Adding appropriate subscripts gives the molecular formula C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>.
 3.  **A** The condensed structural formula shows that trimethylamine contains three CH<sub>3</sub> units, so we have one nitrogen atom, three carbon atoms, and nine hydrogen atoms per molecule. Because trimethylamine contains mostly carbon and hydrogen, it is an organic compound. **B** According to the convention for organic compounds, C and H are written first, giving the molecular formula C<sub>3</sub>H<sub>9</sub>N.
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/492434289500ceeff1a9b849c03ff476.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/492434289500ceeff1a9b849c03ff476.avif)
 
 Exercise
 
@@ -204,7 +204,7 @@ Write the molecular formula for each molecule.
 2.  Hydrazine is used as a propellant in the attitude jets of the space shuttle. Its condensed structural formula is H<sub>2</sub>NNH<sub>2</sub>.
 3.  Putrescine is a pungent-smelling compound first isolated from extracts of rotting meat. Its condensed structural formula is H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>. This is often written as H<sub>2</sub>N(CH<sub>2</sub>)<sub>4</sub>NH<sub>2</sub> to indicate that there are four CH<sub>2</sub> fragments linked together.
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/11f33c05de3236faf69f2abd2098484a.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/11f33c05de3236faf69f2abd2098484a.avif)
 
 **Answer:**
 
@@ -242,7 +242,7 @@ If the electrostatic energy is positive, the particles repel each other; if the 
 
 Figure 2.5 Covalent and Ionic Bonding
 
-![Figure 2.5 Covalent and Ionic Bonding](/images/section_06/4b1092559c38c43dd6fe074d07ee63b6.jpg)
+![Figure 2.5 Covalent and Ionic Bonding](/images/section_06/4b1092559c38c43dd6fe074d07ee63b6.avif)
 
 \(a\) In molecular hydrogen (H<sub>2</sub>), two hydrogen atoms share two electrons to form a covalent bond. (b) The ionic compound NaCl forms when electrons from sodium atoms are transferred to chlorine atoms. The resulting Na<sup>+</sup> and Cl<sup>−</sup> ions form a three-dimensional solid that is held together by attractive electrostatic interactions.
 
@@ -250,7 +250,7 @@ Figure 2.5 Covalent and Ionic Bonding
 
 Figure 2.6 The Effect of Charge and Distance on the Strength of Electrostatic Interactions
 
-![Figure 2.6 The Effect of Charge and Distance on the Strength of Electrostatic Interactions](/images/section_06/f3f262273a16084e1c2fc0e4fe157292.jpg)
+![Figure 2.6 The Effect of Charge and Distance on the Strength of Electrostatic Interactions](/images/section_06/f3f262273a16084e1c2fc0e4fe157292.avif)
 
 As the charge on ions increases or the distance between ions decreases, so does the strength of the attractive (−...+) or repulsive (−...− or +...+) interactions. The strength of these interactions is represented by the thickness of the arrows.
 
@@ -260,7 +260,7 @@ One example of an ionic compound is sodium chloride (NaCl; [Figure 2.7 \"Sodium 
 
 Figure 2.7 Sodium Chloride: an Ionic Solid
 
-![Figure 2.7 Sodium Chloride: an Ionic Solid](/images/section_06/b27a8cbe92f8ac9086f765e0db41b847.jpg)
+![Figure 2.7 Sodium Chloride: an Ionic Solid](/images/section_06/b27a8cbe92f8ac9086f765e0db41b847.avif)
 
 The planes of an NaCl crystal reflect the regular three-dimensional arrangement of its Na<sup>+</sup> (purple) and Cl<sup>−</sup> (green) ions.
 
@@ -479,7 +479,7 @@ Table 2.3 The Physical Properties of Typical Ionic Compounds and Covalent Molecu
 
 Figure 2.8 Interactions in Ionic and Covalent Solids
 
-![Figure 2.8 Interactions in Ionic and Covalent Solids](/images/section_06/ef1d43ca213e8e62a2b6f08fb431307c.jpg)
+![Figure 2.8 Interactions in Ionic and Covalent Solids](/images/section_06/ef1d43ca213e8e62a2b6f08fb431307c.avif)
 
 \(a\) The positively and negatively charged ions in an ionic solid such as sodium chloride (NaCl) are held together by strong electrostatic interactions. (b) In this representation of the packing of methane (CH<sub>4</sub>) molecules in solid methane, a prototypical molecular solid, the methane molecules are held together in the solid only by relatively weak intermolecular forces, even though the atoms within each methane molecule are held together by strong covalent bonds.
 
@@ -644,13 +644,13 @@ Ionic compounds do not contain discrete molecules, so empirical formulas are use
 
 An ionic compound that contains only two elements, one present as a cation and one as an anion, is called a binary ionic compound[^chem-23]. One example is MgCl<sub>2,</sub> a coagulant used in the preparation of tofu from soybeans. For binary ionic compounds, the subscripts in the empirical formula can also be obtained by crossing charges: use the absolute value of the charge on one ion as the subscript for the other ion. This method is shown schematically as follows:
 
-![Crossing charges. One method for obtaining subscripts in the empirical formula is by crossing charges.](/images/section_06/597686d4b48ae5001eb6c59a40b8c0a3.jpg)
+![Crossing charges. One method for obtaining subscripts in the empirical formula is by crossing charges.](/images/section_06/597686d4b48ae5001eb6c59a40b8c0a3.avif)
 
 **Crossing charges.** One method for obtaining subscripts in the empirical formula is by crossing charges.
 
 When crossing charges, you will sometimes find it necessary to reduce the subscripts to their simplest ratio to write the empirical formula. Consider, for example, the compound formed by Mg<sup>2+</sup> and O<sup>2−</sup>. Using the absolute values of the charges on the ions as subscripts gives the formula Mg<sub>2</sub>O<sub>2</sub>:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/26d960b0c4a62054fc3c58c98c8ca091.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/26d960b0c4a62054fc3c58c98c8ca091.avif)
 
 This simplifies to its correct empirical formula MgO. The empirical formula has one Mg<sup>2+</sup> ion and one O<sup>2−</sup> ion.
 
@@ -676,13 +676,13 @@ Write the empirical formula for the simplest binary ionic compound formed from e
 
 1.  **B** Using the absolute values of the charges on the ions as the subscripts gives Ga<sub>3</sub>As<sub>3</sub>:
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/62e7b86d9dc67f84d4152ba4b2f680b5.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/62e7b86d9dc67f84d4152ba4b2f680b5.avif)
 
     Reducing the subscripts to the smallest whole numbers gives the empirical formula GaAs, which is electrically neutral \[+3 + (−3) = 0\]. Alternatively, we could recognize that Ga<sup>3+</sup> and As<sup>3−</sup> have charges of equal magnitude but opposite signs. One Ga<sup>3+</sup> ion balances the charge on one As<sup>3−</sup> ion, and a 1:1 compound will have no net charge. Because we write subscripts only if the number is greater than 1, the empirical formula is GaAs. GaAs is gallium arsenide, which is widely used in the electronics industry in transistors and other devices.
 
 2.  **B** Because Eu<sup>3+</sup> has a charge of +3 and O<sup>2−</sup> has a charge of −2, a 1:1 compound would have a net charge of +1. We must therefore find multiples of the charges that cancel. We cross charges, using the absolute value of the charge on one ion as the subscript for the other ion:
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/edfc04bc2be5c87573848ea5daedcaa2.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/edfc04bc2be5c87573848ea5daedcaa2.avif)
 
     The subscript for Eu<sup>3+</sup> is 2 (from O<sup>2−</sup>), and the subscript for O<sup>2−</sup> is 3 (from Eu<sup>3+</sup>), giving Eu<sub>2</sub>O<sub>3</sub>; the subscripts cannot be reduced further. The empirical formula contains a positive charge of 2(+3) = +6 and a negative charge of 3(−2) = −6, for a net charge of 0. The compound Eu<sub>2</sub>O<sub>3</sub> is neutral. Europium oxide is responsible for the red color in television and computer screens.
 
@@ -690,7 +690,7 @@ Write the empirical formula for the simplest binary ionic compound formed from e
 
     **B** Two Cl<sup>−</sup> ions are needed to balance the charge on one Ca<sup>2+</sup> ion, which leads to the empirical formula CaCl<sub>2</sub>. We could also cross charges, using the absolute value of the charge on Ca<sup>2+</sup> as the subscript for Cl and the absolute value of the charge on Cl<sup>−</sup> as the subscript for Ca:
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/1ecb160741a6b7da7eed013fe5c5835a.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/1ecb160741a6b7da7eed013fe5c5835a.avif)
 
     The subscripts in CaCl<sub>2</sub> cannot be reduced further. The empirical formula is electrically neutral \[+2 + 2(−1) = 0\]. This compound is calcium chloride, one of the substances used as "salt" to melt ice on roads and sidewalks in winter.
 
@@ -826,9 +826,9 @@ Many ionic compounds occur as hydrates[^chem-25], compounds that contain specifi
 
 Figure 2.9 Loss of Water from a Hydrate with Heating
 
-![Blue copper(II) sulfate pentahydrate](/images/replacements/copper-sulfate-pentahydrate.jpg)
+![Blue copper(II) sulfate pentahydrate](/images/replacements/copper-sulfate-pentahydrate.avif)
 
-![White anhydrous copper(II) sulfate powder in a jar](/images/replacements/copper-sulfate-anhydrous.jpg)
+![White anhydrous copper(II) sulfate powder in a jar](/images/replacements/copper-sulfate-anhydrous.avif)
 
 First photograph: blue CuSO<sub>4</sub>·5H<sub>2</sub>O. Second photograph: white anhydrous CuSO<sub>4</sub>. Heating the hydrate removes waters of hydration, changing the composition and color of the solid. The photographs show separate specimens.
 
@@ -1077,7 +1077,7 @@ We begin with *binary ionic compounds*, which contain only two elements. The pro
 
 Figure 2.10 Naming an Ionic Compound
 
-![Figure 2.10 Naming an Ionic Compound](/images/section_06/31092c38512b1a22518b627df41aca40.jpg)
+![Figure 2.10 Naming an Ionic Compound](/images/section_06/31092c38512b1a22518b627df41aca40.avif)
 
 1.  Place the ions in their proper order: cation and then anion.
 
@@ -1185,7 +1185,7 @@ Figure 2.10 Naming an Ionic Compound
 
 Figure 2.11 Metals That Form More Than One Cation and Their Locations in the Periodic Table
 
-![Figure 2.11 Metals That Form More Than One Cation and Their Locations in the Periodic Table](/images/section_06/499a3d3810e4febb228d28f9bf40dc85.jpg)
+![Figure 2.11 Metals That Form More Than One Cation and Their Locations in the Periodic Table](/images/section_06/499a3d3810e4febb228d28f9bf40dc85.avif)
 
 With only a few exceptions, these metals are usually transition metals or actinides.
 
@@ -1193,7 +1193,7 @@ With only a few exceptions, these metals are usually transition metals or actini
 
 Figure 2.12 The Relationship between the Names of Oxoanions and the Number of Oxygen Atoms Present
 
-![Figure 2.12 The Relationship between the Names of Oxoanions and the Number of Oxygen Atoms Present](/images/section_06/20bbc08e23637b38faa0f5b0d0812d1d.jpg)
+![Figure 2.12 The Relationship between the Names of Oxoanions and the Number of Oxygen Atoms Present](/images/section_06/20bbc08e23637b38faa0f5b0d0812d1d.avif)
 
 ````````````{important} Note the Pattern
 
@@ -1231,7 +1231,7 @@ Write the systematic name (and the common name if applicable) for each ionic com
 3.  **A B** The cation is the ammonium ion (from [Table 2.4 \"Common Polyatomic Ions and Their Names\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s02-s02-t01)), and the anion is phosphate. **C** The compound is therefore ammonium phosphate, which is widely used as a fertilizer. It is not necessary to specify that the formula unit contains three ammonium ions because three are required to balance the negative charge on phosphate.
 4.  **A B** The cation is a transition metal that often forms more than one cation ([Table 2.5 \"Common Cations of Metals That Form More Than One Ion\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s03-t01)). We must therefore specify the positive charge on the cation in the name: copper(I) or, according to the older system, cuprous. The anion is oxide. **C** The name of this compound is copper(I) oxide or, in the older system, cuprous oxide. Copper(I) oxide is used as a red glaze on ceramics and in antifouling paints to prevent organisms from growing on the bottoms of boats.
 
-![Cu 2 O. The bottom of a boat is protected with a red antifouling paint containing copper(I) oxide, Cu 2 O.](/images/section_06/4bf4f9d222a9d28cfed4b69a82362273.jpg)
+![Cu 2 O. The bottom of a boat is protected with a red antifouling paint containing copper(I) oxide, Cu 2 O.](/images/section_06/4bf4f9d222a9d28cfed4b69a82362273.avif)
 
 **Cu**<sub>**2**</sub>**O.** The bottom of a boat is protected with a red antifouling paint containing copper(I) oxide, Cu<sub>2</sub>O.
 
@@ -1273,7 +1273,7 @@ Write the formula for each compound.
 2.  **A** Aluminum, near the top of group 13 in the periodic table, forms only one cation, Al<sup>3+</sup> ([Figure 2.11 \"Metals That Form More Than One Cation and Their Locations in the Periodic Table\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s03-f02)). **B** Sulfate is SO<sub>4</sub><sup>2−</sup> ([Table 2.4 \"Common Polyatomic Ions and Their Names\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s02-s02-t01)). To balance the electrical charges, we need two Al<sup>3+</sup> cations and three SO<sub>4</sub><sup>2−</sup> anions, giving Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>. Aluminum sulfate is used to tan leather and purify drinking water.
 3.  **A** Because chromium is a transition metal, it can form cations with different charges. The roman numeral tells us that the positive charge in this case is +3, so the cation is Cr<sup>3+</sup>. **B** Oxide is O<sup>2−</sup>. Thus two cations (Cr<sup>3+</sup>) and three anions (O<sup>2−</sup>) are required to give an electrically neutral compound, Cr<sub>2</sub>O<sub>3</sub>. This compound is a common green pigment that has many uses, including camouflage coatings.
 
-![Cr 2 O 3 . Chromium(III) oxide (Cr 2 O 3 ) is a common pigment in dark green paints, such as camouflage paint.](/images/section_06/8e3c0dceaa6092a9332da8a7875489ad.jpg)
+![Cr 2 O 3 . Chromium(III) oxide (Cr 2 O 3 ) is a common pigment in dark green paints, such as camouflage paint.](/images/section_06/8e3c0dceaa6092a9332da8a7875489ad.avif)
 
 **Cr**<sub>**2**</sub>**O**<sub>**3**</sub>**.** Chromium(III) oxide (Cr<sub>2</sub>O<sub>3</sub>) is a common pigment in dark green paints, such as camouflage paint.
 
@@ -1521,7 +1521,7 @@ As with ionic compounds, the system that chemists have devised for naming covale
 
 Figure 2.13 Naming a Covalent Inorganic Compound
 
-![Figure 2.13 Naming a Covalent Inorganic Compound](/images/section_06/7b93e4ef183035b3d369c142be142743.jpg)
+![Figure 2.13 Naming a Covalent Inorganic Compound](/images/section_06/7b93e4ef183035b3d369c142be142743.avif)
 
 1.  Place the elements in their proper order.
 
@@ -1661,7 +1661,7 @@ The structures of some of the compounds in Example 8 and Example 9 are shown in 
 
 Figure 2.14 The Structures of Some Covalent Inorganic Compounds and the Locations of the "Central Atoms" in the Periodic Table
 
-![Figure 2.14 The Structures of Some Covalent Inorganic Compounds and the Locations of the "Central Atoms" in the Periodic Table](/images/section_06/49bcb79b23fa5b52630a47c58a13e064.jpg)
+![Figure 2.14 The Structures of Some Covalent Inorganic Compounds and the Locations of the "Central Atoms" in the Periodic Table](/images/section_06/49bcb79b23fa5b52630a47c58a13e064.avif)
 
 The compositions and structures of covalent inorganic compounds are not random. As you will learn in [Chapter 7 \"The Periodic Table and Periodic Trends\"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07) and [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), they can be predicted from the locations of the component atoms in the periodic table.
 
@@ -1681,7 +1681,7 @@ The simplest alkane is methane (CH<sub>4</sub>), a colorless, odorless gas that 
 
 Figure 2.15 Straight-Chain Alkanes with Two and Three Carbon Atoms
 
-![Figure 2.15 Straight-Chain Alkanes with Two and Three Carbon Atoms](/images/section_06/5730e1b8dba5ba2c7bde1c34eff633d2.jpg)
+![Figure 2.15 Straight-Chain Alkanes with Two and Three Carbon Atoms](/images/section_06/5730e1b8dba5ba2c7bde1c34eff633d2.avif)
 
 (src-averill-1-0-ch02-s04-s02-s01-t01)=
 
@@ -1761,11 +1761,11 @@ Table 2.7 The First 10 Straight-Chain Alkanes
 
 Alkanes with four or more carbon atoms can have more than one arrangement of atoms. The carbon atoms can form a single unbranched chain, or the primary chain of carbon atoms can have one or more shorter chains that form branches. For example, butane (C<sub>4</sub>H<sub>10</sub>) has two possible structures. *Normal* butane (usually called *n*-butane) is CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>, in which the carbon atoms form a single unbranched chain. In contrast, the condensed structural formula for *isobutane* is (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>3</sub>, in which the primary chain of three carbon atoms has a one-carbon chain branching at the central carbon. Three-dimensional representations of both structures are as follows:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/3fff6939107f7c4d9145af7eba2688fa.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/3fff6939107f7c4d9145af7eba2688fa.avif)
 
 The systematic names for branched hydrocarbons use the lowest possible number to indicate the position of the branch along the longest straight carbon chain in the structure. Thus the systematic name for isobutane is 2-methylpropane, which indicates that a methyl group (a branch consisting of --CH<sub>3</sub>) is attached to the second carbon of a propane molecule. Similarly, you will learn in [Section 2.6 \"Industrially Important Chemicals\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06) that one of the major components of gasoline is commonly called isooctane; its structure is as follows:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/55f09738d38853c14747c4107df2963b.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/55f09738d38853c14747c4107df2963b.avif)
 
 As you can see, the compound has a chain of five carbon atoms, so it is a derivative of pentane. There are two methyl group branches at one carbon atom and one methyl group at another. Using the lowest possible numbers for the branches gives 2,2,4-trimethylpentane for the systematic name of this compound.
 
@@ -1779,13 +1779,13 @@ Once again, more than one structure is possible for alkenes with four or more ca
 
 Figure 2.16 Some Simple (a) Alkenes, (b) Alkynes, and (c) Cyclic Hydrocarbons
 
-![Figure 2.16 Some Simple (a) Alkenes, (b) Alkynes, and (c) Cyclic Hydrocarbons](/images/section_06/1cc1ef73ec83ad8dd7ce6af27e1be4ea.jpg)
+![Figure 2.16 Some Simple (a) Alkenes, (b) Alkynes, and (c) Cyclic Hydrocarbons](/images/section_06/1cc1ef73ec83ad8dd7ce6af27e1be4ea.avif)
 
 The positions of the carbon atoms in the chain are indicated by C1 or C2.
 
 Just as a number indicates the positions of branches in an alkane, the number in the name of an alkene specifies the position of the *first* carbon atom of the double bond. The name is based on the lowest possible number starting from *either end* of the carbon chain, so CH<sub>3</sub>CH<sub>2</sub>CH=CH<sub>2</sub> is called 1-butene, *not* 3-butene. Note that CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub> and CH<sub>3</sub>CH<sub>2</sub>CH=CH<sub>2</sub> are different ways of writing the *same molecule* (1-butene) in two different orientations.
 
-![The name of a compound does not depend on its orientation. As illustrated for 1-butene, both condensed structural formulas and molecular models show different orientations of the same molecule. Don't let orientation fool you; you must be able to recognize the same structure no matter what its orientation.](/images/section_06/c367a2f9fc2e04d7941f0423e4e32ef3.jpg)
+![The name of a compound does not depend on its orientation. As illustrated for 1-butene, both condensed structural formulas and molecular models show different orientations of the same molecule. Don't let orientation fool you; you must be able to recognize the same structure no matter what its orientation.](/images/section_06/c367a2f9fc2e04d7941f0423e4e32ef3.avif)
 
 **The name of a compound does *not* depend on its orientation.** As illustrated for 1-butene, both condensed structural formulas and molecular models show different orientations of the same molecule. Don't let orientation fool you; you must be able to recognize the same structure no matter what its orientation.
 
@@ -1817,7 +1817,7 @@ In a cyclic hydrocarbon[^chem-32], the ends of a hydrocarbon chain are connected
 
 Figure 2.17 The Simple Cycloalkanes
 
-![Figure 2.17 The Simple Cycloalkanes](/images/section_06/90bd930211dd9973f28d67347758d8ce.jpg)
+![Figure 2.17 The Simple Cycloalkanes](/images/section_06/90bd930211dd9973f28d67347758d8ce.avif)
 
 #### Aromatic Hydrocarbons
 
@@ -1829,7 +1829,7 @@ The simplest aromatic hydrocarbon is *benzene* (C<sub>6</sub>H<sub>6</sub>), whi
 
 Figure 2.18 Two Aromatic Hydrocarbons: (a) Benzene and (b) Toluene
 
-![Figure 2.18 Two Aromatic Hydrocarbons: (a) Benzene and (b) Toluene](/images/section_06/c308f257a9c4806d96a7eb4af7749606.jpg)
+![Figure 2.18 Two Aromatic Hydrocarbons: (a) Benzene and (b) Toluene](/images/section_06/c308f257a9c4806d96a7eb4af7749606.avif)
 
 [Figure 2.19 \"Two Hydrocarbons with the Molecular Formula C\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s04-s02-s05-f02) illustrates two of the molecular structures possible for hydrocarbons that have six carbon atoms. As you can see, compounds with the same molecular formula can have very different structures.
 
@@ -1837,7 +1837,7 @@ Figure 2.18 Two Aromatic Hydrocarbons: (a) Benzene and (b) Toluene
 
 Figure 2.19 Two Hydrocarbons with the Molecular Formula C<sub>6</sub>H<sub>12</sub>
 
-![Figure 2.19 Two Hydrocarbons with the Molecular Formula C 6 H 12](/images/section_06/f131883ec4d953020456881a5737bf48.jpg)
+![Figure 2.19 Two Hydrocarbons with the Molecular Formula C 6 H 12](/images/section_06/f131883ec4d953020456881a5737bf48.avif)
 
 ### Example 10
 
@@ -1864,19 +1864,19 @@ Write the condensed structural formula for each hydrocarbon.
 
 2.  **A** The prefix *pent*- tells us that this hydrocarbon has five carbon atoms, and the suffix -*ene* indicates that it is an alkene, with a carbon--carbon double bond. **B** The 2- tells us that the double bond begins on the second carbon of the five-carbon atom chain. The condensed structural formula of the compound is therefore CH<sub>3</sub>CH=CHCH<sub>2</sub>CH<sub>3</sub>.
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/10319a83da8e85870e532181a7c5e892.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/10319a83da8e85870e532181a7c5e892.avif)
 
 3.  **A** The prefix *but*- tells us that the compound has a chain of four carbon atoms, and the suffix -*yne* indicates that it has a carbon--carbon triple bond. **B** The 2- tells us that the triple bond begins on the second carbon of the four-carbon atom chain. So the condensed structural formula for the compound is CH<sub>3</sub>C≡CCH<sub>3</sub>.
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/e7973bb69de872d53e85eae7d6378737.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/e7973bb69de872d53e85eae7d6378737.avif)
 
 4.  **A** The prefix *cyclo*- tells us that this hydrocarbon has a ring structure, and *oct*- indicates that it contains eight carbon atoms, which we can draw as
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/ae56d519bb9cbc630b8b3c4eaecfc854.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/ae56d519bb9cbc630b8b3c4eaecfc854.avif)
 
     The suffix -*ene* tells us that the compound contains a carbon--carbon double bond, but where in the ring do we place the double bond? **B** Because all eight carbon atoms are identical, it doesn't matter. We can draw the structure of cyclooctene as
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/b5b4519056a25e0f1211a4009e801098.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/b5b4519056a25e0f1211a4009e801098.avif)
 
 Exercise
 
@@ -1897,11 +1897,11 @@ Write the condensed structural formula for each hydrocarbon.
 
 4.   
 
-    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5cbfa31fdbb9fac498f7bc560db30f1a.jpg)
+    ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5cbfa31fdbb9fac498f7bc560db30f1a.avif)
 
 The general name for a group of atoms derived from an alkane is an *alkyl group*. The name of an alkyl group is derived from the name of the alkane by adding the suffix -*yl*. Thus the --CH<sub>3</sub> fragment is a *methyl* group, the --CH<sub>2</sub>CH<sub>3</sub> fragment is an *ethyl* group, and so forth, where the dash represents a single bond to some other atom or group. Similarly, groups of atoms derived from aromatic hydrocarbons are *aryl groups*, which sometimes have unexpected names. For example, the --C<sub>6</sub>H<sub>5</sub> fragment is derived from benzene, but it is called a *phenyl* group. In general formulas and structures, alkyl and aryl groups are often abbreviated as R[^chem-34].
 
-![Structures of alkyl and aryl groups. The methyl group is an example of an alkyl group, and the phenyl group is an example of an aryl group.](/images/section_06/90d23185727828608152de77268572b8.jpg)
+![Structures of alkyl and aryl groups. The methyl group is an example of an alkyl group, and the phenyl group is an example of an aryl group.](/images/section_06/90d23185727828608152de77268572b8.avif)
 
 **Structures of alkyl and aryl groups.** The methyl group is an example of an alkyl group, and the phenyl group is an example of an aryl group.
 
@@ -1909,7 +1909,7 @@ The general name for a group of atoms derived from an alkane is an *alkyl group*
 
 Replacing one or more hydrogen atoms of a hydrocarbon with an --OH group gives an alcohol[^chem-35], represented as ROH. The simplest alcohol (CH<sub>3</sub>OH) is called either *methanol* (its systematic name) or *methyl alcohol* (its common name) (see [Figure 2.4 \"Different Ways of Representing the Structure of a Molecule\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s01-s02-f03)). Methanol is the antifreeze in automobile windshield washer fluids, and it is also used as an efficient fuel for racing cars, most notably in the Indianapolis 500. Ethanol (or ethyl alcohol, CH<sub>3</sub>CH<sub>2</sub>OH) is familiar as the alcohol in fermented or distilled beverages, such as beer, wine, and whiskey; it is also used as a gasoline additive ([Section 2.6 \"Industrially Important Chemicals\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06)). The simplest alcohol derived from an aromatic hydrocarbon is C<sub>6</sub>H<sub>5</sub>OH, *phenol* (shortened from *phenyl* alcohol), a potent disinfectant used in some sore throat medications and mouthwashes.
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/691976a2ea82e7e4e10641064c26d996.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/691976a2ea82e7e4e10641064c26d996.avif)
 
 Ethanol, which is easy to obtain from fermentation processes, has successfully been used as an alternative fuel for several decades. Although it is a "green" fuel when derived from plants, it is an imperfect substitute for fossil fuels because it is less efficient than gasoline. Moreover, because ethanol absorbs water from the atmosphere, it can corrode an engine's seals. Thus other types of processes are being developed that use bacteria to create more complex alcohols, such as octanol, that are more energy efficient and that have a lower tendency to absorb water. As scientists attempt to reduce mankind's dependence on fossil fuels, the development of these so-called *biofuels* is a particularly active area of research.
 
@@ -1961,41 +1961,41 @@ Covalent inorganic compounds are named by a procedure similar to that used for i
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fd791ad280bdfc4da148f3ce1eb8765e.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fd791ad280bdfc4da148f3ce1eb8765e.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/135e1670443f59a54c28a9afe86db9ed.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/135e1670443f59a54c28a9afe86db9ed.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/4a18769038562a85fc4ae0be8351b7af.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/4a18769038562a85fc4ae0be8351b7af.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/6a53da776e8d5413204126c160e54dc3.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/6a53da776e8d5413204126c160e54dc3.avif)
 
     5.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a3ba02076b142b94455faa4065275b94.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a3ba02076b142b94455faa4065275b94.avif)
 
 7.  For each structural formula, write the condensed formula and the name of the compound.
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/cbd08cd0ccda9e6688ce43f8a3bf4c2d.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/cbd08cd0ccda9e6688ce43f8a3bf4c2d.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/f66fc66e8e6a8b47f50ae67c6be3e931.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/f66fc66e8e6a8b47f50ae67c6be3e931.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2e0cb4b6d44fbc8d53f3265b7b205011.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2e0cb4b6d44fbc8d53f3265b7b205011.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/13fcf9b44a83f0e1e0d0a24e005b8294.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/13fcf9b44a83f0e1e0d0a24e005b8294.avif)
 
 8.  Would you expect PCl<sub>3</sub> to be an ionic compound or a covalent compound? Explain your reasoning.
 
@@ -2113,23 +2113,23 @@ Covalent inorganic compounds are named by a procedure similar to that used for i
 
 7.  1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5dfa53bb72abd0eead8dcbe27fff10e3.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5dfa53bb72abd0eead8dcbe27fff10e3.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/ee78c7154c14a656315c259edb6a52ac.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/ee78c7154c14a656315c259edb6a52ac.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/d054132ee6e708d7ba4cb267ea2eb2e7.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/d054132ee6e708d7ba4cb267ea2eb2e7.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/e65110814dcbde7ee512cc49fddc2337.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/e65110814dcbde7ee512cc49fddc2337.avif)
 
     5.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/81d634bd997f6de06c527506b1cf62e3.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/81d634bd997f6de06c527506b1cf62e3.avif)
 
 (src-averill-1-0-ch02-s05)=
 
@@ -2197,7 +2197,7 @@ The relationship between the names of the oxoacids and the parent oxoanions is i
 
 Figure 2.20 The Relationship between the Names of the Oxoacids and the Names of the Parent Oxoanions
 
-![Figure 2.20 The Relationship between the Names of the Oxoacids and the Names of the Parent Oxoanions](/images/section_06/5039a4af0452955c7c2dea47ae82c253.jpg)
+![Figure 2.20 The Relationship between the Names of the Oxoacids and the Names of the Parent Oxoanions](/images/section_06/5039a4af0452955c7c2dea47ae82c253.avif)
 
 (src-averill-1-0-ch02-s05-s01-t02)=
 
@@ -2267,17 +2267,17 @@ Name and give the formula for each acid.
 
 Many organic compounds contain the carbonyl group[^chem-39], in which there is a carbon--oxygen double bond. In carboxylic acids[^chem-40], an --OH group is covalently bonded to the carbon atom of the carbonyl group. Their general formula is RCO<sub>2</sub>H, sometimes written as RCOOH:
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fcceb99c62832389b90cda43316116a8.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fcceb99c62832389b90cda43316116a8.avif)
 
 where R can be an alkyl group, an aryl group, or a hydrogen atom. The simplest example, HCO<sub>2</sub>H, is *formic acid*, so called because it is found in the secretions of stinging ants (from the Latin *formica*, meaning "ant"). Another example is *acetic acid* (CH<sub>3</sub>CO<sub>2</sub>H), which is found in vinegar. Like many acids, carboxylic acids tend to have sharp odors. For example, butyric acid (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CO<sub>2</sub>H), is responsible for the smell of rancid butter, and the characteristic odor of sour milk and vomit is due to lactic acid \[CH<sub>3</sub>CH(OH)CO<sub>2</sub>H\]. Some common carboxylic acids are shown in [Figure 2.21 \"Some Common Carboxylic Acids\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s05-s01-f02).
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/215398bd3be0412499f45ebbd51d57e2.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/215398bd3be0412499f45ebbd51d57e2.avif)
 
 (src-averill-1-0-ch02-s05-s01-f02)=
 
 Figure 2.21 Some Common Carboxylic Acids
 
-![Figure 2.21 Some Common Carboxylic Acids](/images/section_06/c93e6e298a31d9e33d255677e2b42da6.jpg)
+![Figure 2.21 Some Common Carboxylic Acids](/images/section_06/c93e6e298a31d9e33d255677e2b42da6.avif)
 
 Although carboxylic acids are covalent compounds, when they dissolve in water, they dissociate to produce H<sup>+</sup> ions (just like any other acid) and RCO<sub>2</sub><sup>−</sup> ions. Note that *only the hydrogen attached to the oxygen atom of the CO*<sub>*2*</sub> *group dissociates to form an H*<sup>*+*</sup> *ion*. In contrast, the hydrogen atom attached to the oxygen atom of an alcohol does *not* dissociate to form an H<sup>+</sup> ion when an alcohol is dissolved in water. The reasons for the difference in behavior between carboxylic acids and alcohols will be discussed in [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08).
 
@@ -2291,7 +2291,7 @@ Only the hydrogen attached to the oxygen atom of the CO<sub>2</sub> group dissoc
 
 We will present more comprehensive definitions of bases in later chapters, but virtually every base you encounter in the meantime will be an ionic compound, such as sodium hydroxide (NaOH) and barium hydroxide \[Ba(OH)<sub>2</sub>\], that contain the hydroxide ion and a metal cation. These have the general formula M(OH)<sub>*n*</sub>. It is important to recognize that alcohols, with the general formula ROH, are covalent compounds, not ionic compounds; consequently, they do *not* dissociate in water to form a basic solution (containing OH<sup>−</sup> ions). When a base reacts with any of the acids we have discussed, it accepts a proton (H<sup>+</sup>). For example, the hydroxide ion (OH<sup>−</sup>) accepts a proton to form H<sub>2</sub>O. Thus bases are also referred to as *proton acceptors*.
 
-![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/154c1a87b25d72cfaa5504f37ebb7df0.jpg)
+![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/154c1a87b25d72cfaa5504f37ebb7df0.avif)
 
 Concentrated aqueous solutions of ammonia (NH<sub>3</sub>) contain significant amounts of the hydroxide ion, even though the dissolved substance is *not* primarily ammonium hydroxide (NH<sub>4</sub>OH) as is often stated on the label. Thus aqueous ammonia solution is also a common base. Replacing a hydrogen atom of NH<sub>3</sub> with an alkyl group results in an amine[^chem-41] (RNH<sub>2</sub>), which is also a base. Amines have pungent odors---for example, methylamine (CH<sub>3</sub>NH<sub>2</sub>) is one of the compounds responsible for the foul odor associated with spoiled fish. The physiological importance of amines is suggested in the word *vitamin*, which is derived from the phrase *vital amines*. The word was coined to describe dietary substances that were effective at preventing scurvy, rickets, and other diseases because these substances were assumed to be amines. Subsequently, some vitamins have indeed been confirmed to be amines.
 
@@ -2341,21 +2341,21 @@ Common **acids** and the polyatomic anions derived from them have their own name
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/937e368556246f2f54fed26df804af76.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/937e368556246f2f54fed26df804af76.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2b8bf3d37fa1c6dd8ee74b790e4f688b.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2b8bf3d37fa1c6dd8ee74b790e4f688b.avif)
 
 5.  For each structural formula, write the condensed formula and the name of the compound.
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/953944560981c4594739f541fb8b20ad.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/953944560981c4594739f541fb8b20ad.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2a7c2cc8adcf0aaf029f54ad23cc256a.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/2a7c2cc8adcf0aaf029f54ad23cc256a.avif)
 
 6.  When each compound is added to water, is the resulting solution acidic, neutral, or basic?
 
@@ -2381,7 +2381,7 @@ Common **acids** and the polyatomic anions derived from them have their own name
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/30d6bc6afec997b4087a57dac82af95c.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/30d6bc6afec997b4087a57dac82af95c.avif)
 
     2.  CH<sub>3</sub>CH<sub>2</sub>OH
 
@@ -2389,7 +2389,7 @@ Common **acids** and the polyatomic anions derived from them have their own name
 
     4.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/7f4b4dbf15bc5a578eb2e92c8fc53ead.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/7f4b4dbf15bc5a578eb2e92c8fc53ead.avif)
 
     5.  C<sub>3</sub>H<sub>7</sub>NH<sub>2</sub>
 
@@ -2397,43 +2397,43 @@ Common **acids** and the polyatomic anions derived from them have their own name
 
     7.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fee7354ee9c5656f6ae69f7fff6e99da.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fee7354ee9c5656f6ae69f7fff6e99da.avif)
 
     8.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/d6fbf31dbf8bdf9af6306694d02b3bfb.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/d6fbf31dbf8bdf9af6306694d02b3bfb.avif)
 
 9.  Identify the class of organic compound represented by each compound.
 
     1.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5fcdcdba4eaa2cba6fcb676352ae7eaa.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/5fcdcdba4eaa2cba6fcb676352ae7eaa.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/c8144577bad85dc11395db49e835cb21.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/c8144577bad85dc11395db49e835cb21.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fbe22fc4b8e9418bc563404430f99374.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/fbe22fc4b8e9418bc563404430f99374.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/76d11f36004cb1fda1a483e060b2cf3e.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/76d11f36004cb1fda1a483e060b2cf3e.avif)
 
     5.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/bf80c720049932389f1e91b889d32de4.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/bf80c720049932389f1e91b889d32de4.avif)
 
     6.  CH<sub>3</sub>C≡CH
 
     7.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a81be8c7815f852debd416b8d286d7ca.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/a81be8c7815f852debd416b8d286d7ca.avif)
 
     8.   
 
-        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/b498218b33da87c89d887a95dbefd691.jpg)
+        ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/b498218b33da87c89d887a95dbefd691.avif)
 
 ### Numerical Problems
 
@@ -2485,7 +2485,7 @@ It isn't easy to comprehend the scale on which the chemical industry must operat
 
 Figure 2.22 Top 25 Chemicals Produced in the United States in 2002\*
 
-![Figure 2.22 Top 25 Chemicals Produced in the United States in 2002\*](/images/section_06/357d49e21c19287341c428dbf9ad4612.jpg)
+![Figure 2.22 Top 25 Chemicals Produced in the United States in 2002\*](/images/section_06/357d49e21c19287341c428dbf9ad4612.avif)
 
 According to [Figure 2.22 \"Top 25 Chemicals Produced in the United States in 2002\*\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06-f01), 11 of the top 15 compounds produced in the United States are inorganic, and the total mass of inorganic chemicals produced is almost twice the mass of organic chemicals. Yet the diversity of organic compounds used in industry is such that over half of the top 25 compounds (13 out of 25) are organic.
 
@@ -2505,7 +2505,7 @@ Petroleum is converted to useful products such as gasoline in three steps: disti
 
 Figure 2.23 The Distillation of Petroleum
 
-![Figure 2.23 The Distillation of Petroleum](/images/section_06/07be65dfbeb661e3b5847eeb87bd6db0.jpg)
+![Figure 2.23 The Distillation of Petroleum](/images/section_06/07be65dfbeb661e3b5847eeb87bd6db0.avif)
 
 \(a\) This is a diagram of a distillation column used for separating petroleum fractions. (b) Petroleum fractions condense at different temperatures, depending on the number of carbon atoms in the molecules, and are drawn off from the column. The most volatile components (those with the lowest boiling points) condense at the top of the column, and the least volatile (those with the highest boiling points) condense at the bottom.
 
@@ -2519,7 +2519,7 @@ The quality of a fuel is indicated by its octane rating[^chem-44], which is a me
 
 Figure 2.24 The Burning of Gasoline in an Internal Combustion Engine
 
-![Figure 2.24 The Burning of Gasoline in an Internal Combustion Engine](/images/section_06/790412b456b2e786372af785830cd081.jpg)
+![Figure 2.24 The Burning of Gasoline in an Internal Combustion Engine](/images/section_06/790412b456b2e786372af785830cd081.avif)
 
 \(a\) Normally, fuel is ignited by the spark plug, and combustion spreads uniformly outward. (b) Gasoline with an octane rating that is too low for the engine can ignite prematurely, resulting in uneven burning that causes knocking and pinging.
 
@@ -2535,7 +2535,7 @@ As shown in [Figure 2.25 \"The Octane Ratings of Some Hydrocarbons and Common Ad
 
 Figure 2.25 The Octane Ratings of Some Hydrocarbons and Common Additives
 
-![Figure 2.25 The Octane Ratings of Some Hydrocarbons and Common Additives](/images/section_06/e10687fa219cb79e41c16f513ea25c39.jpg)
+![Figure 2.25 The Octane Ratings of Some Hydrocarbons and Common Additives](/images/section_06/e10687fa219cb79e41c16f513ea25c39.avif)
 
 ### Example 12
 
@@ -2586,7 +2586,7 @@ Sulfuric acid is one of the oldest chemical compounds known. It was probably fir
 
 The production of sulfuric acid today is likely to start with elemental sulfur obtained through an ingenious technique called the *Frasch process*, which takes advantage of the low melting point of elemental sulfur (115.2°C). Large deposits of elemental sulfur are found in porous limestone rocks in the same geological formations that often contain petroleum. In the Frasch process, water at high temperature (160°C) and high pressure is pumped underground to melt the sulfur, and compressed air is used to force the liquid sulfur-water mixture to the surface ([Figure 2.26 \"Extraction of Elemental Sulfur from Underground Deposits\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06-s02-s01-f01)). The material that emerges from the ground is more than 99% pure sulfur. After it solidifies, it is pulverized and shipped in railroad cars to the plants that produce sulfuric acid, as shown here.
 
-![Transporting sulfur. A train carries elemental sulfur through the White Canyon of the Thompson River in British Columbia, Canada.](/images/section_06/18bbe540b4ef88a1d62960881335dfbc.jpg)
+![Transporting sulfur. A train carries elemental sulfur through the White Canyon of the Thompson River in British Columbia, Canada.](/images/section_06/18bbe540b4ef88a1d62960881335dfbc.avif)
 
 **Transporting sulfur.** A train carries elemental sulfur through the White Canyon of the Thompson River in British Columbia, Canada.
 
@@ -2594,7 +2594,7 @@ The production of sulfuric acid today is likely to start with elemental sulfur o
 
 Figure 2.26 Extraction of Elemental Sulfur from Underground Deposits
 
-![Figure 2.26 Extraction of Elemental Sulfur from Underground Deposits](/images/section_06/d14f339847b3daf468bd986965852c28.jpg)
+![Figure 2.26 Extraction of Elemental Sulfur from Underground Deposits](/images/section_06/d14f339847b3daf468bd986965852c28.avif)
 
 In the Frasch process for extracting sulfur, very hot water at high pressure is injected into the sulfur-containing rock layer to melt the sulfur. The resulting mixture of liquid sulfur and hot water is forced up to the surface by compressed air.
 
@@ -2685,7 +2685,7 @@ Sulfuric acid is the compound produced in the largest quantity in the industrial
 
 ### Answers
 
-1.  ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/4fd6175bf11c940fe29c7ceb5fa4c3be.jpg)
+1.  ![Chemical illustration from Chapter 2: Molecules, Ions, and Chemical Formulas](/images/section_06/4fd6175bf11c940fe29c7ceb5fa4c3be.avif)
 
 2.  
 

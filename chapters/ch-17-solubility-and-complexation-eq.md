@@ -8,7 +8,7 @@ Although [Chapter 16 \"Aqueous Acid--Base Equilibriums\"](/chapters/ch-16-aqueou
 
 Solubility equilibriums involving ionic compounds are important in fields as diverse as medicine, biology, geology, and industrial chemistry. Carefully controlled precipitation reactions of calcium salts, for example, are used by many organisms to produce structural materials, such as bone and the shells that surround mollusks and bird eggs. In contrast, uncontrolled precipitation reactions of calcium salts are partially or wholly responsible for the formation of scale in coffee makers and boilers, "bathtub rings," and kidney stones, which can be excruciatingly painful. The principles discussed in this chapter will enable you to understand how these apparently diverse phenomena are related. Solubility equilibriums are also responsible for the formation of caves and their striking features, such as stalactites and stalagmites, through a long process involving the repeated dissolution and precipitation of calcium carbonate. In addition to all of these phenomena, by the end of this chapter you will understand why barium sulfate is ideally suited for x-ray imaging of the digestive tract, and why soluble complexes of gadolinium can be used for imaging soft tissue and blood vessels using magnetic resonance imaging (MRI), even though most simple salts of both metals are toxic to humans.
 
-![Scanning electron micrograph of kettle scale. Hard water is a solution that consists largely of calcium and magnesium carbonate in CO 2 -rich water. When the water is heated, CO 2 gas is released, and the carbonate salts precipitate from solution and produce a solid called scale .](/images/section_21/193867751a4a01abbd6dc099b16dd2c6.jpg)
+![Scanning electron micrograph of kettle scale. Hard water is a solution that consists largely of calcium and magnesium carbonate in CO 2 -rich water. When the water is heated, CO 2 gas is released, and the carbonate salts precipitate from solution and produce a solid called scale .](/images/section_21/193867751a4a01abbd6dc099b16dd2c6.avif)
 
 **Scanning electron micrograph of kettle scale.** Hard water is a solution that consists largely of calcium and magnesium carbonate in CO<sub>2</sub>-rich water. When the water is heated, CO<sub>2</sub> gas is released, and the carbonate salts precipitate from solution and produce a solid called *scale*.
 
@@ -297,7 +297,7 @@ The reaction of weakly basic anions with H<sub>2</sub>O tends to make the actual
 
 ````````````
 
-![A transparent calcite crystal placed over a printed letter A, producing two offset images of the letter](/images/replacements/calcite-double-refraction.jpg)
+![A transparent calcite crystal placed over a printed letter A, producing two offset images of the letter](/images/replacements/calcite-double-refraction.avif)
 
 **Double refraction in calcite (CaCO<sub>3</sub>).** A transparent calcite crystal placed over a printed letter produces two offset images of that letter.
 
@@ -401,7 +401,7 @@ As summarized in [Figure 17.1 \"The Relationship between \"](/chapters/ch-17-sol
 
 Figure 17.1 The Relationship between *Q* and *K*<sub>sp</sub>
 
-![Figure 17.1 The Relationship between Q and K sp](/images/section_21/1ba98e3850116ed971e311d94d96df1e.jpg)
+![Figure 17.1 The Relationship between Q and K sp](/images/section_21/1ba98e3850116ed971e311d94d96df1e.avif)
 
 If *Q* is less than *K*<sub>sp</sub>, the solution is unsaturated and more solid will dissolve until the system reaches equilibrium (*Q* = *K*<sub>sp</sub>). If *Q* is greater than *K*<sub>sp</sub>, the solution is supersaturated and solid will precipitate until *Q* = *K*<sub>sp</sub>. If *Q* = *K*<sub>sp</sub>, the rate of dissolution is equal to the rate of precipitation; the solution is saturated, and no net change in the amount of dissolved solid will occur.
 
@@ -762,7 +762,7 @@ An ion pair[^chem-5] consists of a cation and an anion that are in intimate cont
 
 Figure 17.2 Ion-Pair Formation
 
-![Figure 17.2 Ion-Pair Formation](/images/section_21/71c1bcefd12f44acdffda22c7ff1c40a.jpg)
+![Figure 17.2 Ion-Pair Formation](/images/section_21/71c1bcefd12f44acdffda22c7ff1c40a.avif)
 
 In an ion pair, the cation and the anion are in intimate contact in solution and migrate as a single unit. They are not completely dissociated and individually surrounded by solvent molecules, as are the hydrated ions, which are free to migrate independently.
 
@@ -808,7 +808,7 @@ Incomplete dissociation of a molecular solute that is miscible with water can in
 
 Figure 17.3 Incomplete Dissociation of a Molecular Solute
 
-![Figure 17.3 Incomplete Dissociation of a Molecular Solute](/images/section_21/ce4b16d52f003d5aedea4e8cea083d84.jpg)
+![Figure 17.3 Incomplete Dissociation of a Molecular Solute](/images/section_21/ce4b16d52f003d5aedea4e8cea083d84.avif)
 
 In a saturated solution of benzoic acid in water at 25°C, only about 5% of the dissolved benzoic acid molecules are dissociated to form benzoate anions and hydrated protons. The remaining 95% exists in solution in the form of hydrated neutral molecules. (H<sub>2</sub>O molecules are omitted for clarity.)
 
@@ -1068,7 +1068,7 @@ $$\begin{array}{rc}
 
 The equilibrium lies far to the left, and the equilibrium concentrations of Ag<sup>+</sup> and Br<sup>−</sup> ions are very low (7.31 × 10<sup>−7</sup> M). As a result, removing unreacted AgBr from even a single roll of film using pure water would require tens of thousands of liters of water and a great deal of time. Le Châtelier's principle tells us, however, that we can drive the reaction to the right by removing one of the products, which will cause more AgBr to dissolve. Bromide ion is difficult to remove chemically, but silver ion forms a variety of stable two-coordinate complexes with neutral ligands, such as ammonia, or with anionic ligands, such as cyanide or thiosulfate (S<sub>2</sub>O<sub>3</sub><sup>2−</sup>). In photographic processing, excess AgBr is dissolved using a concentrated solution of sodium thiosulfate.
 
-![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/e4989f5a59931f16b35f7c79bf6e7673.jpg)
+![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/e4989f5a59931f16b35f7c79bf6e7673.avif)
 
 The reaction of Ag<sup>+</sup> with thiosulfate is as follows:
 
@@ -1167,7 +1167,7 @@ Calculate the solubility of mercury(II) iodide (HgI<sub>2</sub>) in each situati
 
 *Complexing agents*, molecules or ions that increase the solubility of metal salts by forming soluble metal complexes, are common components of laundry detergents. Long-chain carboxylic acids, the major components of soaps, form insoluble salts with Ca<sup>2+</sup> and Mg<sup>2+</sup>, which are present in high concentrations in "hard" water. The precipitation of these salts produces a bathtub ring and gives a gray tinge to clothing. Adding a complexing agent such as pyrophosphate (O<sub>3</sub>POPO<sub>3</sub><sup>4−</sup>, or P<sub>2</sub>O<sub>7</sub><sup>4−</sup>) or triphosphate (P<sub>3</sub>O<sub>10</sub><sup>5−</sup>) to detergents prevents the magnesium and calcium salts from precipitating because the equilibrium constant for complex-ion formation is large:
 
-![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/825f1679d46d9ef7650a6fa98dfd3c44.jpg)
+![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/825f1679d46d9ef7650a6fa98dfd3c44.avif)
 
 Equation 17.12
 
@@ -1177,19 +1177,19 @@ $$\begin{array}{rc}
 
 However, phosphates can cause environmental damage by promoting *eutrophication*, the growth of excessive amounts of algae in a body of water, which can eventually lead to large decreases in levels of dissolved oxygen that kill fish and other aquatic organisms. Consequently, many states in the United States have banned the use of phosphate-containing detergents, and France has banned their use beginning in 2007. "Phosphate-free" detergents contain different kinds of complexing agents, such as derivatives of acetic acid or other carboxylic acids. The development of phosphate substitutes is an area of intense research.
 
-![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/a62108d537bcc686a94db08aca8712da.jpg)
+![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/a62108d537bcc686a94db08aca8712da.avif)
 
 Commercial water softeners also use a complexing agent to treat hard water by passing the water over ion-exchange resins, which are complex sodium salts. When water flows over the resin, sodium ion is dissolved, and insoluble salts precipitate onto the resin surface. Water treated in this way has a saltier taste due to the presence of Na<sup>+</sup>, but it contains fewer dissolved minerals.
 
 Another application of complexing agents is found in medicine. Unlike x-rays, magnetic resonance imaging (MRI) can give relatively good images of soft tissues such as internal organs. MRI is based on the magnetic properties of the <sup>1</sup>H nucleus of hydrogen atoms in water, which is a major component of soft tissues. Because the properties of water do not depend very much on whether it is inside a cell or in the blood, it is hard to get detailed images of these tissues that have good contrast. To solve this problem, scientists have developed a class of metal complexes known as "MRI contrast agents." Injecting an MRI contrast agent into a patient selectively affects the magnetic properties of water in cells of normal tissues, in tumors, or in blood vessels and allows doctors to "see" each of these separately ([Figure 17.5 \"An MRI Image of the Heart, Arteries, and Veins\"](/chapters/ch-17-solubility-and-complexation-eq.md#src-averill-1-0-ch17-s03-s02-f01)). One of the most important metal ions for this application is Gd<sup>3+</sup>, which with seven unpaired electrons is highly paramagnetic. Because Gd<sup>3+</sup>(aq) is quite toxic, it must be administered as a very stable complex that does not dissociate in the body and can be excreted intact by the kidneys. The complexing agents used for gadolinium are ligands such as DTPA<sup>5−</sup> (diethylene triamine pentaacetic acid), whose fully protonated form is shown here.
 
-![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/1f88baf03cd990e96b4495fb8e0a70cf.jpg)
+![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/1f88baf03cd990e96b4495fb8e0a70cf.avif)
 
 (src-averill-1-0-ch17-s03-s02-f01)=
 
 Figure 17.5 An MRI Image of the Heart, Arteries, and Veins
 
-![Figure 17.5 An MRI Image of the Heart, Arteries, and Veins](/images/section_21/69b4552003b962675ccfdf6a17bca309.jpg)
+![Figure 17.5 An MRI Image of the Heart, Arteries, and Veins](/images/section_21/69b4552003b962675ccfdf6a17bca309.avif)
 
 When a patient is injected with a paramagnetic metal cation in the form of a stable complex known as an MRI contrast agent, the magnetic properties of water in cells are altered. Because the different environments in different types of cells respond differently, a physician can obtain detailed images of soft tissues.
 
@@ -1368,7 +1368,7 @@ $$\begin{array}{r}
 
 These reactions will decrease \[C<sub>2</sub>O<sub>4</sub><sup>2−</sup>\], causing more lead oxalate to dissolve to relieve the stress on the system.The p*K*<sub>a</sub> of HSO<sub>4</sub><sup>−</sup> (1.99) is similar in magnitude to the p*K*<sub>a1</sub> of oxalic acid, so adding a strong acid to a saturated solution of PbSO<sub>4</sub> will result in the following reaction:
 
-![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/dfd7f29fcbeb7f923bbd6228395337df.jpg)
+![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/dfd7f29fcbeb7f923bbd6228395337df.avif)
 
  
 
@@ -1402,7 +1402,7 @@ $$\left. \text{Ca}^{2 +}\text{(aq)} + \text{CO}_{3}{}^{2 -}\text{(aq)}\rightleft
 
 Figure 17.6 The Chemistry of Cave Formation
 
-![Figure 17.6 The Chemistry of Cave Formation](/images/section_21/8dc1b07754436c176f18a9dd5f382121.jpg)
+![Figure 17.6 The Chemistry of Cave Formation](/images/section_21/8dc1b07754436c176f18a9dd5f382121.avif)
 
 \(a\) This cave in Campanet, Mallorca, Spain, and its associated formations are examples of pH-dependent solubility equilibriums. (b) A cave forms when groundwater containing atmospheric CO<sub>2</sub>, forming an acidic solution, dissolves limestone (CaCO<sub>3</sub>) in a process that may take tens of thousands of years. As groundwater seeps into a cave, water evaporates from the solution of CaCO<sub>3</sub> in CO<sub>2</sub>-rich water, producing a supersaturated solution and a shift in equilibrium that causes precipitation of the CaCO<sub>3</sub>. The deposited limestone eventually forms stalactites and stalagmites.
 
@@ -1422,7 +1422,7 @@ When groundwater-containing atmospheric CO<sub>2</sub> ([Equation 17.21](/chapte
 
 Figure 17.7 Solubility Equilibriums in the Formation of Karst Landscapes
 
-![Figure 17.7 Solubility Equilibriums in the Formation of Karst Landscapes](/images/section_21/08453baeaa4a7330fc61cf88cb156e92.jpg)
+![Figure 17.7 Solubility Equilibriums in the Formation of Karst Landscapes](/images/section_21/08453baeaa4a7330fc61cf88cb156e92.avif)
 
 Landscapes such as the steep limestone pinnacles of the Stone Forest in Yunnan Province, China, are formed from the same process that produces caves and their associated formations.
 
@@ -1470,7 +1470,7 @@ $$\left. \text{Cr(OH)}_{3}\text{(s)} + \text{OH}^{-}\text{(aq)}\rightarrow\under
 
 Figure 17.8 Classification of the Oxides of the Main Group Elements According to Their Acidic or Basic Character
 
-![Figure 17.8 Classification of the Oxides of the Main Group Elements According to Their Acidic or Basic Character](/images/section_21/f02d23e2a775d00997046d1c16dba99e.jpg)
+![Figure 17.8 Classification of the Oxides of the Main Group Elements According to Their Acidic or Basic Character](/images/section_21/f02d23e2a775d00997046d1c16dba99e.avif)
 
 There is a gradual transition from basic oxides to acidic oxides from the lower left to the upper right in the periodic table. Oxides of metallic elements are generally basic oxides, which either react with water to form a basic solution or dissolve in aqueous acid. In contrast, oxides of nonmetallic elements are acidic oxides, which either react with water to form an acidic solution or are soluble in aqueous base. Oxides of intermediate character, called amphoteric oxides, are located along a diagonal line between the two extremes. Amphoteric oxides either dissolve in acid to produce water or dissolve in base to produce a soluble complex ion. (Radioactive elements are not classified.)
 
@@ -1741,7 +1741,7 @@ The procedure used to separate and identify more than 20 common metal cations fr
 
 Figure 17.10 Steps in a Typical Qualitative Analysis Scheme for a Solution That Contains Several Metal Ions
 
-![Figure 17.10 Steps in a Typical Qualitative Analysis Scheme for a Solution That Contains Several Metal Ions](/images/section_21/80b10bacacc595497de1ee392447ca28.jpg)
+![Figure 17.10 Steps in a Typical Qualitative Analysis Scheme for a Solution That Contains Several Metal Ions](/images/section_21/80b10bacacc595497de1ee392447ca28.avif)
 
 ### Group 1: Insoluble Chlorides
 
@@ -1839,7 +1839,7 @@ In **qualitative analysis**, the identity, not the amount, of metal ions present
 
 6.  Although the commercial production of radium has virtually ceased since artificial radionuclides were discovered to have similar properties and lower costs, commercial radium is still isolated using essentially the same procedure developed by Marie Curie, as outlined here. Explain what is happening chemically at each step of the purification process. What is precipitate A? What metal ions are present in solution A? What is precipitate B? What metal ions are present in solution B?
 
-    ![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/c0b8201bafef05cae346cf55d512875a.jpg)
+    ![Chemical illustration from Chapter 17: Solubility and Complexation Equilibriums](/images/section_21/c0b8201bafef05cae346cf55d512875a.avif)
 
 7.  In a qualitative analysis laboratory, a student initially treated his sample of metal ions with 6 M HNO<sub>3</sub> instead of 6 M HCl, recognizing his mistake only after the acid-insoluble sulfides had been precipitated. He decided to simply add 6 M HCl to the filtrate from which the sulfides had been removed, but he obtained no precipitate. The student therefore concluded that there were no Ag<sup>+</sup>, Hg<sub>2</sub><sup>2+</sup>, or Pb<sup>2+</sup> cations in his original sample. Is this conclusion valid?
 

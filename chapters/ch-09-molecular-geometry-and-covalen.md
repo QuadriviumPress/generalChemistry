@@ -6,7 +6,7 @@
 
 In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), we described the interactions that hold atoms together in chemical substances, focusing on the lattice energy of ionic compounds and the bond energy of covalent compounds. In the process, we introduced Lewis electron structures, which provide a simple method for predicting the number of bonds in common substances. As you learned in [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), the dots in Lewis structures represent the valence electrons of the constituent atoms and are paired according to the octet rule. As you will soon discover, however, the bonding in more complex molecules, such as those with multiple bonds or an odd number of electrons, cannot be explained with this simple approach. The purpose of this chapter is to introduce you to conceptual models used by chemists to describe the bonding in more complex compounds.
 
-![An experimental image of a covalent bond. This image shows that the bonding electrons on the copper atom in Cu 2 O occupy d z 2 orbitals that point toward the oxygen atoms located at the center and corners of a cube.](/images/section_13/3ef0cf78706efc4d96f808f3365fd524.jpg)
+![An experimental image of a covalent bond. This image shows that the bonding electrons on the copper atom in Cu 2 O occupy d z 2 orbitals that point toward the oxygen atoms located at the center and corners of a cube.](/images/section_13/3ef0cf78706efc4d96f808f3365fd524.avif)
 
 **An experimental image of a covalent bond.** This image shows that the bonding electrons on the copper atom in Cu<sub>2</sub>O occupy $d_{z^{2}}$ orbitals that point toward the oxygen atoms located at the center and corners of a cube.
 
@@ -39,7 +39,7 @@ We can use the VSEPR model to predict the geometry of most polyatomic molecules 
 
 Figure 9.1 Common Structures for Molecules and Polyatomic Ions That Consist of a Central Atom Bonded to Two or Three Other Atoms
 
-![Figure 9.1 Common Structures for Molecules and Polyatomic Ions That Consist of a Central Atom Bonded to Two or Three Other Atoms](/images/section_13/b2b4a86b59d886ce4e6ef72f35c7c932.jpg)
+![Figure 9.1 Common Structures for Molecules and Polyatomic Ions That Consist of a Central Atom Bonded to Two or Three Other Atoms](/images/section_13/b2b4a86b59d886ce4e6ef72f35c7c932.avif)
 
 The VSEPR model explains these differences in molecular geometry.
 
@@ -47,7 +47,7 @@ The VSEPR model explains these differences in molecular geometry.
 
 Figure 9.2 Geometries for Species with Two to Six Electron Groups
 
-![Figure 9.2 Geometries for Species with Two to Six Electron Groups](/images/section_13/77dd4b0b8899f2f8eded7b903c6462e1.jpg)
+![Figure 9.2 Geometries for Species with Two to Six Electron Groups](/images/section_13/77dd4b0b8899f2f8eded7b903c6462e1.avif)
 
 Groups are placed around the central atom in a way that produces a molecular structure with the lowest energy. That is, the one that minimizes repulsions.
 
@@ -64,7 +64,7 @@ We will illustrate the use of this procedure with several examples, beginning wi
 
 Figure 9.3 Common Molecular Geometries for Species with Two to Six Electron Groups\*
 
-![Figure 9.3 Common Molecular Geometries for Species with Two to Six Electron Groups\*](/images/section_13/bfa7b9a246de19fe168720b8b3eba15b.jpg)
+![Figure 9.3 Common Molecular Geometries for Species with Two to Six Electron Groups\*](/images/section_13/bfa7b9a246de19fe168720b8b3eba15b.avif)
 
 \*Lone pairs are shown using a dashed line.
 
@@ -76,7 +76,7 @@ Our first example is a molecule with two bonded atoms and no lone pairs of elect
 
 1\. The central atom, beryllium, contributes two valence electrons, and each hydrogen atom contributes one. The Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/c04302a1e419b2a060cdae1b482b8dca.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/c04302a1e419b2a060cdae1b482b8dca.avif)
 
 2\. There are two electron groups around the central atom. We see from [Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02) that the arrangement that minimizes repulsions places the groups 180° apart.
 
@@ -88,7 +88,7 @@ Our first example is a molecule with two bonded atoms and no lone pairs of elect
 
 1\. The central atom, carbon, contributes four valence electrons, and each oxygen atom contributes six. The Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7a6b1fdf5d0a049d80d56c6f3e16a15a.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7a6b1fdf5d0a049d80d56c6f3e16a15a.avif)
 
 2\. The carbon atom forms two double bonds. Each double bond is a group, so there are two electron groups around the central atom. Like BeH<sub>2</sub>, the arrangement that minimizes repulsions places the groups 180° apart.
 
@@ -102,7 +102,7 @@ Our first example is a molecule with two bonded atoms and no lone pairs of elect
 
 1\. The central atom, boron, contributes three valence electrons, and each chlorine atom contributes seven valence electrons. The Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f82a056091bdc902c2702bd274e4a8d4.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f82a056091bdc902c2702bd274e4a8d4.avif)
 
 2\. There are three electron groups around the central atom. To minimize repulsions, the groups are placed 120° apart ([Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02)).
 
@@ -114,7 +114,7 @@ Our first example is a molecule with two bonded atoms and no lone pairs of elect
 
 1\. The central atom, carbon, has four valence electrons, and each oxygen atom has six valence electrons. As you learned in [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), the Lewis electron structure of one of three resonance forms is represented as
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6af3766fe8731ccfd6652d32cda6cdeb.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6af3766fe8731ccfd6652d32cda6cdeb.avif)
 
 2\. The structure of CO<sub>3</sub><sup>2−</sup> is a resonance hybrid. It has three identical bonds, each with a bond order of $1\frac{1}{3}$. We minimize repulsions by placing the three groups 120° apart ([Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02)).
 
@@ -122,7 +122,7 @@ Our first example is a molecule with two bonded atoms and no lone pairs of elect
 
 4\. We see from [Figure 9.3 \"Common Molecular Geometries for Species with Two to Six Electron Groups\*\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f03) that the molecular geometry of CO<sub>3</sub><sup>2−</sup> is trigonal planar.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3633d884497b08db1a4e63970a2500f0.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3633d884497b08db1a4e63970a2500f0.avif)
 
 In our next example we encounter the effects of lone pairs and multiple bonds on molecular geometry for the first time.
 
@@ -130,7 +130,7 @@ In our next example we encounter the effects of lone pairs and multiple bonds on
 
 1\. The central atom, sulfur, has 6 valence electrons, as does each oxygen atom. With 18 valence electrons, the Lewis electron structure is shown below.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6724675b26f7fe6f46e94551e6377c16.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6724675b26f7fe6f46e94551e6377c16.avif)
 
 2\. There are three electron groups around the central atom, two double bonds and one lone pair. We initially place the groups in a trigonal planar arrangement to minimize repulsions ([Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02)).
 
@@ -142,13 +142,13 @@ In our next example we encounter the effects of lone pairs and multiple bonds on
 
 Figure 9.4 The Difference in the Space Occupied by a Lone Pair of Electrons and by a Bonding Pair
 
-![Figure 9.4 The Difference in the Space Occupied by a Lone Pair of Electrons and by a Bonding Pair](/images/section_13/46e1b979c7e9155cb23cd686f73db8a4.jpg)
+![Figure 9.4 The Difference in the Space Occupied by a Lone Pair of Electrons and by a Bonding Pair](/images/section_13/46e1b979c7e9155cb23cd686f73db8a4.avif)
 
 As with SO<sub>2</sub>, this composite model of electron distribution and negative electrostatic potential in ammonia shows that a lone pair of electrons occupies a larger region of space around the nitrogen atom than does a bonding pair of electrons that is shared with a hydrogen atom.
 
 Like lone pairs of electrons, multiple bonds occupy more space around the central atom than a single bond, which can cause other bond angles to be somewhat smaller than expected. This is because a multiple bond has a higher electron density than a single bond, so its electrons occupy more space than those of a single bond. For example, in a molecule such as CH<sub>2</sub>O (AX<sub>3</sub>), whose structure is shown below, the double bond repels the single bonds more strongly than the single bonds repel each other. This causes a deviation from ideal geometry (an H--C--H bond angle of 116.5° rather than 120°).
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/53296d9aee51f321a1ff339f8c909666.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/53296d9aee51f321a1ff339f8c909666.avif)
 
 #### Four Electron Groups
 
@@ -158,7 +158,7 @@ One of the limitations of Lewis structures is that they depict molecules and ion
 
 1\. The central atom, carbon, contributes four valence electrons, and each hydrogen atom has one valence electron, so the full Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1243d8aea9426d3bb6ff900aa9f7a6bf.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1243d8aea9426d3bb6ff900aa9f7a6bf.avif)
 
 2\. There are four electron groups around the central atom. As shown in [Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02), repulsions are minimized by placing the groups in the corners of a tetrahedron with bond angles of 109.5°.
 
@@ -166,13 +166,13 @@ One of the limitations of Lewis structures is that they depict molecules and ion
 
 4\. With four bonding pairs, the molecular geometry of methane is *tetrahedral* ([Figure 9.3 \"Common Molecular Geometries for Species with Two to Six Electron Groups\*\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f03)).
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5972689918e9db5c56a7274af73398c0.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5972689918e9db5c56a7274af73398c0.avif)
 
 ##### AX<sub>3</sub>E: NH<sub>3</sub>
 
 1\. In ammonia, the central atom, nitrogen, has five valence electrons and each hydrogen donates one valence electron, producing the Lewis electron structure
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4eec87e33482e5d3676edb72a0f992c6.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4eec87e33482e5d3676edb72a0f992c6.avif)
 
 2\. There are four electron groups around nitrogen, three bonding pairs and one lone pair. Repulsions are minimized by directing each hydrogen atom and the lone pair to the corners of a tetrahedron.
 
@@ -184,7 +184,7 @@ One of the limitations of Lewis structures is that they depict molecules and ion
 
 1\. Oxygen has six valence electrons and each hydrogen has one valence electron, producing the Lewis electron structure
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1f5baf3e0f9175c714a4375df7e47401.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1f5baf3e0f9175c714a4375df7e47401.avif)
 
 2\. There are four groups around the central oxygen atom, two bonding pairs and two lone pairs. Repulsions are minimized by directing the bonding pairs and the lone pairs to the corners of a tetrahedron [Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02).
 
@@ -192,7 +192,7 @@ One of the limitations of Lewis structures is that they depict molecules and ion
 
 4\. With two hydrogen atoms and two lone pairs of electrons, the structure has significant lone pair interactions. There are two nuclei about the central atom, so the molecular shape is *bent*, or *V shaped*, with an H--O--H angle that is even less than the H--N--H angles in NH<sub>3</sub>, as we would expect because of the presence of two lone pairs of electrons on the central atom rather than one.. This molecular shape is essentially a tetrahedron with two missing vertices.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0f5e4f73ab2819893db179e51c675386.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0f5e4f73ab2819893db179e51c675386.avif)
 
 #### Five Electron Groups
 
@@ -202,7 +202,7 @@ In previous examples it did not matter where we placed the electron groups becau
 
 1\. Phosphorus has five valence electrons and each chlorine has seven valence electrons, so the Lewis electron structure of PCl<sub>5</sub> is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3514e1ef95435477535a0695203c4770.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3514e1ef95435477535a0695203c4770.avif)
 
 2\. There are five bonding groups around phosphorus, the central atom. The structure that minimizes repulsions is a *trigonal bipyramid*, which consists of two trigonal pyramids that share a base ([Figure 9.2 \"Geometries for Species with Two to Six Electron Groups\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f02)):
 
@@ -210,13 +210,13 @@ In previous examples it did not matter where we placed the electron groups becau
 
 4\. The molecular geometry of PCl<sub>5</sub> is *trigonal bipyramidal*, as shown in [Figure 9.3 \"Common Molecular Geometries for Species with Two to Six Electron Groups\*\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-f03). The molecule has three atoms in a plane in *equatorial* positions and two atoms above and below the plane in *axial* positions. The three equatorial positions are separated by 120° from one another, and the two axial positions are at 90° to the equatorial plane. The axial and equatorial positions are not chemically equivalent, as we will see in our next example.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5a354278ef09b775f0693771eec63584.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5a354278ef09b775f0693771eec63584.avif)
 
 ##### AX<sub>4</sub>E: SF<sub>4</sub>
 
 1\. The sulfur atom has six valence electrons and each fluorine has seven valence electrons, so the Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/22be290455ac4e9b4ce0f7a333f6edca.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/22be290455ac4e9b4ce0f7a333f6edca.avif)
 
 With an expanded valence, this species is an exception to the octet rule.
 
@@ -226,19 +226,19 @@ With an expanded valence, this species is an exception to the octet rule.
 
 Figure 9.5 Illustration of the Area Shared by Two Electron Pairs versus the Angle between Them
 
-![Figure 9.5 Illustration of the Area Shared by Two Electron Pairs versus the Angle between Them](/images/section_13/6a5a1381cefc27e6cf1708bb68282774.jpg)
+![Figure 9.5 Illustration of the Area Shared by Two Electron Pairs versus the Angle between Them](/images/section_13/6a5a1381cefc27e6cf1708bb68282774.avif)
 
 At 90°, the two electron pairs share a relatively large region of space, which leads to strong repulsive electron--electron interactions.
 
 4\. With four nuclei and one lone pair of electrons, the molecular structure is based on a trigonal bipyramid with a missing equatorial vertex; it is described as a *seesaw*. The F<sub>axial</sub>--S--F<sub>axial</sub> angle is 173° rather than 180° because of the lone pair of electrons in the equatorial plane.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/a216b79503564944a2ba56ce81e135cf.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/a216b79503564944a2ba56ce81e135cf.avif)
 
 ##### AX<sub>3</sub>E<sub>2</sub>: BrF<sub>3</sub>
 
 1\. The bromine atom has seven valence electrons, and each fluorine has seven valence electrons, so the Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f64c2e3e0c9069830bc766065f6afdfd.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f64c2e3e0c9069830bc766065f6afdfd.avif)
 
 Once again, we have a compound that is an exception to the octet rule.
 
@@ -246,7 +246,7 @@ Once again, we have a compound that is an exception to the octet rule.
 
 3\. With three bonding pairs and two lone pairs, the structural designation is AX<sub>3</sub>E<sub>2</sub> with a total of five electron pairs. Because the axial and equatorial positions are not equivalent, we must decide how to arrange the groups to minimize repulsions. If we place both lone pairs in the axial positions, we have six LP--BP repulsions at 90°. If both are in the equatorial positions, we have four LP--BP repulsions at 90°. If one lone pair is axial and the other equatorial, we have one LP--LP repulsion at 90° and three LP--BP repulsions at 90°:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5f9fda34abd56daf5678bedf6b7b9186.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5f9fda34abd56daf5678bedf6b7b9186.avif)
 
 Structure (c) can be eliminated because it has a LP--LP interaction at 90°. Structure (b), with fewer LP--BP repulsions at 90° than (a), is lower in energy. However, we predict a deviation in bond angles because of the presence of the two lone pairs of electrons.
 
@@ -262,19 +262,19 @@ Because lone pairs occupy more space around the central atom than bonding pairs,
 
 1\. Each iodine atom contributes seven electrons and the negative charge one, so the Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f78bbbebbb560c8771ee76eaaa01fd4c.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f78bbbebbb560c8771ee76eaaa01fd4c.avif)
 
 2\. There are five electron groups about the central atom in I<sub>3</sub><sup>−</sup>, two bonding pairs and three lone pairs. To minimize repulsions, the groups are directed to the corners of a trigonal bipyramid.
 
 3\. With two bonding pairs and three lone pairs, I<sub>3</sub><sup>−</sup> has a total of five electron pairs and is designated as AX<sub>2</sub>E<sub>3</sub>. We must now decide how to arrange the lone pairs of electrons in a trigonal bipyramid in a way that minimizes repulsions. Placing them in the axial positions eliminates 90° LP--LP repulsions and minimizes the number of 90° LP--BP repulsions.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b9cdd85b9d896dae0251970f475cf9ef.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b9cdd85b9d896dae0251970f475cf9ef.avif)
 
 The three lone pairs of electrons have equivalent interactions with the three iodine atoms, so we do not expect any deviations in bonding angles.
 
 4\. With three nuclei and three lone pairs of electrons, the molecular geometry of I<sub>3</sub><sup>−</sup> is linear. This can be described as a trigonal bipyramid with three equatorial vertices missing. The ion has an I--I--I angle of 180°, as expected.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/391bb25557974ca97a789a1256863d29.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/391bb25557974ca97a789a1256863d29.avif)
 
 #### Six Electron Groups
 
@@ -284,7 +284,7 @@ Six electron groups form an *octahedron*, a polyhedron made of identical equilat
 
 1\. The central atom, sulfur, contributes six valence electrons, and each fluorine atom has seven valence electrons, so the Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/968436a310a2bdcdea1f30097677fa14.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/968436a310a2bdcdea1f30097677fa14.avif)
 
 With an expanded valence, we know from [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), [Section 8.6 \"Exceptions to the Octet Rule\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s06) that this species is an exception to the octet rule.
 
@@ -294,41 +294,41 @@ With an expanded valence, we know from [Chapter 8 \"Ionic versus Covalent Bondin
 
 4\. There are six nuclei, so the molecular geometry of SF<sub>6</sub> is octahedral.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/bff1f44823a482a22c557fac72ac2fcb.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/bff1f44823a482a22c557fac72ac2fcb.avif)
 
 ##### AX<sub>5</sub>E: BrF<sub>5</sub>
 
 1\. The central atom, bromine, has seven valence electrons, as does each fluorine, so the Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/2fa6ec637c6a1341d423a72348755a47.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/2fa6ec637c6a1341d423a72348755a47.avif)
 
 With its expanded valence, this species is an exception to the octet rule.
 
 2\. There are six electron groups around the Br, five bonding pairs and one lone pair. Placing five F atoms around Br while minimizing BP--BP and LP--BP repulsions gives the following structure:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fe09459e994ea3dd4a6bf733ff543c69.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fe09459e994ea3dd4a6bf733ff543c69.avif)
 
 3\. With five bonding pairs and one lone pair, BrF<sub>5</sub> is designated as AX<sub>5</sub>E; it has a total of six electron pairs. The BrF<sub>5</sub> structure has four fluorine atoms in a plane in an equatorial position and one fluorine atom and the lone pair of electrons in the axial positions. We expect all F<sub>axial</sub>--Br--F<sub>equatorial</sub> angles to be less than 90° because of the lone pair of electrons, which occupies more space than the bonding electron pairs.
 
 4\. With five nuclei surrounding the central atom, the molecular structure is based on an octahedron with a vertex missing. This molecular structure is *square pyramidal*. The F<sub>axial</sub>--B--F<sub>equatorial</sub> angles are 85.1°, less than 90° because of LP--BP repulsions.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/9147ecbda929cb8d3d35646629986d14.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/9147ecbda929cb8d3d35646629986d14.avif)
 
 ##### AX<sub>4</sub>E<sub>2</sub>: ICl<sub>4</sub><sup>−</sup>
 
 1\. The central atom, iodine, contributes seven electrons. Each chlorine contributes seven, and there is a single negative charge. The Lewis electron structure is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/dd3dbc44dfe5b167f02aa6a913e4e379.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/dd3dbc44dfe5b167f02aa6a913e4e379.avif)
 
 2\. There are six electron groups around the central atom, four bonding pairs and two lone pairs. The structure that minimizes LP--LP, LP--BP, and BP--BP repulsions is
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0a93e3f3218028758935e1ea32616622.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0a93e3f3218028758935e1ea32616622.avif)
 
 3\. ICl<sub>4</sub><sup>−</sup> is designated as AX<sub>4</sub>E<sub>2</sub> and has a total of six electron pairs. Although there are lone pairs of electrons, with four bonding electron pairs in the equatorial plane and the lone pairs of electrons in the axial positions, all LP--BP repulsions are the same. Therefore, we do not expect any deviation in the Cl--I--Cl bond angles.
 
 4\. With five nuclei, the ICl<sub>4</sub><sup>−</sup> ion forms a molecular structure that is *square planar*, an octahedron with two opposite vertices missing.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1a25f4eb22f23b7ef527678f9805e27e.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1a25f4eb22f23b7ef527678f9805e27e.avif)
 
 The relationship between the number of electron groups around a central atom, the number of lone pairs of electrons, and the molecular geometry is summarized in [Figure 9.6 \"Overview of Molecular Geometries\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-s05-s03-f01).
 
@@ -336,7 +336,7 @@ The relationship between the number of electron groups around a central atom, th
 
 Figure 9.6 Overview of Molecular Geometries
 
-![Figure 9.6 Overview of Molecular Geometries](/images/section_13/26009d78c259f1040f28320caaf413ba.jpg)
+![Figure 9.6 Overview of Molecular Geometries](/images/section_13/26009d78c259f1040f28320caaf413ba.avif)
 
 ### Example 1
 
@@ -363,7 +363,7 @@ Using the VSEPR model, predict the molecular geometry of each molecule or ion.
 
 1.  **A** The central atom, P, has five valence electrons and each fluorine has seven valence electrons, so the Lewis structure of PF<sub>5</sub> is
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/38d2a568c1610d06ce9eee1355cac6e9.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/38d2a568c1610d06ce9eee1355cac6e9.avif)
 
     **B** There are five bonding groups about phosphorus. The structure that minimizes repulsions is a trigonal bipyramid ([Figure 9.6 \"Overview of Molecular Geometries\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-s05-s03-f01)).
 
@@ -371,11 +371,11 @@ Using the VSEPR model, predict the molecular geometry of each molecule or ion.
 
     **D** The PF<sub>5</sub> molecule has five nuclei and no lone pairs of electrons, so its molecular geometry is trigonal bipyramidal.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f9c388e686333ad6a00f36d5ac85d8e4.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f9c388e686333ad6a00f36d5ac85d8e4.avif)
 
 2.  **A** The central atom, O, has six valence electrons, and each H atom contributes one valence electron. Subtracting one electron for the positive charge gives a total of eight valence electrons, so the Lewis electron structure is
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3e4bd69a30b9ffc3c085962e796afece.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/3e4bd69a30b9ffc3c085962e796afece.avif)
 
     **B** There are four electron groups around oxygen, three bonding pairs and one lone pair. Like NH<sub>3</sub>, repulsions are minimized by directing each hydrogen atom and the lone pair to the corners of a tetrahedron.
 
@@ -383,7 +383,7 @@ Using the VSEPR model, predict the molecular geometry of each molecule or ion.
 
     **D** There are three nuclei and one lone pair, so the molecular geometry is *trigonal pyramidal*, in essence a tetrahedron missing a vertex. However, the H--O--H bond angles are less than the ideal angle of 109.5° because of LP--BP repulsions:
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6df8da5eb336c67f8c7e5cc8675f2288.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6df8da5eb336c67f8c7e5cc8675f2288.avif)
 
 Exercise
 
@@ -418,13 +418,13 @@ Use the strategy given in Example 1.
 
 1.  **A** Xenon contributes eight electrons and each fluorine seven valence electrons, so the Lewis electron structure is
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1179b64b956d1179ad7102b3d3517136.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/1179b64b956d1179ad7102b3d3517136.avif)
 
     **B** There are five electron groups around the central atom, two bonding pairs and three lone pairs. Repulsions are minimized by placing the groups in the corners of a trigonal bipyramid.
 
     **C** From B, XeF<sub>2</sub> is designated as AX<sub>2</sub>E<sub>3</sub> and has a total of five electron pairs (two X and three E). With three lone pairs about the central atom, we can arrange the two F atoms in three possible ways: both F atoms can be axial, one can be axial and one equatorial, or both can be equatorial:
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f696aca15854c01793a86fc216f11eb7.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/f696aca15854c01793a86fc216f11eb7.avif)
 
     The structure with the lowest energy is the one that minimizes LP--LP repulsions. Both (b) and (c) have two 90° LP--LP interactions, whereas structure (a) has none. Thus both F atoms are in the axial positions, like the two iodine atoms around the central iodine in I<sub>3</sub><sup>−</sup>. All LP--BP interactions are equivalent, so we do not expect a deviation from an ideal 180° in the F--Xe--F bond angle.
 
@@ -432,7 +432,7 @@ Use the strategy given in Example 1.
 
 2.  **A** The tin atom donates 4 valence electrons and each chlorine atom donates 7 valence electrons. With 18 valence electrons, the Lewis electron structure is
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7942909af251774af2dbe1f4ecdc04d4.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7942909af251774af2dbe1f4ecdc04d4.avif)
 
     **B** There are three electron groups around the central atom, two bonding groups and one lone pair of electrons. To minimize repulsions the three groups are initially placed at 120° angles from each other.
 
@@ -458,17 +458,17 @@ The VSEPR model can be used to predict the structure of somewhat more complex mo
 
 We can treat methyl isocyanate as linked AX<sub>*m*</sub>E<sub>*n*</sub> fragments beginning with the carbon atom at the left, which is connected to three H atoms and one N atom by single bonds. The four bonds around carbon mean that it must be surrounded by four bonding electron pairs in a configuration similar to AX<sub>4</sub>. We can therefore predict the CH<sub>3</sub>--N portion of the molecule to be roughly tetrahedral, similar to methane:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/c11f2922439a9eeb6d37bec30644f56a.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/c11f2922439a9eeb6d37bec30644f56a.avif)
 
 The nitrogen atom is connected to one carbon by a single bond and to the other carbon by a double bond, producing a total of three bonds, C--N=C. For nitrogen to have an octet of electrons, it must also have a lone pair:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4a8f426e7c4f3fe3a988b6aff41bdf40.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4a8f426e7c4f3fe3a988b6aff41bdf40.avif)
 
 Because multiple bonds are not shown in the VSEPR model, the nitrogen is effectively surrounded by three electron pairs. Thus according to the VSEPR model, the C--N=C fragment should be bent with an angle less than 120°.
 
 The carbon in the --N=C=O fragment is doubly bonded to both nitrogen and oxygen, which in the VSEPR model gives carbon a total of two electron pairs. The N=C=O angle should therefore be 180°, or linear. The three fragments combine to give the following structure:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b6a5a1ba6588bbc9abc7cac2f8ce937b.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b6a5a1ba6588bbc9abc7cac2f8ce937b.avif)
 
 We predict that all four nonhydrogen atoms lie in a single plane, with a C--N--C angle of approximately 120°. The experimentally determined structure of methyl isocyanate confirms our prediction ([Figure 9.7 \"The Experimentally Determined Structure of Methyl Isocyanate\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-s06-f01)).
 
@@ -476,7 +476,7 @@ We predict that all four nonhydrogen atoms lie in a single plane, with a C--N--C
 
 Figure 9.7 The Experimentally Determined Structure of Methyl Isocyanate
 
-![Figure 9.7 The Experimentally Determined Structure of Methyl Isocyanate](/images/section_13/2686867b16cd2ffde0ea9809f62a7907.jpg)
+![Figure 9.7 The Experimentally Determined Structure of Methyl Isocyanate](/images/section_13/2686867b16cd2ffde0ea9809f62a7907.avif)
 
 Certain patterns are seen in the structures of moderately complex molecules. For example, carbon atoms with four bonds (such as the carbon on the left in methyl isocyanate) are generally tetrahedral. Similarly, the carbon atom on the right has two double bonds that are similar to those in CO<sub>2</sub>, so its geometry, like that of CO<sub>2</sub>, is linear. Recognizing similarities to simpler molecules will help you predict the molecular geometries of more complex molecules.
 
@@ -510,7 +510,7 @@ In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-co
 
 Figure 9.8 How Individual Bond Dipole Moments Are Added Together to Give an Overall Molecular Dipole Moment for Two Triatomic Molecules with Different Structures
 
-![Figure 9.8 How Individual Bond Dipole Moments Are Added Together to Give an Overall Molecular Dipole Moment for Two Triatomic Molecules with Different Structures](/images/section_13/946a0c562a45f719b8ad57889f03a0bf.jpg)
+![Figure 9.8 How Individual Bond Dipole Moments Are Added Together to Give an Overall Molecular Dipole Moment for Two Triatomic Molecules with Different Structures](/images/section_13/946a0c562a45f719b8ad57889f03a0bf.avif)
 
 \(a\) In CO<sub>2</sub>, the C--O bond dipoles are equal in magnitude but oriented in opposite directions (at 180°). Their vector sum is zero, so CO<sub>2</sub> therefore has no net dipole. (b) In H<sub>2</sub>O, the O--H bond dipoles are also equal in magnitude, but they are oriented at 104.5° to each other. Hence the vector sum is not zero, and H<sub>2</sub>O has a net dipole moment.
 
@@ -520,7 +520,7 @@ Other examples of molecules with polar bonds are shown in [Figure 9.9 \"Molecule
 
 Figure 9.9 Molecules with Polar Bonds
 
-![Figure 9.9 Molecules with Polar Bonds](/images/section_13/152d341517999098d0a7099828edf874.jpg)
+![Figure 9.9 Molecules with Polar Bonds](/images/section_13/152d341517999098d0a7099828edf874.avif)
 
 Individual bond dipole moments are indicated in red. Due to their different three-dimensional structures, some molecules with polar bonds have a net dipole moment (HCl, CH<sub>2</sub>O, NH<sub>3</sub>, and CHCl<sub>3</sub>), indicated in blue, whereas others do not because the bond dipole moments cancel (BCl<sub>3</sub>, CCl<sub>4</sub>, PF<sub>5</sub>, and SF<sub>6</sub>).
 
@@ -550,15 +550,15 @@ For each three-dimensional molecular geometry, predict whether the bond dipoles 
 
 1.  The total number of electrons around the central atom, S, is eight, which gives four electron pairs. Two of these electron pairs are bonding pairs and two are lone pairs, so the molecular geometry of H<sub>2</sub>S is bent ([Figure 9.6 \"Overview of Molecular Geometries\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s01-s05-s03-f01)). The bond dipoles cannot cancel one another, so the molecule has a net dipole moment.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/dea2649948182be1b7aba99f8fb07102.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/dea2649948182be1b7aba99f8fb07102.avif)
 
 2.  Difluoroamine has a trigonal pyramidal molecular geometry. Because there is one hydrogen and two fluorines, and because of the lone pair of electrons on nitrogen, the molecule is not symmetrical, and the bond dipoles of NHF<sub>2</sub> cannot cancel one another. This means that NHF<sub>2</sub> has a net dipole moment. We expect polarization from the two fluorine atoms, the most electronegative atoms in the periodic table, to have a greater affect on the net dipole moment than polarization from the lone pair of electrons on nitrogen.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6bf3ad629508e59a94143abda55e502b.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6bf3ad629508e59a94143abda55e502b.avif)
 
 3.  The molecular geometry of BF<sub>3</sub> is trigonal planar. Because all the B--F bonds are equal and the molecule is highly symmetrical, the dipoles cancel one another in three-dimensional space. Thus BF<sub>3</sub> has a net dipole moment of zero:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fb09e5b20f1702f282205783b61340cd.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fb09e5b20f1702f282205783b61340cd.avif)
 
 Exercise
 
@@ -744,23 +744,23 @@ Molecules with polar covalent bonds can have a *dipole moment*, an asymmetrical 
 
     2.  four electron groups, pyramidal molecular geometry
 
-        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/79390396f2e64794182b086e82330d10.jpg)
+        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/79390396f2e64794182b086e82330d10.avif)
 
     3.  four electron groups, bent molecular geometry
 
-        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b5e7ec0d699ce83bb42f4286fdb6dc67.jpg)
+        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b5e7ec0d699ce83bb42f4286fdb6dc67.avif)
 
     4.  two electron groups, linear molecular geometry
 
     5.  four electron groups, pyramidal molecular geometry
 
-        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fba50a467b32fa900ff46d29fe63ae3b.jpg)
+        ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/fba50a467b32fa900ff46d29fe63ae3b.avif)
 
 4.  
 
 5.   
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/026924a14f1a30ae9ae2333e2f59b72a.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/026924a14f1a30ae9ae2333e2f59b72a.avif)
 
     The idealized geometry is T shaped, but the two lone pairs of electrons on Cl will distort the structure, making the F--Cl--F angle *less* than 180°.
 
@@ -772,15 +772,15 @@ Molecules with polar covalent bonds can have a *dipole moment*, an asymmetrical 
 
 9.  Cl<sub>2</sub>C=CCl<sub>2</sub>: Although the C--Cl bonds are rather polar, the individual bond dipoles cancel one another in this symmetrical structure, and Cl<sub>2</sub>C=CCl<sub>2</sub> does not have a net dipole moment.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e282b13735fba5f442c055cf2ff2fb3d.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e282b13735fba5f442c055cf2ff2fb3d.avif)
 
     IF<sub>3</sub>: In this structure, the individual I--F bond dipoles cannot cancel one another, giving IF<sub>3</sub> a net dipole moment.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/aebeabd6264b978f3149488f5cb43952.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/aebeabd6264b978f3149488f5cb43952.avif)
 
     SF<sub>6</sub>: The S--F bonds are quite polar, but the individual bond dipoles cancel one another in an octahedral structure. Thus, SF<sub>6</sub> has no net dipole moment.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/af3e7df30157722d95b1ed4636e58d58.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/af3e7df30157722d95b1ed4636e58d58.avif)
 
 10. 
 
@@ -802,7 +802,7 @@ In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-co
 
 Figure 9.10 Overlap of Two Singly Occupied Hydrogen 1*s* Atomic Orbitals Produces an H--H Bond in H<sub>2</sub>
 
-![Figure 9.10 Overlap of Two Singly Occupied Hydrogen 1 s Atomic Orbitals Produces an H--H Bond in H 2](/images/section_13/bacc115aa182c976fe4a6783899d6276.jpg)
+![Figure 9.10 Overlap of Two Singly Occupied Hydrogen 1 s Atomic Orbitals Produces an H--H Bond in H 2](/images/section_13/bacc115aa182c976fe4a6783899d6276.avif)
 
 The formation of H<sub>2</sub> from two hydrogen atoms, each with a single electron in a 1*s* orbital, occurs as the electrons are shared to form an electron-pair bond, as indicated schematically by the gray spheres and black arrows. The orange electron density distributions show that the formation of an H<sub>2</sub> molecule increases the electron density in the region between the two positively charged nuclei.
 
@@ -817,13 +817,13 @@ Although Lewis and VSEPR structures also contain localized electron-pair bonds, 
 
 Figure 9.11 Three Different Ways to Form an Electron-Pair Bond
 
-![Figure 9.11 Three Different Ways to Form an Electron-Pair Bond](/images/section_13/ac3b11e624201e0a249d7a24ab63c67c.jpg)
+![Figure 9.11 Three Different Ways to Form an Electron-Pair Bond](/images/section_13/ac3b11e624201e0a249d7a24ab63c67c.avif)
 
 An electron-pair bond can be formed by the overlap of any of the following combinations of two singly occupied atomic orbitals: two *ns* atomic orbitals (a), an *ns* and an *np* atomic orbital (b), and two *np* atomic orbitals (c) where *n* = 2. The positive lobe is indicated in yellow, and the negative lobe is in blue.
 
 Let's examine the bonds in BeH<sub>2</sub>, for example. According to the VSEPR model, BeH<sub>2</sub> is a linear compound with four valence electrons and two Be--H bonds. Its bonding can also be described using an atomic orbital approach. Beryllium has a 1*s*<sup>2</sup>2*s*<sup>2</sup> electron configuration, and each H atom has a 1*s*<sup>1</sup> electron configuration. Because the Be atom has a filled 2*s* subshell, however, it has no singly occupied orbitals available to overlap with the singly occupied 1*s* orbitals on the H atoms. If a singly occupied 1*s* orbital on hydrogen were to overlap with a filled 2*s* orbital on beryllium, the resulting bonding orbital would contain *three* electrons, but the maximum allowed by quantum mechanics is *two*. How then is beryllium able to bond to two hydrogen atoms? One way would be to add enough energy to excite one of its 2*s* electrons into an empty 2*p* orbital and reverse its spin, in a process called promotion[^chem-5]:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/258443853c73480d1918ac2a11ef268a.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/258443853c73480d1918ac2a11ef268a.avif)
 
 In this excited state, the Be atom would have two singly occupied atomic orbitals (the 2*s* and one of the 2*p* orbitals), each of which could overlap with a singly occupied 1*s* orbital of an H atom to form an electron-pair bond. Although this would produce BeH<sub>2</sub>, the two Be--H bonds would not be equivalent: the 1*s* orbital of one hydrogen atom would overlap with a Be 2*s* orbital, and the 1*s* orbital of the other hydrogen atom would overlap with an orbital of a different energy, a Be 2*p* orbital. Experimental evidence indicates, however, that the two Be--H bonds have identical energies. To resolve this discrepancy and explain how molecules such as BeH<sub>2</sub> form, scientists developed the concept of hybridization.
 
@@ -837,7 +837,7 @@ In BeH<sub>2</sub>, we can generate two equivalent orbitals by combining the 2*s
 
 Equation 9.1
 
-$$sp = \frac{1}{\sqrt{2}}\left( {2s + 2p_{z}} \right)\text{~and~}sp = \frac{1}{\sqrt{2}}\left( {2s - 2p_{z}} \right)$$ ![The position of the atomic nucleus with respect to an sp hybrid orbital. The nucleus is actually located slightly inside the minor lobe, not at the node separating the major and minor lobes.](/images/section_13/d997810092c599375910210aa830e0ea.jpg)
+$$sp = \frac{1}{\sqrt{2}}\left( {2s + 2p_{z}} \right)\text{~and~}sp = \frac{1}{\sqrt{2}}\left( {2s - 2p_{z}} \right)$$ ![The position of the atomic nucleus with respect to an sp hybrid orbital. The nucleus is actually located slightly inside the minor lobe, not at the node separating the major and minor lobes.](/images/section_13/d997810092c599375910210aa830e0ea.avif)
 
 **The position of the atomic nucleus with respect to an *sp* hybrid orbital.** The nucleus is actually located slightly inside the minor lobe, not at the node separating the major and minor lobes.
 
@@ -845,13 +845,13 @@ $$sp = \frac{1}{\sqrt{2}}\left( {2s + 2p_{z}} \right)\text{~and~}sp = \frac{1}{\
 
 Figure 9.12 The Formation of *sp* Hybrid Orbitals
 
-![Figure 9.12 The Formation of sp Hybrid Orbitals](/images/section_13/22dd6f732f9b979df3f3f6cd7f9a672e.jpg)
+![Figure 9.12 The Formation of sp Hybrid Orbitals](/images/section_13/22dd6f732f9b979df3f3f6cd7f9a672e.avif)
 
 Taking the mathematical sum and difference of an *ns* and an *np* atomic orbital where *n* = 2 gives two equivalent *sp* hybrid orbitals oriented at 180° to each other.
 
 The nucleus resides just inside the minor lobe of each orbital. In this case, the new orbitals are called *sp hybrids* because they are formed from one *s* and one *p* orbital. The two new orbitals are equivalent in energy, and their energy is between the energy values associated with pure *s* and *p* orbitals, as illustrated in this diagram:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/d0a06e8fe2e98c5ba1a5685dd9d7d5cb.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/d0a06e8fe2e98c5ba1a5685dd9d7d5cb.avif)
 
 Each singly occupied *sp* hybrid orbital[^chem-9] can now form an electron-pair bond with the singly occupied 1*s* atomic orbital of one of the H atoms. As shown in [Figure 9.13 \"Explanation of the Bonding in BeH\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s02-s02-f02), each *sp* orbital on Be has the correct orientation for the major lobes to overlap with the 1*s* atomic orbital of an H atom. The formation of two energetically equivalent Be--H bonds produces a linear BeH<sub>2</sub> molecule. Thus valence bond theory does what neither the Lewis electron structure nor the VSEPR model is able to do; it explains why the bonds in BeH<sub>2</sub> are equivalent in energy and why BeH<sub>2</sub> has a linear geometry.
 
@@ -859,7 +859,7 @@ Each singly occupied *sp* hybrid orbital[^chem-9] can now form an electron-pair 
 
 Figure 9.13 Explanation of the Bonding in BeH<sub>2</sub> Using *sp* Hybrid Orbitals
 
-![Figure 9.13 Explanation of the Bonding in BeH 2 Using sp Hybrid Orbitals](/images/section_13/f1f4d0977dbdfc7f51a4282e620471f2.jpg)
+![Figure 9.13 Explanation of the Bonding in BeH 2 Using sp Hybrid Orbitals](/images/section_13/f1f4d0977dbdfc7f51a4282e620471f2.avif)
 
 Each singly occupied *sp* hybrid orbital on beryllium can form an electron-pair bond with the singly occupied 1*s* orbital of a hydrogen atom. Because the two *sp* hybrid orbitals are oriented at a 180° angle, the BeH<sub>2</sub> molecule is linear.
 
@@ -869,13 +869,13 @@ Because both promotion and hybridization require an input of energy, the formati
 
 Figure 9.14 A Hypothetical Stepwise Process for the Formation of BeH<sub>2</sub> from a Gaseous Be Atom and Two Gaseous H Atoms
 
-![Figure 9.14 A Hypothetical Stepwise Process for the Formation of BeH 2 from a Gaseous Be Atom and Two Gaseous H Atoms](/images/section_13/1c9d4c1378ec2999e8d47d38396ec27d.jpg)
+![Figure 9.14 A Hypothetical Stepwise Process for the Formation of BeH 2 from a Gaseous Be Atom and Two Gaseous H Atoms](/images/section_13/1c9d4c1378ec2999e8d47d38396ec27d.avif)
 
 The promotion of an electron from the 2*s* orbital of beryllium to one of the 2*p* orbitals is energetically uphill. The overall process of forming a BeH<sub>2</sub> molecule from a Be atom and two H atoms will therefore be energetically favorable *only* if the amount of energy released by the formation of the two Be--H bonds is greater than the amount of energy required for promotion and hybridization.
 
 The concept of hybridization also explains why boron, with a 2*s*<sup>2</sup>2*p*<sup>1</sup> valence electron configuration, forms three bonds with fluorine to produce BF<sub>3</sub>, as predicted by the Lewis and VSEPR approaches. With only a single unpaired electron in its ground state, boron should form only a single covalent bond. By the promotion of one of its 2*s* electrons to an unoccupied 2*p* orbital, however, followed by the hybridization of the three singly occupied orbitals (the 2*s* and two 2*p* orbitals), boron acquires a set of three equivalent hybrid orbitals with one electron each, as shown here:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7d1c9cc392ee9e37715d862f00163b09.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7d1c9cc392ee9e37715d862f00163b09.avif)
 
 The hybrid orbitals are degenerate and are oriented at 120° angles to each other ([Figure 9.15 \"Formation of \"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s02-s02-f04)). Because the hybrid atomic orbitals are formed from one *s* and two *p* orbitals, boron is said to be *sp*<sup>2</sup> *hybridized* (pronounced "s-p-two" or "s-p-squared"). The singly occupied *sp*<sup>2</sup> hybrid atomic orbitals[^chem-10] can overlap with the singly occupied orbitals on each of the three F atoms to form a trigonal planar structure with three energetically equivalent B--F bonds.
 
@@ -883,13 +883,13 @@ The hybrid orbitals are degenerate and are oriented at 120° angles to each othe
 
 Figure 9.15 Formation of *sp*<sup>2</sup> Hybrid Orbitals
 
-![Figure 9.15 Formation of sp 2 Hybrid Orbitals](/images/section_13/ebe6b2c4a818c5c2169eca649b888390.jpg)
+![Figure 9.15 Formation of sp 2 Hybrid Orbitals](/images/section_13/ebe6b2c4a818c5c2169eca649b888390.avif)
 
 Combining one *ns* and two *np* atomic orbitals gives three equivalent *sp*<sup>2</sup> hybrid orbitals in a trigonal planar arrangement; that is, oriented at 120° to one another.
 
 Looking at the 2*s*<sup>2</sup>2*p*<sup>2</sup> valence electron configuration of carbon, we might expect carbon to use its two unpaired 2*p* electrons to form compounds with only two covalent bonds. We know, however, that carbon typically forms compounds with four covalent bonds. We can explain this apparent discrepancy by the hybridization of the 2*s* orbital and the three 2*p* orbitals on carbon to give a set of four degenerate *sp*<sup>3</sup> ("s-p-three" or "s-p-cubed") hybrid orbitals, each with a single electron:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5550dbc29e9f7ae522963f937abd48f4.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5550dbc29e9f7ae522963f937abd48f4.avif)
 
 The large lobes of the hybridized orbitals are oriented toward the vertices of a tetrahedron, with 109.5° angles between them ([Figure 9.16 \"Formation of \"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s02-s02-f05)). Like all the hybridized orbitals discussed earlier, the *sp*<sup>3</sup> hybrid atomic orbitals[^chem-11] are predicted to be equal in energy.
 
@@ -897,7 +897,7 @@ The large lobes of the hybridized orbitals are oriented toward the vertices of a
 
 Figure 9.16 Formation of *sp*<sup>3</sup> Hybrid Orbitals
 
-![Figure 9.16 Formation of sp 3 Hybrid Orbitals](/images/section_13/ed3c092ac061d604967430ba5d47a99a.jpg)
+![Figure 9.16 Formation of sp 3 Hybrid Orbitals](/images/section_13/ed3c092ac061d604967430ba5d47a99a.avif)
 
 Combining one *ns* and three *np* atomic orbitals results in four *sp*<sup>3</sup> hybrid orbitals oriented at 109.5° to one another in a tetrahedral arrangement.
 
@@ -911,7 +911,7 @@ Valence bond theory explains the number of bonds formed in a compound and the re
 
 The bonding in molecules such as NH<sub>3</sub> or H<sub>2</sub>O, which have lone pairs on the central atom, can also be described in terms of hybrid atomic orbitals. In NH<sub>3</sub>, for example, N, with a 2*s*<sup>2</sup>2*p*<sup>3</sup> valence electron configuration, can hybridize its 2*s* and 2*p* orbitals to produce four *sp*<sup>3</sup> hybrid orbitals. Placing five valence electrons in the four hybrid orbitals, we obtain three that are singly occupied and one with a pair of electrons:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7efc88510c7e3b03c53b00be991a6af0.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/7efc88510c7e3b03c53b00be991a6af0.avif)
 
 The three singly occupied *sp*<sup>3</sup> lobes can form bonds with three H atoms, while the fourth orbital accommodates the lone pair of electrons. Similarly, H<sub>2</sub>O has an *sp*<sup>3</sup> hybridized oxygen atom that uses two singly occupied *sp*<sup>3</sup> lobes to bond to two H atoms, and two to accommodate the two lone pairs predicted by the VSEPR model. Such descriptions explain the approximately tetrahedral distribution of electron pairs on the central atom in NH<sub>3</sub> and H<sub>2</sub>O. Unfortunately, however, recent experimental evidence indicates that in CH<sub>4</sub> and NH<sub>3</sub>, the hybridized orbitals are *not* entirely equivalent in energy, making this bonding model an active area of research.
 
@@ -965,7 +965,7 @@ Similarly, the combination of the *ns* orbital, all three *np* orbitals, and *tw
 
 Figure 9.17 Hybrid Orbitals Involving *d* Orbitals
 
-![Figure 9.17 Hybrid Orbitals Involving d Orbitals](/images/section_13/52bacf17e275f638eb1016f7fa3e89fa.jpg)
+![Figure 9.17 Hybrid Orbitals Involving d Orbitals](/images/section_13/52bacf17e275f638eb1016f7fa3e89fa.avif)
 
 The formation of a set of (a) five *sp*<sup>3</sup>*d* hybrid orbitals and (b) six *sp*<sup>3</sup>*d*<sup>2</sup> hybrid orbitals from *ns*, *np*, and *nd* atomic orbitals where *n* = 4.
 
@@ -995,7 +995,7 @@ What is the hybridization of the central atom in each species? Describe the bond
 
 3.  **A** The S atom in SF<sub>4</sub> contains five electron pairs and four bonded atoms. The molecule has a seesaw structure with one lone pair:
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/bef4aea29d5a395f4a00ab9139d22aab.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/bef4aea29d5a395f4a00ab9139d22aab.avif)
 
     To accommodate five electron pairs, the sulfur atom must be *sp*<sup>3</sup>*d* hybridized. **B** Filling these orbitals with 10 electrons gives four *sp*<sup>3</sup>*d* hybrid orbitals forming S--F bonds and one with a lone pair of electrons.
 
@@ -1117,7 +1117,7 @@ The *localized bonding* model (called **valence bond theory**) assumes that cova
 
 1.   
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6853e8057f03502babca0bf11afcf238.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/6853e8057f03502babca0bf11afcf238.avif)
 
     The promotion and hybridization process is exactly the same as shown for CH<sub>4</sub> in the chapter. The only difference is that the C atom uses the four singly occupied *sp*<sup>3</sup> hybrid orbitals to form electron-pair bonds with only *three* H atoms, and an electron is added to the fourth hybrid orbital to give a charge of 1--. The electron-pair geometry is tetrahedral, but the molecular geometry is pyramidal, as in NH<sub>3</sub>.
 
@@ -1125,19 +1125,19 @@ The *localized bonding* model (called **valence bond theory**) assumes that cova
 
 3.   
 
-    1.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/68042c7fdb353b9108f152e5d7ced562.jpg)
+    1.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/68042c7fdb353b9108f152e5d7ced562.avif)
 
          
 
         *sp*<sup>2</sup>, trigonal planar
 
-    2.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/ced1919ee08b267d54c0aeadc9f985dd.jpg)
+    2.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/ced1919ee08b267d54c0aeadc9f985dd.avif)
 
          
 
         *sp*<sup>3</sup>, pyramidal
 
-    3.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/42ed94a2f969c5b487fd0a80d3a056a6.jpg)
+    3.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/42ed94a2f969c5b487fd0a80d3a056a6.avif)
 
          
 
@@ -1198,7 +1198,7 @@ Adding two atomic orbitals corresponds to *constructive* interference between tw
 
 Figure 9.18 Molecular Orbitals for the H<sub>2</sub> Molecule
 
-![Figure 9.18 Molecular Orbitals for the H 2 Molecule](/images/section_13/4aeb3f23f811474fd3aeddaa8db5a56c.jpg)
+![Figure 9.18 Molecular Orbitals for the H 2 Molecule](/images/section_13/4aeb3f23f811474fd3aeddaa8db5a56c.avif)
 
 \(a\) This diagram shows the formation of a bonding σ<sub>1*s*</sub> molecular orbital for H<sub>2</sub> as the sum of the wave functions (Ψ) of two H 1*s* atomic orbitals. (b) This plot of the square of the wave function (Ψ<sup>2</sup>) for the bonding σ<sub>1*s*</sub> molecular orbital illustrates the increased electron probability density between the two hydrogen nuclei. (Recall from [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) that the probability density is proportional to the *square* of the wave function.) (c) This diagram shows the formation of an antibonding $\sigma_{1s}^{*}$ molecular orbital for H<sub>2</sub> as the difference of the wave functions (Ψ) of two H 1*s* atomic orbitals. (d) This plot of the square of the wave function (Ψ<sup>2</sup>) for the antibonding $\sigma_{1s}^{*}$ molecular orbital illustrates the node corresponding to zero electron probability density between the two hydrogen nuclei.
 
@@ -1240,7 +1240,7 @@ A bonding molecular orbital is *always* lower in energy (more stable) than the c
 
 Figure 9.19 Molecular Orbital Energy-Level Diagram for H<sub>2</sub>
 
-![Figure 9.19 Molecular Orbital Energy-Level Diagram for H 2](/images/section_13/d905694ccf35a83f011afd98a63c2a6c.jpg)
+![Figure 9.19 Molecular Orbital Energy-Level Diagram for H 2](/images/section_13/d905694ccf35a83f011afd98a63c2a6c.avif)
 
 The two available electrons (one from each H atom) in this diagram fill the bonding σ<sub>1*s*</sub> molecular orbital. Because the energy of the σ<sub>1*s*</sub> molecular orbital is lower than that of the two H 1*s* atomic orbitals, the H<sub>2</sub> molecule is more stable (at a lower energy) than the two isolated H atoms.
 
@@ -1272,7 +1272,7 @@ Part (b) in [Figure 9.20 \"Molecular Orbital Energy-Level Diagrams for Diatomic 
 
 Figure 9.20 Molecular Orbital Energy-Level Diagrams for Diatomic Molecules with Only 1*s* Atomic Orbitals
 
-![Figure 9.20 Molecular Orbital Energy-Level Diagrams for Diatomic Molecules with Only 1 s Atomic Orbitals](/images/section_13/db8e6df333905d3c86506b96132763ce.jpg)
+![Figure 9.20 Molecular Orbital Energy-Level Diagrams for Diatomic Molecules with Only 1 s Atomic Orbitals](/images/section_13/db8e6df333905d3c86506b96132763ce.avif)
 
 \(a\) The H<sub>2</sub><sup>+</sup> ion, (b) the He<sub>2</sub><sup>+</sup> ion, and (c) the He<sub>2</sub> molecule are shown here.
 
@@ -1341,11 +1341,11 @@ Use a molecular orbital energy-level diagram, such as those in [Figure 9.20 \"Mo
 
 **A** Two He 1*s* atomic orbitals combine to give two molecular orbitals: a σ<sub>1*s*</sub> bonding orbital at lower energy than the atomic orbitals and a $\sigma_{1s}^{*}$ antibonding orbital at higher energy. The bonding in any diatomic molecule with two He atoms can be described using the following molecular orbital diagram:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/20aea30b76c699f38042d8808e441da3.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/20aea30b76c699f38042d8808e441da3.avif)
 
 **B** The He<sub>2</sub><sup>2+</sup> ion has only two valence electrons (two from each He atom minus two for the +2 charge). We can also view He<sub>2</sub><sup>2+</sup> as being formed from two He<sup>+</sup> ions, each of which has a single valence electron in the 1*s* atomic orbital. We can now fill the molecular orbital diagram:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/ddb64a89b48aa09e94aab62f7a15f142.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/ddb64a89b48aa09e94aab62f7a15f142.avif)
 
 The two electrons occupy the lowest-energy molecular orbital, which is the bonding (σ<sub>1*s*</sub>) orbital, giving a (σ<sub>1*s*</sub>)<sup>2</sup> electron configuration. To avoid violating the Pauli principle, the electron spins must be paired. **C** So the bond order is
 
@@ -1367,7 +1367,7 @@ A molecular orbital diagram that can be applied to any **homonuclear diatomic mo
 
 Figure 9.21 Molecular Orbital Energy-Level Diagrams for Alkali Metal and Alkaline Earth Metal Diatomic (M<sub>2</sub>) Molecules
 
-![Figure 9.21 Molecular Orbital Energy-Level Diagrams for Alkali Metal and Alkaline Earth Metal Diatomic (M 2 ) Molecules](/images/section_13/e06c13077b48cf41233f226429b05d2f.jpg)
+![Figure 9.21 Molecular Orbital Energy-Level Diagrams for Alkali Metal and Alkaline Earth Metal Diatomic (M 2 ) Molecules](/images/section_13/e06c13077b48cf41233f226429b05d2f.avif)
 
 \(a\) For alkali metal diatomic molecules, the two valence electrons are enough to fill the σ<sub>*ns*</sub> (bonding) level, giving a bond order of 1. (b) For alkaline earth metal diatomic molecules, the four valence electrons fill both the σ<sub>*ns*</sub> (bonding) and the $\sigma_{ns}^{*}$ (nonbonding) levels, leading to a predicted bond order of 0.
 
@@ -1393,7 +1393,7 @@ Use a qualitative molecular orbital energy-level diagram to predict the valence 
 
 **A** Because sodium has a \[Ne\]3*s*<sup>1</sup> electron configuration, the molecular orbital energy-level diagram is qualitatively identical to the diagram for the interaction of two 1*s* atomic orbitals. **B** The Na<sub>2</sub><sup>−</sup> ion has a total of three valence electrons (one from each Na atom and one for the negative charge), resulting in a filled σ<sub>3*s*</sub> molecular orbital, a half-filled $\sigma_{3s}^{*}$ molecular orbital, and a $\left( \sigma_{3s} \right)^{2}\left( \sigma_{3s}^{*} \right)^{1}$ electron configuration.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/9574af1b1f89157767597c4ee5e98af8.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/9574af1b1f89157767597c4ee5e98af8.avif)
 
 **C** The bond order is $(2 - 1) \div 2 = \frac{1}{2}\text{.}$ With a fractional bond order, we predict that the Na<sub>2</sub><sup>−</sup> ion exists but is highly reactive.
 
@@ -1425,7 +1425,7 @@ In this combination, shown in part (b) in [Figure 9.22 \"Formation of Molecular 
 
 Figure 9.22 Formation of Molecular Orbitals from *np*<sub>*z*</sub> Atomic Orbitals on Adjacent Atoms
 
-![Figure 9.22 Formation of Molecular Orbitals from np z Atomic Orbitals on Adjacent Atoms](/images/section_13/59955ca68f85f1596b47ae45fcf9af92.jpg)
+![Figure 9.22 Formation of Molecular Orbitals from np z Atomic Orbitals on Adjacent Atoms](/images/section_13/59955ca68f85f1596b47ae45fcf9af92.avif)
 
 \(a\) By convention, in a linear molecule or ion, the *z*-axis always corresponds to the internuclear axis, with +*z* to the right. As a result, the signs of the lobes of the *np*<sub>*z*</sub> atomic orbitals on the two atoms alternate − + − +, from left to right. In this case, the σ (bonding) molecular orbital corresponds to the mathematical *difference*, in which the overlap of lobes with the same sign results in increased probability density between the nuclei. (b) In contrast, the σ\* (antibonding) molecular orbital corresponds to the mathematical *sum*, in which the overlap of lobes with opposite signs results in a nodal plane of zero probability density perpendicular to the internuclear axis.
 
@@ -1451,7 +1451,7 @@ The two *np*<sub>*y*</sub> orbitals can also combine using side-to-side interact
 
 Figure 9.23 Formation of π Molecular Orbitals from *np*<sub>*x*</sub> and *np*<sub>*y*</sub> Atomic Orbitals on Adjacent Atoms
 
-![Figure 9.23 Formation of π Molecular Orbitals from np x and np y Atomic Orbitals on Adjacent Atoms](/images/section_13/fca62c5aaf625e8788818eaa77879188.jpg)
+![Figure 9.23 Formation of π Molecular Orbitals from np x and np y Atomic Orbitals on Adjacent Atoms](/images/section_13/fca62c5aaf625e8788818eaa77879188.avif)
 
 \(a\) Because the signs of the lobes of both the *np*<sub>*x*</sub> and the *np*<sub>*y*</sub> atomic orbitals on adjacent atoms are the same, in both cases the mathematical sum corresponds to a π (bonding) molecular orbital. (b) In contrast, in both cases, the mathematical difference corresponds to a π\* (antibonding) molecular orbital, with a nodal plane of zero probability density perpendicular to the internuclear axis.
 
@@ -1461,7 +1461,7 @@ Figure 9.23 Formation of π Molecular Orbitals from *np*<sub>*x*</sub> and *np*<
 
 Figure 9.24 The Relative Energies of the σ and π Molecular Orbitals Derived from *np*<sub>*x*</sub>, *np*<sub>*y*</sub>, and *np*<sub>*z*</sub> Orbitals on Identical Adjacent Atoms
 
-![Figure 9.24 The Relative Energies of the σ and π Molecular Orbitals Derived from np x , np y , and np z Orbitals on Identical Adjacent Atoms](/images/section_13/79625f9e351fccbc4c8e4ce4c801154d.jpg)
+![Figure 9.24 The Relative Energies of the σ and π Molecular Orbitals Derived from np x , np y , and np z Orbitals on Identical Adjacent Atoms](/images/section_13/79625f9e351fccbc4c8e4ce4c801154d.avif)
 
 Because the two *np*<sub>*z*</sub> orbitals point directly at each other, their orbital overlap is greater, so the difference in energy between the σ and σ\* molecular orbitals is greater than the energy difference between the π and π\* orbitals.
 
@@ -1471,7 +1471,7 @@ Although many combinations of atomic orbitals form molecular orbitals, we will d
 
 Figure 9.25 Formation of Molecular Orbitals from an *ns* Atomic Orbital on One Atom and an *np*<sub>*z*</sub> Atomic Orbital on an Adjacent Atom
 
-![Figure 9.25 Formation of Molecular Orbitals from an ns Atomic Orbital on One Atom and an np z Atomic Orbital on an Adjacent Atom](/images/section_13/571fd349d2367d12d1d975713d16c808.jpg)
+![Figure 9.25 Formation of Molecular Orbitals from an ns Atomic Orbital on One Atom and an np z Atomic Orbital on an Adjacent Atom](/images/section_13/571fd349d2367d12d1d975713d16c808.avif)
 
 \(a\) The mathematical sum results in a σ (bonding) molecular orbital, with increased probability density between the nuclei. (b) The mathematical difference results in a σ\* (antibonding) molecular orbital, with a nodal plane of zero probability density perpendicular to the internuclear axis.
 
@@ -1500,7 +1500,7 @@ We now turn to a molecular orbital description of the bonding in O<sub>2</sub>. 
 
 Figure 9.26 Molecular Orbital Energy-Level Diagrams for Homonuclear Diatomic Molecules
 
-![Figure 9.26 Molecular Orbital Energy-Level Diagrams for Homonuclear Diatomic Molecules](/images/section_13/92de5415fc537b486f8b0a331a51c681.jpg)
+![Figure 9.26 Molecular Orbital Energy-Level Diagrams for Homonuclear Diatomic Molecules](/images/section_13/92de5415fc537b486f8b0a331a51c681.avif)
 
 \(a\) For F<sub>2</sub>, with 14 valence electrons (7 from each F atom), all of the energy levels except the highest, $\sigma_{2p_{z}}^{\ast}\text{,}$ are filled. This diagram shows 8 electrons in bonding orbitals and 6 in antibonding orbitals, resulting in a bond order of 1. (b) For O<sub>2</sub>, with 12 valence electrons (6 from each O atom), there are only 2 electrons to place in the $\left( {\pi_{2p_{x}}^{*},\ \pi_{2p_{y}}^{*}} \right)$ pair of orbitals. Hund's rule dictates that one electron occupies each orbital, and their spins are parallel, giving the O<sub>2</sub> molecule two unpaired electrons. This diagram shows 8 electrons in bonding orbitals and 4 in antibonding orbitals, resulting in a predicted bond order of 2.
 
@@ -1510,7 +1510,7 @@ None of the other bonding models can predict the presence of two unpaired electr
 
 Figure 9.27 Liquid O<sub>2</sub> Suspended between the Poles of a Magnet
 
-![Liquid oxygen held in the gap between two facing magnetic pole pieces](/images/replacements/liquid-oxygen-magnet-alt.jpg)
+![Liquid oxygen held in the gap between two facing magnetic pole pieces](/images/replacements/liquid-oxygen-magnet-alt.avif)
 
 Liquid O<sub>2</sub> is attracted into the gap between the poles of a magnet. The two unpaired electrons in each O<sub>2</sub> molecule make molecular oxygen paramagnetic.
 
@@ -1524,7 +1524,7 @@ For period 2 diatomic molecules to the left of N<sub>2</sub> in the periodic tab
 
 Figure 9.28 Molecular Orbital Energy-Level Diagrams for the Diatomic Molecules of the Period 2 Elements
 
-![Figure 9.28 Molecular Orbital Energy-Level Diagrams for the Diatomic Molecules of the Period 2 Elements](/images/section_13/a571325e96604a46e1de72a8d29b5595.jpg)
+![Figure 9.28 Molecular Orbital Energy-Level Diagrams for the Diatomic Molecules of the Period 2 Elements](/images/section_13/a571325e96604a46e1de72a8d29b5595.avif)
 
 Unlike earlier diagrams, only the molecular orbital energy levels for the molecules are shown here. For simplicity, the atomic orbital energy levels for the component *atoms* have been omitted. For Li<sub>2</sub> through N<sub>2</sub>, the $\sigma_{2p_{z}}$ orbital is higher in energy than the $\pi_{2p_{x,y}}$ orbitals. In contrast, the $\sigma_{2p_{z}}$ orbital is *lower* in energy than the $\pi_{2p_{x,y}}$ orbitals for O<sub>2</sub> and F<sub>2</sub> due to the increase in the energy difference between the 2*s* and 2*p* atomic orbitals as the nuclear charge increases across the row.
 
@@ -1554,7 +1554,7 @@ Use a qualitative molecular orbital energy-level diagram to predict the electron
 
 **B** The molecular orbital energy-level diagram is as follows:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/11f165516623c606500d059209f4cd74.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/11f165516623c606500d059209f4cd74.avif)
 
 Each sulfur atom contributes 6 valence electrons, for a total of 12 valence electrons.
 
@@ -1574,7 +1574,7 @@ Diatomic molecules with two different atoms are called heteronuclear diatomic mo
 
 Figure 9.29 Molecular Orbital Energy-Level Diagram for a Heteronuclear Diatomic Molecule AB, Where χ<sub>B</sub> \> χ<sub>A</sub>
 
-![Figure 9.29 Molecular Orbital Energy-Level Diagram for a Heteronuclear Diatomic Molecule AB, Where χ B \> χ A](/images/section_13/18209c13fdd79ac223605b418c16897c.jpg)
+![Figure 9.29 Molecular Orbital Energy-Level Diagram for a Heteronuclear Diatomic Molecule AB, Where χ B \> χ A](/images/section_13/18209c13fdd79ac223605b418c16897c.avif)
 
 The bonding molecular orbitals are closer in energy to the atomic orbitals of the more electronegative B atom. Consequently, the electrons in the bonding orbitals are not shared equally between the two atoms. On average, they are closer to the B atom, resulting in a polar covalent bond.
 
@@ -1594,7 +1594,7 @@ Because NO has an odd number of valence electrons (5 from nitrogen and 6 from ox
 
 Figure 9.30 Molecular Orbital Energy-Level Diagram for NO
 
-![Figure 9.30 Molecular Orbital Energy-Level Diagram for NO](/images/section_13/79fe2d438dfbad163cc8119628add7e9.jpg)
+![Figure 9.30 Molecular Orbital Energy-Level Diagram for NO](/images/section_13/79fe2d438dfbad163cc8119628add7e9.avif)
 
 Because NO has 11 valence electrons, it is paramagnetic, with a single electron occupying the $\left( {\pi_{2p_{x}}^{\ast},\ \pi_{2p_{y}}^{\ast}} \right)$ pair of orbitals.
 
@@ -1608,7 +1608,7 @@ Molecular orbital theory is also able to explain the presence of lone pairs of e
 
 Figure 9.31 Molecular Orbital Energy-Level Diagram for HCl
 
-![Figure 9.31 Molecular Orbital Energy-Level Diagram for HCl](/images/section_13/6a7d58ce9a6f14d1252f2744ccde3153.jpg)
+![Figure 9.31 Molecular Orbital Energy-Level Diagram for HCl](/images/section_13/6a7d58ce9a6f14d1252f2744ccde3153.avif)
 
 The hydrogen 1*s* atomic orbital interacts most strongly with the 3*p*<sub>*z*</sub> orbital on chlorine, producing a bonding/antibonding pair of molecular orbitals. The other electrons on Cl are best viewed as nonbonding. As a result, only the bonding σ orbital is occupied by electrons, giving a bond order of 1.
 
@@ -1636,7 +1636,7 @@ Use a "skewed" molecular orbital energy-level diagram like the one in [Figure 9.
 
 **A** The CN<sup>−</sup> ion has a total of 10 valence electrons: 4 from C, 5 from N, and 1 for the −1 charge. Placing these electrons in an energy-level diagram like [Figure 9.29 \"Molecular Orbital Energy-Level Diagram for a Heteronuclear Diatomic Molecule AB, Where χ\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s03-s05-f01) fills the five lowest-energy orbitals, as shown here:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/84a93f107231ecfdf0e564c73e64dbcf.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/84a93f107231ecfdf0e564c73e64dbcf.avif)
 
 Because χ<sub>N</sub> \> χ<sub>C</sub>, the atomic orbitals of N (on the right) are lower in energy than those of C. **B** The resulting valence electron configuration gives a predicted bond order of (8 − 2) ÷ 2 = 3, indicating that the CN<sup>−</sup> ion has a triple bond, analogous to that in N<sub>2</sub>.
 
@@ -1865,7 +1865,7 @@ Molecular orbital energy-level diagrams for diatomic molecules can be created if
 
 1.   
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/edae281b3274838381d898561cae2cf3.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/edae281b3274838381d898561cae2cf3.avif)
 
     The bond order is 1, and the ion has no unpaired electrons.
 
@@ -1877,7 +1877,7 @@ Molecular orbital energy-level diagrams for diatomic molecules can be created if
 
 5.   
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/a5d4fcc0af9cb0bb7890b1c4209acc24.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/a5d4fcc0af9cb0bb7890b1c4209acc24.avif)
 
     Combining two atomic *s* orbitals gives two molecular orbitals, a σ (bonding) orbital with no nodal planes, and a σ\* (antibonding) orbital with a nodal plane perpendicular to the internuclear axis.
 
@@ -1894,7 +1894,7 @@ Molecular orbital energy-level diagrams for diatomic molecules can be created if
 
 11. Sodium contains only a single valence electron in its 3*s* atomic orbital. Combining two 3*s* atomic orbitals gives two molecular orbitals; as shown in the diagram, these are a σ (bonding) orbital and a σ\* (antibonding) orbital.
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/481a17ba973587318c1fa3abe3947793.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/481a17ba973587318c1fa3abe3947793.avif)
 
     Although each sodium atom contributes one valence electron, the +1 charge indicates that one electron has been removed. Placing the single electron in the lowest energy molecular orbital gives a $\sigma_{3s}^{1}$ electronic configuration and a bond order of 0.5. Consequently, Na<sub>2</sub><sup>+</sup> should be a stable species. Oxidizing Na<sub>2</sub><sup>+</sup> by one electron to give Na<sub>2</sub><sup>2+</sup> would remove the electron in the σ<sub>3*s*</sub> molecular orbital, giving a bond order of 0. Conversely, reducing Na<sub>2</sub><sup>+</sup> by one electron to give Na<sub>2</sub> would put an additional electron into the σ<sub>3*s*</sub> molecular orbital, giving a bond order of 1. Thus, reduction to Na<sub>2</sub> would produce a more stable species than oxidation to Na<sub>2</sub><sup>2+</sup>. The Na<sub>2</sub><sup>−</sup> ion would have two electrons in the bonding σ<sub>3*s*</sub> molecular orbital and one electron in the antibonding $\sigma_{3s}^{*}$ molecular orbital, giving a bond order of 0.5. Thus, Na<sub>2</sub> is the most stable of the three species.
 
@@ -1910,7 +1910,7 @@ Molecular orbital energy-level diagrams for diatomic molecules can be created if
 
 17.  
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0bec44c6661902b37a5fbd36652b02e6.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0bec44c6661902b37a5fbd36652b02e6.avif)
 
     1.  The NO<sup>+</sup> ion has 10 valence electrons, which fill all the molecular orbitals up to and including the σ<sub>2*p*</sub>. With eight electrons in bonding molecular orbitals and two electrons in antibonding orbitals, the bond order in NO<sup>+</sup> is (8 − 2)/2 = 3.
     2.  The NO<sup>−</sup> ion contains two more electrons, which fill the $\sigma_{2p}^{*}$ molecular orbital. The bond order in NO<sup>−</sup> is (8 − 4)/2 = 2.
@@ -1937,13 +1937,13 @@ So far in our molecular orbital descriptions we have not dealt with polyatomic s
 
 We begin our discussion by considering the bonding in ethylene (C<sub>2</sub>H<sub>4</sub>). Experimentally, we know that the H--C--H and H--C--C angles in ethylene are approximately 120°. This angle suggests that the carbon atoms are *sp*<sup>2</sup> hybridized, which means that a singly occupied *sp*<sup>2</sup> orbital on one carbon overlaps with a singly occupied *s* orbital on each H and a singly occupied *sp*<sup>2</sup> lobe on the other C. Thus each carbon forms a set of three σ bonds: two C--H (*sp*<sup>2</sup> + *s*) and one C--C (*sp*<sup>2</sup> + *sp*<sup>2</sup>) (part (a) in [Figure 9.32 \"Bonding in Ethylene\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s04-s01-f01)). The *sp*<sup>2</sup> hybridization can be represented as follows:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0f096eb5fc2ad7c79ed9fbff5ec3b91b.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/0f096eb5fc2ad7c79ed9fbff5ec3b91b.avif)
 
 (src-averill-1-0-ch09-s04-s01-f01)=
 
 Figure 9.32 Bonding in Ethylene
 
-![Figure 9.32 Bonding in Ethylene](/images/section_13/7d0a3cedcde70e5298739462befded02.jpg)
+![Figure 9.32 Bonding in Ethylene](/images/section_13/7d0a3cedcde70e5298739462befded02.avif)
 
 \(a\) The σ-bonded framework is formed by the overlap of two sets of singly occupied carbon *sp*<sup>2</sup> hybrid orbitals and four singly occupied hydrogen 1*s* orbitals to form electron-pair bonds. This uses 10 of the 12 valence electrons to form a total of five σ bonds (four C--H bonds and one C--C bond). (b) One singly occupied unhybridized 2*p*<sub>*z*</sub> orbital remains on each carbon atom to form a carbon--carbon π bond. (Note: by convention, in planar molecules the axis perpendicular to the molecular plane is the *z*-axis.)
 
@@ -1953,13 +1953,13 @@ After hybridization, each carbon still has one unhybridized 2*p*<sub>*z*</sub> o
 
 Figure 9.33 Molecular Orbital Energy-Level Diagram for π Bonding in Ethylene
 
-![Figure 9.33 Molecular Orbital Energy-Level Diagram for π Bonding in Ethylene](/images/section_13/64547c1ccadf478316b6fad08c5e4d71.jpg)
+![Figure 9.33 Molecular Orbital Energy-Level Diagram for π Bonding in Ethylene](/images/section_13/64547c1ccadf478316b6fad08c5e4d71.avif)
 
 As in the diatomic molecules discussed previously, the singly occupied 2*p*<sub>*z*</sub> orbitals in ethylene can overlap to form a bonding/antibonding pair of π molecular orbitals. The two electrons remaining are enough to fill only the bonding π orbital. With one σ bond plus one π bond, the carbon--carbon bond order in ethylene is 2.
 
 Triple bonds, as in acetylene (C<sub>2</sub>H<sub>2</sub>), can also be explained using a combination of hybrid atomic orbitals and molecular orbitals. The four atoms of acetylene are collinear, which suggests that each carbon is *sp* hybridized. If one *sp* lobe on each carbon atom is used to form a C--C σ bond and one is used to form the C--H σ bond, then each carbon will still have two unhybridized 2*p* orbitals (a 2*p*<sub>*x,y*</sub> pair), each with one electron (part (a) in [Figure 9.34 \"Bonding in Acetylene\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s04-s01-f03)).
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/46caf2d0ad28b5984b82ec67bb37d8c1.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/46caf2d0ad28b5984b82ec67bb37d8c1.avif)
 
 The two 2*p* orbitals on each carbon can align with the corresponding 2*p* orbitals on the adjacent carbon to simultaneously form a *pair* of π bonds (part (b) in [Figure 9.34 \"Bonding in Acetylene\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s04-s01-f03)). Because each of the unhybridized 2*p* orbitals has a single electron, four electrons are available for π bonding, which is enough to occupy only the bonding molecular orbitals. Acetylene must therefore have a carbon--carbon triple bond, which consists of a C--C σ bond and two mutually perpendicular π bonds. Acetylene does in fact have a shorter carbon--carbon bond (120.3 pm) and a higher bond energy (965 kJ/mol) than ethane and ethylene, as we would expect for a triple bond.
 
@@ -1967,7 +1967,7 @@ The two 2*p* orbitals on each carbon can align with the corresponding 2*p* orbit
 
 Figure 9.34 Bonding in Acetylene
 
-![Figure 9.34 Bonding in Acetylene](/images/section_13/cb2f6f54d487aecbf33135ca36bdf800.jpg)
+![Figure 9.34 Bonding in Acetylene](/images/section_13/cb2f6f54d487aecbf33135ca36bdf800.avif)
 
 \(a\) In the formation of the σ-bonded framework, two sets of singly occupied carbon *sp* hybrid orbitals and two singly occupied hydrogen 1*s* orbitals overlap. (b) In the formation of two carbon--carbon π bonds in acetylene, two singly occupied unhybridized 2*p*<sub>*x,y*</sub> orbitals on each carbon atom overlap. With one σ bond plus two π bonds, the carbon--carbon bond order in acetylene is 3.
 
@@ -1997,11 +1997,11 @@ Describe the bonding in HCN using a combination of hybrid atomic orbitals and mo
 
 **A** Because HCN is a linear molecule, it is likely that the bonding can be described in terms of *sp* hybridization at carbon. Because the nitrogen atom can also be described as *sp* hybridized, we can use one *sp* hybrid on each atom to form a C--N σ bond. This leaves one *sp* hybrid on each atom to either bond to hydrogen (C) or hold a lone pair of electrons (N). Of 10 valence electrons (5 from N, 4 from C, and 1 from H), 4 are used for σ bonding:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/68eec129bea2e96cafb51c9231a1f606.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/68eec129bea2e96cafb51c9231a1f606.avif)
 
 **B** We are now left with 2 electrons on N (5 valence electrons minus 1 bonding electron minus 2 electrons in the lone pair) and 2 electrons on C (4 valence electrons minus 2 bonding electrons). We have two unhybridized 2*p* atomic orbitals left on carbon and two on nitrogen, each occupied by a single electron. These four 2*p* atomic orbitals can be combined to give four molecular orbitals: two π (bonding) orbitals and two π\* (antibonding) orbitals. **C** With 4 electrons available, only the π orbitals are filled. The overall result is a triple bond (1 σ and 2 π) between C and N.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b3efa5de4b7d9419d182868e73fd8ecc.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b3efa5de4b7d9419d182868e73fd8ecc.avif)
 
 Exercise
 
@@ -2017,7 +2017,7 @@ Describe the bonding in formaldehyde (H<sub>2</sub>C=O), a trigonal planar molec
 
 In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), we used resonance structures to describe the bonding in molecules such as ozone (O<sub>3</sub>) and the nitrite ion (NO<sub>2</sub><sup>−</sup>). We showed that ozone can be represented by either of these Lewis electron structures:
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/79902ba6bae433cf5f528c6eca924bbe.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/79902ba6bae433cf5f528c6eca924bbe.avif)
 
 Although the VSEPR model correctly predicts that both species are bent, it gives no information about their bond orders.
 
@@ -2025,7 +2025,7 @@ Although the VSEPR model correctly predicts that both species are bent, it gives
 
 Figure 9.35 Bonding in Ozone
 
-![Figure 9.35 Bonding in Ozone](/images/section_13/8aa17434d1ca08f1e56467010c24ba0c.jpg)
+![Figure 9.35 Bonding in Ozone](/images/section_13/8aa17434d1ca08f1e56467010c24ba0c.avif)
 
 \(a\) In the formation of the σ-bonded framework, three sets of oxygen *sp*<sup>2</sup> hybrid orbitals overlap to give two O--O σ bonds and five lone pairs, two on each terminal O and one on the central O. The σ bonds and lone pairs account for 14 of the 18 valence electrons of O<sub>3</sub>. (b) One unhybridized 2*p*<sub>*z*</sub> orbital remains on each oxygen atom that is available for π bonding. The unhybridized 2*p*<sub>*z*</sub> orbital on each terminal O atom has a single electron, whereas the unhybridized 2*p*<sub>*z*</sub> orbital on the central O atom has 2 electrons.
 
@@ -2037,7 +2037,7 @@ With a molecular orbital approach to describe the π bonding, three 2*p* atomic 
 
 Figure 9.36 π Bonding in Ozone
 
-![Figure 9.36 π Bonding in Ozone](/images/section_13/f64d7c728869b7e6a6d6b478ed86a914.jpg)
+![Figure 9.36 π Bonding in Ozone](/images/section_13/f64d7c728869b7e6a6d6b478ed86a914.avif)
 
 The three unhybridized 2*p*<sub>*z*</sub> atomic orbitals interact with one another to form three molecular orbitals: one π bonding orbital at lower energy, one π\* antibonding orbital at higher energy, and a nonbonding orbital in between. Placing four electrons in this diagram fills the bonding and nonbonding orbitals. With one filled π bonding orbital holding three atoms together, the net π bond order is $\frac{1}{2}$ per O--O bond. The combined σ/π bond order is thus $1\frac{1}{2}$ for each O--O bond.
 
@@ -2073,7 +2073,7 @@ Describe the bonding in the nitrite ion in terms of a combination of hybrid atom
 
 **C** Placing 4 electrons in the energy-level diagram fills both the bonding and nonbonding molecular orbitals and gives a π bond order of 1/2 per N--O bond. The overall N--O bond order is $1\frac{1}{2}\text{,}$ consistent with a resonance structure.
 
-![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e16ba0740522a2c93827476082cec390.jpg) ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4cd7e6c984185dc898ee2e5dfa7b86af.jpg)
+![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e16ba0740522a2c93827476082cec390.avif) ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/4cd7e6c984185dc898ee2e5dfa7b86af.avif)
 
 Exercise
 
@@ -2089,7 +2089,7 @@ Hydrocarbons in which two or more carbon--carbon double bonds are directly linke
 
 Figure 9.37 π Bonding in 1,3-Butadiene
 
-![Figure 9.37 π Bonding in 1,3-Butadiene](/images/section_13/2e19f14d0763989bfd28bf2873d4852f.jpg)
+![Figure 9.37 π Bonding in 1,3-Butadiene](/images/section_13/2e19f14d0763989bfd28bf2873d4852f.avif)
 
 \(a\) If each carbon atom is assumed to be *sp*<sup>2</sup> hybridized, we can construct a σ-bonded framework that accounts for the C--H and C--C single bonds, leaving *four* singly occupied 2*p*<sub>*z*</sub> orbitals, one on each carbon atom. (b) As in ozone, these orbitals can interact, in this case to form *four* molecular orbitals. The molecular orbital at lowest energy is a bonding orbital with 0 nodes, the one at highest energy is antibonding with 3 nodes, and the two in the middle have 1 node and 2 nodes and are somewhere between bonding or antibonding and nonbonding, respectively. The energy of the molecular orbital increases with the number of nodes. With four electrons, only the two bonding orbitals are filled, consistent with the presence of two π bonds.
 
@@ -2097,7 +2097,7 @@ Figure 9.37 π Bonding in 1,3-Butadiene
 
 Figure 9.38 Molecular Orbital Energy-Level Diagrams for a Chain of *n* Like Orbitals That Interact (*n* ≤ 5)
 
-![Figure 9.38 Molecular Orbital Energy-Level Diagrams for a Chain of n Like Orbitals That Interact ( n ≤ 5)](/images/section_13/e9619fe5ad6a9453635d71798a933abc.jpg)
+![Figure 9.38 Molecular Orbital Energy-Level Diagrams for a Chain of n Like Orbitals That Interact ( n ≤ 5)](/images/section_13/e9619fe5ad6a9453635d71798a933abc.avif)
 
 As the number of atomic orbitals increases, the difference in energy between the resulting molecular orbital energy levels decreases, which allows light of lower energy to be absorbed. As a result, organic compounds with long chains of carbon atoms and alternating single and double bonds tend to become more deeply colored as the number of double bonds increases.
 
@@ -2198,7 +2198,7 @@ To describe the bonding in more complex molecules with multiple bonds, we can us
 
 3.  ♦ Saccharin is an artificial sweetener that was discovered in 1879. For several decades, it was used by people who had to limit their intake of sugar for medical reasons. Because it was implicated as a carcinogen in 1977, however, warning labels are now required on foods and beverages containing saccharin. The structure of this sweetener is as follows:
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5c160f5886cfe212cd0809f169ddc3b5.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/5c160f5886cfe212cd0809f169ddc3b5.avif)
 
     1.  Give the hybridization of all five atoms shown in bold in the structure. Note: all five atoms in the five-membered ring are coplanar.
     2.  The carbon--oxygen bond is drawn as a double bond. If the nitrogen and the carbon attached to the C=O group each contribute one electron to the bonding, use both a Lewis electron structure and a hybrid orbital approach to explain the presence of the double bond.
@@ -2208,7 +2208,7 @@ To describe the bonding in more complex molecules with multiple bonds, we can us
 
 4.  ♦ Pheromones are chemical signals used for communication between members of the same species. For example, the bark beetle uses an aggregation pheromone to signal other bark beetles to congregate at a particular site in a tree. Bark beetle infestations can cause severe damage because the beetles carry a fungal infection that spreads rapidly and can kill the tree. One of the components of this aggregation pheromone has the following structure:
 
-    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b093898212f21a9fa492efd058d4630e.jpg)
+    ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/b093898212f21a9fa492efd058d4630e.avif)
 
     1.  Give the hybridization of all atoms except hydrogen in this pheromone.
     2.  How many σ bonds are present in this molecule? How many π bonds are there?
@@ -2220,7 +2220,7 @@ To describe the bonding in more complex molecules with multiple bonds, we can us
 
 1.   
 
-    1.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e777ed0b2d2e0e53252650ea5ae0e053.jpg)
+    1.  ![Chemical illustration from Chapter 9: Molecular Geometry and Covalent Bonding Models](/images/section_13/e777ed0b2d2e0e53252650ea5ae0e053.avif)
 
         There are six electron groups, the molecular geometry is octahedral, and the hybridization of S is *sp*<sup>3</sup>*d*<sup>2</sup>.
 

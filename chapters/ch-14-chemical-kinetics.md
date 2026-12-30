@@ -6,7 +6,7 @@
 
 The gases, liquids, solids, and solutions that you learned to describe quantitatively in [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11), [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), and [Chapter 13 \"Solutions\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13), respectively, are systems whose chemical compositions do not change with time. Now we will present a quantitative description of a far more common situation in which the chemical composition of a system is *not* constant with time. An example of such a system is the stratosphere, where chemicals rising from the ground level initiate reactions that lead to decreases in the concentration of stratospheric ozone---the so-called ozone hole. (For more information about the ozone hole, see [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), [Section 3.6 \"Chemical Reactions in the Atmosphere\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s06).) Another example involves the production of polyethylene, in which the properties of the plastic are determined by the relative speeds of events that occur during the polymerization reaction. (For more information about the polymerization reaction, see [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), [Section 12.8 \"Polymeric Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s08).) The techniques you are about to learn will enable you to describe the speed of many such changes and predict how the composition of each system will change in response to changing conditions.
 
-![The Belousov-Zhabotinsky reaction, a chemical reaction that oscillates in time and space. When a very thin layer of an acidic solution containing potassium bromate (KBrO 3 ), cerium ammonium nitrate \[(NH 4 ) 2 Ce(NO 3 ) 6 \], malonic acid (HO 2 CCH 2 CO 2 H), and an indicator is poured into a shallow dish, local fluctuations in the concentration of ](/images/section_18/72e8775ef3efa1557e28194dffe8b9e6.jpg)
+![The Belousov-Zhabotinsky reaction, a chemical reaction that oscillates in time and space. When a very thin layer of an acidic solution containing potassium bromate (KBrO 3 ), cerium ammonium nitrate \[(NH 4 ) 2 Ce(NO 3 ) 6 \], malonic acid (HO 2 CCH 2 CO 2 H), and an indicator is poured into a shallow dish, local fluctuations in the concentration of ](/images/section_18/72e8775ef3efa1557e28194dffe8b9e6.avif)
 
 **The Belousov-Zhabotinsky reaction, a chemical reaction that oscillates in time and space.** When a very thin layer of an acidic solution containing potassium bromate (KBrO<sub>3</sub>), cerium ammonium nitrate \[(NH<sub>4</sub>)<sub>2</sub>Ce(NO<sub>3</sub>)<sub>6</sub>\], malonic acid (HO<sub>2</sub>CCH<sub>2</sub>CO<sub>2</sub>H), and an indicator is poured into a shallow dish, local fluctuations in the concentration of the reactants and a complex series of reactions cause striking geometric patterns of concentric circles and spirals to propagate across the dish.
 
@@ -52,7 +52,7 @@ You learned in [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-c
 
 Figure 14.2 The Effect of Temperature on Reaction Rates
 
-![A green chemiluminescent light stick glowing against a black background](/images/replacements/glowstick-green.jpg)
+![A green chemiluminescent light stick glowing against a black background](/images/replacements/glowstick-green.avif)
 
 A chemiluminescent light stick. Its light comes from a chemical reaction, and at high temperature that reaction occurs more rapidly, producing more photons of light per unit time. Consequently, a light stick glows brighter in hot water than in ice water.
 
@@ -96,7 +96,7 @@ CH<sub>3</sub>CO<sub>2</sub>Na(soln) + CH<sub>3</sub>I(l) → CH<sub>3</sub>CO<s
 
 This reaction occurs 10 million times more rapidly in the organic solvent dimethylformamide \[DMF; (CH<sub>3</sub>)<sub>2</sub>NCHO\] than it does in methanol (CH<sub>3</sub>OH). Although both are organic solvents with similar dielectric constants (36.7 for DMF versus 32.6 for methanol), methanol is able to hydrogen bond with acetate ions, whereas DMF cannot. Hydrogen bonding reduces the reactivity of the oxygen atoms in the acetate ion.
 
-![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/61b73da3aa07bd9dc296ae2fb969a301.jpg)
+![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/61b73da3aa07bd9dc296ae2fb969a301.avif)
 
 Solvent viscosity is also important in determining reaction rates. In highly viscous solvents, dissolved particles diffuse much more slowly than in less viscous solvents and can collide less frequently per unit time. Thus the reaction rates of most reactions decrease rapidly with increasing solvent viscosity.
 
@@ -187,7 +187,7 @@ The progress of a simple reaction (A → B) is shown in [Figure 14.5 \"The Progr
 
 Figure 14.5 The Progress of a Simple Reaction (A → B)
 
-![Figure 14.5 The Progress of a Simple Reaction (A → B)](/images/section_18/e5dd3f15f478af1b02121333c365af99.jpg)
+![Figure 14.5 The Progress of a Simple Reaction (A → B)](/images/section_18/e5dd3f15f478af1b02121333c365af99.avif)
 
 The mixture initially contains only A molecules (purple). With increasing time, the number of A molecules decreases and more B molecules (green) are formed (top). The graph shows the change in the number of A and B molecules in the reaction as a function of time over a 1 min period (bottom).
 
@@ -213,7 +213,7 @@ We can use [Equation 14.4](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-
 
 Figure 14.6
 
-![Chemical equation: acetylsalicylic acid, a benzene ring with COOH and OCOCH₃ groups, plus H₂O gives salicylic acid, with COOH and OH groups, plus acetic acid, CH₃COOH.](/images/section_18/f574f030712b50f72c75ab7b0ebcd468.jpg)
+![Chemical equation: acetylsalicylic acid, a benzene ring with COOH and OCOCH₃ groups, plus H₂O gives salicylic acid, with COOH and OH groups, plus acetic acid, CH₃COOH.](/images/section_18/f574f030712b50f72c75ab7b0ebcd468.avif)
 
 Because salicylic acid is the actual substance that relieves pain and reduces fever and inflammation, a great deal of research has focused on understanding this reaction and the factors that affect its rate. Data for the hydrolysis of a sample of aspirin are in [Table 14.1 \"Data for Aspirin Hydrolysis in Aqueous Solution at pH 7.0 and 37°C\*\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s02-s01-s01-t01) and are shown in the graph in [Figure 14.7 \"The Hydrolysis of Aspirin\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s02-s01-s01-f01). These data were obtained by removing samples of the reaction mixture at the indicated times and analyzing them for the concentrations of the reactant (aspirin) and one of the products (salicylic acid).
 
@@ -270,7 +270,7 @@ Table 14.1 Data for Aspirin Hydrolysis in Aqueous Solution at pH 7.0 and 37°C\*
 
 Figure 14.7 The Hydrolysis of Aspirin
 
-![Figure 14.7 The Hydrolysis of Aspirin](/images/section_18/17bcebc1a7407d5ded740b52eac4b23b.jpg)
+![Figure 14.7 The Hydrolysis of Aspirin](/images/section_18/17bcebc1a7407d5ded740b52eac4b23b.avif)
 
 This graph shows the concentrations of aspirin and salicylic acid as a function of time, based on the hydrolysis data in [Table 14.1 \"Data for Aspirin Hydrolysis in Aqueous Solution at pH 7.0 and 37°C\*\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s02-s01-s01-t01). The time dependence of the concentration of the other product, acetate, is not shown, but based on the stoichiometry of the reaction, it is identical to the data for salicylic acid.
 
@@ -521,7 +521,7 @@ Experiments done to determine the rate law for the hydrolysis of *t*-butyl bromi
 
 Equation 14.13
 
-rate = *k*\[(CH<sub>3</sub>)<sub>3</sub>CBr\]<sup>1</sup>\[H<sub>2</sub>O\]<sup>0</sup> = *k*\[(CH<sub>3</sub>)<sub>3</sub>CBr\] ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/dd27b8d3987ccf35394d386a95eea810.jpg)
+rate = *k*\[(CH<sub>3</sub>)<sub>3</sub>CBr\]<sup>1</sup>\[H<sub>2</sub>O\]<sup>0</sup> = *k*\[(CH<sub>3</sub>)<sub>3</sub>CBr\] ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/dd27b8d3987ccf35394d386a95eea810.avif)
 
 Because the exponent for the reactant is 1, the reaction is *first order* in (CH<sub>3</sub>)<sub>3</sub>CBr. It is *zeroth order* in water because the exponent for \[H<sub>2</sub>O\] is 0. (Recall that anything raised to the zeroth power equals 1.) Thus the overall reaction order is 1 + 0 = 1. What the reaction orders tell us in practical terms is that doubling the concentration of (CH<sub>3</sub>)<sub>3</sub>CBr doubles the reaction rate of the hydrolysis reaction, halving the concentration of (CH<sub>3</sub>)<sub>3</sub>CBr halves the reaction rate, and so on. Conversely, increasing or decreasing the concentration of water has *no effect* on the reaction rate. (Again, when you work with rate laws, there is no simple correlation between the stoichiometry of the reaction and the rate law. The values of *k*, *m*, and *n* in the rate law *must* be determined experimentally.) Experimental data show that *k* has the value 5.15 × 10<sup>−4</sup> s<sup>−1</sup> at 25°C. The rate constant has units of reciprocal seconds (s<sup>−1</sup>) because the reaction rate is defined in units of concentration per unit time (M/s). The units of a rate constant depend on the rate law for a particular reaction.
 
@@ -756,7 +756,7 @@ $$\text{rate} = - \frac{\Delta\text{[A]}}{\Delta t} = k\text{[reactant]}^{0} = k
 
 Because rate is independent of reactant concentration, a graph of the concentration of any reactant as a function of time is a straight line with a slope of −*k*. The value of *k* is negative because the concentration of the reactant decreases with time. Conversely, a graph of the concentration of any product as a function of time is a straight line with a slope of *k*, a positive value.
 
-![The graph of a zeroth-order reaction. The change in concentration of reactant and product with time produces a straight line.](/images/section_18/6aac6b21a8ea1912ee7292ef15955f32.jpg)
+![The graph of a zeroth-order reaction. The change in concentration of reactant and product with time produces a straight line.](/images/section_18/6aac6b21a8ea1912ee7292ef15955f32.avif)
 
 **The graph of a zeroth-order reaction.** The change in concentration of reactant and product with time produces a straight line.
 
@@ -788,7 +788,7 @@ Thus the rate at which N<sub>2</sub>O is consumed and the rates at which N<sub>2
 
 Figure 14.8 A Zeroth-Order Reaction
 
-![Figure 14.8 A Zeroth-Order Reaction](/images/section_18/77f8523d5ccf8583018ef2515c7507b6.jpg)
+![Figure 14.8 A Zeroth-Order Reaction](/images/section_18/77f8523d5ccf8583018ef2515c7507b6.avif)
 
 This graph shows the concentrations of reactants and products versus time for the zeroth-order catalyzed decomposition of N<sub>2</sub>O to N<sub>2</sub> and O<sub>2</sub> on a Pt surface. The change in the concentrations of all species with time is linear.
 
@@ -802,7 +802,7 @@ A zeroth-order reaction that takes place in the human liver is the oxidation of 
 
 Figure 14.9
 
-![Chemical equation: ethanol, CH₃CH₂OH, plus NAD⁺ gives acetaldehyde, CH₃CHO, plus NADH plus H⁺. The arrow is labeled alcohol dehydrogenase.](/images/section_18/785531089687cc9bbc00735ca534dd0d.jpg)
+![Chemical equation: ethanol, CH₃CH₂OH, plus NAD⁺ gives acetaldehyde, CH₃CHO, plus NADH plus H⁺. The arrow is labeled alcohol dehydrogenase.](/images/section_18/785531089687cc9bbc00735ca534dd0d.avif)
 
  
 
@@ -812,7 +812,7 @@ where NAD<sup>+</sup> (nicotinamide adenine dinucleotide) and NADH (reduced nico
 
 Figure 14.10 The Catalyzed Oxidation of Ethanol
 
-![Figure 14.10 The Catalyzed Oxidation of Ethanol](/images/section_18/9b46698fc2b5ce9d0f09d94000c26bb5.jpg)
+![Figure 14.10 The Catalyzed Oxidation of Ethanol](/images/section_18/9b46698fc2b5ce9d0f09d94000c26bb5.avif)
 
 \(a\) The concentration of ethanol in human blood decreases linearly with time, which is typical of a zeroth-order reaction. (b) The rate at which ethanol is oxidized is constant until the ethanol concentration reaches essentially zero, at which point the reaction rate drops to zero.
 
@@ -851,7 +851,7 @@ ln\[A\] = ln\[A\]<sub>0</sub> − *kt*
 
 Because [Equation 14.21](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq03) has the form of the algebraic equation for a straight line, *y* = *mx* + *b*, with *y* = ln\[A\] and *b* = ln\[A\]<sub>0</sub>, a plot of ln\[A\] versus *t* for a first-order reaction should give a straight line with a slope of −*k* and an intercept of ln\[A\]<sub>0</sub>. Either the differential rate law ([Equation 14.19](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq01)) or the integrated rate law ([Equation 14.21](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq03)) can be used to determine whether a particular reaction is first order.
 
-![Graphs of a first-order reaction. The expected shapes of the curves for plots of reactant concentration versus time (top) and the natural logarithm of reactant concentration versus time (bottom) for a first-order reaction.](/images/section_18/0fd0e9359ab66f04b9ee0e414d2d9a98.jpg)
+![Graphs of a first-order reaction. The expected shapes of the curves for plots of reactant concentration versus time (top) and the natural logarithm of reactant concentration versus time (bottom) for a first-order reaction.](/images/section_18/0fd0e9359ab66f04b9ee0e414d2d9a98.avif)
 
 **Graphs of a first-order reaction.** The expected shapes of the curves for plots of reactant concentration versus time (top) and the natural logarithm of reactant concentration versus time (bottom) for a first-order reaction.
 
@@ -863,7 +863,7 @@ Cisplatin, the first "inorganic" anticancer drug to be discovered, is unique in 
 
 Figure 14.11
 
-![Chemical equation: cisplatin, a platinum atom bonded to two NH₃ groups and two Cl atoms, plus H₂O gives a cation with charge 1+, in which one Cl is replaced by OH₂, plus Cl⁻.](/images/section_18/47fe3d59e619c98e0033bf2de2b23a1d.jpg)
+![Chemical equation: cisplatin, a platinum atom bonded to two NH₃ groups and two Cl atoms, plus H₂O gives a cation with charge 1+, in which one Cl is replaced by OH₂, plus Cl⁻.](/images/section_18/47fe3d59e619c98e0033bf2de2b23a1d.avif)
 
 Both platinum compounds have four groups arranged in a square plane around a Pt(II) ion. The reaction shown in [Figure 14.11](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq04) is important because cisplatin, the form in which the drug is administered, is *not* the form in which the drug is active. Instead, at least one chloride ion must be replaced by water to produce a species that reacts with deoxyribonucleic acid (DNA) to prevent cell division and tumor growth. Consequently, the kinetics of the reaction in [Figure 14.11](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s02-eq04) have been studied extensively to find ways of maximizing the concentration of the active species.
 
@@ -992,7 +992,7 @@ Data for the reaction at 320°C are listed in the following table. Calculate the
 
 Figure 14.12 The Hydrolysis of Cisplatin, a First-Order Reaction
 
-![Figure 14.12 The Hydrolysis of Cisplatin, a First-Order Reaction](/images/section_18/91ded205f179a231612ed2be04973af3.jpg)
+![Figure 14.12 The Hydrolysis of Cisplatin, a First-Order Reaction](/images/section_18/91ded205f179a231612ed2be04973af3.avif)
 
 These plots show hydrolysis of cisplatin at pH 7.0 and 25°C as (a) the experimentally determined concentrations of cisplatin and chloride ions versus time and (b) the natural logarithm of the cisplatin concentration versus time. The straight line in (b) is expected for a first-order reaction.
 
@@ -1099,7 +1099,7 @@ Many cyclic organic compounds that contain two carbon--carbon double bonds under
 
 Figure 14.13  
 
-![Structural equation: two red monomers, each a five-membered ring with one C=O, two methyl and two phenyl groups, join to form one colorless dimer. Color shows which atoms of the dimer come from each monomer.](/images/section_18/379cc92a34fcb89e4e20d305b1262646.jpg)
+![Structural equation: two red monomers, each a five-membered ring with one C=O, two methyl and two phenyl groups, join to form one colorless dimer. Color shows which atoms of the dimer come from each monomer.](/images/section_18/379cc92a34fcb89e4e20d305b1262646.avif)
 
 For simplicity, we will refer to this reactant and product as "monomer" and "dimer," respectively.[^chem-17] Because the monomers are the same, the general equation for this reaction is 2A → product. This reaction represents an important class of organic reactions used in the pharmaceutical industry to prepare complex carbon skeletons for the synthesis of drugs. Like the first-order reactions studied previously, it can be analyzed using either the differential rate law ([Equation 14.22](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s03-eq01)) or the integrated rate law ([Equation 14.23](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s03-eq02)).
 
@@ -1153,7 +1153,7 @@ We can also determine the reaction order using the integrated rate law. To do so
 
 Figure 14.14 Dimerization of a Monomeric Compound, a Second-Order Reaction
 
-![Figure 14.14 Dimerization of a Monomeric Compound, a Second-Order Reaction](/images/section_18/ee882d88fc729489fcd463365666da1b.jpg)
+![Figure 14.14 Dimerization of a Monomeric Compound, a Second-Order Reaction](/images/section_18/ee882d88fc729489fcd463365666da1b.avif)
 
 These plots correspond to dimerization of the monomer in [Figure 14.13 \" \"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s03-s03-eq03) as (a) the experimentally determined concentration of monomer versus time and (b) 1/\[monomer\] versus time. The straight line in (b) is expected for a simple second-order reaction.
 
@@ -1374,7 +1374,7 @@ You should verify that using data from any other row of [Table 14.4 \"Rate Data 
 
 Nitric oxide is produced in the body by several different enzymes and acts as a signal that controls blood pressure, long-term memory, and other critical functions. The major route for removing NO from biological fluids is via reaction with O<sub>2</sub> to give NO<sub>2</sub>, which then reacts rapidly with water to give nitrous acid and nitric acid:
 
-![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/a95e18f2e27a65fc8ad2eea1ecb1e46d.jpg)
+![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/a95e18f2e27a65fc8ad2eea1ecb1e46d.avif)
 
  
 
@@ -1634,7 +1634,7 @@ Table 14.5 Concentration of NO<sub>2</sub> as a Function of Time at 330°C
 
 Figure 14.15 The Decomposition of NO<sub>2</sub>
 
-![Figure 14.15 The Decomposition of NO 2](/images/section_18/24c72f4dca7ac879b807367bb45916e2.jpg)
+![Figure 14.15 The Decomposition of NO 2](/images/section_18/24c72f4dca7ac879b807367bb45916e2.avif)
 
 These plots show the decomposition of a sample of NO<sub>2</sub> at 330°C as (a) the concentration of NO<sub>2</sub> versus *t*, (b) the natural logarithm of \[NO<sub>2</sub>\] versus *t*, and (c) 1/\[NO<sub>2</sub>\] versus *t*.
 
@@ -1644,7 +1644,7 @@ We have just determined the reaction order using data from a single experiment b
 
 Figure 14.16 Properties of Reactions That Obey Zeroth-, First-, and Second-Order Rate Laws
 
-![Figure 14.16 Properties of Reactions That Obey Zeroth-, First-, and Second-Order Rate Laws](/images/section_18/5ae8d514bba2df4f1a350329d94c3d8b.jpg)
+![Figure 14.16 Properties of Reactions That Obey Zeroth-, First-, and Second-Order Rate Laws](/images/section_18/5ae8d514bba2df4f1a350329d94c3d8b.avif)
 
 ### Example 9
 
@@ -1706,7 +1706,7 @@ This reaction is carried out in a CCl<sub>4</sub> solution at 45°C. The concent
 
 **A** Here are plots of \[N<sub>2</sub>O<sub>5</sub>\] versus *t*, ln\[N<sub>2</sub>O<sub>5</sub>\] versus *t*, and 1/\[N<sub>2</sub>O<sub>5</sub>\] versus *t*:
 
-![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/677ebdf930a93c3edbe18a49f8016f37.jpg)
+![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/677ebdf930a93c3edbe18a49f8016f37.avif)
 
 The plot of ln\[N<sub>2</sub>O<sub>5</sub>\] versus *t* gives a straight line, whereas the plots of \[N<sub>2</sub>O<sub>5</sub>\] versus *t* and 1/\[N<sub>2</sub>O<sub>5</sub>\] versus *t* do not. This means that the decomposition of N<sub>2</sub>O<sub>5</sub> is first order in \[N<sub>2</sub>O<sub>5</sub>\].
 
@@ -1756,7 +1756,7 @@ Exercise
 
 **Answer:**
 
-![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/db20fbc24566c56823df39e68c74dd7f.jpg)
+![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/db20fbc24566c56823df39e68c74dd7f.avif)
 
 second order in C<sub>4</sub>H<sub>6</sub>; rate = *k*\[C<sub>4</sub>H<sub>6</sub>\]<sup>2</sup>; *k* = 1.3 × 10<sup>−2</sup> M<sup>−1</sup>·s<sup>−1</sup>
 
@@ -1874,7 +1874,7 @@ Thus, for a first-order reaction, each successive half-life is the same length o
 
 Figure 14.17 The Half-Life of a First-Order Reaction
 
-![Figure 14.17 The Half-Life of a First-Order Reaction](/images/section_18/261586c1c0844e5efa716d77033046ea.jpg)
+![Figure 14.17 The Half-Life of a First-Order Reaction](/images/section_18/261586c1c0844e5efa716d77033046ea.avif)
 
 This plot shows the concentration of the reactant in a first-order reaction as a function of time and identifies a series of half-lives, intervals in which the reactant concentration decreases by a factor of 2. In a first-order reaction, every half-life is the same length of time.
 
@@ -2078,7 +2078,7 @@ The <sup>14</sup>C/<sup>12</sup>C ratio in living organisms is 1.3 × 10<sup>�
 
 Figure 14.18 Radiocarbon Dating
 
-![Figure 14.18 Radiocarbon Dating](/images/section_18/dcc6955f6be6061b9b73a0f6139f1d53.jpg)
+![Figure 14.18 Radiocarbon Dating](/images/section_18/dcc6955f6be6061b9b73a0f6139f1d53.avif)
 
 A plot of the specific activity of <sup>14</sup>C versus age for a number of archaeological samples shows an inverse linear relationship between <sup>14</sup>C content (a log scale) and age (a linear scale).
 
@@ -2326,7 +2326,7 @@ Table 14.7 Common Types of Elementary Reactions and Their Rate Laws
 
 Figure 14.19 The Basis for Writing Rate Laws of Elementary Reactions
 
-![Figure 14.19 The Basis for Writing Rate Laws of Elementary Reactions](/images/section_18/4a2e3d3e72d50b3a29a01c177a440178.jpg)
+![Figure 14.19 The Basis for Writing Rate Laws of Elementary Reactions](/images/section_18/4a2e3d3e72d50b3a29a01c177a440178.avif)
 
 This diagram illustrates how the number of possible collisions per unit time between two reactant species, A and B, depends on the number of A and B particles present. The number of collisions between A and B particles increases as the *product* of the number of particles, not as the sum. This is why the rate law for an elementary reaction depends on the product of the concentrations of the species that collide in that step.
 
@@ -2334,7 +2334,7 @@ This diagram illustrates how the number of possible collisions per unit time bet
 
 Note the important difference between writing rate laws for elementary reactions and the balanced chemical equation of the overall reaction. Because the balanced chemical equation does not necessarily reveal the individual elementary reactions by which the reaction occurs, we *cannot* obtain the rate law for a reaction from the overall balanced chemical equation alone. In fact, it is the rate law for the *slowest* overall reaction, which is the same as the rate law for the slowest step in the reaction mechanism, the rate-determining step[^chem-26], that must give the experimentally determined rate law for the overall reaction.[^chem-27] The reason for this is that any process that occurs through a sequence of steps can take place no faster than the slowest step in the sequence. In an automotive assembly line, for example, a component cannot be used faster than it is produced. Similarly, blood pressure is regulated by the flow of blood through the smallest passages, the capillaries. Because movement through capillaries constitutes the rate-determining step in blood flow, blood pressure can be regulated by medications that cause the capillaries to contract or dilate. A chemical reaction that occurs via a series of elementary reactions can take place no faster than the slowest step in the series of reactions.
 
-![Rate-determining step. The phenomenon of a rate-determining step can be compared to a succession of funnels. The smallest-diameter funnel controls the rate at which the bottle is filled, whether it is the first or the last in the series. Pouring liquid into the first funnel faster than it can drain through the smallest results in an overflow.](/images/section_18/0971247746ba87367fa1c1dd30b0358c.jpg)
+![Rate-determining step. The phenomenon of a rate-determining step can be compared to a succession of funnels. The smallest-diameter funnel controls the rate at which the bottle is filled, whether it is the first or the last in the series. Pouring liquid into the first funnel faster than it can drain through the smallest results in an overflow.](/images/section_18/0971247746ba87367fa1c1dd30b0358c.avif)
 
 **Rate-determining step.** The phenomenon of a rate-determining step can be compared to a succession of funnels. The smallest-diameter funnel controls the rate at which the bottle is filled, whether it is the first or the last in the series. Pouring liquid into the first funnel faster than it can drain through the smallest results in an overflow.
 
@@ -2529,7 +2529,7 @@ A **reaction mechanism** is the microscopic path by which reactants are transfor
 
 1.  Cyclopropane, a mild anesthetic, rearranges to propylene via a collision that produces and destroys an energized species. The important steps in this rearrangement are as follows:
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/4659dbb1d50f80788365a08755dbb0e1.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/4659dbb1d50f80788365a08755dbb0e1.avif)
 
     where M is any molecule, including cyclopropane. Only those cyclopropane molecules with sufficient energy (denoted with an asterisk) can rearrange to propylene. Which step determines the rate constant of the overall reaction?
 
@@ -2594,7 +2594,7 @@ The reaction rate, not the rate constant, will vary with concentration. The rate
 
 Figure 14.20 Rate Constant versus Temperature for the Reaction of NO with O<sub>3</sub>
 
-![Figure 14.20 Rate Constant versus Temperature for the Reaction of NO with O 3](/images/section_18/7b8c7ed22ce8fa60bd1c1cab0513dcdc.jpg)
+![Figure 14.20 Rate Constant versus Temperature for the Reaction of NO with O 3](/images/section_18/7b8c7ed22ce8fa60bd1c1cab0513dcdc.avif)
 
 The nonlinear shape of the curve is caused by a distribution of kinetic energy over a population of molecules. Only a fraction of the particles have enough energy to overcome an energy barrier, but as the temperature is increased, the size of that fraction increases.
 
@@ -2614,7 +2614,7 @@ We can graph the energy of a reaction by plotting the potential energy of the sy
 
 Figure 14.21 Energy of the Activated Complex for the NO--O<sub>3</sub> System
 
-![Figure 14.21 Energy of the Activated Complex for the NO--O 3 System](/images/section_18/3a4380edbf4a768f949c84f066ee505c.jpg)
+![Figure 14.21 Energy of the Activated Complex for the NO--O 3 System](/images/section_18/3a4380edbf4a768f949c84f066ee505c.avif)
 
 The diagram shows how the energy of this system varies as the reaction proceeds from reactants to products. Note the initial increase in energy required to form the activated complex.
 
@@ -2624,7 +2624,7 @@ Part (a) in [Figure 14.22 \"Differentiating between \"](/chapters/ch-14-chemical
 
 Figure 14.22 Differentiating between *E*<sub>a</sub> and Δ*E*
 
-![Figure 14.22 Differentiating between E a and Δ E](/images/section_18/1f4e0baf5875756b3b7dca7468331958.jpg)
+![Figure 14.22 Differentiating between E a and Δ E](/images/section_18/1f4e0baf5875756b3b7dca7468331958.avif)
 
 The potential energy diagrams for a reaction with (a) Δ*E* \< 0 and (b) Δ*E* \> 0 illustrate the change in the potential energy of the system as reactants are converted to products. *E*<sub>a</sub> is always positive. For a reaction such as the one shown in (b), *E*<sub>a</sub> must be *greater* than Δ*E.*
 
@@ -2642,7 +2642,7 @@ Even when the energy of collisions between two reactant species is greater than 
 
 Figure 14.23 The Effect of Molecular Orientation on the Reaction of NO and O<sub>3</sub>
 
-![Figure 14.23 The Effect of Molecular Orientation on the Reaction of NO and O 3](/images/section_18/e67c106cec6f62b159dbc247bbf32d0b.jpg)
+![Figure 14.23 The Effect of Molecular Orientation on the Reaction of NO and O 3](/images/section_18/e67c106cec6f62b159dbc247bbf32d0b.avif)
 
 Most collisions of NO and O<sub>3</sub> molecules occur with an incorrect orientation for a reaction to occur. Only those collisions in which the N atom of NO collides with one of the terminal O atoms of O<sub>3</sub> are likely to produce NO<sub>2</sub> and O<sub>2</sub>, even if the molecules collide with *E* \> *E*<sub>a</sub>.
 
@@ -2654,7 +2654,7 @@ Most collisions of NO and O<sub>3</sub> molecules occur with an incorrect orient
 
 Figure 14.24 Surmounting the Energy Barrier to a Reaction
 
-![Figure 14.24 Surmounting the Energy Barrier to a Reaction](/images/section_18/b7187d81946ff460c476125eeded7c50.jpg)
+![Figure 14.24 Surmounting the Energy Barrier to a Reaction](/images/section_18/b7187d81946ff460c476125eeded7c50.avif)
 
 This chart juxtaposes the energy distributions of lower-temperature (300 K) and higher-temperature (500 K) samples of a gas against the potential energy diagram for a reaction. Only those molecules in the shaded region of the energy distribution curve have *E* \> *E*<sub>a</sub> and are therefore able to cross the energy barrier separating reactants and products. The fraction of molecules with *E* \> *E*<sub>a</sub> is much greater at 500 K than at 300 K, so the reaction will occur much more rapidly at 500 K.
 
@@ -2825,7 +2825,7 @@ What *E*<sub>a</sub> results in a doubling of the reaction rate with a 10°C inc
 
 Figure 14.25 Graphical Determination of *E*<sub>a</sub> for Tree Cricket Chirping
 
-![Figure 14.25 Graphical Determination of E a for Tree Cricket Chirping](/images/section_18/7c4d7288b8c47a9443f00f9a1000bcfd.jpg)
+![Figure 14.25 Graphical Determination of E a for Tree Cricket Chirping](/images/section_18/7c4d7288b8c47a9443f00f9a1000bcfd.avif)
 
 When the natural logarithm of the rate of tree cricket chirping is plotted versus 1/*T*, a straight line results. The slope of the line suggests that the chirping rate is controlled by a single reaction with an *E*<sub>a</sub> of 55 kJ/mol.
 
@@ -2957,7 +2957,7 @@ A catalyst affects *E*<sub>a</sub>, not Δ*E*.
 
 Figure 14.26 Lowering the Activation Energy of a Reaction by a Catalyst
 
-![Figure 14.26 Lowering the Activation Energy of a Reaction by a Catalyst](/images/section_18/35e43def864485beea7c4214ccd17518.jpg)
+![Figure 14.26 Lowering the Activation Energy of a Reaction by a Catalyst](/images/section_18/35e43def864485beea7c4214ccd17518.avif)
 
 This graph compares potential energy diagrams for a single-step reaction in the presence and absence of a catalyst. The only effect of the catalyst is to lower the activation energy of the reaction. The catalyst does not affect the energy of the reactants or products (and thus does not affect Δ*E*).
 
@@ -2971,7 +2971,7 @@ An example of heterogeneous catalysis is the interaction of hydrogen gas with th
 
 Figure 14.27 Hydrogenation of Ethylene on a Heterogeneous Catalyst
 
-![Figure 14.27 Hydrogenation of Ethylene on a Heterogeneous Catalyst](/images/section_18/5c4905bdd0b1ea114a4cf29c46df190a.jpg)
+![Figure 14.27 Hydrogenation of Ethylene on a Heterogeneous Catalyst](/images/section_18/5c4905bdd0b1ea114a4cf29c46df190a.avif)
 
 When a molecule of hydrogen adsorbs to the catalyst surface, the H--H bond breaks, and new M--H bonds are formed. The individual H atoms are more reactive than gaseous H<sub>2</sub>. When a molecule of ethylene interacts with the catalyst surface, it reacts with the H atoms in a stepwise process to eventually produce ethane, which is released.
 
@@ -3057,7 +3057,7 @@ Table 14.9 Some Commercially Important Reactions that Employ Homogeneous Catalys
 
   -  
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/6226d2d55d301bb9aa5416b2c2bae4ea.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/6226d2d55d301bb9aa5416b2c2bae4ea.avif)
 
 - - hydroformylation
   - Rh/PR<sub>3</sub> complexes
@@ -3088,7 +3088,7 @@ Enzyme inhibitors[^chem-41] cause a decrease in the reaction rate of an enzyme-c
 
 Figure 14.28 A Catalytic Defense Mechanism
 
-![Figure 14.28 A Catalytic Defense Mechanism](/images/section_18/560391da8a4e4744eff3a4d009130b98.jpg)
+![Figure 14.28 A Catalytic Defense Mechanism](/images/section_18/560391da8a4e4744eff3a4d009130b98.avif)
 
 The scalding, foul-smelling spray emitted by this bombardier beetle is produced by the catalytic decomposition of H<sub>2</sub>O<sub>2</sub>.
 
@@ -3213,7 +3213,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 2.  In acid, nitriles hydrolyze to produce a carboxylic acid and ammonium ion. For example, acetonitrile, a substance used to extract fatty acids from fish liver oils, is hydrolyzed to acetic acid via the following reaction:
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/6d8d2a62963267afdb3d7e7303345615.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/6d8d2a62963267afdb3d7e7303345615.avif)
 
     Express the reaction rate in terms of changes in the concentrations of each reactant and each product with time.
 
@@ -3256,7 +3256,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 8.  ♦ L-Aspartic acid is an amino acid found in fossil bone. It can convert to a geometrically different form (D-aspartic acid) at 20°C, with a half-life corresponding to the conversion of L → D of 14,000--20,000 yr. If the temperature of an archaeological site is constant, then the extent of the conversion can be used to date fossils. In one such case, archaeologists dated the arrival of humans on the North American continent to be 20,000 yr ago, but the conversion of L-aspartic acid to D-aspartic acid in human fossils indicated that Paleo-Indians were living in California at least 48,000 yr ago. What would be the relative concentrations of the L- and D-forms that produced this result? Carbon-14 has a half-life of approximately 5730 yr. What percentage of the carbon-14 originally present would have been found in the bones?
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/7226cdd7ed38de0dd8c6ecca08734da6.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/7226cdd7ed38de0dd8c6ecca08734da6.avif)
 
     The technique described is frequently used in conjunction with radiocarbon dating. In cases where the results from the two techniques are in gross disagreement, what information can you get by comparing the two results?
 
@@ -3272,7 +3272,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 10. Lucite and Plexiglas are transparent polymers used as a glass substitute when a plastic material is preferred for safety. The compound used to synthesize Lucite and Plexiglas is methyl methacrylate, which is shown here. During the polymerization reaction, light produces a radical initiator from hydrogen peroxide (H<sub>2</sub>O<sub>2</sub> → 2HO·). Show the mechanism for the polymerization, being sure to include the initiation and propagation steps.
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/f8cf3ea1ad8fcce6fb2042460a207207.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/f8cf3ea1ad8fcce6fb2042460a207207.avif)
 
 11. ♦ At higher altitudes ozone is converted to O<sub>2</sub> by the reaction O + O<sub>3</sub> → 2O<sub>2</sub>, with a rate constant at 220 K of 6.8 × 10<sup>−16</sup> cm<sup>3</sup>·molecule<sup>−1</sup>·s<sup>−1</sup>.
 
@@ -3300,7 +3300,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 13. [Figure 14.27 \"Hydrogenation of Ethylene on a Heterogeneous Catalyst\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14-s08-s01-f01) illustrates the mechanism for the reduction of ethylene on a platinum surface to produce ethane. Industrially important silanes are synthesized using a related mechanism and are used to increase adhesion between layers of glass fiber and between layers of silicone rubber. Predict the products of the following reactions:
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/afc1270c253a48cd081aeff435dcda0d.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/afc1270c253a48cd081aeff435dcda0d.avif)
 
 14. ♦ In catalysis, if a molecule forms strong bonds to the catalyst, then the catalyst may become poisoned. Experiments on various catalysts showed the following results:
 
@@ -3320,7 +3320,7 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
 16. The chemical reactions in an organism can be controlled by regulating the activity of certain enzymes. Efficient regulation results in an enzyme being active only when it is needed. For example, if a cell needed histidine, the nine enzymes needed to synthesize histidine would all be active. If the cell had adequate histidine, however, those enzymes would be inactive. The following diagram illustrates a situation in which three amino acids (D, F, H) are all synthesized from a common species, A. The numbers above the arrows refer to the enzymes that catalyze each step. Which enzymes would need to be regulated to produce D? F? H?
 
-    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/c67048ae6ff784259910e39bf792e830.jpg)
+    ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/c67048ae6ff784259910e39bf792e830.avif)
 
 17. ♦ Because phosphorus-32 is incorporated into deoxyribonucleic acid (DNA), it can be used to detect DNA fragments. Consequently, it is used extensively in biological research, including the Human Genome Project, whose goal was to determine the complete sequence of human DNA. If you were to start with a 20 g sample of phosphorus that contained 10% <sup>32</sup>P by mass, converted it into DNA via several chemical steps that had an overall yield of 75% and took 25 days, and then incorporated it into bacteria and allowed them to grow for 5 more days, what mass of <sup>32</sup>P would be available for analysis at the end of this time?
 
@@ -3367,13 +3367,13 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 
     4.   
 
-        ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/54021c2919d7dd935e9d473506236558.jpg)
+        ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/54021c2919d7dd935e9d473506236558.avif)
 
     5.  Cl is a potent catalyst for ozone destruction because there is a large decrease in *E*<sub>*a*</sub> when Cl is present.
 
 12. 
 
-13. ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/0595a16c0b768032118396ad740d6ebb.jpg)
+13. ![Chemical illustration from Chapter 14: Chemical Kinetics](/images/section_18/0595a16c0b768032118396ad740d6ebb.avif)
 
 14. 
 

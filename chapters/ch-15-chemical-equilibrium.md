@@ -6,7 +6,7 @@
 
 In [Chapter 14 \"Chemical Kinetics\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14), we discussed the principles of chemical kinetics, which deal with the *rate of change*, or how quickly a given chemical reaction occurs. We now turn our attention to the *extent* to which a reaction occurs and how reaction conditions affect the final concentrations of reactants and products. For most of the reactions that we have discussed so far, you may have assumed that once reactants are converted to products, they are likely to remain that way. In fact, however, virtually all chemical reactions are *reversible* to some extent. That is, an opposing reaction occurs in which the products react, to a greater or lesser degree, to re-form the reactants. Eventually, the forward and reverse reaction rates become the same, and the system reaches chemical equilibrium[^chem-1], the point at which the composition of the system no longer changes with time.
 
-![A smoggy sunset in Shenzhen, China. The reaction of O 2 with N 2 at high temperature in an internal combustion engine produces small amounts of NO, which reacts with atmospheric O 2 to form NO 2 , an important component of smog. The reddish-brown color of NO 2 is responsible for the characteristic color of smog, as shown in this true-color photo.](/images/section_19/e4efdd13712b3d621790deb42ca6fe24.jpg)
+![A smoggy sunset in Shenzhen, China. The reaction of O 2 with N 2 at high temperature in an internal combustion engine produces small amounts of NO, which reacts with atmospheric O 2 to form NO 2 , an important component of smog. The reddish-brown color of NO 2 is responsible for the characteristic color of smog, as shown in this true-color photo.](/images/section_19/e4efdd13712b3d621790deb42ca6fe24.avif)
 
 **A smoggy sunset in Shenzhen, China.** The reaction of O<sub>2</sub> with N<sub>2</sub> at high temperature in an internal combustion engine produces small amounts of NO, which reacts with atmospheric O<sub>2</sub> to form NO<sub>2</sub>, an important component of smog. The reddish-brown color of NO<sub>2</sub> is responsible for the characteristic color of smog, as shown in this true-color photo.
 
@@ -50,7 +50,7 @@ Figure 15.1 The $\left. \text{N}_{2}\text{O}_{4}\text{(g)}\rightleftharpoons 2\t
 
 Figure 15.2 The Composition of N<sub>2</sub>O<sub>4</sub>/NO<sub>2</sub> Mixtures as a Function of Time at Room Temperature
 
-![Figure 15.2 The Composition of N 2 O 4 /NO 2 Mixtures as a Function of Time at Room Temperature](/images/section_19/d0c73b04e8ef3e4772f122542c3d7fd3.jpg)
+![Figure 15.2 The Composition of N 2 O 4 /NO 2 Mixtures as a Function of Time at Room Temperature](/images/section_19/d0c73b04e8ef3e4772f122542c3d7fd3.avif)
 
 \(a\) Initially, this idealized system contains 0.0500 M gaseous N<sub>2</sub>O<sub>4</sub> and no gaseous NO<sub>2</sub>. The concentration of N<sub>2</sub>O<sub>4</sub> decreases with time as the concentration of NO<sub>2</sub> increases. (b) Initially, this system contains 0.1000 M NO<sub>2</sub> and no N<sub>2</sub>O<sub>4</sub>. The concentration of NO<sub>2</sub> decreases with time as the concentration of N<sub>2</sub>O<sub>4</sub> increases. In both cases, the final concentrations of the substances are the same: \[N<sub>2</sub>O<sub>4</sub>\] = 0.0422 M and \[NO<sub>2</sub>\] = 0.0156 M at equilibrium.
 
@@ -60,7 +60,7 @@ Figure 15.2 The Composition of N<sub>2</sub>O<sub>4</sub>/NO<sub>2</sub> Mixture
 
 Figure 15.3 The Forward and Reverse Reaction Rates as a Function of Time for the $\left. \text{N}_{2}\text{O}_{4}\text{(g)}\rightleftharpoons 2\text{NO}_{2}\text{(g)} \right.$ System Shown in Part (b) in [Figure 15.2 \"The Composition of N\"](/chapters/ch-15-chemical-equilibrium.md#src-averill-1-0-ch15-s01-f02)
 
-![Figure 15.3 The Forward and Reverse Reaction Rates as a Function of Time for the N 2 O 4 (g) ⇌ 2 NO 2 (g) System Shown in Part (b) in Figure 15.2 \"The Composition of N\"](/images/section_19/a1b65e2c724a754f131961a5d6ce15ea.jpg)
+![Figure 15.3 The Forward and Reverse Reaction Rates as a Function of Time for the N 2 O 4 (g) ⇌ 2 NO 2 (g) System Shown in Part (b) in Figure 15.2 \"The Composition of N\"](/images/section_19/a1b65e2c724a754f131961a5d6ce15ea.avif)
 
 The rate of dimerization of NO<sub>2</sub> (reverse reaction) decreases rapidly with time, as expected for a second-order reaction. Because the initial concentration of N<sub>2</sub>O<sub>4</sub> is zero, the rate of the dissociation reaction (forward reaction) at *t* = 0 is also zero. As the dimerization reaction proceeds, the N<sub>2</sub>O<sub>4</sub> concentration increases, and its rate of dissociation also increases. Eventually the rates of the two reactions are equal: chemical equilibrium has been reached, and the concentrations of N<sub>2</sub>O<sub>4</sub> and NO<sub>2</sub> no longer change.
 
@@ -74,7 +74,7 @@ At equilibrium, the forward reaction rate is equal to the reverse reaction rate.
 
 The three reaction systems (1, 2, and 3) depicted in the accompanying illustration can all be described by the equation $\left. 2\text{A}\rightleftharpoons\text{B,} \right.$ where the blue circles are A and the purple ovals are B. Each set of panels shows the changing composition of one of the three reaction mixtures as a function of time. Which system took the longest to reach chemical equilibrium?
 
-![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/dc1b57709d1ec0dbb76b227810c3b37f.jpg)
+![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/dc1b57709d1ec0dbb76b227810c3b37f.avif)
 
 **Given:** three reaction systems
 
@@ -92,7 +92,7 @@ Exercise
 
 In the following illustration, A is represented by blue circles, B by purple squares, and C by orange ovals; the equation for the reaction is A + B ⇌ C. The sets of panels represent the compositions of three reaction mixtures as a function of time. Which, if any, of the systems shown has reached equilibrium?
 
-![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/a4bb1e9a49e06f8d383f83e44634e2e4.jpg)
+![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/a4bb1e9a49e06f8d383f83e44634e2e4.avif)
 
 **Answer:** system 2
 
@@ -332,7 +332,7 @@ The equilibrium constant expression for this reaction is \[HD\]<sup>2</sup>/\[H<
 
 Figure 15.4 The Relationship between the Composition of the Mixture at Equilibrium and the Magnitude of the Equilibrium Constant
 
-![Figure 15.4 The Relationship between the Composition of the Mixture at Equilibrium and the Magnitude of the Equilibrium Constant](/images/section_19/4c3fe729065c722add5d25e5733efaa5.jpg)
+![Figure 15.4 The Relationship between the Composition of the Mixture at Equilibrium and the Magnitude of the Equilibrium Constant](/images/section_19/4c3fe729065c722add5d25e5733efaa5.avif)
 
 The larger the *K*, the farther the reaction proceeds to the right before equilibrium is reached, and the greater the ratio of products to reactants at equilibrium.
 
@@ -634,7 +634,7 @@ Although the concentrations of pure liquids or solids are not written explicitly
 
 Figure 15.5 Effect of the Amount of Solid Present on Equilibrium in a Heterogeneous Solid--Gas System
 
-![Figure 15.5 Effect of the Amount of Solid Present on Equilibrium in a Heterogeneous Solid--Gas System](/images/section_19/600c48a808a5321af033e29364d567ca.jpg)
+![Figure 15.5 Effect of the Amount of Solid Present on Equilibrium in a Heterogeneous Solid--Gas System](/images/section_19/600c48a808a5321af033e29364d567ca.avif)
 
 In the system, the equilibrium composition of the gas phase at a given temperature, 1000 K in this case, is the same whether a small amount of solid carbon (left) or a large amount (right) is present.
 
@@ -1042,7 +1042,7 @@ $$K = \frac{\text{[isobutane]}}{\lbrack n\text{-butane}\rbrack} = \frac{0.041\ \
 
 Thus the equilibrium constant for the reaction as written is 2.6.
 
-![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/f1bc84a1939ed610725b2ad892662bf3.jpg)
+![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/f1bc84a1939ed610725b2ad892662bf3.avif)
 
 ### Example 8
 
@@ -1277,7 +1277,7 @@ To describe how to calculate equilibrium concentrations from an equilibrium cons
 
 ````````
 
-![The original laboratory apparatus designed by Fritz Haber and Robert Le Rossignol in 1908 for synthesizing ammonia from its elements. A metal catalyst bed, where ammonia was produced, is in the large cylinder at the left. The Haber-Bosch process used for the industrial production of ammonia uses essentially the same process and components but on a ](/images/section_19/99a6875c5be90ed5e7dbad63ce5ec13e.jpg)
+![The original laboratory apparatus designed by Fritz Haber and Robert Le Rossignol in 1908 for synthesizing ammonia from its elements. A metal catalyst bed, where ammonia was produced, is in the large cylinder at the left. The Haber-Bosch process used for the industrial production of ammonia uses essentially the same process and components but on a ](/images/section_19/99a6875c5be90ed5e7dbad63ce5ec13e.avif)
 
 **The original laboratory apparatus designed by Fritz Haber and Robert Le Rossignol in 1908 for synthesizing ammonia from its elements.** A metal catalyst bed, where ammonia was produced, is in the large cylinder at the left. The Haber-Bosch process used for the industrial production of ammonia uses essentially the same process and components but on a much larger scale. Unfortunately, Haber's process enabled Germany to prolong World War I when German supplies of nitrogen compounds, which were used for explosives, had been exhausted in 1914.
 
@@ -1873,7 +1873,7 @@ Comparing the magnitudes of *Q* and *K* enables us to determine whether a reacti
 
 Figure 15.6 Two Different Ways of Illustrating How the Composition of a System Will Change Depending on the Relative Values of *Q* and *K*
 
-![Figure 15.6 Two Different Ways of Illustrating How the Composition of a System Will Change Depending on the Relative Values of Q and K](/images/section_19/363e179d0ef4795d4644a4c710caf2d4.jpg)
+![Figure 15.6 Two Different Ways of Illustrating How the Composition of a System Will Change Depending on the Relative Values of Q and K](/images/section_19/363e179d0ef4795d4644a4c710caf2d4.avif)
 
 \(a\) Both *Q* and *K* are plotted as points along a number line: the system will always react in the way that causes *Q* to approach *K*. (b) The change in the composition of a system with time is illustrated for systems with initial values of *Q* \> *K*, *Q* \< *K*, and *Q* = *K*.
 
@@ -1943,7 +1943,7 @@ Because PbCO<sub>3</sub> and PbO are solids, the equilibrium constant is simply 
 
 Figure 15.7 The Concentration of Gaseous CO<sub>2</sub> in a Closed System at Equilibrium as a Function of the Amount of Solid PbCO<sub>3</sub> Added
 
-![Figure 15.7 The Concentration of Gaseous CO 2 in a Closed System at Equilibrium as a Function of the Amount of Solid PbCO 3 Added](/images/section_19/2511769e1d823ae493d4de8c4acc2adc.jpg)
+![Figure 15.7 The Concentration of Gaseous CO 2 in a Closed System at Equilibrium as a Function of the Amount of Solid PbCO 3 Added](/images/section_19/2511769e1d823ae493d4de8c4acc2adc.avif)
 
 Initially the concentration of CO<sub>2</sub>(g) increases linearly with the amount of solid PbCO<sub>3</sub> added, as PbCO<sub>3</sub> decomposes to CO<sub>2</sub>(g) and solid PbO. Once the CO<sub>2</sub> concentration reaches the value that corresponds to the equilibrium concentration, however, adding more solid PbCO<sub>3</sub> has no effect on \[CO<sub>2</sub>\], as long as the temperature remains constant.
 
@@ -1961,7 +1961,7 @@ and the equilibrium constant *K* is \[H<sub>2</sub>O\]/\[H<sub>2</sub>\]. If \[H
 
 Figure 15.8 The Concentration of Water Vapor versus the Concentration of Hydrogen for the $\left. \text{CdO(s)} + \text{H}_{2}\text{(g)}\rightleftharpoons\text{Cd(s)} + \text{H}_{2}\text{O(g)} \right.$ System at Equilibrium
 
-![Figure 15.8 The Concentration of Water Vapor versus the Concentration of Hydrogen for the CdO(s) + H 2 (g) ⇌ Cd(s) + H 2 O(g) System at Equilibrium](/images/section_19/c97959bf1c35e5dd555de26d144319fa.jpg)
+![Figure 15.8 The Concentration of Water Vapor versus the Concentration of Hydrogen for the CdO(s) + H 2 (g) ⇌ Cd(s) + H 2 O(g) System at Equilibrium](/images/section_19/c97959bf1c35e5dd555de26d144319fa.avif)
 
 For any equilibrium concentration of H<sub>2</sub>O(g), there is only one equilibrium concentration of H<sub>2</sub>(g). Because the magnitudes of the two concentrations are directly proportional, a large \[H<sub>2</sub>O\] at equilibrium requires a large \[H<sub>2</sub>\] and vice versa. In this case, the slope of the line is equal to *K*.
 
@@ -1979,7 +1979,7 @@ For this system, *K* is equal to the product of the concentrations of the two pr
 
 Figure 15.9 The Concentration of NH<sub>3</sub>(g) versus the Concentration of HI(g) for the $\left. \text{NH}_{4}\text{I(s)}\rightleftharpoons\text{NH}_{3}\text{(g)} + \text{HI(g)} \right.$ System at Equilibrium
 
-![Figure 15.9 The Concentration of NH 3 (g) versus the Concentration of HI(g) for the NH 4 I(s) ⇌ NH 3 (g) + HI(g) System at Equilibrium](/images/section_19/423b144a0c9c64bcb73161b3fd5b30af.jpg)
+![Figure 15.9 The Concentration of NH 3 (g) versus the Concentration of HI(g) for the NH 4 I(s) ⇌ NH 3 (g) + HI(g) System at Equilibrium](/images/section_19/423b144a0c9c64bcb73161b3fd5b30af.avif)
 
 Only one equilibrium concentration of NH<sub>3</sub>(g) is possible for any given equilibrium concentration of HI(g). In this case, the two are inversely proportional. Thus a large \[HI\] at equilibrium requires a small \[NH<sub>3</sub>\] at equilibrium and vice versa.
 
@@ -2193,7 +2193,7 @@ The system reaches equilibrium, with *K* = \[I<sub>2</sub>\]. If we add more CCl
 
 Figure 15.10 The Concentration of Dissolved I<sub>2</sub> as a Function of Time Following the Addition of More Solvent to a Saturated Solution in Contact with Excess Solid I<sub>2</sub>
 
-![Figure 15.10 The Concentration of Dissolved I 2 as a Function of Time Following the Addition of More Solvent to a Saturated Solution in Contact with Excess Solid I 2](/images/section_19/754237e90b84cba7fa3450a003e85131.jpg)
+![Figure 15.10 The Concentration of Dissolved I 2 as a Function of Time Following the Addition of More Solvent to a Saturated Solution in Contact with Excess Solid I 2](/images/section_19/754237e90b84cba7fa3450a003e85131.avif)
 
 The concentration of I<sub>2</sub> decreases initially due to dilution but returns to its original value as long as solid I<sub>2</sub> is present.
 
@@ -2217,7 +2217,7 @@ Thus *Q*<sub>p</sub> \< *K*<sub>p</sub>, which tells us that the ratio of produc
 
 Figure 15.11 The Partial Pressures of H<sub>2</sub>, N<sub>2</sub>, and NH<sub>3</sub> as a Function of Time Following the Addition of More H<sub>2</sub> to an Equilibrium Mixture
 
-![Figure 15.11 The Partial Pressures of H 2 , N 2 , and NH 3 as a Function of Time Following the Addition of More H 2 to an Equilibrium Mixture](/images/section_19/5b402f182deffa6390a1c5419a53794b.jpg)
+![Figure 15.11 The Partial Pressures of H 2 , N 2 , and NH 3 as a Function of Time Following the Addition of More H 2 to an Equilibrium Mixture](/images/section_19/5b402f182deffa6390a1c5419a53794b.avif)
 
 Some of the added hydrogen is consumed by reacting with nitrogen to produce more ammonia, allowing the system to reach a new equilibrium composition.
 
@@ -2235,7 +2235,7 @@ $$Q = \frac{\lbrack\text{CH}_{4}\rbrack\lbrack\text{H}_{2}\text{O}\rbrack}{\text
 
 Regardless of the magnitude of *K*, if either H<sub>2</sub>O or CH<sub>4</sub> can be removed from the reaction mixture so that \[H<sub>2</sub>O\] or \[CH<sub>4</sub>\] is approximately zero, then *Q* ≈ 0. In other words, when product is removed, the system is stressed (*Q* \<\< *K*), and more product will form to counter the stress. Because water (bp = 100°C) is much less volatile than methane, hydrogen, or carbon monoxide (all of which have boiling points below −100°C), passing the gaseous reaction mixture through a cold coil will cause the water vapor to condense to a liquid that can be drawn off. Continuing to remove water from the system forces the reaction to the right as the system attempts to equilibrate, thus enriching the reaction mixture in methane. This technique, referred to as *driving a reaction to completion*, can be used to force a reaction to completion even if *K* is relatively small. For example, esters are usually synthesized by removing water. The products of the condensation reaction are shown here. In [Chapter 19 \"Electrochemistry\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19), we will describe the thermodynamic basis for the change in the equilibrium position caused by changes in the concentrations of reaction components.
 
-![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/35b4a4a66d34b6089071801a5cae54d3.jpg)
+![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/35b4a4a66d34b6089071801a5cae54d3.avif)
 
 ### Example 16
 
@@ -2752,7 +2752,7 @@ Because the reaction converts 4 mol of gaseous reactants to only 2 mol of gaseou
 
 Figure 15.14 Effect of Temperature and Pressure on the Equilibrium Composition of Two Systems that Originally Contained a 3:1 Mixture of Hydrogen and Nitrogen
 
-![Figure 15.14 Effect of Temperature and Pressure on the Equilibrium Composition of Two Systems that Originally Contained a 3:1 Mixture of Hydrogen and Nitrogen](/images/section_19/211cff3acba3d1a9096cca4030cc0c2f.jpg)
+![Figure 15.14 Effect of Temperature and Pressure on the Equilibrium Composition of Two Systems that Originally Contained a 3:1 Mixture of Hydrogen and Nitrogen](/images/section_19/211cff3acba3d1a9096cca4030cc0c2f.avif)
 
 At all temperatures, the total pressure in the systems was initially either 4 atm (purple curves) or 200 atm (green curves). Note the dramatic *decrease* in the proportion of NH<sub>3</sub> at equilibrium at higher temperatures in both cases, as well as the large *increase* in the proportion of NH<sub>3</sub> at equilibrium at any temperature for the system at higher pressure (green) versus lower pressure (purple). Commercial plants that use the Haber-Bosch process to synthesize ammonia on an industrial scale operate at temperatures of 400°C--530°C (indicated by the darker gray band) and total pressures of 130--330 atm.
 
@@ -2762,7 +2762,7 @@ Because of the low value of the equilibrium constant at high temperatures (e.g.,
 
 Figure 15.15 A Schematic Diagram of an Industrial Plant for the Production of Ammonia via the Haber-Bosch Process
 
-![Figure 15.15 A Schematic Diagram of an Industrial Plant for the Production of Ammonia via the Haber-Bosch Process](/images/section_19/81d2032d74e0bee25e273550765c80d7.jpg)
+![Figure 15.15 A Schematic Diagram of an Industrial Plant for the Production of Ammonia via the Haber-Bosch Process](/images/section_19/81d2032d74e0bee25e273550765c80d7.avif)
 
 A 3:1 mixture of gaseous H<sub>2</sub> and N<sub>2</sub> is compressed to 130--330 atm, heated to 400°C--530°C, and passed over an Fe<sub>2</sub>O<sub>3</sub>/K<sub>2</sub>O catalyst, which results in partial conversion to gaseous NH<sub>3</sub>. The resulting mixture of gaseous NH<sub>3</sub>, H<sub>2</sub>, and N<sub>2</sub> is passed through a heat exchanger, which uses the hot gases to prewarm recycled N<sub>2</sub> and H<sub>2</sub>, and a condenser to cool the NH<sub>3</sub>, giving a liquid that is readily separated from unreacted N<sub>2</sub> and H<sub>2</sub>. (Although the normal boiling point of NH<sub>3</sub> is −33°C, the boiling point increases rapidly with increasing pressure, to 20°C at 8.5 atm and 126°C at 100 atm.) The unreacted N<sub>2</sub> and H<sub>2</sub> are recycled to form more NH<sub>3</sub>.
 
@@ -2786,7 +2786,7 @@ $$\left. \text{CH}_{\text{2}}\text{=CHCH}_{\text{3}}\text{(g)} + \frac{9}{2}\tex
 
 Equation 15.45
 
-$$\left. 2\text{NH}_{3}\text{(g)} + 3\text{O}_{2}\text{(g)}\rightleftharpoons\text{N}_{2}\text{(g)} + 6\text{H}_{2}\text{O(g)}\quad\Delta H{^\circ} = - 1359.2\text{~kJ/mol,~}K = 4.4 \times 10^{234} \right.$$ ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/87ac5c7cde2a4717efae38b1f95fc1bf.jpg)
+$$\left. 2\text{NH}_{3}\text{(g)} + 3\text{O}_{2}\text{(g)}\rightleftharpoons\text{N}_{2}\text{(g)} + 6\text{H}_{2}\text{O(g)}\quad\Delta H{^\circ} = - 1359.2\text{~kJ/mol,~}K = 4.4 \times 10^{234} \right.$$ ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/87ac5c7cde2a4717efae38b1f95fc1bf.avif)
 
 In fact, the formation of acrylonitrile in [Equation 15.43](/chapters/ch-15-chemical-equilibrium.md#src-averill-1-0-ch15-s06-eq02) is accompanied by the release of approximately 760 kJ/mol of heat due to partial combustion of propene during the reaction.
 
@@ -2971,7 +2971,7 @@ Use the quadratic formula to solve for *x* in each equation. Report your answers
 
 2.  Many hydroxy acids form lactones (cyclic esters) that contain a 5- or 6-membered ring. Common hydroxy acids found in nature are glycolic acid, a constituent of cane sugar juice; lactic acid, which has the characteristic odor and taste of sour milk; and citric acid, found in fruit juices. The general reaction for lactone formation can be written as follows:
 
-    $$\left. \text{hydroxy~acid}\rightleftharpoons\text{lactone} + \text{H}_{2}\text{O} \right.$$ ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/65d35f72e9c445ceeb4b9b1df9f83835.jpg)
+    $$\left. \text{hydroxy~acid}\rightleftharpoons\text{lactone} + \text{H}_{2}\text{O} \right.$$ ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/65d35f72e9c445ceeb4b9b1df9f83835.avif)
 
     Use the information in the following table to calculate the equilibrium constant for lactone formation for each hydroxy acid given and determine which ring size is most stable.
 
@@ -3021,7 +3021,7 @@ Use the quadratic formula to solve for *x* in each equation. Report your answers
 
 5.  ♦ Chloral hydrate, a sedative commonly referred to as "knockout drops," is in equilibrium with trichloroacetaldehyde in highly concentrated aqueous solutions:
 
-    ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/797e057e6bfbb0c7d93cbebe013e5003.jpg)
+    ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/797e057e6bfbb0c7d93cbebe013e5003.avif)
 
     The equilibrium constant for this reaction as written is 3 × 10<sup>4</sup>. Are the products or the reactants favored? Write an equilibrium expression for this reaction. How could you drive this reaction to completion?
 
@@ -3029,7 +3029,7 @@ Use the quadratic formula to solve for *x* in each equation. Report your answers
 
 7.  ♦ Hemoglobin transports oxygen from the lungs to the capillaries and consists of four subunits, each capable of binding a single molecule of O<sub>2</sub>. In the lungs, $P_{\text{O}_{2}}$ is relatively high (100 mmHg), so hemoglobin becomes nearly saturated with O<sub>2</sub>. In the tissues, however, $P_{\text{O}_{2}}$ is relatively low (40 mmHg), so hemoglobin releases about half of its bound oxygen. Myoglobin, a protein in muscle, resembles a single subunit of hemoglobin. The plots show the percent O<sub>2</sub> saturation versus $P_{\text{O}_{2}}$ for hemoglobin and myoglobin. Based on these plots, which molecule has the higher affinity for oxygen? What advantage does hemoglobin have over myoglobin as the oxygen transporter? Why is it advantageous to have myoglobin in muscle tissue? Use equilibrium to explain why it is more difficult to exercise at high altitudes where the partial pressure of oxygen is lower.
 
-    ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/d1f46d279fa6d10825f9940828806532.jpg)
+    ![Chemical illustration from Chapter 15: Chemical Equilibrium](/images/section_19/d1f46d279fa6d10825f9940828806532.avif)
 
 8.  ♦ Sodium sulfate is widely used in the recycling industry as well as in the detergent and glass industries. This compound combines with H<sub>2</sub>SO<sub>4</sub> via $\left. \text{Na}_{2}\text{SO}_{4}\text{(s)} + \text{H}_{2}\text{SO}_{4}\text{(g)}\rightleftharpoons\text{2NaHSO}_{4}\text{(s)}\text{.} \right.$ Sodium hydrogen sulfate is used as a cleaning agent because it is water soluble and acidic.
 

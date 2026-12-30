@@ -186,7 +186,7 @@ For any neutral solution, pH + pOH = 14.00 (at 25°C) and $\text{pH} = \frac{1}{
 
 Figure 16.1 The Inverse Relationship between the pH and pOH Scales
 
-![Figure 16.1 The Inverse Relationship between the pH and pOH Scales](/images/section_20/4d72bb2e90588a73f5bba9314bdf1abb.jpg)
+![Figure 16.1 The Inverse Relationship between the pH and pOH Scales](/images/section_20/4d72bb2e90588a73f5bba9314bdf1abb.avif)
 
 As pH decreases, \[H<sup>+</sup>\] and the acidity increase. As pOH increases, \[OH<sup>−</sup>\] and the basicity decrease. Common substances have pH values that range from extremely acidic to extremely basic.
 
@@ -413,21 +413,21 @@ All acid--base reactions contain *two* conjugate acid--base pairs.
 
 ````````````
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/13307049a0af1fc2a8588ee638396963.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/13307049a0af1fc2a8588ee638396963.avif)
 
 Similarly, in the reaction of acetic acid with water, acetic acid donates a proton to water, which acts as the base. In the reverse reaction, H<sub>3</sub>O<sup>+</sup> is the acid that donates a proton to the acetate ion, which acts as the base. Once again, we have two conjugate acid--base pairs: the parent acid and its conjugate base (CH<sub>3</sub>CO<sub>2</sub>H/CH<sub>3</sub>CO<sub>2</sub><sup>−</sup>) and the parent base and its conjugate acid (H<sub>3</sub>O<sup>+</sup>/H<sub>2</sub>O).
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/0976fc4b1971263ab1f1bf651617f1a6.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/0976fc4b1971263ab1f1bf651617f1a6.avif)
 
 In the reaction of ammonia with water to give ammonium ions and hydroxide ions ([Equation 16.3](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s01-s01-eq03)), ammonia acts as a base by accepting a proton from a water molecule, which in this case means that water is acting as an acid. In the reverse reaction, an ammonium ion acts as an acid by donating a proton to a hydroxide ion, and the hydroxide ion acts as a base. The conjugate acid--base pairs for this reaction are NH<sub>4</sub><sup>+</sup>/NH<sub>3</sub> and H<sub>2</sub>O/OH<sup>−</sup>. Some common conjugate acid--base pairs are shown in [Figure 16.2 \"The Relative Strengths of Some Common Conjugate Acid--Base Pairs\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s01-f01).
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/d74ff3bb2b8f11ddd4804cc71e8fcb32.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/d74ff3bb2b8f11ddd4804cc71e8fcb32.avif)
 
 (src-averill-1-0-ch16-s02-s01-f01)=
 
 Figure 16.2 The Relative Strengths of Some Common Conjugate Acid--Base Pairs
 
-![Figure 16.2 The Relative Strengths of Some Common Conjugate Acid--Base Pairs](/images/section_20/eec51e5746bb3b13108029410ecf1f45.jpg)
+![Figure 16.2 The Relative Strengths of Some Common Conjugate Acid--Base Pairs](/images/section_20/eec51e5746bb3b13108029410ecf1f45.avif)
 
 The strongest acids are at the bottom left, and the strongest bases are at the top right. The conjugate base of a strong acid is a very weak base, and, conversely, the conjugate acid of a strong base is a very weak acid.
 
@@ -803,7 +803,7 @@ The conjugate base of a strong acid is a weak base and vice versa.
 
 We can use the relative strengths of acids and bases to predict the direction of an acid--base reaction by following a single rule: *an acid--base equilibrium always favors the side with the weaker acid and base, as indicated by these arrows*:
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/bd4db789e7fecd8a05a4f274ad96b6f6.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/bd4db789e7fecd8a05a4f274ad96b6f6.avif)
 
 In an acid--base reaction, the proton always reacts with the stronger base.
 
@@ -817,7 +817,7 @@ In contrast, acetic acid is a weak acid, and water is a weak base. Consequently,
 
 Figure 16.3
 
-![Chemical equilibrium: CH₃CO₂H(aq) + H₂O(l) ⇌ H₃O⁺(aq) + CH₃CO₂⁻(aq), with the longer arrow pointing left.](/images/section_20/d98649471847a012b4ccef5481f06775.jpg)
+![Chemical equilibrium: CH₃CO₂H(aq) + H₂O(l) ⇌ H₃O⁺(aq) + CH₃CO₂⁻(aq), with the longer arrow pointing left.](/images/section_20/d98649471847a012b4ccef5481f06775.avif)
 
  
 
@@ -825,7 +825,7 @@ Similarly, in the reaction of ammonia with water, the hydroxide ion is a strong 
 
 Figure 16.4
 
-![Chemical equilibrium: H₂O(l) + NH₃(aq) ⇌ NH₄⁺(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/1418edf1ed4c6e6213e768b770d4280b.jpg)
+![Chemical equilibrium: H₂O(l) + NH₃(aq) ⇌ NH₄⁺(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/1418edf1ed4c6e6213e768b770d4280b.avif)
 
  
 
@@ -919,7 +919,7 @@ As you learned in [Chapter 4 \"Reactions in Aqueous Solution\"](/chapters/ch-04-
 
 Figure 16.5
 
-![Chemical equilibrium: H₂SO₄(aq) ⇌ HSO₄⁻(aq) + H⁺(aq), with the longer arrow pointing right and pKa = −2.](/images/section_20/3f2430dc46ca197d55635a0334f5ae11.jpg)
+![Chemical equilibrium: H₂SO₄(aq) ⇌ HSO₄⁻(aq) + H⁺(aq), with the longer arrow pointing right and pKa = −2.](/images/section_20/3f2430dc46ca197d55635a0334f5ae11.avif)
 
  
 
@@ -980,13 +980,13 @@ Identify the conjugate acid--base pairs in each reaction. Then refer to [Table 1
 
 1.  The conjugate acid--base pairs are NH<sub>4</sub><sup>+</sup>/NH<sub>3</sub> and HPO<sub>4</sub><sup>2−</sup>/PO<sub>4</sub><sup>3−</sup>. According to [Table 16.2 \"Values of \"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s02-t01) and [Table 16.3 \"Values of \"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s02-t02), NH<sub>4</sub><sup>+</sup> is a stronger acid (p*K*<sub>a</sub> = 9.25) than HPO<sub>4</sub><sup>2−</sup> (p*K*<sub>a</sub> = 12.32), and PO<sub>4</sub><sup>3−</sup> is a stronger base (p*K*<sub>b</sub> = 1.68) than NH<sub>3</sub> (p*K*<sub>b</sub> = 4.75). The equilibrium will therefore lie to the right, favoring the formation of the weaker acid--base pair:
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/e10ca2d1c7852ba9f6ff27b50994ddb2.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/e10ca2d1c7852ba9f6ff27b50994ddb2.avif)
 
      
 
 2.  The conjugate acid--base pairs are CH<sub>3</sub>CH<sub>2</sub>CO<sub>2</sub>H/CH<sub>3</sub>CH<sub>2</sub>CO<sub>2</sub><sup>−</sup> and HCN/CN<sup>−</sup>. According to [Table 16.2 \"Values of \"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s02-t01), HCN is a weak acid (p*K*<sub>a</sub> = 9.21) and CN<sup>−</sup> is a moderately weak base (p*K*<sub>b</sub> = 4.79). Propionic acid (CH<sub>3</sub>CH<sub>2</sub>CO<sub>2</sub>H) is not listed in [Table 16.2 \"Values of \"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s02-t01), however. In a situation like this, the best approach is to look for a similar compound whose acid--base properties *are* listed. For example, propionic acid and acetic acid are identical except for the groups attached to the carbon atom of the carboxylic acid (−CH<sub>2</sub>CH<sub>3</sub> versus −CH<sub>3</sub>), so we might expect the two compounds to have similar acid--base properties. In particular, we would expect the p*K*<sub>a</sub> of propionic acid to be similar in magnitude to the p*K*<sub>a</sub> of acetic acid. (In fact, the p*K*<sub>a</sub> of propionic acid is 4.87, compared to 4.76 for acetic acid, which makes propionic acid a slightly weaker acid than acetic acid.) Thus propionic acid should be a significantly stronger acid than HCN. Because the stronger acid forms the weaker conjugate base, we predict that cyanide will be a stronger base than propionate. The equilibrium will therefore lie to the right, favoring the formation of the weaker acid--base pair:
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/adadbce193f4b702f22c2f57f7788950.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/adadbce193f4b702f22c2f57f7788950.avif)
 
 Exercise
 
@@ -1016,7 +1016,7 @@ Now let\'s compare this behavior to the behavior of aqueous solutions of potassi
 
 Figure 16.8
 
-![Chemical equilibrium: CN⁻(aq) + H₂O(l) ⇌ HCN(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/3915c7352e2c61241a7dfd8ef207a08c.jpg)
+![Chemical equilibrium: CN⁻(aq) + H₂O(l) ⇌ HCN(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/3915c7352e2c61241a7dfd8ef207a08c.avif)
 
  
 
@@ -1024,7 +1024,7 @@ Figure 16.8
 
 Figure 16.9
 
-![Chemical equilibrium: CH₃CO₂⁻(aq) + H₂O(l) ⇌ CH₃CO₂H(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/32e234e7e5427cf3447063e5de4989dc.jpg)
+![Chemical equilibrium: CH₃CO₂⁻(aq) + H₂O(l) ⇌ CH₃CO₂H(aq) + OH⁻(aq), with the longer arrow pointing left.](/images/section_20/32e234e7e5427cf3447063e5de4989dc.avif)
 
  
 
@@ -1036,13 +1036,13 @@ In contrast, the conjugate acid of a weak base should be a weak acid ([Figure 16
 
 Figure 16.10
 
-![Chemical equilibrium: NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/4a509d4d27b946cd643fc195142fbc2e.jpg)
+![Chemical equilibrium: NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/4a509d4d27b946cd643fc195142fbc2e.avif)
 
  
 
 Figure 16.11
 
-![Chemical equilibrium: C₅H₅NH⁺(aq) + H₂O(l) ⇌ C₅H₅N(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/533c2455e62e5e3ea775f43b4d0b2eeb.jpg)
+![Chemical equilibrium: C₅H₅NH⁺(aq) + H₂O(l) ⇌ C₅H₅N(aq) + H₃O⁺(aq), with the longer arrow pointing left.](/images/section_20/533c2455e62e5e3ea775f43b4d0b2eeb.avif)
 
  
 
@@ -1052,7 +1052,7 @@ What happens with aqueous solutions of a salt such as ammonium acetate, where bo
 
 Solutions of simple salts of metal ions can also be acidic, even though a metal ion cannot donate a proton directly to water to produce H<sub>3</sub>O<sup>+</sup>. Instead, a metal ion can act as a Lewis acid and interact with water, a Lewis base, by coordinating to a lone pair of electrons on the oxygen atom to form a hydrated metal ion (part (a) in [Figure 16.12 \"Effect of a Metal Ion on the Acidity of Water\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s05-f01)), as discussed in [Chapter 4 \"Reactions in Aqueous Solution\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04). A water molecule coordinated to a metal ion is more acidic than a free water molecule for two reasons. First, repulsive electrostatic interactions between the positively charged metal ion and the partially positively charged hydrogen atoms of the coordinated water molecule make it easier for the coordinated water to lose a proton.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/b6d354f5baefcb11543469e06c0a47ff.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/b6d354f5baefcb11543469e06c0a47ff.avif)
 
 Second, the positive charge on the Al<sup>3+</sup> ion attracts electron density from the oxygen atoms of the water molecules, which decreases the electron density in the O--H bonds, as shown in part (b) in [Figure 16.12 \"Effect of a Metal Ion on the Acidity of Water\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s02-s05-f01). With less electron density between the O atoms and the H atoms, the O--H bonds are weaker than in a free H<sub>2</sub>O molecule, making it easier to lose a H<sup>+</sup> ion.
 
@@ -1060,7 +1060,7 @@ Second, the positive charge on the Al<sup>3+</sup> ion attracts electron density
 
 Figure 16.12 Effect of a Metal Ion on the Acidity of Water
 
-![Figure 16.12 Effect of a Metal Ion on the Acidity of Water](/images/section_20/cd0e612043ae85f5c1b619e49c829be9.jpg)
+![Figure 16.12 Effect of a Metal Ion on the Acidity of Water](/images/section_20/cd0e612043ae85f5c1b619e49c829be9.avif)
 
 \(a\) Reaction of the metal ion Al<sup>3+</sup> with water to form the hydrated metal ion is an example of a Lewis acid--base reaction. (b) The positive charge on the aluminum ion attracts electron density from the oxygen atoms, which shifts electron density away from the O--H bonds. The decrease in electron density weakens the O--H bonds in the water molecules and makes it easier for them to lose a proton.
 
@@ -1073,7 +1073,7 @@ The magnitude of this effect depends on the following two factors ([Figure 16.13
 
 Figure 16.13 The Effect of the Charge and Radius of a Metal Ion on the Acidity of a Coordinated Water Molecule
 
-![Figure 16.13 The Effect of the Charge and Radius of a Metal Ion on the Acidity of a Coordinated Water Molecule](/images/section_20/ccc1cbbe597dfda4813d5854f16e76b8.jpg)
+![Figure 16.13 The Effect of the Charge and Radius of a Metal Ion on the Acidity of a Coordinated Water Molecule](/images/section_20/ccc1cbbe597dfda4813d5854f16e76b8.avif)
 
 The contours show the electron density on the O atoms and the H atoms in both a free water molecule (left) and water molecules coordinated to Na<sup>+</sup>, Mg<sup>2+</sup>, and Al<sup>3+</sup> ions. These contour maps demonstrate that the smallest, most highly charged metal ion (Al<sup>3+</sup>) causes the greatest decrease in electron density of the O--H bonds of the water molecule. Due to this effect, the acidity of hydrated metal ions increases as the charge on the metal ion increases and its radius decreases.
 
@@ -1125,7 +1125,7 @@ Predict whether aqueous solutions of these compounds are acidic, basic, or neutr
 
 2.  **A** The Cr<sup>3+</sup> ion is a relatively highly charged metal cation that should behave similarly to the Al<sup>3+</sup> ion and form the \[Cr(H<sub>2</sub>O)<sub>6</sub>\]<sup>3+</sup> complex, which will behave as a weak acid:
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/5c666c1597c1833dc689a6022dd8a9bb.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/5c666c1597c1833dc689a6022dd8a9bb.avif)
 
      
 
@@ -1432,7 +1432,7 @@ Because oxygen is the second most electronegative element, adding terminal oxyge
 
 Figure 16.14 The Relationship between the Acid Strengths of the Oxoacids of Chlorine and the Electron Density on the O--H Unit
 
-![Figure 16.14 The Relationship between the Acid Strengths of the Oxoacids of Chlorine and the Electron Density on the O--H Unit](/images/section_20/cbfd507c1a19b98db1f5201e5ab728ed.jpg)
+![Figure 16.14 The Relationship between the Acid Strengths of the Oxoacids of Chlorine and the Electron Density on the O--H Unit](/images/section_20/cbfd507c1a19b98db1f5201e5ab728ed.avif)
 
 These electrostatic potential maps show how the electron density on the O--H unit decreases as the number of terminal oxygen atoms increases. Blue corresponds to low electron densities, whereas red corresponds to high electron densities.
 
@@ -1450,7 +1450,7 @@ Electron delocalization in the conjugate base increases acid strength.
 
 Figure 16.15 The Relationship between Delocalization of the Negative Charge in the Oxoanions of Chlorine and the Number of Terminal Oxygen Atoms
 
-![Figure 16.15 The Relationship between Delocalization of the Negative Charge in the Oxoanions of Chlorine and the Number of Terminal Oxygen Atoms](/images/section_20/99db2ab846ba9253de6cfe75d12abf9c.jpg)
+![Figure 16.15 The Relationship between Delocalization of the Negative Charge in the Oxoanions of Chlorine and the Number of Terminal Oxygen Atoms](/images/section_20/99db2ab846ba9253de6cfe75d12abf9c.avif)
 
 As the number of terminal oxygen atoms increases, the number of resonance structures that can be written for the oxoanions of chlorine also increases, and the single negative charge is delocalized over more oxygen atoms. As these electrostatic potential plots demonstrate, the electron density on the terminal oxygen atoms decreases steadily as their number increases. As the electron density on the oxygen atoms decreases, so does their affinity for a proton, making the anion less basic. As a result, the parent oxoacid is more acidic.
 
@@ -1458,7 +1458,7 @@ Similar inductive effects are also responsible for the trend in the acidities of
 
 Careful inspection of the data in [Table 16.4 \"Values of p\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s03-s03-t01) shows two apparent anomalies: carbonic acid and phosphorous acid. If carbonic acid (H<sub>2</sub>CO<sub>3</sub>) were a discrete molecule with the structure (HO)<sub>2</sub>C=O, it would have a single terminal oxygen atom and should be comparable in acid strength to phosphoric acid (H<sub>3</sub>PO<sub>4</sub>), for which p*K*<sub>a1</sub> = 2.16. Instead, the tabulated value of p*K*<sub>a1</sub> for carbonic acid is 6.35, making it about 10,000 times weaker than expected. As we shall see in [Section 16.6 \"Buffers\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16-s06), however, H<sub>2</sub>CO<sub>3</sub> is only a minor component of the aqueous solutions of CO<sub>2</sub> that are referred to as carbonic acid. Similarly, if phosphorous acid (H<sub>3</sub>PO<sub>3</sub>) actually had the structure (HO)<sub>3</sub>P, it would have no terminal oxygen atoms attached to phosphorous. It would therefore be expected to be about as strong an acid as HOCl (p*K*<sub>a</sub> = 7.40). In fact, the p*K*<sub>a1</sub> for phosphorous acid is 1.30, and the structure of phosphorous acid is (HO)<sub>2</sub>P(=O)H with one H atom directly bonded to P and one P=O bond. Thus the p*K*<sub>a1</sub> for phosphorous acid is similar to that of other oxoacids with one terminal oxygen atom, such as H<sub>3</sub>PO<sub>4</sub>. Fortunately, phosphorous acid is the only common oxoacid in which a hydrogen atom is bonded to the central atom rather than oxygen.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/e6b38ba319c5c580e8fb67a7fe94b286.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/e6b38ba319c5c580e8fb67a7fe94b286.avif)
 
 (src-averill-1-0-ch16-s03-s03-t01)=
 
@@ -1565,7 +1565,7 @@ Arrange the compounds of each series in order of increasing acid or base strengt
 
 The structures are shown here.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/f30afdb9ff3120fa608040e4a462ff3b.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/f30afdb9ff3120fa608040e4a462ff3b.avif)
 
 **Given:** series of compounds
 
@@ -1767,7 +1767,7 @@ Exercise
 
 Picric acid is the common name for 2,4,6-trinitrophenol, a derivative of phenol (C<sub>6</sub>H<sub>5</sub>OH) in which three H atoms are replaced by nitro (--NO<sub>2</sub>) groups. The presence of the nitro groups removes electron density from the phenyl ring, making picric acid a much stronger acid than phenol (p*K*<sub>a</sub> = 9.99). The nitro groups also make picric acid potentially explosive, as you might expect based on its chemical similarity to 2,4,6-trinitrotoluene, better known as TNT. A 0.20 M solution of picric acid is 73% ionized at 25°C. Calculate *K*<sub>a</sub> and p*K*<sub>a</sub> for picric acid.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/c974919c3a52b0b5253123325194e79d.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/c974919c3a52b0b5253123325194e79d.avif)
 
 **Answer:** *K*<sub>a</sub> = 0.39; p*K*<sub>a</sub> = 0.41
 
@@ -1875,7 +1875,7 @@ Exercise
 
 The pH of a 0.050 M solution of pyridine (C<sub>6</sub>H<sub>5</sub>N) is 8.96 at 25°C. Calculate *K*<sub>b</sub> and p*K*<sub>b</sub> for pyridine.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/99ee5e20d083214de220d4507fefefc0.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/99ee5e20d083214de220d4507fefefc0.avif)
 
  
 
@@ -2096,7 +2096,7 @@ The previous examples illustrate a key difference between solutions of strong ac
 
 Figure 16.16 The Relationship between the Analytical Concentration of a Weak Acid and Percent Ionization
 
-![Figure 16.16 The Relationship between the Analytical Concentration of a Weak Acid and Percent Ionization](/images/section_20/c599c91da014c40b138945694bbf7169.jpg)
+![Figure 16.16 The Relationship between the Analytical Concentration of a Weak Acid and Percent Ionization](/images/section_20/c599c91da014c40b138945694bbf7169.avif)
 
 As shown here for benzoic acid (C<sub>6</sub>H<sub>5</sub>CO<sub>2</sub>H), the percent ionization decreases as the analytical concentration of a weak acid increases.
 
@@ -2248,7 +2248,7 @@ Exercise
 
 Lactic acid (CH<sub>3</sub>CH(OH)CO<sub>2</sub>H) is a weak acid with a p*K*<sub>a</sub> of 3.86 at 25°C. What percentage of the lactic acid is ionized in each solution?
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/389fd587cf774e1c2c575cdcd6fec516.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/389fd587cf774e1c2c575cdcd6fec516.avif)
 
 1.  a 0.10 M solution
 2.  a 0.0020 M solution
@@ -2290,7 +2290,7 @@ Thus the equilibrium constant for the reaction of a weak acid with a weak base i
 
 Fish tend to spoil rapidly, even when refrigerated. The cause of the resulting "fishy" odor is a mixture of amines, particularly methylamine (CH<sub>3</sub>NH<sub>2</sub>), a volatile weak base (p*K*<sub>b</sub> = 3.34). Fish is often served with a wedge of lemon because lemon juice contains citric acid, a triprotic acid with p*K*<sub>a</sub> values of 3.13, 4.76, and 6.40 that can neutralize amines. Calculate the equilibrium constant for the reaction of excess citric acid with methylamine, assuming that only the first dissociation constant of citric acid is important.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/90173984c92ca77c4e66e15ee997df00.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/90173984c92ca77c4e66e15ee997df00.avif)
 
 **Given:** p*K*<sub>b</sub> for base and p*K*<sub>a</sub> for acid
 
@@ -2398,7 +2398,7 @@ If the concentration of one or more of the species in a solution of an acid or a
 
 11. The p*K*<sub>b</sub> of 4-hydroxypyridine is 10.80 at 25°C. What is the pH of a 0.0250 M solution?
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/fc34cd0dbfb2bc06c912d6619481811d.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/fc34cd0dbfb2bc06c912d6619481811d.avif)
 
 12. The p*K*<sub>a</sub> values of formic acid and the methylammonium ion are 3.75 and 10.62, respectively. Calculate *K* for the following reaction:
 
@@ -2472,7 +2472,7 @@ Part (a) of [Figure 16.17 \"Solution pH as a Function of the Volume of a Strong 
 
 Figure 16.17 Solution pH as a Function of the Volume of a Strong Acid or a Strong Base Added to Distilled Water
 
-![Figure 16.17 Solution pH as a Function of the Volume of a Strong Acid or a Strong Base Added to Distilled Water](/images/section_20/a2f00fda11d1d9b987fef32370b9c3c0.jpg)
+![Figure 16.17 Solution pH as a Function of the Volume of a Strong Acid or a Strong Base Added to Distilled Water](/images/section_20/a2f00fda11d1d9b987fef32370b9c3c0.avif)
 
 \(a\) When 0.20 M HCl is added to 50.0 mL of distilled water, the pH rapidly decreases until it reaches a minimum at the pH of 0.20 M HCl. (b) Conversely, when 0.20 M NaOH is added to 50.0 mL of distilled water, the pH rapidly increases until it reaches a maximum at the pH of 0.20 M NaOH.
 
@@ -2497,7 +2497,7 @@ V_{\text{b}} & {= 0.025\text{~L} = 25\text{~mL}}
 
 Figure 16.18 The Titration of (a) a Strong Acid with a Strong Base and (b) a Strong Base with a Strong Acid
 
-![Figure 16.18 The Titration of (a) a Strong Acid with a Strong Base and (b) a Strong Base with a Strong Acid](/images/section_20/dc831803a84042fc55edefa04b1424a5.jpg)
+![Figure 16.18 The Titration of (a) a Strong Acid with a Strong Base and (b) a Strong Base with a Strong Acid](/images/section_20/dc831803a84042fc55edefa04b1424a5.avif)
 
 \(a\) As 0.20 M NaOH is slowly added to 50.0 mL of 0.10 M HCl, the pH increases slowly at first, then increases very rapidly as the equivalence point is approached, and finally increases slowly once more. (b) Conversely, as 0.20 M HCl is slowly added to 50.0 mL of 0.10 M NaOH, the pH decreases slowly at first, then decreases very rapidly as the equivalence point is approached, and finally decreases slowly once more.
 
@@ -2567,7 +2567,7 @@ The titration curve in part (a) in [Figure 16.19 \"The Titration of (a) a Weak A
 
 Figure 16.19 The Titration of (a) a Weak Acid with a Strong Base and (b) a Weak Base with a Strong Acid
 
-![Figure 16.19 The Titration of (a) a Weak Acid with a Strong Base and (b) a Weak Base with a Strong Acid](/images/section_20/f376254891428b8cfb7d8e8ca3fd0060.jpg)
+![Figure 16.19 The Titration of (a) a Weak Acid with a Strong Base and (b) a Weak Base with a Strong Acid](/images/section_20/f376254891428b8cfb7d8e8ca3fd0060.avif)
 
 \(a\) As 0.200 M NaOH is slowly added to 50.0 mL of 0.100 M acetic acid, the pH increases slowly at first, then increases rapidly as the equivalence point is approached, and then again increases more slowly. The corresponding curve for the titration of 50.0 mL of 0.100 M HCl with 0.200 M NaOH is shown as a dashed line. (b) As 0.200 M HCl is slowly added to 50.0 mL of 0.100 M NH<sub>3</sub>, the pH decreases slowly at first, then decreases rapidly as the equivalence point is approached, and then again decreases more slowly. The corresponding curve for the titration of 50.0 mL of 0.100 M NaOH with 0.200 M HCl is shown as a dashed line.
 
@@ -2803,7 +2803,7 @@ The identity of the weak acid or weak base being titrated strongly affects the s
 
 Figure 16.20 Effect of Acid or Base Strength on the Shape of Titration Curves
 
-![Figure 16.20 Effect of Acid or Base Strength on the Shape of Titration Curves](/images/section_20/ae709cefe9ca372604a92cb885627dcb.jpg)
+![Figure 16.20 Effect of Acid or Base Strength on the Shape of Titration Curves](/images/section_20/ae709cefe9ca372604a92cb885627dcb.avif)
 
 Unlike strong acids or bases, the shape of the titration curve for a weak acid or base depends on the p*K*<sub>a</sub> or p*K*<sub>b</sub> of the weak acid or base being titrated. (a) Solution pH as a function of the volume of 1.00 M NaOH added to 10.00 mL of 1.00 M solutions of weak acids with the indicated p*K*<sub>a</sub> values. (b) Solution pH as a function of the volume of 1.00 M HCl added to 10.00 mL of 1.00 M solutions of weak bases with the indicated p*K*<sub>b</sub> values. The shapes of the two sets of curves are essentially identical, but one is flipped vertically in relation to the other. Midpoints are indicated for the titration curves corresponding to p*K*<sub>a</sub> = 10 and p*K*<sub>b</sub> = 10.
 
@@ -2837,7 +2837,7 @@ When a strong base is added to a solution of a polyprotic acid, the neutralizati
 
 Figure 16.21 Titration Curve for Phosphoric Acid (H<sub>3</sub>PO<sub>4</sub>), a Typical Polyprotic Acid
 
-![Figure 16.21 Titration Curve for Phosphoric Acid (H 3 PO 4 ), a Typical Polyprotic Acid](/images/section_20/9e679e00ac436bc1b485369c9db8190f.jpg)
+![Figure 16.21 Titration Curve for Phosphoric Acid (H 3 PO 4 ), a Typical Polyprotic Acid](/images/section_20/9e679e00ac436bc1b485369c9db8190f.avif)
 
 The curve for the titration of 25.0 mL of a 0.100 M H<sub>3</sub>PO<sub>4</sub> solution with 0.100 M NaOH along with the species in solution at each *K*<sub>a</sub> is shown. Note the two distinct equivalence points corresponding to deprotonation of H<sub>3</sub>PO<sub>4</sub> at pH ≈ 4.6 and H<sub>2</sub>PO<sub>4</sub><sup>2−</sup> at pH ≈ 9.8. Because HPO<sub>4</sub><sup>2−</sup> is a very weak acid, the third equivalence point, at pH ≈ 13, is not well defined.
 
@@ -2847,7 +2847,7 @@ The titration curve for the reaction of a polyprotic base with a strong acid is 
 
 Calculate the pH of a solution prepared by adding 55.0 mL of a 0.120 M NaOH solution to 100.0 mL of a 0.0510 M solution of oxalic acid (HO<sub>2</sub>CCO<sub>2</sub>H), a diprotic acid (abbreviated as H<sub>2</sub>ox). Oxalic acid, the simplest dicarboxylic acid, is found in rhubarb and many other plants. Rhubarb leaves are toxic because they contain the calcium salt of the fully deprotonated form of oxalic acid, the oxalate ion (<sup>−</sup>O<sub>2</sub>CCO<sub>2</sub><sup>−</sup>, abbreviated ox<sup>2−</sup>).[^chem-13]
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/42e0392dfe0461473dd9030b40b3deab.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/42e0392dfe0461473dd9030b40b3deab.avif)
 
 **Given:** volume and concentration of acid and base
 
@@ -2940,7 +2940,7 @@ Exercise
 
 Piperazine is a diprotic base used to control intestinal parasites ("worms") in pets and humans. A dog is given 500 mg (5.80 mmol) of piperazine (p*K*<sub>b1</sub> = 4.27, p*K*<sub>b2</sub> = 8.67). If the dog's stomach initially contains 100 mL of 0.10 M HCl (pH = 1.00), calculate the pH of the stomach contents after ingestion of the piperazine.
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/56f474c4aff919d06fc8cf279a37608e.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/56f474c4aff919d06fc8cf279a37608e.avif)
 
 **Answer:** 4.9
 
@@ -2950,7 +2950,7 @@ In practice, most acid--base titrations are not monitored by recording the pH as
 
 We can describe the chemistry of indicators by the following general equation:
 
-![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/74699a5b43ed2edd44465fa742cc07fd.jpg)
+![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/74699a5b43ed2edd44465fa742cc07fd.avif)
 
 where the protonated form is designated by HIn and the conjugate base by In<sup>−</sup>. The ionization constant for the deprotonation of indicator HIn is as follows:
 
@@ -2971,7 +2971,7 @@ Many different substances can be used as indicators, depending on the particular
 
 Figure 16.22 Naturally Occurring pH Indicators in Red Cabbage Juice
 
-![Seven red-cabbage indicator solutions changing from red through purple and green to yellow as pH increases from left to right](/images/replacements/red-cabbage-indicator.jpg)
+![Seven red-cabbage indicator solutions changing from red through purple and green to yellow as pH increases from left to right](/images/replacements/red-cabbage-indicator.avif)
 
 Red-cabbage juice contains pigments whose color depends on pH. In this series, pH increases from left to right and the color changes from red through purple and green to yellow. Exact pH values are not specified for the photographed samples.
 
@@ -2983,7 +2983,7 @@ Synthetic indicators have been developed that meet these criteria and cover virt
 
 Figure 16.23 Some Common Acid--Base Indicators
 
-![Figure 16.23 Some Common Acid--Base Indicators](/images/section_20/d628380e149e582ed0acfc705ef3622b.jpg)
+![Figure 16.23 Some Common Acid--Base Indicators](/images/section_20/d628380e149e582ed0acfc705ef3622b.avif)
 
 Approximate colors are shown, along with p*K*<sub>in</sub> values and the pH range over which the color changes.
 
@@ -2995,7 +2995,7 @@ We have stated that a good indicator should have a p*K*<sub>in</sub> value that 
 
 Figure 16.24 Choosing the Correct Indicator for an Acid--Base Titration
 
-![Figure 16.24 Choosing the Correct Indicator for an Acid--Base Titration](/images/section_20/b012c20b81290297f75310a27d1e4841.jpg)
+![Figure 16.24 Choosing the Correct Indicator for an Acid--Base Titration](/images/section_20/b012c20b81290297f75310a27d1e4841.avif)
 
 The graph shows the results obtained using two indicators (methyl red and phenolphthalein) for the titration of 0.100 M solutions of a strong acid (HCl) and a weak acid (acetic acid) with 0.100 M NaOH. Due to the steepness of the titration curve of a strong acid around the equivalence point, either indicator will rapidly change color at the equivalence point for the titration of the strong acid. In contrast, the p*K*<sub>in</sub> for methyl red (5.0) is very close to the p*K*<sub>a</sub> of acetic acid (4.76); the midpoint of the color change for methyl red occurs near the midpoint of the titration, rather than at the equivalence point.
 
@@ -3007,7 +3007,7 @@ The existence of many different indicators with different colors and p*K*<sub>in
 
 Figure 16.25 pH Paper
 
-![An indicator strip with four colored pads compared with the matching printed pH reference chart](/images/replacements/ph-indicator-paper.jpg)
+![An indicator strip with four colored pads compared with the matching printed pH reference chart](/images/replacements/ph-indicator-paper.avif)
 
 An indicator strip is compared with its matching pH reference chart. The combination of colors on the strip is used to estimate the pH of a solution.
 
@@ -3206,7 +3206,7 @@ The shape of a **titration curve**, a plot of pH versus the amount of acid or ba
 
 12. Glycine hydrochloride, which contains the fully protonated form of the amino acid glycine, has the following structure:
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/844d8716ebe3baa19ec957ef57e808d3.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/844d8716ebe3baa19ec957ef57e808d3.avif)
 
     It is a strong electrolyte that completely dissociates in water. Titration with base gives two equivalence points: the first corresponds to the deprotonation of the carboxylic acid group and the second to loss of the proton from the ammonium group. The corresponding equilibrium equations are as follows:
 
@@ -3470,7 +3470,7 @@ Buffers are characterized by the *pH range* over which they can maintain a more 
 
 Figure 16.26 Effect of Buffer Concentration on the Capacity of a Buffer
 
-![Figure 16.26 Effect of Buffer Concentration on the Capacity of a Buffer](/images/section_20/ebb92f98ee5a0651f9bde261508ea77f.jpg)
+![Figure 16.26 Effect of Buffer Concentration on the Capacity of a Buffer](/images/section_20/ebb92f98ee5a0651f9bde261508ea77f.avif)
 
 A buffer maintains a relatively constant pH when acid or base is added to a solution. The addition of even tiny volumes of 0.10 M NaOH to 100.0 mL of distilled water results in a very large change in pH. As the concentration of a 50:50 mixture of sodium acetate/acetic acid buffer in the solution is increased from 0.010 M to 1.00 M, the change in the pH produced by the addition of the same volume of NaOH solution decreases steadily. For buffer concentrations of at least 0.500 M, the addition of even 25 mL of the NaOH solution results in only a relatively small change in pH.
 
@@ -3721,7 +3721,7 @@ A buffer that contains approximately equal amounts of a weak acid and its conjug
 
 Figure 16.27 Distribution Curve Showing the Fraction of Acetic Acid Molecules and Acetate Ions as a Function of pH in a Solution of Acetic Acid
 
-![Figure 16.27 Distribution Curve Showing the Fraction of Acetic Acid Molecules and Acetate Ions as a Function of pH in a Solution of Acetic Acid](/images/section_20/bec6860cf881e57b2eda7448692d6bb4.jpg)
+![Figure 16.27 Distribution Curve Showing the Fraction of Acetic Acid Molecules and Acetate Ions as a Function of pH in a Solution of Acetic Acid](/images/section_20/bec6860cf881e57b2eda7448692d6bb4.avif)
 
 The pH range over which the acetic acid/sodium acetate system is an effective buffer (the darker shaded region) corresponds to the region in which appreciable concentrations of both species are present (pH 3.76--5.76, corresponding to pH = p*K*<sub>a</sub> ± 1).
 
@@ -3733,7 +3733,7 @@ There is a strong correlation between the effectiveness of a buffer solution and
 
 Figure 16.28 The Relationship between Titration Curves and Buffers
 
-![Figure 16.28 The Relationship between Titration Curves and Buffers](/images/section_20/46b38f2d7e1af6f283e5a4e2502d73a4.jpg)
+![Figure 16.28 The Relationship between Titration Curves and Buffers](/images/section_20/46b38f2d7e1af6f283e5a4e2502d73a4.avif)
 
 This schematic plot of pH for the titration of a weak acid with a strong base shows the nearly flat region of the titration curve around the midpoint, which corresponds to the formation of a buffer. At the lower left, the pH of the solution is determined by the equilibrium for dissociation of the weak acid; at the upper right, the pH is determined by the equilibrium for reaction of the conjugate base with water.
 
@@ -3801,7 +3801,7 @@ Thus the pH of the solution depends on both the CO<sub>2</sub> pressure over the
 
 Figure 16.29 Buffering in Blood: pH versus \[HCO<sub>3</sub><sup>−</sup>\] Curves for Buffers with Different Values of $P_{\text{CO}_{2}}$
 
-![Figure 16.29 Buffering in Blood: pH versus \[HCO 3 − \] Curves for Buffers with Different Values of P CO 2](/images/section_20/bf32c2157f7a9bce626717bd607a1244.jpg)
+![Figure 16.29 Buffering in Blood: pH versus \[HCO 3 − \] Curves for Buffers with Different Values of P CO 2](/images/section_20/bf32c2157f7a9bce626717bd607a1244.avif)
 
 Only those combinations of pH and \[HCO<sub>3</sub><sup>−</sup>\] that lie on a given line are allowed for the particular value of $P_{\text{CO}_{2}}$ indicated. Normal values of blood plasma pH and \[HCO<sub>3</sub><sup>−</sup>\] are indicated by dashed lines.
 
@@ -3917,7 +3917,7 @@ If a passenger steps out of an airplane in Denver, Colorado, for example, the lo
     3.  What is the final pH if 10.00 mL of 0.100 M HCl are added to 150.0 mL of the buffered solution?
     4.  What is the final pH if 10.00 mL of 0.100 M NaOH are added to 150.0 mL of the buffered solution?
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/c5800c9cb38c6225f3c38bdd3dc8664f.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/c5800c9cb38c6225f3c38bdd3dc8664f.avif)
 
 4.  An intermediate used in the synthesis of perfumes is valeric acid, also called pentanoic acid. The p*K*<sub>a</sub> of pentanoic acid is 4.84 at 25°C.
 
@@ -3955,13 +3955,13 @@ If a passenger steps out of an airplane in Denver, Colorado, for example, the lo
 
 3.  ♦ The compound diphenhydramine (DPH) is the active ingredient in a number of over-the-counter antihistamine medications used to treat the runny nose and watery eyes associated with hay fever and other allergies. DPH is a derivative of trimethylamine (one methyl group is replaced by a more complex organic "arm" containing two phenyl rings):
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/0eb73de990afa60a395ca5a3608409e4.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/0eb73de990afa60a395ca5a3608409e4.avif)
 
     The compound is sold as the water-soluble hydrochloride salt (DPH<sup>+</sup>Cl<sup>−</sup>). A tablet of diphenhydramine hydrochloride contains 25.0 mg of the active ingredient. Calculate the pH of the solution if two tablets are dissolved in 100 mL of water. The p*K*<sub>b</sub> of diphenhydramine is 5.47, and the formula mass of diphenhydramine hydrochloride is 291.81 amu.
 
 4.  ♦ Epinephrine, a secondary amine, is used to counter allergic reactions as well as to bring patients out of anesthesia and cardiac arrest. The p*K*<sub>b</sub> of epinephrine is 4.31. What is the percent ionization in a 0.280 M solution? What is the percent ionization after enough solid epinephrine hydrochloride is added to make the final epinephrineH<sup>+</sup> concentration 0.982 M? What is the final pH of the solution?
 
-    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/97c7f2ba169a852bff27a446c90253c1.jpg)
+    ![Chemical illustration from Chapter 16: Aqueous Acid--Base Equilibriums](/images/section_20/97c7f2ba169a852bff27a446c90253c1.avif)
 
 5.  ♦ Fluoroacetic acid is a poison that has been used by ranchers in the western United States. The ranchers place the poison in the carcasses of dead animals to kill coyotes that feed on them; unfortunately, however, eagles and hawks are also killed in the process. How many milliliters of 0.0953 M Ca(OH)<sub>2</sub> are needed to completely neutralize 50.0 mL of 0.262 M fluoroacetic acid solution (p*K*<sub>a</sub> = 2.59)? What is the initial pH of the solution? What is the pH of the solution at the equivalence point?
 

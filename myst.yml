@@ -13,11 +13,113 @@ project:
   license: CC-BY-NC-SA-3.0
   open_access: true
   github: QuadriviumPress/generalChemistry
+  thumbnail: images/social-card.png
+  subject: Chemistry
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
   - chemistry
   - general chemistry
   - thermochemistry
   - open textbook
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/general-chemistry.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/general-chemistry.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/general-chemistry.pdf
+      articles:
+        - title: "Front matter"
+          level: -1
+        - file: front/preface.md
+          level: 0
+        - title: "Chapters"
+          level: -1
+        - file: chapters/ch-01-introduction-to-chemistry.md
+          level: 0
+        - file: chapters/ch-02-molecules-ions-and-chemical-fo.md
+          level: 0
+        - file: chapters/ch-03-chemical-reactions.md
+          level: 0
+        - file: chapters/ch-04-reactions-in-aqueous-solution.md
+          level: 0
+        - file: chapters/ch-05-energy-changes-in-chemical-rea.md
+          level: 0
+        - file: chapters/ch-06-the-structure-of-atoms.md
+          level: 0
+        - file: chapters/ch-07-the-periodic-table-and-periodi.md
+          level: 0
+        - file: chapters/ch-08-ionic-versus-covalent-bonding.md
+          level: 0
+        - file: chapters/ch-09-molecular-geometry-and-covalen.md
+          level: 0
+        - file: chapters/ch-10-gases.md
+          level: 0
+        - file: chapters/ch-11-liquids.md
+          level: 0
+        - file: chapters/ch-12-solids.md
+          level: 0
+        - file: chapters/ch-13-solutions.md
+          level: 0
+        - file: chapters/ch-14-chemical-kinetics.md
+          level: 0
+        - file: chapters/ch-15-chemical-equilibrium.md
+          level: 0
+        - file: chapters/ch-16-aqueous-acid-base-equilibriums.md
+          level: 0
+        - file: chapters/ch-17-solubility-and-complexation-eq.md
+          level: 0
+        - file: chapters/ch-18-chemical-thermodynamics.md
+          level: 0
+        - file: chapters/ch-19-electrochemistry.md
+          level: 0
+        - file: chapters/ch-20-nuclear-chemistry.md
+          level: 0
+        - file: chapters/ch-21-periodic-trends-and-the-s-bloc.md
+          level: 0
+        - file: chapters/ch-22-the-p-block-elements.md
+          level: 0
+        - file: chapters/ch-23-the-d-block-elements.md
+          level: 0
+        - file: chapters/ch-24-organic-compounds.md
+          level: 0
+        - title: "Appendices and credits"
+          level: -1
+        - file: appendices/appendix-a-standard-thermodyna.md
+          level: 0
+        - file: appendices/appendix-b-solubility-product-.md
+          level: 0
+        - file: appendices/appendix-c-dissociation-consta.md
+          level: 0
+        - file: appendices/appendix-d-dissociation-consta.md
+          level: 0
+        - file: appendices/appendix-e-standard-reduction-.md
+          level: 0
+        - file: appendices/appendix-f-properties-of-water.md
+          level: 0
+        - file: appendices/appendix-g-physical-constants-.md
+          level: 0
+        - file: appendices/appendix-h-periodic-table-of-e.md
+          level: 0
+        - file: appendices/appendix-i-experimentally-meas.md
+          level: 0
   abbreviations:
     SI: International System of Units
     DNA: deoxyribonucleic acid
@@ -90,3 +192,10 @@ site:
     logo_text: General Chemistry
     style: css/custom.css
     hide_authors: false
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/generalChemistry/issues/new?labels=correction

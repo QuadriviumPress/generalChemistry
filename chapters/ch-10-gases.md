@@ -6,7 +6,7 @@
 
 In [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) through [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09) we focused on the *microscopic* properties of matter---the properties of individual atoms, ions, and molecules---and how the electronic structures of atoms and ions determine the stoichiometry and three-dimensional geometry of the compounds they form. We will now focus on *macroscopic* properties---the behavior of aggregates with large numbers of atoms, ions, or molecules. An understanding of macroscopic properties is central to an understanding of chemistry. Why, for example, are many substances gases under normal pressures and temperatures (1.0 atm, 25°C), whereas others are liquids or solids? We will examine each form of matter---gases, liquids, and solids---as well as the nature of the forces, such as hydrogen bonding and electrostatic interactions, that hold molecular and ionic compounds together in these three states.
 
-![Hot-air balloons being prepared for flight. As the air inside each balloon is heated, the volume of the air increases, filling the balloon. The lower density of air in the balloons allows the balloons to ascend through a substance with higher density---the cooler air.](/images/section_14/f1612980ab80be121c826dc2a4d201ed.jpg)
+![Hot-air balloons being prepared for flight. As the air inside each balloon is heated, the volume of the air increases, filling the balloon. The lower density of air in the balloons allows the balloons to ascend through a substance with higher density---the cooler air.](/images/section_14/f1612980ab80be121c826dc2a4d201ed.avif)
 
 **Hot-air balloons being prepared for flight.** As the air inside each balloon is heated, the volume of the air increases, filling the balloon. The lower density of air in the balloons allows the balloons to ascend through a substance with higher density---the cooler air.
 
@@ -26,7 +26,7 @@ The three common phases (or states) of matter are gases, liquids, and solids. Ga
 
 Figure 10.1 A Diatomic Substance (O<sub>2</sub>) in the Solid, Liquid, and Gaseous States
 
-![Figure 10.1 A Diatomic Substance (O 2 ) in the Solid, Liquid, and Gaseous States](/images/section_14/8f2f061430cb2191672f9a056375d77c.jpg)
+![Figure 10.1 A Diatomic Substance (O 2 ) in the Solid, Liquid, and Gaseous States](/images/section_14/8f2f061430cb2191672f9a056375d77c.avif)
 
 \(a\) Solid O<sub>2</sub> has a fixed volume and shape, and the molecules are packed tightly together. (b) Liquid O<sub>2</sub> conforms to the shape of its container but has a fixed volume; it contains relatively densely packed molecules. (c) Gaseous O<sub>2</sub> fills its container completely---regardless of the container's size or shape---and consists of widely separated molecules.
 
@@ -62,7 +62,7 @@ The geometric structure and the physical and chemical properties of atoms, ions,
 
 Figure 10.2 Elements That Occur Naturally as Gases, Liquids, and Solids at 25°C and 1 atm
 
-![Figure 10.2 Elements That Occur Naturally as Gases, Liquids, and Solids at 25°C and 1 atm](/images/section_14/d8f2cef2d4e5dec6f60959df9e51bd87.jpg)
+![Figure 10.2 Elements That Occur Naturally as Gases, Liquids, and Solids at 25°C and 1 atm](/images/section_14/d8f2cef2d4e5dec6f60959df9e51bd87.avif)
 
 The noble gases and mercury occur as monatomic species, whereas all other gases and bromine are diatomic molecules.
 
@@ -122,7 +122,7 @@ Table 10.2 Some Common Substances That Are Gases at 25°C and 1.0 atm
 
 All of the gaseous substances mentioned previously (other than the monatomic noble gases) contain covalent or polar covalent bonds and are nonpolar or polar molecules. In contrast, the strong electrostatic attractions in ionic compounds, such as NaBr (boiling point = 1390°C) or LiF (boiling point = 1673°C), prevent them from existing as gases at room temperature and pressure. In addition, the lightest members of any given family of compounds are most likely gases, and the boiling points of polar compounds are generally greater than those of nonpolar compounds of similar molecular mass. Therefore, in a given series of compounds, the lightest and least polar members are the ones most likely to be gases. With relatively few exceptions, however, compounds with more than about five atoms from period 2 or below are too heavy to exist as gases under normal conditions.
 
-![Chemical illustration from Chapter 10: Gases](/images/section_14/a884638b75c59852928a05f418e9fb91.jpg)
+![Chemical illustration from Chapter 10: Gases](/images/section_14/a884638b75c59852928a05f418e9fb91.avif)
 
 ````````````{important} Note the Pattern
 
@@ -170,7 +170,7 @@ Which compounds would you predict to be gases at room temperature and pressure?
 
 4.  ethylene oxide
 
-    ![Chemical illustration from Chapter 10: Gases](/images/section_14/fe7999ccf05a9e9eb22da8b69164157c.jpg)
+    ![Chemical illustration from Chapter 10: Gases](/images/section_14/fe7999ccf05a9e9eb22da8b69164157c.avif)
 
 5.  HClO<sub>4</sub>
 
@@ -335,7 +335,7 @@ $$\text{pressure} = \frac{(1.0 \times 10^{4}\text{~kg})(9.807\ \cancel{\text{m}}
 
 Figure 10.3 Atmospheric Pressure
 
-![Figure 10.3 Atmospheric Pressure](/images/section_14/6ccee0af6d0ce9691ca7648cbfb318b1.jpg)
+![Figure 10.3 Atmospheric Pressure](/images/section_14/6ccee0af6d0ce9691ca7648cbfb318b1.avif)
 
 Each square meter of Earth's surface supports a column of air that is more than 200 km high and weighs about 10,000 kg at Earth's surface, resulting in a pressure at the surface of 1.01 × 10<sup>5</sup> N/m<sup>2</sup>. This corresponds to a pressure of 101 kPa = 760 mmHg = 1 atm.
 
@@ -347,7 +347,7 @@ Atmospheric pressure can be measured using a barometer[^chem-4], a device invent
 
 Figure 10.4 A Mercury Barometer
 
-![Figure 10.4 A Mercury Barometer](/images/section_14/8cec964659fd2bb7ec4dc6c2c78eb4f9.jpg)
+![Figure 10.4 A Mercury Barometer](/images/section_14/8cec964659fd2bb7ec4dc6c2c78eb4f9.avif)
 
 The pressure exerted by the atmosphere on the surface of the pool of mercury supports a column of mercury in the tube that is about 760 mm tall. Because the boiling point of mercury is quite high (356.73°C), there is very little mercury vapor in the space above the mercury column.
 
@@ -403,7 +403,7 @@ Barometers measure atmospheric pressure, but manometers[^chem-9] measure the pre
 
 Figure 10.5 The Two Types of Manometer
 
-![Figure 10.5 The Two Types of Manometer](/images/section_14/c847224dff75ece78784d0d76aeaae8c.jpg)
+![Figure 10.5 The Two Types of Manometer](/images/section_14/c847224dff75ece78784d0d76aeaae8c.avif)
 
 \(a\) In a closed-end manometer, the space above the mercury column on the left (the reference arm) is essentially a vacuum (*P* ≈ 0), and the difference in the heights of the two columns gives the pressure of the gas contained in the bulb directly. (b) In an open-end manometer, the left (reference) arm is open to the atmosphere (*P* ≈ 1 atm), and the difference in the heights of the two columns gives the *difference* between atmospheric pressure and the pressure of the gas in the bulb.
 
@@ -620,7 +620,7 @@ Equation 10.5
 
 Figure 10.6 Boyle's Experiment Using a J-Shaped Tube to Determine the Relationship between Gas Pressure and Volume
 
-![Figure 10.6 Boyle's Experiment Using a J-Shaped Tube to Determine the Relationship between Gas Pressure and Volume](/images/section_14/d1f582a45cd85b61ec352f2370af29a7.jpg)
+![Figure 10.6 Boyle's Experiment Using a J-Shaped Tube to Determine the Relationship between Gas Pressure and Volume](/images/section_14/d1f582a45cd85b61ec352f2370af29a7.avif)
 
 \(a\) Initially the gas is at a pressure of 1 atm = 760 mmHg (the mercury is at the same height in both the arm containing the sample and the arm open to the atmosphere); its volume is *V*. (b) If enough mercury is added to the right side to give a difference in height of 760 mmHg between the two arms, the pressure of the gas is 760 mmHg (atmospheric pressure) + 760 mmHg = 1520 mmHg and the volume is *V*/2. (c) If an additional 760 mmHg is added to the column on the right, the total pressure on the gas increases to 2280 mmHg, and the volume of the gas decreases to *V*/3.
 
@@ -628,7 +628,7 @@ Figure 10.6 Boyle's Experiment Using a J-Shaped Tube to Determine the Relationsh
 
 Figure 10.7 Plots of Boyle's Data
 
-![Figure 10.7 Plots of Boyle's Data](/images/section_14/2faa801fa086d1653541af1249e7e069.jpg)
+![Figure 10.7 Plots of Boyle's Data](/images/section_14/2faa801fa086d1653541af1249e7e069.avif)
 
 \(a\) Here are actual data from a typical experiment conducted by Boyle. Boyle used non-SI units to measure the volume (in.<sup>3</sup> rather than cm<sup>3</sup>) and the pressure (in. Hg rather than mmHg). (b) This plot of pressure versus volume is a hyperbola. Because *PV* is a constant, decreasing the pressure by a factor of two results in a twofold increase in volume and vice versa. (c) A plot of volume versus 1/pressure for the same data shows the inverse linear relationship between the two quantities, as expressed by the equation *V* = constant/*P*.
 
@@ -670,7 +670,7 @@ Charles's law is valid for virtually all gases at temperatures well above their 
 
 Figure 10.8 The Relationship between Volume and Temperature
 
-![Figure 10.8 The Relationship between Volume and Temperature](/images/section_14/eed54a71ea87565548dd591aff65c436.jpg)
+![Figure 10.8 The Relationship between Volume and Temperature](/images/section_14/eed54a71ea87565548dd591aff65c436.avif)
 
 \(a\) In these plots of volume versus temperature for equal-sized samples of H<sub>2</sub> at three different pressures, the solid lines show the experimentally measured data down to −100°C, and the broken lines show the extrapolation of the data to *V* = 0. The temperature scale is given in both degrees Celsius and kelvins. Although the slopes of the lines decrease with increasing pressure, all of the lines extrapolate to the same temperature at *V* = 0 (−273.15°C = 0 K). (b) In these plots of volume versus temperature for different amounts of selected gases at 1 atm pressure, all the plots extrapolate to a value of *V* = 0 at −273.15°C, regardless of the identity or the amount of the gas.
 
@@ -700,7 +700,7 @@ For a sample of gas,
 
 Figure 10.9 Avogadro's Hypothesis
 
-![Figure 10.9 Avogadro's Hypothesis](/images/section_14/a7e8060977e6ce7a98c33b16ae15811d.jpg)
+![Figure 10.9 Avogadro's Hypothesis](/images/section_14/a7e8060977e6ce7a98c33b16ae15811d.avif)
 
 Equal volumes of four different gases at the same temperature and pressure contain the same number of gaseous particles. Because the molar mass of each gas is different, the *mass* of each gas sample is different even though all contain 1 mol of gas.
 
@@ -710,7 +710,7 @@ The relationships among the volume of a gas and its pressure, temperature, and a
 
 Figure 10.10 The Empirically Determined Relationships among Pressure, Volume, Temperature, and Amount of a Gas
 
-![Figure 10.10 The Empirically Determined Relationships among Pressure, Volume, Temperature, and Amount of a Gas](/images/section_14/e8fc5173971c1c64ac22ad566542a98a.jpg)
+![Figure 10.10 The Empirically Determined Relationships among Pressure, Volume, Temperature, and Amount of a Gas](/images/section_14/e8fc5173971c1c64ac22ad566542a98a.avif)
 
 The thermometer and pressure gauge indicate the temperature and the pressure qualitatively, the level in the flask indicates the volume, and the number of particles in each flask indicates relative amounts.
 
@@ -738,7 +738,7 @@ Boyle showed that the volume of a sample of a gas is inversely proportional to i
 
 ### Answer
 
-1.  ![Chemical illustration from Chapter 10: Gases](/images/section_14/6d08880971c67b599343b1294f47045a.jpg)
+1.  ![Chemical illustration from Chapter 10: Gases](/images/section_14/6d08880971c67b599343b1294f47045a.avif)
 2.  
 3.  
 4.  
@@ -1553,7 +1553,7 @@ where *P*<sub>t</sub> is the total pressure and the other terms are the partial 
 
 Figure 10.11 Dalton's Law
 
-![Figure 10.11 Dalton's Law](/images/section_14/afc389d4e21d6ac749d2d2f87e9204cd.jpg)
+![Figure 10.11 Dalton's Law](/images/section_14/afc389d4e21d6ac749d2d2f87e9204cd.avif)
 
 The total pressure of a mixture of gases is the sum of the partial pressures of the individual gases.
 
@@ -1900,7 +1900,7 @@ Many of the advances made in chemistry during the 18th and 19th centuries were t
 
 Figure 10.12 An Apparatus for Collecting Gases by the Displacement of Water
 
-![Figure 10.12 An Apparatus for Collecting Gases by the Displacement of Water](/images/section_14/ef7196ac113b257fe256277d399600ab.jpg)
+![Figure 10.12 An Apparatus for Collecting Gases by the Displacement of Water](/images/section_14/ef7196ac113b257fe256277d399600ab.avif)
 
 When KClO<sub>3</sub>(s) is heated, O<sub>2</sub> is produced according to the equation $\left. \text{KClO}_{3}(\text{s})\rightarrow\text{KCl}(\text{s}) + \frac{3}{2}\text{O}_{2}\text{(g)} \right.$. The oxygen gas travels through the tube, bubbles up through the water, and is collected in a bottle as shown.
 
@@ -2012,7 +2012,7 @@ Table 10.4 Vapor Pressure of Water at Various Temperatures
 
 Figure 10.13 A Plot of the Vapor Pressure of Water versus Temperature
 
-![Figure 10.13 A Plot of the Vapor Pressure of Water versus Temperature](/images/section_14/4ca9ca265bda82a57b079ad3ef2956a7.jpg)
+![Figure 10.13 A Plot of the Vapor Pressure of Water versus Temperature](/images/section_14/4ca9ca265bda82a57b079ad3ef2956a7.avif)
 
 The vapor pressure is very low (but not zero) at 0°C and reaches 1 atm = 760 mmHg at the normal boiling point, 100°C.
 
@@ -2222,7 +2222,7 @@ At any given time, what fraction of the molecules in a particular sample has a g
 
 Figure 10.14 The Distributions of Molecular Speeds for a Sample of Nitrogen Gas at Various Temperatures
 
-![Figure 10.14 The Distributions of Molecular Speeds for a Sample of Nitrogen Gas at Various Temperatures](/images/section_14/607904f6f82718b5ad0cca212f4c5d67.jpg)
+![Figure 10.14 The Distributions of Molecular Speeds for a Sample of Nitrogen Gas at Various Temperatures](/images/section_14/607904f6f82718b5ad0cca212f4c5d67.avif)
 
 Increasing the temperature increases both the most probable speed (given at the peak of the curve) and the width of the curve.
 
@@ -2322,7 +2322,7 @@ Cotton balls containing aqueous NH<sub>3</sub> (left) and HCl (right) are placed
 
 *Diagram credit:* original diagram for this edition ([CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)).
 
-![Chemical illustration from Chapter 10: Gases](/images/section_14/940c076cd4ff1925b918c401ea2d5391.jpg)
+![Chemical illustration from Chapter 10: Gases](/images/section_14/940c076cd4ff1925b918c401ea2d5391.avif)
 
 Heavy molecules effuse through a porous material more slowly than light molecules, as illustrated schematically in [Figure 10.17 \"The Relative Rates of Effusion of Two Gases with Different Masses\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10-s07-s04-f03) for ethylene oxide and helium. Helium (*M* = 4.00 g/mol) effuses much more rapidly than ethylene oxide (*M* = 44.0 g/mol). Because helium is less dense than air, helium-filled balloons "float" at the end of a tethering string. Unfortunately, rubber balloons filled with helium soon lose their buoyancy along with much of their volume. In contrast, rubber balloons filled with air tend to retain their shape and volume for a much longer time. Because helium has a molar mass of 4.00 g/mol, whereas air has an average molar mass of about 29 g/mol, pure helium effuses through the microscopic pores in the rubber balloon $\sqrt{\frac{29}{4.00}} = 2.7$ times faster than air. For this reason, high-quality helium-filled balloons are usually made of Mylar, a dense, strong, opaque material with a high molecular mass that forms films that have many fewer pores than rubber. Mylar balloons can retain their helium for days.
 
@@ -2330,7 +2330,7 @@ Heavy molecules effuse through a porous material more slowly than light molecule
 
 Figure 10.17 The Relative Rates of Effusion of Two Gases with Different Masses
 
-![Figure 10.17 The Relative Rates of Effusion of Two Gases with Different Masses](/images/section_14/1283ed9e05165a1a18417cad1e4b2da7.jpg)
+![Figure 10.17 The Relative Rates of Effusion of Two Gases with Different Masses](/images/section_14/1283ed9e05165a1a18417cad1e4b2da7.avif)
 
 The lighter He atoms (*M* = 4.00 g/mol) effuse through the small hole more rapidly than the heavier ethylene oxide (C<sub>2</sub>H<sub>4</sub>O) molecules (*M* = 44.0 g/mol), as predicted by Graham's law.
 
@@ -2404,7 +2404,7 @@ Helium consists of two isotopes: <sup>3</sup>He (natural abundance = 0.000134%
 
 Figure 10.18 A Portion of a Plant for Separating Uranium Isotopes by Effusion of UF<sub>6</sub>
 
-![Figure 10.18 A Portion of a Plant for Separating Uranium Isotopes by Effusion of UF 6](/images/section_14/dbe96cde1df90df38f4c845702298aaa.jpg)
+![Figure 10.18 A Portion of a Plant for Separating Uranium Isotopes by Effusion of UF 6](/images/section_14/dbe96cde1df90df38f4c845702298aaa.avif)
 
 The large cylindrical objects (note the human for scale) are so-called diffuser (actually effuser) units, in which gaseous UF<sub>6</sub> is pumped through a porous barrier to partially separate the isotopes. The UF<sub>6</sub> must be passed through multiple units to become substantially enriched in <sup>235</sup>U.
 
@@ -2446,7 +2446,7 @@ In this equation, *v*<sub>rms</sub> has units of meters per second; consequently
 
 Figure 10.19 The Wide Variation in Molecular Speeds Observed at 298 K for Gases with Different Molar Masses
 
-![Figure 10.19 The Wide Variation in Molecular Speeds Observed at 298 K for Gases with Different Molar Masses](/images/section_14/e45634c731f497c32a3e0f60d3dd43ce.jpg)
+![Figure 10.19 The Wide Variation in Molecular Speeds Observed at 298 K for Gases with Different Molar Masses](/images/section_14/e45634c731f497c32a3e0f60d3dd43ce.avif)
 
 The lightest gases have a wider distribution of speeds and the highest average speeds.
 
@@ -2462,7 +2462,7 @@ Gas molecules do not diffuse nearly as rapidly as their very high speeds might s
 
 Figure 10.20 The Path of a Single Particle in a Gas Sample
 
-![Figure 10.20 The Path of a Single Particle in a Gas Sample](/images/section_14/e7b20bdaf131f1a461377061d0520667.jpg)
+![Figure 10.20 The Path of a Single Particle in a Gas Sample](/images/section_14/e7b20bdaf131f1a461377061d0520667.avif)
 
 The frequent changes in direction are the result of collisions with other gas molecules and with the walls of the container.
 
@@ -2621,7 +2621,7 @@ For an ideal gas, a plot of *PV*/*nRT* versus *P* gives a horizontal line with a
 
 Figure 10.21 Real Gases Do Not Obey the Ideal Gas Law, Especially at High Pressures
 
-![Figure 10.21 Real Gases Do Not Obey the Ideal Gas Law, Especially at High Pressures](/images/section_14/e524c43ad0c0149af3325f4909df3025.jpg)
+![Figure 10.21 Real Gases Do Not Obey the Ideal Gas Law, Especially at High Pressures](/images/section_14/e524c43ad0c0149af3325f4909df3025.avif)
 
 \(a\) In these plots of *PV*/*nRT* versus *P* at 273 K for several common gases, there are large negative deviations observed for C<sub>2</sub>H<sub>4</sub> and CO<sub>2</sub> because they liquefy at relatively low pressures. (b) These plots illustrate the relatively good agreement between experimental data for real gases and the ideal gas law at low pressures.
 
@@ -2629,7 +2629,7 @@ Figure 10.21 Real Gases Do Not Obey the Ideal Gas Law, Especially at High Pressu
 
 Figure 10.22 The Effect of Temperature on the Behavior of Real Gases
 
-![Figure 10.22 The Effect of Temperature on the Behavior of Real Gases](/images/section_14/5431a0c57cd814bf3cef509aa88634d1.jpg)
+![Figure 10.22 The Effect of Temperature on the Behavior of Real Gases](/images/section_14/5431a0c57cd814bf3cef509aa88634d1.avif)
 
 A plot of *PV*/*nRT* versus *P* for nitrogen gas at three temperatures shows that the approximation to ideal gas behavior becomes better as the temperature increases.
 
@@ -2639,7 +2639,7 @@ Because the molecules of an ideal gas are assumed to have zero volume, the volum
 
 Figure 10.23 The Effect of Nonzero Volume of Gas Particles on the Behavior of Gases at Low and High Pressures
 
-![Figure 10.23 The Effect of Nonzero Volume of Gas Particles on the Behavior of Gases at Low and High Pressures](/images/section_14/a433792ac2caa29995f55547b9d15918.jpg)
+![Figure 10.23 The Effect of Nonzero Volume of Gas Particles on the Behavior of Gases at Low and High Pressures](/images/section_14/a433792ac2caa29995f55547b9d15918.avif)
 
 \(a\) At low pressures, the volume occupied by the molecules themselves is small compared with the volume of the container. (b) At high pressures, the molecules occupy a large portion of the volume of the container, resulting in significantly decreased space in which the molecules can move.
 
@@ -2712,7 +2712,7 @@ Table 10.5 van der Waals Constants for Some Common Gases
 
 Figure 10.24 The Effect of Intermolecular Attractive Forces on the Pressure a Gas Exerts on the Container Walls
 
-![Figure 10.24 The Effect of Intermolecular Attractive Forces on the Pressure a Gas Exerts on the Container Walls](/images/section_14/8d4af9a2f6b8cbb5c6c0454eeb73a910.jpg)
+![Figure 10.24 The Effect of Intermolecular Attractive Forces on the Pressure a Gas Exerts on the Container Walls](/images/section_14/8d4af9a2f6b8cbb5c6c0454eeb73a910.avif)
 
 \(a\) At low pressures, there are relatively few attractive intermolecular interactions to lessen the impact of the molecule striking the wall of the container, and the pressure is close to that predicted by the ideal gas law. (b) At high pressures, with the average intermolecular distance relatively small, the effect of intermolecular interactions is to lessen the impact of a given molecule striking the container wall, resulting in a lower pressure than predicted by the ideal gas law.
 
@@ -2781,7 +2781,7 @@ The ultracold liquids formed from the liquefaction of gases are called cryogenic
 
 Figure 10.25 A Liquid Natural Gas Transport Ship
 
-![Figure 10.25 A Liquid Natural Gas Transport Ship](/images/section_14/5652e865bc89089a4969af0f0ecf2f07.jpg)
+![Figure 10.25 A Liquid Natural Gas Transport Ship](/images/section_14/5652e865bc89089a4969af0f0ecf2f07.avif)
 
 Moreover, the liquefaction of gases is tremendously important in the storage and shipment of fossil fuels ([Figure 10.25 \"A Liquid Natural Gas Transport Ship\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10-s08-s03-f01)). Liquefied natural gas (LNG) and liquefied petroleum gas (LPG) are liquefied forms of hydrocarbons produced from natural gas or petroleum reserves. LNG consists mostly of methane, with small amounts of heavier hydrocarbons; it is prepared by cooling natural gas to below about −162°C. It can be stored in double-walled, vacuum-insulated containers at or slightly above atmospheric pressure. Because LNG occupies only about 1/600 the volume of natural gas, it is easier and more economical to transport. LPG is typically a mixture of propane, propene, butane, and butenes and is primarily used as a fuel for home heating. It is also used as a feedstock for chemical plants and as an inexpensive and relatively nonpolluting fuel for some automobiles.
 
@@ -2854,7 +2854,7 @@ The independent variable is usually assigned to the horizontal, or *x*, axis (al
 
 We may plot more than one dependent variable on a graph, but the lines or curves corresponding to each set of data must be clearly identified with labels, different types of lines (a dashed line, for example), or different symbols for the respective data points (e.g., a triangle versus a circle). When words are used to label a line or curve, either a key identifying the different sets of data or a label placed next to each line or curve is used.
 
-![Chemical illustration from Chapter 10: Gases](/images/section_14/21c969b63e29abba2a46b500e13b2ac0.jpg)
+![Chemical illustration from Chapter 10: Gases](/images/section_14/21c969b63e29abba2a46b500e13b2ac0.avif)
 
 ### Interpreting a Graph
 
@@ -2872,7 +2872,7 @@ $$m = \frac{y_{2} - y_{1}}{x_{2} - x_{1}} = \frac{\Delta y}{\Delta x} = \frac{\t
 
 For accuracy, two widely separated points should be selected for use in the formula to minimize the effects of any reporting or measurement errors that may have occurred in any given region of the graph. For example, when concentrations are measured, limitations in the sensitivity of an instrument as well as human error may result in measurements being less accurate for samples with low concentrations than for those that are more concentrated. The graph of the change in the concentration of A with time is an example of a linear graph. The key features of a linear plot are shown on the generic example.
 
-![Chemical illustration from Chapter 10: Gases](/images/section_14/9cbaeaeda700b44c0d51eef901cbbe39.jpg)
+![Chemical illustration from Chapter 10: Gases](/images/section_14/9cbaeaeda700b44c0d51eef901cbbe39.avif)
 
 It is important to remember that when a graphical procedure is used to calculate a slope, the scale on each axis must be of the same order (they must have the same exponent). For example, although acceleration is a change in velocity over time (Δ*v*/Δ*t*), the slope of a linear plot of velocity versus time only gives the correct value for acceleration (m/s<sup>2</sup>) if the average acceleration over the interval and the instantaneous acceleration are identical; that is, the acceleration must be constant over the same interval.
 
@@ -2888,7 +2888,7 @@ log *y* = log *A* + *mx* log *c* = (*m* log *c*)*x* + log *A*
 
 When expressed in this form, the equation is that of a straight line (*y* = *mx* + *b*), where the plot of *y* is on a logarithmic axis and (*m* log *c*)*x* is on a linear axis. This type of graph is known as a *log-linear plot*. Log-linear plots are particularly useful for graphing changes in pH versus changes in the concentration of another substance. One example of a log-linear plot, where *y* = \[HA\] and *x* = pH, is shown here:
 
-![Chemical illustration from Chapter 10: Gases](/images/section_14/40560e42f8aa9377d4617bb447fd6417.jpg)
+![Chemical illustration from Chapter 10: Gases](/images/section_14/40560e42f8aa9377d4617bb447fd6417.avif)
 
 From the linear equation, a log-linear plot has a *y*-intercept of log *A*, so the value of *A* may be obtained directly from the plot *if the x axis begins at 0* (in this case it does not, as is often the case in pH plots). Using our example, however, we can calculate \[HA\] at the *y*-intercept first by calculating the slope of the line using any two points and the equation $\frac{\text{log[HA]}_{\text{2}} - \text{log[HA]}_{\text{1}}}{\text{pH}_{\text{2}} - \text{pH}_{\text{1}}}\text{:}$
 
@@ -2968,11 +2968,11 @@ Thus at a pH of 0.0, log\[HA\] = 4.8 and \[HA\] = 6.31 × 10<sup>4</sup> M
 
     This is in good agreement with a graphical determination of the phosphate concentration at an absorbance of 0.45, which gives a value of 10.2 × 10<sup>−5</sup> mol/L.
 
-    ![Chemical illustration from Chapter 10: Gases](/images/section_14/f3af9a996d953747fa5890466dea980c.jpg)
+    ![Chemical illustration from Chapter 10: Gases](/images/section_14/f3af9a996d953747fa5890466dea980c.avif)
 
 2.  Conductivity is the dependent variable, and concentration is the independent variable. From our graph, at 15.0 × 10<sup>3</sup> ppm, the conductivity of K<sub>2</sub>CO<sub>3</sub> is predicted to be 21; that of seawater, 24; and that of Na<sub>2</sub>SO<sub>4</sub>, 18.
 
-    ![Chemical illustration from Chapter 10: Gases](/images/section_14/7c3317815add808c5e30be2051edd56b.jpg)
+    ![Chemical illustration from Chapter 10: Gases](/images/section_14/7c3317815add808c5e30be2051edd56b.avif)
 
 ## 10.10 End-of-Chapter Material
 

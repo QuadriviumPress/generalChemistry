@@ -6,7 +6,7 @@
 
 In [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06), we presented the contemporary quantum mechanical model of the atom. In using this model to describe the electronic structures of the elements in order of increasing atomic number, we saw that periodic similarities in electron configuration correlate with periodic similarities in properties, which is the basis for the structure of the periodic table. For example, the noble gases have what is often called filled or closed-shell valence electron configurations. These closed shells are actually filled *s* and *p* subshells with a total of eight electrons, which are called *octets*; helium is an exception, with a closed 1*s* shell that has only two electrons. Because of their filled valence shells, the noble gases are generally unreactive. In contrast, the alkali metals have a single valence electron outside a closed shell and readily lose this electron to elements that require electrons to achieve an octet, such as the halogens. Thus because of their periodic similarities in electron configuration, atoms in the same column of the periodic table tend to form compounds with the same oxidation states and stoichiometries. [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) ended with the observation that, because all the elements in a column have the same valence electron configuration, the periodic table can be used to find the electron configuration of most of the elements at a glance.
 
-![Crookes's Spiral Periodic Table, 1888. Created by Sir William Crookes (1832--1919), the spiral represents the relationships between the elements and the order of evolution of the elements from what he believed to be primal matter.](/images/section_11/2d64521f225ded2dd358b8036d0a3248.jpg)
+![Crookes's Spiral Periodic Table, 1888. Created by Sir William Crookes (1832--1919), the spiral represents the relationships between the elements and the order of evolution of the elements from what he believed to be primal matter.](/images/section_11/2d64521f225ded2dd358b8036d0a3248.avif)
 
 **Crookes's Spiral Periodic Table, 1888.** Created by Sir William Crookes (1832--1919), the spiral represents the relationships between the elements and the order of evolution of the elements from what he believed to be primal matter.
 
@@ -34,7 +34,7 @@ Newlands noticed that elemental properties repeated every seventh (or multiple o
 
 Figure 7.1 The Arrangement of the Elements into Octaves as Proposed by Newlands
 
-![Figure 7.1 The Arrangement of the Elements into Octaves as Proposed by Newlands](/images/section_11/47ac12052be3cf634c25a07efc388f94.jpg)
+![Figure 7.1 The Arrangement of the Elements into Octaves as Proposed by Newlands](/images/section_11/47ac12052be3cf634c25a07efc388f94.avif)
 
 The table shown here accompanied a letter from a 27-year-old Newlands to the editor of the journal *Chemical News* in which he wrote: "If the elements are arranged in the order of their equivalents, with a few slight transpositions, as in the accompanying table, it will be observed that elements belonging to the same group usually appear on the same horizontal line. It will also be seen that the numbers of analogous elements generally differ either by 7 or by some multiple of seven; in other words, members of the same group stand to each other in the same relation as the extremities of one or more octaves in music. Thus, in the nitrogen group, between nitrogen and phosphorus there are 7 elements; between phosphorus and arsenic, 14; between arsenic and antimony, 14; and lastly, between antimony and bismuth, 14 also. This peculiar relationship I propose to provisionally term the *Law of Octaves*. I am, &c. John A. R. Newlands, F.C.S. Laboratory, 19, Great St. Helen's, E.C., August 8, 1865."
 
@@ -56,7 +56,7 @@ When his family's glass factory was destroyed by fire, Mendeleev moved to St. Pe
 
 Figure 7.2 Variation of Atomic Volume with Atomic Number, Adapted from Meyer's Plot of 1870
 
-![Figure 7.2 Variation of Atomic Volume with Atomic Number, Adapted from Meyer's Plot of 1870](/images/section_11/cc303c3ea24f0273307cac2a4504f2f4.jpg)
+![Figure 7.2 Variation of Atomic Volume with Atomic Number, Adapted from Meyer's Plot of 1870](/images/section_11/cc303c3ea24f0273307cac2a4504f2f4.avif)
 
 Note the periodic increase and decrease in atomic volume. Because the noble gases had not yet been discovered at the time this graph was formulated, the peaks correspond to the alkali metals (group 1).
 
@@ -68,7 +68,7 @@ Mendeleev, who first published his periodic table in 1869 ([Figure 7.3 \"Mendele
 
 Figure 7.3 Mendeleev's Periodic Table, as Published in the German Journal *Annalen der Chemie und Pharmacie* in 1872
 
-![Figure 7.3 Mendeleev's Periodic Table, as Published in the German Journal Annalen der Chemie und Pharmacie in 1872](/images/section_11/a07f44b64f16216b3a2ff6fedf27abe6.jpg)
+![Figure 7.3 Mendeleev's Periodic Table, as Published in the German Journal Annalen der Chemie und Pharmacie in 1872](/images/section_11/a07f44b64f16216b3a2ff6fedf27abe6.avif)
 
 The column headings "Reihen" and "Gruppe" are German for "row" and "group." Formulas indicate the type of compounds formed by each group, with "R" standing for "any element" and superscripts used where we now use subscripts. Atomic masses are shown after equal signs and increase across each row from left to right.
 
@@ -288,7 +288,7 @@ The periodic table arranges the elements according to their electron configurati
 
     ````````
 
-    ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/09bbc015e35e26883500969d939bc0dc.jpg)
+    ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/09bbc015e35e26883500969d939bc0dc.avif)
 
     Meyer found that the alkali metals had the highest molar volumes, and that molar volumes decreased steadily with increasing atomic mass, then leveled off, and finally rose again. The elements located on the rising portion of a plot of molar volume versus molar mass were typically nonmetals. If we look at the plot of the data in the table, we can immediately identify those elements with the largest molar volumes (A, B, F) as metals located on the left side of the periodic table. The element with the smallest molar volume (E) is aluminum. The plot shows that the subsequent elements (C, D) have molar volumes that are larger than that of E, but smaller than those of A and B. Thus, C and D are most likely to be nonmetals (which is the case: C = sulfur, D = phosphorus).
 
@@ -313,7 +313,7 @@ Recall from [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure
 
 Figure 7.4 Plots of Radial Probability as a Function of Distance from the Nucleus for He, Ne, and Ar
 
-![Figure 7.4 Plots of Radial Probability as a Function of Distance from the Nucleus for He, Ne, and Ar](/images/section_11/e730a31a708c5fe85622cbfd31bba9ca.jpg)
+![Figure 7.4 Plots of Radial Probability as a Function of Distance from the Nucleus for He, Ne, and Ar](/images/section_11/e730a31a708c5fe85622cbfd31bba9ca.avif)
 
 In He, the 1*s* electrons have a maximum radial probability at ≈30 pm from the nucleus. In Ne, the 1*s* electrons have a maximum at ≈8 pm, and the 2*s* and 2*p* electrons combine to form another maximum at ≈35 pm (the *n* = 2 shell). In Ar, the 1*s* electrons have a maximum at ≈2 pm, the 2*s* and 2*p* electrons combine to form a maximum at ≈18 pm, and the 3*s* and 3*p* electrons combine to form a maximum at ≈70 pm.
 
@@ -325,7 +325,7 @@ In He, the 1*s* electrons have a maximum radial probability at ≈30 pm from the
 
 Figure 7.5 Definitions of the Atomic Radius
 
-![Figure 7.5 Definitions of the Atomic Radius](/images/section_11/7631638eb44de0f39e6756f650251569.jpg)
+![Figure 7.5 Definitions of the Atomic Radius](/images/section_11/7631638eb44de0f39e6756f650251569.avif)
 
 \(a\) The covalent atomic radius, *r*<sub>cov</sub>, is half the distance between the nuclei of two like atoms joined by a covalent bond in the same molecule, such as Cl<sub>2</sub>. (b) The metallic atomic radius, *r*<sub>met</sub>, is half the distance between the nuclei of two adjacent atoms in a pure solid metal, such as aluminum. (c) The van der Waals atomic radius, *r*<sub>vdW</sub>, is half the distance between the nuclei of two like atoms, such as argon, that are closely packed but not bonded. (d) This is a depiction of covalent versus van der Waals radii of chlorine.
 
@@ -341,7 +341,7 @@ Because it is impossible to measure the sizes of both metallic and nonmetallic e
 
 Figure 7.6 A Plot of Periodic Variation of Atomic Radius with Atomic Number for the First Six Rows of the Periodic Table
 
-![Figure 7.6 A Plot of Periodic Variation of Atomic Radius with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/25cae0be6b379d5e99940ca240e90cbc.jpg)
+![Figure 7.6 A Plot of Periodic Variation of Atomic Radius with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/25cae0be6b379d5e99940ca240e90cbc.avif)
 
 There is a similarity to the plot of atomic volume versus atomic number ([Figure 7.2 \"Variation of Atomic Volume with Atomic Number, Adapted from Meyer's Plot of 1870\"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07-s01-f02))---a variation of Meyer's early plot.
 
@@ -349,7 +349,7 @@ There is a similarity to the plot of atomic volume versus atomic number ([Figure
 
 Figure 7.7 Calculated Atomic Radii (in Picometers) of the *s*-, *p*-, and *d*-Block Elements
 
-![Figure 7.7 Calculated Atomic Radii (in Picometers) of the s -, p -, and d -Block Elements](/images/section_11/bd05f43d0392ab934fc21044ccca1cfd.jpg)
+![Figure 7.7 Calculated Atomic Radii (in Picometers) of the s -, p -, and d -Block Elements](/images/section_11/bd05f43d0392ab934fc21044ccca1cfd.avif)
 
 The sizes of the circles illustrate the relative sizes of the atoms. The calculated values are based on quantum mechanical wave functions.
 
@@ -365,7 +365,7 @@ Trends in atomic size result from differences in the **effective nuclear charges
 
 The atoms in the second row of the periodic table (Li through Ne) illustrate the effect of electron shielding. (For more information on electron shielding, see [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06), [Section 6.5 \"Atomic Orbitals and Their Energies\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05), and [Figure 6.29 \"Orbital Energy Level Diagram for a Typical Multielectron Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s05-f02).) All have a filled 1*s*<sup>2</sup> inner shell, but as we go from left to right across the row, the nuclear charge increases from +3 to +10. Although electrons are being added to the 2*s* and 2*p* orbitals, *electrons in the same principal shell are not very effective at shielding one another from the nuclear charge*. Thus the single 2*s* electron in lithium experiences an effective nuclear charge of approximately +1 because the electrons in the filled 1*s*<sup>2</sup> shell effectively neutralize two of the three positive charges in the nucleus. (More detailed calculations give a value of *Z*<sub>eff</sub> = +1.26 for Li.) In contrast, the two 2*s* electrons in beryllium do not shield each other very well, although the filled 1*s*<sup>2</sup> shell effectively neutralizes two of the four positive charges in the nucleus. This means that the effective nuclear charge experienced by the 2*s* electrons in beryllium is between +1 and +2 (the calculated value is +1.66). Consequently, beryllium is significantly smaller than lithium. Similarly, as we proceed across the row, the increasing nuclear charge is not effectively neutralized by the electrons being added to the 2*s* and 2*p* orbitals. The result is a steady increase in the effective nuclear charge and a steady decrease in atomic size.
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/350b98697b0333a66eb9ba57e579263b.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/350b98697b0333a66eb9ba57e579263b.avif)
 
 The increase in atomic size going down a column is also due to electron shielding, but the situation is more complex because the principal quantum number *n* is not constant. As we saw in [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06), the size of the orbitals increases as *n* increases, *provided the nuclear charge remains the same*. In group 1, for example, the size of the atoms increases substantially going down the column. It may at first seem reasonable to attribute this effect to the successive addition of electrons to *ns* orbitals with increasing values of *n*. However, it is important to remember that the radius of an orbital depends dramatically on the nuclear charge. As we go down the column of the group 1 elements, the principal quantum number *n* increases from 2 to 6, but the nuclear charge increases from +3 to +55! If the outermost electrons in cesium experienced the full nuclear charge of +55, a cesium atom would be very small indeed. In fact, the effective nuclear charge felt by the outermost electrons in cesium is much less than expected (6 rather than 55). This means that cesium, with a 6*s*<sup>1</sup> valence electron configuration, is much larger than lithium, with a 2*s*<sup>1</sup> valence electron configuration. The effective nuclear charge changes relatively little from lithium to cesium because *electrons in filled inner shells are highly effective at shielding electrons in outer shells from the nuclear charge*. Even though cesium has a nuclear charge of +55, it has 54 electrons in its filled 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>6</sup>3*s*<sup>2</sup>3*p*<sup>6</sup>4*s*<sup>2</sup>3*d*<sup>10</sup>4*p*<sup>6</sup>5*s*<sup>2</sup>4*d*<sup>10</sup>5*p*<sup>6</sup> shells, abbreviated as \[Xe\]5*s*<sup>2</sup>4*d*<sup>10</sup>5*p*<sup>6</sup>, which effectively neutralize most of the 55 positive charges in the nucleus. The same dynamic is responsible for the steady increase in size observed as we go down the other columns of the periodic table. Irregularities can usually be explained by variations in effective nuclear charge.
 
@@ -407,7 +407,7 @@ As you learned in [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapte
 
 Figure 7.8 Definition of Ionic Radius
 
-![Figure 7.8 Definition of Ionic Radius](/images/section_11/297dc1b62f5487e685f981f48b10db0a.jpg)
+![Figure 7.8 Definition of Ionic Radius](/images/section_11/297dc1b62f5487e685f981f48b10db0a.avif)
 
 \(a\) The internuclear distance is apportioned between adjacent cations and anions in the ionic structure, as shown here for Na<sup>+</sup> and Cl<sup>−</sup> in sodium chloride. (b) This depiction of electron density contours for a single plane of atoms in the NaCl structure shows how the lines connect points of equal electron density. Note the relative sizes of the electron density contour lines around Cl<sup>−</sup> and Na<sup>+</sup>.
 
@@ -417,7 +417,7 @@ A comparison of ionic radii with atomic radii ([Figure 7.9 \"Ionic Radii (in Pic
 
 Figure 7.9 Ionic Radii (in Picometers) of the Most Common Oxidation States of the *s*-, *p*-, and *d*-Block Elements
 
-![Figure 7.9 Ionic Radii (in Picometers) of the Most Common Oxidation States of the s -, p -, and d -Block Elements](/images/section_11/d94e877d1d04a26ba570df5bf8dec412.jpg)
+![Figure 7.9 Ionic Radii (in Picometers) of the Most Common Oxidation States of the s -, p -, and d -Block Elements](/images/section_11/d94e877d1d04a26ba570df5bf8dec412.avif)
 
 Gray circles indicate the sizes of the ions shown; colored circles indicate the sizes of the neutral atoms, previously shown in [Figure 7.7 \"Calculated Atomic Radii (in Picometers) of the \"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07-s02-s02-f02).
 
@@ -888,17 +888,17 @@ Generally, *I*<sub>1</sub> increases diagonally from the lower left of the perio
 
 Figure 7.10 A Plot of Periodic Variation of First Ionization Energy with Atomic Number for the First Six Rows of the Periodic Table
 
-![Figure 7.10 A Plot of Periodic Variation of First Ionization Energy with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/0782c215784c2dc1e44738242900b504.jpg)
+![Figure 7.10 A Plot of Periodic Variation of First Ionization Energy with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/0782c215784c2dc1e44738242900b504.avif)
 
 There is a decrease in ionization energy within a group (most easily seen here for groups 1 and 18).
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/c90b6ba0a07fb915fda765caf828b9bf.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/c90b6ba0a07fb915fda765caf828b9bf.avif)
 
 (src-averill-1-0-ch07-s03-s01-s01-f02)=
 
 Figure 7.11 First Ionization Energies of the *s*-, *p*-, *d*-, and *f*-Block Elements
 
-![Figure 7.11 First Ionization Energies of the s -, p -, d -, and f -Block Elements](/images/section_11/05c294454aa9f1b9d877d7e075a1b404.jpg)
+![Figure 7.11 First Ionization Energies of the s -, p -, d -, and f -Block Elements](/images/section_11/05c294454aa9f1b9d877d7e075a1b404.avif)
 
 The darkness of the shading inside the cells of the table indicates the relative magnitudes of the ionization energies. Elements in gray have undetermined first ionization energies.
 
@@ -976,13 +976,13 @@ Generally, electron affinities become more negative across a row of the periodic
 
 Figure 7.12 A Plot of Periodic Variation of Electron Affinity with Atomic Number for the First Six Rows of the Periodic Table
 
-![Figure 7.12 A Plot of Periodic Variation of Electron Affinity with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/41a877c1502765561a8c0f792e0df54b.jpg) ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/2fec4246621a90f223d9cb4fe40e560b.jpg)
+![Figure 7.12 A Plot of Periodic Variation of Electron Affinity with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/41a877c1502765561a8c0f792e0df54b.avif) ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/2fec4246621a90f223d9cb4fe40e560b.avif)
 
 (src-averill-1-0-ch07-s03-s02-f02)=
 
 Figure 7.13 Electron Affinities (in kJ/mol) of the *s*-, *p*-, and *d*-Block Elements
 
-![Figure 7.13 Electron Affinities (in kJ/mol) of the s -, p -, and d -Block Elements](/images/section_11/5f219fa0e900696b2a59ce113d2a9b01.jpg)
+![Figure 7.13 Electron Affinities (in kJ/mol) of the s -, p -, and d -Block Elements](/images/section_11/5f219fa0e900696b2a59ce113d2a9b01.avif)
 
 There are many more exceptions to the trends across rows and down columns than with first ionization energies. Elements that do not form stable ions, such as the noble gases, are assigned an effective electron affinity that is greater than or equal to zero. Elements for which no data are available are shown in gray.
 
@@ -1079,7 +1079,7 @@ Periodic variations in Pauling's electronegativity values are illustrated in [Fi
 
 Figure 7.14 A Plot of Periodic Variation of Electronegativity with Atomic Number for the First Six Rows of the Periodic Table
 
-![Figure 7.14 A Plot of Periodic Variation of Electronegativity with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/6a0d19fc9798abcf361f457ca4e0926e.jpg) ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/126471bc415058800fdc2e2ef539a5e8.jpg)
+![Figure 7.14 A Plot of Periodic Variation of Electronegativity with Atomic Number for the First Six Rows of the Periodic Table](/images/section_11/6a0d19fc9798abcf361f457ca4e0926e.avif) ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/126471bc415058800fdc2e2ef539a5e8.avif)
 
 ````````````{important} Linus Pauling (1901–1994)
 
@@ -1091,7 +1091,7 @@ Pauling won two Nobel Prizes, one for chemistry in 1954 and one for peace in 196
 
 Figure 7.15 Pauling Electronegativity Values of the *s*-, *p*-, *d*-, and *f*-Block Elements
 
-![Figure 7.15 Pauling Electronegativity Values of the s -, p -, d -, and f -Block Elements](/images/section_11/084c881035b4e5ae5b39cff775c5f8a5.jpg)
+![Figure 7.15 Pauling Electronegativity Values of the s -, p -, d -, and f -Block Elements](/images/section_11/084c881035b4e5ae5b39cff775c5f8a5.avif)
 
 Values for most of the actinides are approximate. Elements for which no data are available are shown in gray.
 
@@ -1121,7 +1121,7 @@ An element's electronegativity provides us with a single value that we can use t
 
 Figure 7.16 Three-Dimensional Plots Demonstrating the Relationship between Electronegativity and the Metallic/Nonmetallic Character of the Elements
 
-![Figure 7.16 Three-Dimensional Plots Demonstrating the Relationship between Electronegativity and the Metallic/Nonmetallic Character of the Elements](/images/section_11/328d4a9048b3d363269f6c9e791c9b98.jpg)
+![Figure 7.16 Three-Dimensional Plots Demonstrating the Relationship between Electronegativity and the Metallic/Nonmetallic Character of the Elements](/images/section_11/328d4a9048b3d363269f6c9e791c9b98.avif)
 
 \(a\) A plot of electrical resistivity (measured resistivity to electron flow) at or near room temperature shows that substances with high resistivity (little to no measured electron flow) are electrical insulators, whereas substances with low resistivity (high measured electron flow) are metals. (b) A plot of Pauling electronegativities for a like set of elements shows that high electronegativity values (≥ about 2.2) correlate with high electrical resistivities (insulators). Low electronegativity values (≤ about 2.2) correlate with low resistivities (metals). Because electrical resistivity is typically measured only for solids and liquids, the gaseous elements do not appear in part (a).
 
@@ -1167,7 +1167,7 @@ The trends in periodic properties are summarized in [Figure 7.17 \"Summary of Ma
 
 Figure 7.17 Summary of Major Periodic Trends
 
-![Figure 7.17 Summary of Major Periodic Trends](/images/section_11/520723ba31445f95a4601f5b366aa538.jpg)
+![Figure 7.17 Summary of Major Periodic Trends](/images/section_11/520723ba31445f95a4601f5b366aa538.avif)
 
 The general trends for the first ionization energy, electron affinity, and electronegativity are opposite to the general trend for covalent atomic radius.
 
@@ -1384,7 +1384,7 @@ The tendency of an element to lose or gain electrons is one of the most importan
 
 1.   
 
-    ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/c0111099117a4faa3e791b87caa0f403.jpg)
+    ![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/c0111099117a4faa3e791b87caa0f403.avif)
 
     The general features of both plots are roughly the same, with a small peak at 12 electrons and an essentially level region from 15--16 electrons. The slope of the *I*<sub>3</sub> plot is about twice as large as the slope of the *I*<sub>1</sub> plot, however, because the *I*<sub>3</sub> values correspond to removing an electron from an ion with a +2 charge rather than a neutral atom. The greater charge increases the effect of the steady rise in effective nuclear charge across the row.
 
@@ -1449,7 +1449,7 @@ We have said that elements with the same valence electron configuration (i.e., e
 
 #### Group 1: The Alkali Metals
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5c445edc4e335ff797c07384d0264b41.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5c445edc4e335ff797c07384d0264b41.avif)
 
 The elements of group 1 are called the *alkali metals*. *Alkali* (from the Arabic *al-qili*, meaning "ashes of the saltwort plant from salt marshes") was a general term for substances derived from wood ashes, all of which possessed a bitter taste and were able to neutralize acids. Although oxides of both group 1 and group 2 elements were obtained from wood ashes, the alkali metals had lower melting points.
 
@@ -1459,7 +1459,7 @@ The alkali metals have *ns*<sup>1</sup> valence electron configurations and the 
 
 Because they are so reactive, pure group 1 elements are powerful reducing agents that are used in lithium batteries and cardiac pacemakers. Sodium salts such as common table salt (NaCl), baking soda (NaHCO<sub>3</sub>), soda ash (Na<sub>2</sub>CO<sub>3</sub>), and caustic soda (NaOH) are important industrial chemicals. Other compounds of the alkali metals are important in biology. For example, because potassium is required for plant growth, its compounds are used in fertilizers, and lithium salts are used to treat manic-depressive, or bipolar, disorders.
 
-![Potassium reacting with water in a beaker, producing a lilac flame](/images/replacements/potassium-water.jpg)
+![Potassium reacting with water in a beaker, producing a lilac flame](/images/replacements/potassium-water.avif)
 
 **Potassium reacting with water.** The reaction produces hydrogen and potassium hydroxide. Burning potassium vapor gives the flame its lilac color.
 
@@ -1467,7 +1467,7 @@ Because they are so reactive, pure group 1 elements are powerful reducing agents
 
 #### Group 2: The Alkaline Earth Metals
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/9eaab48f414fa0459384ef55fb2d4646.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/9eaab48f414fa0459384ef55fb2d4646.avif)
 
 The elements of group 2 are collectively referred to as the *alkaline earth metals*, a name that originated in the Middle Ages, when an "earth" was defined as a substance that did not melt and was not transformed by fire. Alkalis that did not melt easily were called "alkaline earths."
 
@@ -1479,11 +1479,11 @@ Compounds of the group 2 elements have been commercially important since Egyptia
 
 #### Group 13
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5eac9721453a6b3c627fd476a9631931.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5eac9721453a6b3c627fd476a9631931.avif)
 
 Of the group 13 elements, only the lightest, boron, lies on the diagonal line that separates nonmetals and metals. Thus boron is a semimetal, whereas the rest of the group 13 elements are metals. Elemental boron has an unusual structure consisting of B<sub>12</sub> icosahedra covalently bonded to one another; the other elements are typical metallic solids.
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/11fb9abc3b25312e7d77e5c0363d4902.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/11fb9abc3b25312e7d77e5c0363d4902.avif)
 
 No group 13 elements were known in ancient times, not because they are scarce---Al is the third most abundant element in Earth's crust---but because they are highly reactive and form extremely stable compounds with oxygen. To isolate the pure elements, potent reducing agents and careful handling were needed.
 
@@ -1497,7 +1497,7 @@ Gallium, indium, and thallium are less widely used, but gallium arsenide is the 
 
 #### Group 14
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/25883255f1623af99e3b53b980c2fcfa.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/25883255f1623af99e3b53b980c2fcfa.avif)
 
 The group 14 elements straddle the diagonal line that divides nonmetals from metals. Of the elements in this group, carbon is a nonmetal, silicon and germanium are semimetals, and tin and lead are metals. As a result of this diversity, the structures of the pure elements vary greatly.
 
@@ -1511,7 +1511,7 @@ Carbon has at least four allotropes (forms or crystal structures) that are stabl
 
 Figure 7.18 Four Allotropes of Carbon
 
-![Figure 7.18 Four Allotropes of Carbon](/images/section_11/93ce8ea0e731a8f9f10ff3c6f5533660.jpg)
+![Figure 7.18 Four Allotropes of Carbon](/images/section_11/93ce8ea0e731a8f9f10ff3c6f5533660.avif)
 
 Diamond consists of a rigid three-dimensional array of carbon atoms, making it one of the hardest substances known. In contrast, graphite forms from extended planes of covalently bonded hexagonal rings of carbon atoms that can slide across one another easily. Fullerenes are spherical or ellipsoidal molecules with six- and five-membered rings of carbon atoms, and nanotubes are sheets of graphite rolled up into a cylinder.
 
@@ -1525,7 +1525,7 @@ In ancient times, lead was used for everything from pipes to cooking pots becaus
 
 #### Group 15: The Pnicogens
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/af107e2219f1df5c4f17d7330a187d1d.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/af107e2219f1df5c4f17d7330a187d1d.avif)
 
 The group 15 elements are called the pnicogens[^chem-19]---from the Greek *pnigein*, meaning "to choke," and *genes*, meaning "producing"---ostensibly because of the noxious fumes that many nitrogen and phosphorus compounds produce. This family has five stable elements; one isotope of bismuth (<sup>209</sup>Bi) is nonradioactive and is the heaviest nonradioactive isotope of any element. Once again, the lightest member of the family has unique properties. Although both nitrogen and phosphorus are nonmetals, nitrogen under standard conditions is a diatomic gas (N<sub>2</sub>), whereas phosphorus consists of three allotropes: white, a volatile, low-melting solid consisting of P<sub>4</sub> tetrahedra; a red solid comprised of P<sub>8</sub>, P<sub>9</sub>, and P<sub>10</sub> cages linked by P<sub>2</sub> units; and black layers of corrugated phosphorus sheets. The next two elements, arsenic and antimony, are semimetals with extended three-dimensional network structures, and bismuth is a silvery metal with a pink tint.
 
@@ -1537,7 +1537,7 @@ Phosphorus, too, is essential for life, and phosphate salts are used in fertiliz
 
 #### Group 16: The Chalcogens
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/f99cf4fa57a96d8e57581c89686817e1.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/f99cf4fa57a96d8e57581c89686817e1.avif)
 
 The group 16 elements are often referred to as the chalcogens[^chem-20]---from the Greek *chalk*, meaning "copper," and *genes*, meaning "producing"---because the most ancient copper ore, copper sulfide, is also rich in two other group 16 elements: selenium and tellurium. Once again, the lightest member of the family has unique properties. In its most common pure form, oxygen is a diatomic gas (O<sub>2</sub>), whereas sulfur is a volatile solid with S<sub>8</sub> rings, selenium and tellurium are gray or silver solids that have chains of atoms, and polonium is a silvery metal with a regular array of atoms. Like astatine and radon, polonium is a highly radioactive metallic element.
 
@@ -1551,7 +1551,7 @@ Selenium, the only other commercially important chalcogen, was discovered in 181
 
 #### Group 17: The Halogens
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/a80aba0ad7b8a23e85097f0acb0a533b.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/a80aba0ad7b8a23e85097f0acb0a533b.avif)
 
 The term *halogen*, derived from the Greek *háls*, meaning "salt," and *genes*, meaning "producing," was first applied to chlorine because of its tendency to react with metals to form salts. All of the halogens have an *ns*<sup>2</sup>*np*<sup>5</sup> valence electron configuration, and all but astatine are diatomic molecules in which the two halogen atoms share a pair of electrons. Diatomic F<sub>2</sub> and Cl<sub>2</sub> are pale yellow-green and pale green gases, respectively, while Br<sub>2</sub> is a red liquid, and I<sub>2</sub> is a purple solid. The halogens were not isolated until the 18th and 19th centuries.
 
@@ -1577,7 +1577,7 @@ All of the halogens except astatine (which is radioactive) are commercially impo
 
 #### Group 18: The Noble Gases
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/7ec3dfc0e50ff06bfdcb518bf7d1cc91.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/7ec3dfc0e50ff06bfdcb518bf7d1cc91.avif)
 
 The noble gases are helium, neon, argon, krypton, xenon, and radon. All have filled valence electron configurations and therefore are unreactive elements found in nature as monatomic gases. The noble gases were long referred to as either "rare gases" or "inert gases," but they are neither rare nor inert. Argon constitutes about 1% of the atmosphere, which also contains small amounts of the lighter group 18 elements, and helium is found in large amounts in many natural gas deposits. The group's perceived "rarity" stems in part from the fact that the noble gases were the last major family of elements to be discovered.
 
@@ -1585,7 +1585,7 @@ The noble gases have *EA* ≥ 0, so they do not form compounds in which they hav
 
 Although none of the noble gas compounds is commercially significant, the elements themselves have important applications. For example, argon is used in incandescent light bulbs, where it provides an inert atmosphere that protects the tungsten filament from oxidation, and in compact fluorescent light bulbs (CFLs). It is also used in arc welding and in the manufacture of reactive elements, such as titanium, or of ultrapure products, such as the silicon used by the electronics industry. Helium, with a boiling point of only 4.2 K, is used as a liquid for studying the properties of substances at very low temperatures. It is also combined in an 80:20 mixture with oxygen used by scuba divers, rather than compressed air, when they descend to great depths. Because helium is less soluble in water than N<sub>2</sub>---a component of compressed air---replacing N<sub>2</sub> with He prevents the formation of bubbles in blood vessels, a condition called "the bends" that can occur during rapid ascents. Neon is familiar to all of us as the gas responsible for the red glow in neon lights.
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/1076bb8c83fb44cc0fdc9198806fe4a2.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/1076bb8c83fb44cc0fdc9198806fe4a2.avif)
 
 ### The Transition Metals, the Lanthanides, and the Actinides
 
@@ -2030,7 +2030,7 @@ Because most transition metals have multiple oxidation states separated by only 
 
 Trace elements also act as essential structural components of biological tissues or molecules. In many systems where trace elements do not change oxidation states or otherwise participate directly in biochemical reactions, it is often assumed, though frequently with no direct evidence, that the element stabilizes a particular three-dimensional structure of the biomolecule in which it is found. One example is a sugar-binding protein containing Mn<sup>2+</sup> and Ca<sup>2+</sup> that is a part of the biological defense system of certain plants. Other examples include enzymes that require Zn<sup>2+</sup> at one site for activity to occur at a different site on the molecule. Some nonmetallic elements, such as F<sup>−</sup>, also appear to have structural roles. Fluoride, for example, displaces the hydroxide ion from hydroxyapatite in bone and teeth to form fluoroapatite \[Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F\]. Fluoroapatite is less soluble in acid and provides increased resistance to tooth decay. Another example of a nonmetal that plays a structural role is iodine, which in humans is found in only one molecule, the thyroid hormone *thyroxine*. When a person's diet does not contain sufficient iodine, the thyroid glands in their neck become greatly enlarged, leading to a condition called *goiter*. Because iodine is found primarily in ocean fish and seaweed, many of the original settlers of the American Midwest developed goiter due to the lack of seafood in their diet. Today most table salt contains small amounts of iodine \[actually potassium iodide (KI)\] to prevent this problem.
 
-![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5f3cea8656061d6eeeae1a0fbdf44727.jpg) ![An individual with goiter. In the United States, "iodized salt" prevents the occurrence of goiter.](/images/section_11/52bb6191591f72c24652d96304532ef4.jpg)
+![Chemical illustration from Chapter 7: The Periodic Table and Periodic Trends](/images/section_11/5f3cea8656061d6eeeae1a0fbdf44727.avif) ![An individual with goiter. In the United States, "iodized salt" prevents the occurrence of goiter.](/images/section_11/52bb6191591f72c24652d96304532ef4.avif)
 
 **An individual with goiter.** In the United States, "iodized salt" prevents the occurrence of goiter.
 

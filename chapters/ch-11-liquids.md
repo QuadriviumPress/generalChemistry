@@ -6,7 +6,7 @@
 
 In [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), you learned that attractive intermolecular forces cause most gases to condense to liquids at high pressure, low temperature, or both. Substances that normally are liquids are held together by exactly the same forces that are responsible for the liquefaction of gases. One such substance is water, the solvent in which all biochemical reactions take place. Because of its thermal properties, water also modulates Earth's temperature, maintaining a temperature range suitable for life. Other liquids are used to manufacture objects that we use every day---for example, a solid material is converted to a liquid, the liquid is injected into a mold, and it is then solidified into complex shapes under conditions that are carefully controlled. To understand such processes, our study of the macroscopic properties of matter must include an understanding of the properties of liquids and the interconversion of the three states of matter: gases, liquids, and solids.
 
-![Water beading up on the surface of a freshly waxed car. The waxed, nonpolar surface does not interact strongly with the polar water molecules. The absence of attractive interactions causes the water to form round beads.](/images/section_15/1eff30add2f003aeff42d07632e98fb9.jpg)
+![Water beading up on the surface of a freshly waxed car. The waxed, nonpolar surface does not interact strongly with the polar water molecules. The absence of attractive interactions causes the water to form round beads.](/images/section_15/1eff30add2f003aeff42d07632e98fb9.avif)
 
 **Water beading up on the surface of a freshly waxed car.** The waxed, nonpolar surface does not interact strongly with the polar water molecules. The absence of attractive interactions causes the water to form round beads.
 
@@ -84,7 +84,7 @@ Liquids can flow, adjusting to the shape of their containers, because their mole
 
 Figure 11.2 Why Liquids Flow
 
-![Figure 11.2 Why Liquids Flow](/images/section_15/dad1ede0b3b794b50ce4073b76896a4b.jpg)
+![Figure 11.2 Why Liquids Flow](/images/section_15/dad1ede0b3b794b50ce4073b76896a4b.avif)
 
 Molecules in a liquid are in constant motion. Consequently, when the flask is tilted, molecules move to the left and down due to the force of gravity, and the openings are occupied by other molecules. The result is a net flow of liquid out of the container.
 
@@ -146,7 +146,7 @@ Recall from [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chap
 
 Figure 11.3 Attractive and Repulsive Dipole--Dipole Interactions
 
-![Figure 11.3 Attractive and Repulsive Dipole--Dipole Interactions](/images/section_15/5896cb0d9da2289d15fa51699cacf013.jpg)
+![Figure 11.3 Attractive and Repulsive Dipole--Dipole Interactions](/images/section_15/5896cb0d9da2289d15fa51699cacf013.avif)
 
 (a and b) Molecular orientations in which the positive end of one dipole (δ<sup>+</sup>) is near the negative end of another (δ<sup>−</sup>) (and vice versa) produce attractive interactions. (c and d) Molecular orientations that juxtapose the positive or negative ends of the dipoles on adjacent molecules produce repulsive interactions.
 
@@ -154,7 +154,7 @@ Figure 11.3 Attractive and Repulsive Dipole--Dipole Interactions
 
 Figure 11.4 Both Attractive and Repulsive Dipole--Dipole Interactions Occur in a Liquid Sample with Many Molecules
 
-![Figure 11.4 Both Attractive and Repulsive Dipole--Dipole Interactions Occur in a Liquid Sample with Many Molecules](/images/section_15/564bc010bc72eacccc974f9573b7cbf0.jpg)
+![Figure 11.4 Both Attractive and Repulsive Dipole--Dipole Interactions Occur in a Liquid Sample with Many Molecules](/images/section_15/564bc010bc72eacccc974f9573b7cbf0.avif)
 
 Because each end of a dipole possesses only a fraction of the charge of an electron, dipole--dipole interactions are substantially weaker than the interactions between two ions, each of which has a charge of at least ±1, or between a dipole and an ion, in which one of the species has at least a full positive or negative charge. In addition, the attractive interaction between dipoles falls off much more rapidly with increasing distance than do the ion--ion interactions we considered in [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08). Recall that the attractive energy between two ions is proportional to 1/*r*, where *r* is the distance between the ions. Doubling the distance (*r* → 2*r*) decreases the attractive energy by one-half. In contrast, the energy of the interaction of two dipoles is proportional to 1/*r*<sup>6</sup>, so doubling the distance between the dipoles decreases the strength of the interaction by 2<sup>6</sup>, or 64-fold. Thus a substance such as HCl, which is partially held together by dipole--dipole interactions, is a gas at room temperature and 1 atm pressure, whereas NaCl, which is held together by interionic interactions, is a high-melting-point solid. Within a series of compounds of similar molar mass, the strength of the intermolecular interactions increases as the dipole moment of the molecules increases, as shown in [Table 11.2 \"Relationships between the Dipole Moment and the Boiling Point for Organic Compounds of Similar Molar Mass\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11-s02-s01-t01). Using what we learned in [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09) about predicting relative bond polarities from the electronegativities of the bonded atoms, we can make educated guesses about the relative boiling points of similar molecules.
 
@@ -194,7 +194,7 @@ The attractive energy between two ions is proportional to 1/*r*, whereas the att
 
 Arrange ethyl methyl ether (CH<sub>3</sub>OCH<sub>2</sub>CH<sub>3</sub>), 2-methylpropane \[isobutane, (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>3</sub>\], and acetone (CH<sub>3</sub>COCH<sub>3</sub>) in order of increasing boiling points. Their structures are as follows:
 
-![Chemical illustration from Chapter 11: Liquids](/images/section_15/a11c670628f6853d12d9d792ee609ee5.jpg)
+![Chemical illustration from Chapter 11: Liquids](/images/section_15/a11c670628f6853d12d9d792ee609ee5.avif)
 
 **Given:** compounds
 
@@ -268,7 +268,7 @@ Consider a pair of adjacent He atoms, for example. On average, the two electrons
 
 Figure 11.5 Instantaneous Dipole Moments
 
-![Figure 11.5 Instantaneous Dipole Moments](/images/section_15/4b9d1c0fb21c1497a83639d5daed1f5a.jpg)
+![Figure 11.5 Instantaneous Dipole Moments](/images/section_15/4b9d1c0fb21c1497a83639d5daed1f5a.avif)
 
 The formation of an instantaneous dipole moment on one He atom (a) or an H<sub>2</sub> molecule (b) results in the formation of an induced dipole on an adjacent atom or molecule.
 
@@ -286,7 +286,7 @@ The polarizability of a substance also determines how it interacts with ions and
 
 Figure 11.6 Mass and Surface Area Affect the Strength of London Dispersion Forces
 
-![Figure 11.6 Mass and Surface Area Affect the Strength of London Dispersion Forces](/images/section_15/2dd5fb65750210fbd8a94866d0da9d2d.jpg)
+![Figure 11.6 Mass and Surface Area Affect the Strength of London Dispersion Forces](/images/section_15/2dd5fb65750210fbd8a94866d0da9d2d.avif)
 
 \(a\) In this series of four simple alkanes, larger molecules have stronger London forces between them than smaller molecules and consequently higher boiling points. (b) Linear *n*-pentane molecules have a larger surface area and stronger intermolecular forces than spherical neopentane molecules. As a result, neopentane is a gas at room temperature, whereas *n*-pentane is a volatile liquid.
 
@@ -322,7 +322,7 @@ Molecules with hydrogen atoms bonded to electronegative atoms such as O, N, and 
 
 Figure 11.7 The Effects of Hydrogen Bonding on Boiling Points
 
-![Figure 11.7 The Effects of Hydrogen Bonding on Boiling Points](/images/section_15/cc544bd9881e8821e38e4a2e0df1f735.jpg)
+![Figure 11.7 The Effects of Hydrogen Bonding on Boiling Points](/images/section_15/cc544bd9881e8821e38e4a2e0df1f735.avif)
 
 These plots of the boiling points of the covalent hydrides of the elements of groups 14--17 show that the boiling points of the lightest members of each series for which hydrogen bonding is possible (HF, NH<sub>3</sub>, and H<sub>2</sub>O) are anomalously high for compounds with such low molecular masses.
 
@@ -332,7 +332,7 @@ Why do strong intermolecular forces produce such anomalously high boiling points
 
 Figure 11.8 The Hydrogen-Bonded Structure of Ice
 
-![Figure 11.8 The Hydrogen-Bonded Structure of Ice](/images/section_15/519b6d159532320551ed4c5af77ab2ec.jpg)
+![Figure 11.8 The Hydrogen-Bonded Structure of Ice](/images/section_15/519b6d159532320551ed4c5af77ab2ec.avif)
 
 Each water molecule accepts two hydrogen bonds from two other water molecules and donates two hydrogen atoms to form hydrogen bonds with two more water molecules, producing an open, cagelike structure. The structure of liquid water is very similar, but in the liquid, the hydrogen bonds are continually broken and formed because of rapid molecular motion.
 
@@ -366,7 +366,7 @@ Considering CH<sub>3</sub>OH, C<sub>2</sub>H<sub>6</sub>, Xe, and (CH<sub>3</sub
 
 **B** The one compound that can act as a hydrogen bond donor, methanol (CH<sub>3</sub>OH), contains both a hydrogen atom attached to O (making it a hydrogen bond donor) and two lone pairs of electrons on O (making it a hydrogen bond acceptor); methanol can thus form hydrogen bonds by acting as either a hydrogen bond donor or a hydrogen bond acceptor. The hydrogen-bonded structure of methanol is as follows:
 
-![Chemical illustration from Chapter 11: Liquids](/images/section_15/dc5a06c6e55b2e3e09a87637951dda04.jpg)
+![Chemical illustration from Chapter 11: Liquids](/images/section_15/dc5a06c6e55b2e3e09a87637951dda04.avif)
 
 Exercise
 
@@ -374,7 +374,7 @@ Considering CH<sub>3</sub>CO<sub>2</sub>H, (CH<sub>3</sub>)<sub>3</sub>N, NH<sub
 
 **Answer:** CH<sub>3</sub>CO<sub>2</sub>H and NH<sub>3</sub>;
 
-![Chemical illustration from Chapter 11: Liquids](/images/section_15/c69f789676fbe05450557287143f207a.jpg)
+![Chemical illustration from Chapter 11: Liquids](/images/section_15/c69f789676fbe05450557287143f207a.avif)
 
 ### Example 4
 
@@ -456,7 +456,7 @@ Molecules in liquids are held to other molecules by intermolecular interactions,
 
 16. The structures of ethanol, ethylene glycol, and glycerin are as follows:
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/379ae3302571833d84f80319c8346666.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/379ae3302571833d84f80319c8346666.avif)
 
     Arrange these compounds in order of increasing boiling point. Explain your rationale.
 
@@ -558,7 +558,7 @@ We stated in [Section 11.1 \"The Kinetic Molecular Description of Liquids\"](/ch
 
 Figure 11.9 A Representation of Surface Tension in a Liquid
 
-![Figure 11.9 A Representation of Surface Tension in a Liquid](/images/section_15/c9615ada612b01b0b04ca98321a14fb5.jpg)
+![Figure 11.9 A Representation of Surface Tension in a Liquid](/images/section_15/c9615ada612b01b0b04ca98321a14fb5.avif)
 
 Molecules at the surface of water experience a net attraction to other molecules in the liquid, which holds the surface of the bulk sample together. In contrast, those in the interior experience uniform attractive forces..
 
@@ -568,9 +568,9 @@ The same phenomenon holds molecules together at the surface of a bulk sample of 
 
 Figure 11.10 The Effects of the High Surface Tension of Liquid Water
 
-![A metal paper clip supported at the surface of water](/images/replacements/surface-tension-paperclip.jpg)
+![A metal paper clip supported at the surface of water](/images/replacements/surface-tension-paperclip.avif)
 
-![A water strider standing on the water surface](/images/replacements/water-strider.jpg)
+![A water strider standing on the water surface](/images/replacements/water-strider.avif)
 
 First photograph: surface tension helps support a metal paper clip at the surface of water. Second photograph: a water strider supported at the water surface. These examples illustrate the effects of water's high surface tension.
 
@@ -701,7 +701,7 @@ Fluids and nutrients are transported up the stems of plants or the trunks of tre
 
 ### Viscosity
 
-![Chemical illustration from Chapter 11: Liquids](/images/section_15/3b65fef0786a2ccee55a49d2ef509be8.jpg)
+![Chemical illustration from Chapter 11: Liquids](/images/section_15/3b65fef0786a2ccee55a49d2ef509be8.avif)
 
 Viscosity (η)[^chem-15] is the resistance of a liquid to flow. Some liquids, such as gasoline, ethanol, and water, flow very readily and hence have a *low viscosity*. Others, such as motor oil, molasses, and maple syrup, flow very slowly and have a *high viscosity*. The two most common methods for evaluating the viscosity of a liquid are (1) to measure the time it takes for a quantity of liquid to flow through a narrow vertical tube and (2) to measure the time it takes steel balls to fall through a given volume of the liquid. The higher the viscosity, the slower the liquid flows through the tube and the steel balls fall. Viscosity is expressed in units of the poise (mPa·s); the higher the number, the higher the viscosity. The viscosities of some representative liquids are listed in [Table 11.4 \"Surface Tension, Viscosity, Vapor Pressure (at 25°C Unless Otherwise Indicated), and Normal Boiling Points of Common Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11-s03-s01-t01) and show a correlation between viscosity and intermolecular forces. Because a liquid can flow only if the molecules can move past one another with minimal resistance, strong intermolecular attractive forces make it more difficult for molecules to move with respect to one another. The addition of a second hydroxyl group to ethanol, for example, which produces ethylene glycol (HOCH<sub>2</sub>CH<sub>2</sub>OH), increases the viscosity 15-fold. This effect is due to the increased number of hydrogen bonds that can form between hydroxyl groups in adjacent molecules, resulting in dramatically stronger intermolecular attractive forces.
 
@@ -767,7 +767,7 @@ Predict what will happen when a glass capillary is put into a beaker of ethylene
 
 7.  At 25°C, cyclohexanol has a surface tension of 32.92 mN/m<sup>2</sup>, whereas the surface tension of cyclohexanone, which is very similar chemically, is only 25.45 mN/m<sup>2</sup>. Why is the surface tension of cyclohexanone so much less than that of cyclohexanol?
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/ccd53b940b80d4bcaf1ea11666ae5a3d.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/ccd53b940b80d4bcaf1ea11666ae5a3d.avif)
 
 8.  What is the relationship between
 
@@ -798,7 +798,7 @@ Predict what will happen when a glass capillary is put into a beaker of ethylene
 
 5.  Adding a soap or a surfactant to water disrupts the attractive intermolecular interactions between water molecules, thereby decreasing the surface tension. Because water is a polar molecule, one would expect that a soap or a surfactant would also disrupt the attractive interactions responsible for adhesion of water to the surface of a glass capillary. As shown in the sketch, this would decrease the height of the water column inside the capillary, as well as making the meniscus less concave.
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/02b4826459f7adc4dbc0a41145389956.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/02b4826459f7adc4dbc0a41145389956.avif)
 
 6.  
 
@@ -896,7 +896,7 @@ Predict what will happen when a glass capillary is put into a beaker of ethylene
 
 3.   
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/a16b7b5069c7fe5b820b91d6d490175d.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/a16b7b5069c7fe5b820b91d6d490175d.avif)
 
     The plots of surface tension versus temperature for propionic acid and isopropanol have essentially the same slope, but at all temperatures the surface tension of propionic acid is about 30% greater than for isopropanol. Because surface tension is a measure of the cohesive forces in a liquid, these data suggest that the cohesive forces for propionic acid are significantly greater than for isopropanol. Both substances consist of polar molecules with similar molecular masses, and the most important intermolecular interactions are likely to be dipole--dipole interactions. Consequently, these data suggest that propionic acid is more polar than isopropanol.
 
@@ -920,7 +920,7 @@ Because the molecules of a liquid are in constant motion, we can plot the fracti
 
 Figure 11.13 The Distribution of the Kinetic Energies of the Molecules of a Liquid at Two Temperatures
 
-![Figure 11.13 The Distribution of the Kinetic Energies of the Molecules of a Liquid at Two Temperatures](/images/section_15/711798c8721e71c03bab2a9e8f2b74a3.jpg)
+![Figure 11.13 The Distribution of the Kinetic Energies of the Molecules of a Liquid at Two Temperatures](/images/section_15/711798c8721e71c03bab2a9e8f2b74a3.avif)
 
 Just as with gases, increasing the temperature shifts the peak to a higher energy and broadens the curve. Only molecules with a kinetic energy greater than *E*<sub>0</sub> can escape from the liquid to enter the vapor phase, and the proportion of molecules with *KE* \> *E*<sub>0</sub> is greater at the higher temperature.
 
@@ -930,7 +930,7 @@ To understand the causes of vapor pressure, consider the apparatus shown in [Fig
 
 Figure 11.14 Vapor Pressure
 
-![Figure 11.14 Vapor Pressure](/images/section_15/69e0f70cee581f416e122cfc42d0dbb9.jpg)
+![Figure 11.14 Vapor Pressure](/images/section_15/69e0f70cee581f416e122cfc42d0dbb9.avif)
 
 \(a\) When a liquid is introduced into an evacuated chamber, molecules with sufficient kinetic energy escape from the surface and enter the vapor phase, causing the pressure in the chamber to increase. (b) When sufficient molecules are in the vapor phase for a given temperature, the rate of condensation equals the rate of evaporation (a steady state is reached), and the pressure in the container becomes constant.
 
@@ -940,7 +940,7 @@ As soon as some vapor has formed, a fraction of the molecules in the vapor phase
 
 Figure 11.15 The Relative Rates of Evaporation and Condensation as a Function of Time after a Liquid Is Introduced into a Sealed Chamber
 
-![Figure 11.15 The Relative Rates of Evaporation and Condensation as a Function of Time after a Liquid Is Introduced into a Sealed Chamber](/images/section_15/4dc0f927bb4d0369336ae562c674eb28.jpg)
+![Figure 11.15 The Relative Rates of Evaporation and Condensation as a Function of Time after a Liquid Is Introduced into a Sealed Chamber](/images/section_15/4dc0f927bb4d0369336ae562c674eb28.avif)
 
 The rate of evaporation depends only on the surface area of the liquid and is essentially constant. The rate of condensation depends on the number of molecules in the vapor phase and increases steadily until it equals the rate of evaporation.
 
@@ -956,7 +956,7 @@ The equilibrium vapor pressure of a substance at a particular temperature is a c
 
 Figure 11.16 The Vapor Pressures of Several Liquids as a Function of Temperature
 
-![Figure 11.16 The Vapor Pressures of Several Liquids as a Function of Temperature](/images/section_15/cac1d0c402fccfe25c8b21ce390dc32e.jpg)
+![Figure 11.16 The Vapor Pressures of Several Liquids as a Function of Temperature](/images/section_15/cac1d0c402fccfe25c8b21ce390dc32e.avif)
 
 The point at which the vapor pressure curve crosses the *P* = 1 atm line (dashed) is the normal boiling point of the liquid.
 
@@ -1270,7 +1270,7 @@ Because the molecules of a liquid are in constant motion and possess a wide rang
 
 1.   
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7196342d3634002ea18984e8d798dd91.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7196342d3634002ea18984e8d798dd91.avif)
 
     vapor pressure at 273 K is 3050 mmHg; Δ*H*<sub>vap</sub> = 18.7 kJ/mol, 1.44 kJ
 
@@ -1308,7 +1308,7 @@ We take advantage of changes between the gas, liquid, and solid states to cool a
 
 Figure 11.17 The Three Phases of Matter and the Processes That Interconvert Them When the Temperature Is Changed
 
-![Figure 11.17 The Three Phases of Matter and the Processes That Interconvert Them When the Temperature Is Changed](/images/section_15/1b90b014e623cf4500c35f4ee91f9c3a.jpg)
+![Figure 11.17 The Three Phases of Matter and the Processes That Interconvert Them When the Temperature Is Changed](/images/section_15/1b90b014e623cf4500c35f4ee91f9c3a.avif)
 
 Enthalpy changes that accompany phase transitions are indicated by purple and green arrows.
 
@@ -1395,14 +1395,9 @@ Equation 11.3
 Figure 11.18 The Sublimation of Solid Iodine
 
 `````{figure}
-````{grid} 1 1 2 2
-```{grid-item}
 ![Violet iodine vapor rising in a beaker below an ice-cooled round-bottomed flask](/images/replacements/iodine-sublimation.avif)
-```
-```{grid-item}
+
 ![Dark needle-like iodine crystals deposited on the cooled flask surface](/images/replacements/iodine-deposition.avif)
-```
-````
 
 First photograph: heated solid iodine produces violet iodine vapor in a beaker beneath an ice-cooled flask. Second photograph: iodine crystals deposited on the cold surface. The changes from solid to gas and from gas to solid are sublimation and deposition, respectively.
 `````
@@ -1423,7 +1418,7 @@ The processes on the right side of [Figure 11.17 \"The Three Phases of Matter an
 
 Figure 11.19 A Heating Curve for Water
 
-![Figure 11.19 A Heating Curve for Water](/images/section_15/6c6b33a839c7613ad3305d597b687509.jpg)
+![Figure 11.19 A Heating Curve for Water](/images/section_15/6c6b33a839c7613ad3305d597b687509.avif)
 
 This plot of temperature shows what happens to a 75 g sample of ice initially at 1 atm and −23°C as heat is added at a constant rate: A--B: heating solid ice; B--C: melting ice; C--D: heating liquid water; D--E: vaporizing water; E--F: heating steam.
 
@@ -1447,7 +1442,7 @@ The cooling curve[^chem-33], a plot of temperature versus cooling time, in [Figu
 
 Figure 11.20 A Cooling Curve for Water
 
-![Figure 11.20 A Cooling Curve for Water](/images/section_15/782e11e1b5869e0feb02d1c9ff7ccc74.jpg)
+![Figure 11.20 A Cooling Curve for Water](/images/section_15/782e11e1b5869e0feb02d1c9ff7ccc74.avif)
 
 This plot of temperature shows what happens to a 75 g sample of steam initially at 1 atm and 200°C as heat is removed at a constant rate: A--B: cooling steam; B--C: condensing steam; C--D: cooling liquid water to give a supercooled liquid; D--E: warming the liquid as it begins to freeze; E--F: freezing liquid water; F--G: cooling ice.
 
@@ -1555,7 +1550,7 @@ Changes of state are examples of **phase changes**, or *phase transitions*. All 
 
     The relationship between these enthalpy changes is shown schematically in the thermochemical cycle below:
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/49d32126587b524d350b0252aff0942b.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/49d32126587b524d350b0252aff0942b.avif)
 
 4.  
 
@@ -1576,7 +1571,7 @@ Changes of state are examples of **phase changes**, or *phase transitions*. All 
 
 11.  
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/222c44989cf7bb27715c50238c531f6d.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/222c44989cf7bb27715c50238c531f6d.avif)
 
     The portions of the curve with a positive slope correspond to heating a single phase, while the horizontal portions of the curve correspond to phase changes. During a phase change, the temperature of the system does not change, because the added heat is melting the solid at its melting point or evaporating the liquid at its boiling point.
 
@@ -1584,13 +1579,13 @@ Changes of state are examples of **phase changes**, or *phase transitions*. All 
 
 13.  
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/faebfdd99ece889ec2465e3a4e56d911.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/faebfdd99ece889ec2465e3a4e56d911.avif)
 
     A superheated liquid exists temporarily as liquid with a temperature above the normal boiling point of the liquid. When a supercooled liquid boils, the temperature drops as the liquid is converted to vapor.
 
     Conversely, a supercooled liquid exists temporarily as a liquid with a temperature lower than the normal melting point of the solid. As shown below, when a supercooled liquid crystallizes, the temperature increases as the liquid is converted to a solid.
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7211efc83806119b92a7c94b722ce0fa.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7211efc83806119b92a7c94b722ce0fa.avif)
 
 ### Numerical Problems
 
@@ -1670,7 +1665,7 @@ Changes of state are examples of **phase changes**, or *phase transitions*. All 
 
 1.   
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/c8b766bfaae8419685ee603bb7a82926.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/c8b766bfaae8419685ee603bb7a82926.avif)
 
     The transition from a liquid to a gaseous phase is accompanied by a drastic decrease in density. According to the data in the table and the plot, the boiling point of liquid oxygen is between 90 and 100 K (actually 90.2 K).
 
@@ -1678,7 +1673,7 @@ Changes of state are examples of **phase changes**, or *phase transitions*. All 
 
 3.   
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/22fd731d33fceccc029c41ea4cac3d0b.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/22fd731d33fceccc029c41ea4cac3d0b.avif)
 
 4.  
 
@@ -1763,7 +1758,7 @@ To understand what happens at the critical point, consider the effects of temper
 
 Figure 11.21 Supercritical Benzene
 
-![Figure 11.21 Supercritical Benzene](/images/section_15/24619540356d7364a0bc2316d91527f4.jpg)
+![Figure 11.21 Supercritical Benzene](/images/section_15/24619540356d7364a0bc2316d91527f4.avif)
 
 Below the critical temperature of benzene (*T*<sub>c</sub> = 289°C), the meniscus between the liquid and gas phases is apparent. At the critical temperature, the meniscus disappears because the density of the vapor is equal to the density of the liquid. Above *T*<sub>c</sub>, a dense homogeneous fluid fills the tube.
 
@@ -1857,7 +1852,7 @@ A typical phase diagram consists of discrete regions that represent the differen
 
 Figure 11.22 A Typical Phase Diagram for a Substance That Exhibits Three Phases---Solid, Liquid, and Gas---and a Supercritical Region
 
-![Figure 11.22 A Typical Phase Diagram for a Substance That Exhibits Three Phases---Solid, Liquid, and Gas---and a Supercritical Region](/images/section_15/9a913b76b159d16b99cde693e40331f8.jpg)
+![Figure 11.22 A Typical Phase Diagram for a Substance That Exhibits Three Phases---Solid, Liquid, and Gas---and a Supercritical Region](/images/section_15/9a913b76b159d16b99cde693e40331f8.avif)
 
 ````````````{important} Note the Pattern
 
@@ -1881,7 +1876,7 @@ The phase diagram for water illustrated in part (b) in [Figure 11.23 \"Two Versi
 
 Figure 11.23 Two Versions of the Phase Diagram of Water
 
-![Figure 11.23 Two Versions of the Phase Diagram of Water](/images/section_15/33c40f37dc03d239a6f141232ae1f133.jpg)
+![Figure 11.23 Two Versions of the Phase Diagram of Water](/images/section_15/33c40f37dc03d239a6f141232ae1f133.avif)
 
 \(a\) In this graph with linear temperature and pressure axes, the boundary between ice and liquid water is almost vertical. (b) This graph with an expanded scale illustrates the decrease in melting point with increasing pressure. (The letters refer to points discussed in Example 10.)
 
@@ -1927,7 +1922,7 @@ In contrast to the phase diagram of water, the phase diagram of CO<sub>2</sub> (
 
 Figure 11.24 The Phase Diagram of Carbon Dioxide
 
-![Figure 11.24 The Phase Diagram of Carbon Dioxide](/images/section_15/a24b61c86e032b6cbe1eb5a1911e8c03.jpg)
+![Figure 11.24 The Phase Diagram of Carbon Dioxide](/images/section_15/a24b61c86e032b6cbe1eb5a1911e8c03.avif)
 
 Note the critical point, the triple point, and the normal sublimation temperature in this diagram.
 
@@ -2005,7 +2000,7 @@ The first documented example of a liquid crystal was reported by the Austrian Fr
 
 Figure 11.25 Cholesteryl Benzoate
 
-![A small vial of white cholesteryl benzoate powder on a laboratory balance pan](/images/replacements/cholesteryl-benzoate.jpg)
+![A small vial of white cholesteryl benzoate powder on a laboratory balance pan](/images/replacements/cholesteryl-benzoate.avif)
 
 A sample of cholesteryl benzoate, a white solid at room temperature. When it is heated above 145°C, it melts to the cholesteric liquid crystalline phase, an opaque, milky liquid. Above 179°C, it becomes an isotropic liquid through which images can be seen.
 
@@ -2019,7 +2014,7 @@ Most substances that exhibit the properties of liquid crystals consist of long, 
 
 Figure 11.26 The Arrangement of Molecules in the Nematic, Smectic, and Cholesteric Liquid Crystal Phases
 
-![Figure 11.26 The Arrangement of Molecules in the Nematic, Smectic, and Cholesteric Liquid Crystal Phases](/images/section_15/56e7602109166a73ea3872d43494e37f.jpg)
+![Figure 11.26 The Arrangement of Molecules in the Nematic, Smectic, and Cholesteric Liquid Crystal Phases](/images/section_15/56e7602109166a73ea3872d43494e37f.avif)
 
 In the *nematic* phase, only the long axes of the molecules are parallel, and the ends are staggered at random intervals. In the *smectic* phase, the long axes of the molecules are parallel, and the molecules are also arranged in planes. Finally, in the *cholesteric* phase, the molecules are arranged in layers; each layer is rotated with respect to the ones above and below it to give a spiral structure. The molecular order increases from the nematic phase to the smectic phase to the cholesteric phase, and the phases become increasingly opaque.
 
@@ -2029,7 +2024,7 @@ Molecules that form liquid crystals tend to be rigid molecules with polar groups
 
 Figure 11.27 Structures of Typical Molecules That Form Liquid Crystals\*
 
-![Figure 11.27 Structures of Typical Molecules That Form Liquid Crystals\*](/images/section_15/1ce53c9a83e0b1d2ca3980be4a9fc81f.jpg)
+![Figure 11.27 Structures of Typical Molecules That Form Liquid Crystals\*](/images/section_15/1ce53c9a83e0b1d2ca3980be4a9fc81f.avif)
 
 \*Polar or polarizable groups are indicated in blue.
 
@@ -2045,7 +2040,7 @@ Liquid crystals tend to form from long, rigid molecules with polar groups.
 
 Figure 11.28 Schematic Drawing of an LCD Device, Showing the Various Layers
 
-![Figure 11.28 Schematic Drawing of an LCD Device, Showing the Various Layers](/images/section_15/1edca65698887a64be7c311febe43ff0.jpg)
+![Figure 11.28 Schematic Drawing of an LCD Device, Showing the Various Layers](/images/section_15/1edca65698887a64be7c311febe43ff0.avif)
 
 Applying a voltage to selected segments of the device will produce any of the numbers. The device is a sandwich that contains several very thin layers, consisting of (from top to bottom) a sheet of polarizer to produce polarized light, a transparent electrode, a thin layer of a liquid crystalline substance, a second transparent electrode, a second polarizer, and a screen. Applying an electrical voltage to the liquid crystal changes its orientation slightly, which rotates the plane of the polarized light and makes the area appear dark.
 
@@ -2055,7 +2050,7 @@ Changes in molecular orientation that are dependent on temperature result in an 
 
 Figure 11.29 An Inexpensive Fever Thermometer That Uses Liquid Crystals
 
-![Figure 11.29 An Inexpensive Fever Thermometer That Uses Liquid Crystals](/images/section_15/4e56ce7e4616f4f1dea7ee4e9972a6b2.jpg)
+![Figure 11.29 An Inexpensive Fever Thermometer That Uses Liquid Crystals](/images/section_15/4e56ce7e4616f4f1dea7ee4e9972a6b2.avif)
 
 Each section contains a liquid crystal sample with a different liquid crystalline range. The section whose liquid crystalline range corresponds to the temperature of the body becomes translucent (here shown in green), indicating the temperature.
 
@@ -2073,7 +2068,7 @@ Which molecule is most likely to form a liquid crystalline phase as the isotropi
 
 3.  *p*-azoxyanisole
 
-    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7f85f7e2aed2b7bf944ac23f69ad2ce6.jpg)
+    ![Chemical illustration from Chapter 11: Liquids](/images/section_15/7f85f7e2aed2b7bf944ac23f69ad2ce6.avif)
 
 4.  sodium decanoate {Na\[CH<sub>3</sub>(CH<sub>2</sub>)<sub>8</sub>CO<sub>2</sub>\]}
 
@@ -2096,7 +2091,7 @@ Exercise
 
 Which compound is least likely to form a liquid crystal phase?
 
-![Chemical illustration from Chapter 11: Liquids](/images/section_15/a2bbf51c663ec9d75f12a919f0f6ccea.jpg)
+![Chemical illustration from Chapter 11: Liquids](/images/section_15/a2bbf51c663ec9d75f12a919f0f6ccea.avif)
 
 **Answer:** (b) Biphenyl; although it is rather long and rigid, it lacks any polar substituents.
 

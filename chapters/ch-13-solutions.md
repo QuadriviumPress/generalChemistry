@@ -6,7 +6,7 @@
 
 We explored the general properties of gases, liquids, and solids in [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11), and [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), respectively. Most of the discussion focused on pure substances containing a single kind of atom, molecule, or cation--anion pair. The substances we encounter in our daily lives, however, are usually mixtures rather than pure substances. Some are *heterogeneous mixtures*, which consist of at least two phases that are not uniformly dispersed on a microscopic scale; others are *homogeneous mixtures*, consisting of a single phase in which the components are uniformly distributed. (For more information about homogeneous mixtures, see [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01), [Section 1.3 \"A Description of Matter\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01-s03).) Homogeneous mixtures are also called solutions[^chem-1]; they include the air we breathe, the gas we use to cook and heat our homes, the water we drink, the gasoline or diesel fuel that powers engines, and the gold and silver jewelry we wear.
 
-![Beads of oil in water. When a nonpolar liquid such as oil is dispersed in a polar solvent such as water, it does not dissolve, but forms spherical beads. Oil is insoluble in water because the intermolecular interactions within the solute (oil) and the solvent (water) are stronger than the intermolecular interactions between the solute and the solve](/images/section_17/e427a050f72e23b5532d65fbe448cba5.jpg)
+![Beads of oil in water. When a nonpolar liquid such as oil is dispersed in a polar solvent such as water, it does not dissolve, but forms spherical beads. Oil is insoluble in water because the intermolecular interactions within the solute (oil) and the solvent (water) are stronger than the intermolecular interactions between the solute and the solve](/images/section_17/e427a050f72e23b5532d65fbe448cba5.avif)
 
 **Beads of oil in water.** When a nonpolar liquid such as oil is dispersed in a polar solvent such as water, it does not dissolve, but forms spherical beads. Oil is insoluble in water because the intermolecular interactions **within** the solute (oil) and the solvent (water) are stronger than the intermolecular interactions **between** the solute and the solvent.
 
@@ -106,7 +106,7 @@ When a solvent is added to a solution, steps 1 and 2 are both endothermic becaus
 
 Figure 13.1 Enthalpy Changes That Accompany the Formation of a Solution
 
-![Figure 13.1 Enthalpy Changes That Accompany the Formation of a Solution](/images/section_17/835cf24514b20b9ab970d0699091fee1.jpg)
+![Figure 13.1 Enthalpy Changes That Accompany the Formation of a Solution](/images/section_17/835cf24514b20b9ab970d0699091fee1.avif)
 
 Solvation can be an exothermic or endothermic process depending on the nature of the solute and solvent. In both cases, step 1, separation of the solvent particles, is energetically uphill (Δ*H*<sub>1</sub> \> 0), as is step 2, separation of the solute particles (Δ*H*<sub>2</sub> \> 0). In contrast, energy is released in step 3 (Δ*H*<sub>3</sub> \< 0) because of interactions between the solute and solvent. (a) When Δ*H*<sub>3</sub> is larger in magnitude than the sum of Δ*H*<sub>1</sub> and Δ*H*<sub>2</sub>, the overall process is exothermic (Δ*H*<sub>soln</sub> \< 0), as shown in the thermochemical cycle. (b) When Δ*H*<sub>3</sub> is smaller in magnitude than the sum of Δ*H*<sub>1</sub> and Δ*H*<sub>2</sub>, the overall process is endothermic (Δ*H*<sub>soln</sub> \> 0).
 
@@ -116,7 +116,7 @@ As you will see in [Chapter 18 \"Chemical Thermodynamics\"](/chapters/ch-18-chem
 
 Figure 13.2 Commercial Cold Packs for Treating Injuries
 
-![Figure 13.2 Commercial Cold Packs for Treating Injuries](/images/section_17/60979ea6207fc23e27bff878f646174b.jpg)
+![Figure 13.2 Commercial Cold Packs for Treating Injuries](/images/section_17/60979ea6207fc23e27bff878f646174b.avif)
 
 These packs contain solid NH<sub>4</sub>NO<sub>3</sub> and water in separate compartments. When the seal between the compartments is broken, the NH<sub>4</sub>NO<sub>3</sub> dissolves in the water. Because Δ*H*<sub>soln</sub> for NH<sub>4</sub>NO<sub>3</sub> is much greater than zero, heat is absorbed by the cold pack during the dissolution process, producing local temperatures less than 0°C.
 
@@ -185,7 +185,7 @@ In contrast to liquid solutions, the intermolecular interactions in gases are we
 
 Figure 13.3 Formation of a Solution of Two Gases
 
-![Figure 13.3 Formation of a Solution of Two Gases](/images/section_17/6641544aa7fb8942f97d36b9f6cd6e6c.jpg)
+![Figure 13.3 Formation of a Solution of Two Gases](/images/section_17/6641544aa7fb8942f97d36b9f6cd6e6c.avif)
 
 (top) Pure samples of two different gases are in separate bulbs. (bottom) When the connecting stopcock is opened, diffusion causes the two gases to mix together and form a solution. Even though Δ*H*<sub>soln</sub> is zero for the process, the increased entropy of the solution (the increased disorder) versus that of the separate gases favors solution formation.
 
@@ -205,7 +205,7 @@ Assess the relative magnitude of the enthalpy change for each step in the proces
 
 The first substance, LiCl, is an ionic compound, so a great deal of energy is required to separate its anions and cations and overcome the lattice energy (Δ*H*<sub>2</sub> is far greater than zero in [Equation 13.3](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s01-s02-eq01)). Because water is a polar substance, the interactions between both Li<sup>+</sup> and Cl<sup>−</sup> ions and water should be favorable and strong. Thus we expect Δ*H*<sub>3</sub> to be far less than zero, making LiCl soluble in water. In contrast, naphthalene is a nonpolar compound, with only London dispersion forces holding the molecules together in the solid state. We therefore expect Δ*H*<sub>2</sub> to be small and positive. We also expect the interaction between polar water molecules and nonpolar naphthalene molecules to be weak Δ*H*<sub>3</sub> ≈ 0. Hence we do not expect naphthalene to be very soluble in water, if at all. Benzoic acid has a polar carboxylic acid group and a nonpolar aromatic ring. We therefore expect that the energy required to separate solute molecules (Δ*H*<sub>2</sub>) will be greater than for naphthalene and less than for LiCl. The strength of the interaction of benzoic acid with water should also be intermediate between those of LiCl and naphthalene. Hence benzoic acid is expected to be more soluble in water than naphthalene but less soluble than LiCl. We thus predict LiCl to be the most soluble in water and naphthalene to be the least soluble.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/4909bd56576bdde537c893d018456141.jpg) ![Chemical illustration from Chapter 13: Solutions](/images/section_17/c232050e41d20296220850605e204001.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/4909bd56576bdde537c893d018456141.avif) ![Chemical illustration from Chapter 13: Solutions](/images/section_17/c232050e41d20296220850605e204001.avif)
 
 Exercise
 
@@ -315,7 +315,7 @@ Although the terms *precipitation* and *crystallization* are both used to descri
 
 Figure 13.4 Dissolution and Precipitation
 
-![Figure 13.4 Dissolution and Precipitation](/images/section_17/45b1d9d593a104eefb5baeeddb11e407.jpg)
+![Figure 13.4 Dissolution and Precipitation](/images/section_17/45b1d9d593a104eefb5baeeddb11e407.avif)
 
 \(a\) When a solid is added to a solvent in which it is soluble, solute particles leave the surface of the solid and become solvated by the solvent, initially forming an unsaturated solution. (b) When the maximum possible amount of solute has dissolved, the solution becomes saturated. If excess solute is present, the rate at which solute particles leave the surface of the solid equals the rate at which they return to the surface of the solid. (c) A supersaturated solution can usually be formed from a saturated solution by filtering off the excess solute and lowering the temperature. (d) When a seed crystal of the solute is added to a supersaturated solution, solute particles leave the solution and form a crystalline precipitate.
 
@@ -395,7 +395,7 @@ Water is immiscible with both hexane and CCl<sub>4</sub>. (a) Hexane (density ab
 
 The solubilities of simple alcohols in water are given in [Table 13.4 \"Solubilities of Straight-Chain Organic Alcohols in Water at 20°C\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s02-s02-s01-t02). Only the three lightest alcohols (methanol, ethanol, and *n*-propanol) are completely miscible with water. As the molecular mass of the alcohol increases, so does the proportion of hydrocarbon in the molecule. Correspondingly, the importance of hydrogen bonding and dipole--dipole interactions in the pure alcohol decreases, while the importance of London dispersion forces increases, which leads to progressively fewer favorable electrostatic interactions with water. Organic liquids such as acetone, ethanol, and tetrahydrofuran are sufficiently polar to be completely miscible with water yet sufficiently nonpolar to be completely miscible with all organic solvents.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/2eaa810020505854ef0bc0566d3c3ca3.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/2eaa810020505854ef0bc0566d3c3ca3.avif)
 
 (src-averill-1-0-ch13-s02-s02-s01-t02)=
 
@@ -425,7 +425,7 @@ Table 13.4 Solubilities of Straight-Chain Organic Alcohols in Water at 20°C
 
 The same principles govern the solubilities of molecular solids in liquids. For example, elemental sulfur is a solid consisting of cyclic S<sub>8</sub> molecules that have no dipole moment. Because the S<sub>8</sub> rings in solid sulfur are held to other rings by London dispersion forces, elemental sulfur is insoluble in water. It is, however, soluble in nonpolar solvents that have comparable London dispersion forces, such as CS<sub>2</sub> (23 g/100 mL). In contrast, glucose contains five --OH groups that can form hydrogen bonds. Consequently, glucose is very soluble in water (91 g/120 mL of water) but essentially insoluble in nonpolar solvents such as benzene. The structure of one isomer of glucose is shown here.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/47dfd3925c5820d42d282aebb1632c23.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/47dfd3925c5820d42d282aebb1632c23.avif)
 
 Low-molecular-mass hydrocarbons with highly electronegative and polarizable halogen atoms, such as chloroform (CHCl<sub>3</sub>) and methylene chloride (CH<sub>2</sub>Cl<sub>2</sub>), have both significant dipole moments and relatively strong London dispersion forces. These hydrocarbons are therefore powerful solvents for a wide range of polar and nonpolar compounds. Naphthalene, which is nonpolar, and phenol (C<sub>6</sub>H<sub>5</sub>OH), which is polar, are very soluble in chloroform. In contrast, the solubility of ionic compounds is largely determined not by the polarity of the solvent but rather by its *dielectric constant*, a measure of its ability to separate ions in solution, as you will soon see.
 
@@ -437,7 +437,7 @@ Identify the most important solute--solvent interactions in each solution.
 
 2.  aniline (C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>) in dichloromethane (CH<sub>2</sub>Cl<sub>2</sub>)
 
-    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/b7d531edde895832f294805fd9912000.jpg)
+    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/b7d531edde895832f294805fd9912000.avif)
 
 3.  iodine in water
 
@@ -475,7 +475,7 @@ A solute can be classified as hydrophilic[^chem-10] (literally, "water loving"),
 
 The difference between hydrophilic and hydrophobic substances has substantial consequences in biological systems. For example, vitamins can be classified as either *fat soluble* or *water soluble*. Fat-soluble vitamins, such as vitamin A, are mostly nonpolar, hydrophobic molecules. As a result, they tend to be absorbed into fatty tissues and stored there. In contrast, water-soluble vitamins, such as vitamin C, are polar, hydrophilic molecules that circulate in the blood and intracellular fluids, which are primarily aqueous. Water-soluble vitamins are therefore excreted much more rapidly from the body and must be replenished in our daily diet. A comparison of the chemical structures of vitamin A and vitamin C quickly reveals why one is hydrophobic and the other hydrophilic.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/4c08eb6b08c7cf8b7d45e54dce6c4c72.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/4c08eb6b08c7cf8b7d45e54dce6c4c72.avif)
 
 Because water-soluble vitamins are rapidly excreted, the risk of consuming them in excess is relatively small. Eating a dozen oranges a day is likely to make you tired of oranges long before you suffer any ill effects due to their high vitamin C content. In contrast, fat-soluble vitamins constitute a significant health hazard when consumed in large amounts. For example, the livers of polar bears and other large animals that live in cold climates contain large amounts of vitamin A, which have occasionally proven fatal to humans who have eaten them.
 
@@ -483,7 +483,7 @@ Because water-soluble vitamins are rapidly excreted, the risk of consuming them 
 
 The following substances are essential components of the human diet:
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/129927f8a2b2212d649fb484bcc81dbe.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/129927f8a2b2212d649fb484bcc81dbe.avif)
 
 Using what you know of hydrophilic and hydrophobic solutes, classify each as water soluble or fat soluble and predict which are likely to be required in the diet on a daily basis.
 
@@ -509,7 +509,7 @@ Exercise
 
 These compounds are consumed by humans: caffeine, acetaminophen, and vitamin D. Identify each as primarily hydrophilic (water soluble) or hydrophobic (fat soluble), and predict whether each is likely to be excreted from the body rapidly or slowly.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/7a9f6e47c54766f0238cf440903a4ed8.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/7a9f6e47c54766f0238cf440903a4ed8.avif)
 
 **Answer:** Caffeine and acetaminophen are water soluble and rapidly excreted, whereas vitamin D is fat soluble and slowly excreted.
 
@@ -543,7 +543,7 @@ A solvent's dielectric constant is the most useful measure of its ability to dis
 
 Figure 13.6 Ion--Dipole Interactions in the Solvation of Li<sup>+</sup> Ions by Acetone, a Polar Solvent
 
-![Figure 13.6 Ion--Dipole Interactions in the Solvation of Li + Ions by Acetone, a Polar Solvent](/images/section_17/3fd71b71df27cd639997451927c59a19.jpg)
+![Figure 13.6 Ion--Dipole Interactions in the Solvation of Li + Ions by Acetone, a Polar Solvent](/images/section_17/3fd71b71df27cd639997451927c59a19.avif)
 
 It is also possible to dissolve ionic compounds in organic solvents using crown ethers[^chem-14], cyclic compounds with the general formula (OCH<sub>2</sub>CH<sub>2</sub>)<sub>*n*</sub>. Crown ethers are named using both the total number of atoms in the ring and the number of oxygen atoms. Thus 18-crown-6 is an 18-membered ring with six oxygen atoms (part (a) in [Figure 13.7 \"Crown Ethers and Cryptands\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s02-s04-f02)). The cavity in the center of the crown ether molecule is lined with oxygen atoms and is large enough to be occupied by a cation, such as K<sup>+</sup>. The cation is stabilized by interacting with lone pairs of electrons on the surrounding oxygen atoms. Thus crown ethers solvate cations inside a hydrophilic cavity, whereas the outer shell, consisting of C--H bonds, is hydrophobic. Crown ethers are useful for dissolving ionic substances such as KMnO<sub>4</sub> in organic solvents such as isopropanol \[(CH<sub>3</sub>)<sub>2</sub>CHOH\] ([Figure 13.8 \"Effect of a Crown Ether on the Solubility of KMnO\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s02-s04-f03)). The availability of crown ethers with cavities of different sizes allows specific cations to be solvated with a high degree of selectivity.
 
@@ -551,7 +551,7 @@ It is also possible to dissolve ionic compounds in organic solvents using crown 
 
 Figure 13.7 Crown Ethers and Cryptands
 
-![Figure 13.7 Crown Ethers and Cryptands](/images/section_17/8ca69547ad5ca24de2594253a8d7b210.jpg)
+![Figure 13.7 Crown Ethers and Cryptands](/images/section_17/8ca69547ad5ca24de2594253a8d7b210.avif)
 
 \(a\) The potassium complex of the crown ether 18-crown-6. Note how the cation is nestled within the central cavity of the molecule and interacts with lone pairs of electrons on the oxygen atoms. (b) The potassium complex of 2,2,2-cryptand, showing how the cation is almost hidden by the cryptand. Cryptands solvate cations via lone pairs of electrons on both oxygen and nitrogen atoms.
 
@@ -1202,7 +1202,7 @@ Experimentally it is found that the solubility of most compounds depends strongl
 
 Figure 13.9 Solubilities of Several Inorganic and Organic Solids in Water as a Function of Temperature
 
-![Figure 13.9 Solubilities of Several Inorganic and Organic Solids in Water as a Function of Temperature](/images/section_17/1688d1d5941ac728ff289a871c57b432.jpg)
+![Figure 13.9 Solubilities of Several Inorganic and Organic Solids in Water as a Function of Temperature](/images/section_17/1688d1d5941ac728ff289a871c57b432.avif)
 
 Solubility may increase or decrease with temperature; the magnitude of this temperature dependence varies widely among compounds.
 
@@ -1220,7 +1220,7 @@ The solubility of gases in liquids decreases with increasing temperature, as sho
 
 Figure 13.10 Solubilities of Several Common Gases in Water as a Function of Temperature at Partial Pressure of 1 atm
 
-![Figure 13.10 Solubilities of Several Common Gases in Water as a Function of Temperature at Partial Pressure of 1 atm](/images/section_17/67558bdc4beb64e06b29db7b4c8d74bb.jpg)
+![Figure 13.10 Solubilities of Several Common Gases in Water as a Function of Temperature at Partial Pressure of 1 atm](/images/section_17/67558bdc4beb64e06b29db7b4c8d74bb.avif)
 
 The solubilities of all gases decrease with increasing temperature.
 
@@ -1236,7 +1236,7 @@ Heating the solution decreases the solubility of CO<sub>2</sub>, which escapes i
 
 Figure 13.11 Boiler Scale in a Water Pipe
 
-![Figure 13.11 Boiler Scale in a Water Pipe](/images/section_17/6c9bc40f1fc303541d0062d946b951f8.jpg)
+![Figure 13.11 Boiler Scale in a Water Pipe](/images/section_17/6c9bc40f1fc303541d0062d946b951f8.avif)
 
 Calcium carbonate (CaCO<sub>3</sub>) deposits in hot water pipes can significantly reduce pipe capacity. These deposits, called boiler scale, form when dissolved CO<sub>2</sub> is driven into the gas phase at high temperatures.
 
@@ -1252,7 +1252,7 @@ External pressure has very little effect on the solubility of liquids and solids
 
 Figure 13.12 A Model Depicting Why the Solubility of a Gas Increases as the Partial Pressure Increases at Constant Temperature
 
-![Figure 13.12 A Model Depicting Why the Solubility of a Gas Increases as the Partial Pressure Increases at Constant Temperature](/images/section_17/e21684c864731d8f2e572dfcbf18b54f.jpg)
+![Figure 13.12 A Model Depicting Why the Solubility of a Gas Increases as the Partial Pressure Increases at Constant Temperature](/images/section_17/e21684c864731d8f2e572dfcbf18b54f.avif)
 
 \(a\) When a gas comes in contact with a pure liquid, some of the gas molecules (purple spheres) collide with the surface of the liquid and dissolve. When the concentration of dissolved gas molecules has increased so that the rate at which gas molecules escape into the gas phase is the same as the rate at which they dissolve, a dynamic equilibrium has been established, as depicted here. This equilibrium is entirely analogous to the one that maintains the vapor pressure of a liquid. (For more information on vapor pressure, see [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11), [Section 11.3 \"Unique Properties of Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11-s03).) (b) Increasing the pressure of the gas increases the number of molecules of gas per unit volume, which increases the rate at which gas molecules collide with the surface of the liquid and dissolve. (c) As additional gas molecules dissolve at the higher pressure, the concentration of dissolved gas increases until a new dynamic equilibrium is established.
 
@@ -1438,7 +1438,7 @@ Adding a nonvolatile solute, one whose vapor pressure is too low to measure read
 
 Figure 13.13 A Model Depicting Why the Vapor Pressure of a Solution of Glucose Is Less Than the Vapor Pressure of Pure Water
 
-![Figure 13.13 A Model Depicting Why the Vapor Pressure of a Solution of Glucose Is Less Than the Vapor Pressure of Pure Water](/images/section_17/353c10020e95136f1c7a0b673a41b388.jpg)
+![Figure 13.13 A Model Depicting Why the Vapor Pressure of a Solution of Glucose Is Less Than the Vapor Pressure of Pure Water](/images/section_17/353c10020e95136f1c7a0b673a41b388.avif)
 
 \(a\) When water or any volatile solvent is in a closed container, water molecules move into and out of the liquid phase at the same rate in a dynamic equilibrium. (b) If a nonvolatile solute such as glucose is added, some fraction of the surface area is occupied by solvated solute molecules. As a result, the rate at which water molecules evaporate is decreased, although initially their rate of condensation is unchanged. (c) When the glucose solution reaches equilibrium, the concentration of water molecules in the vapor phase, and hence the vapor pressure, is less than that of pure water.
 
@@ -1448,7 +1448,7 @@ Figure 13.13 A Model Depicting Why the Vapor Pressure of a Solution of Glucose I
 
 Figure 13.14 Transfer of Water to a Beaker Containing a Glucose Solution
 
-![Figure 13.14 Transfer of Water to a Beaker Containing a Glucose Solution](/images/section_17/3d682e650dc3f36c1850dbd2730376c4.jpg)
+![Figure 13.14 Transfer of Water to a Beaker Containing a Glucose Solution](/images/section_17/3d682e650dc3f36c1850dbd2730376c4.avif)
 
 (top) One beaker contains an aqueous solution of glucose, and the other contains pure water. If they are placed in a sealed chamber, the lower vapor pressure of water in the glucose solution results in a net transfer of water from the beaker containing pure water to the beaker containing the glucose solution. (bottom) Eventually, all of the water is transferred to the beaker that has the glucose solution.
 
@@ -1558,7 +1558,7 @@ $$P_{\text{C}_{\text{6}}\text{H}_{\text{5}}\text{CH}_{\text{3}}} = X_{\text{C}_{
 
 Figure 13.15 Vapor Pressures of Benzene--Toluene Solutions
 
-![Figure 13.15 Vapor Pressures of Benzene--Toluene Solutions](/images/section_17/62d1a39568c0a6180ede3a8a1c0e2a64.jpg)
+![Figure 13.15 Vapor Pressures of Benzene--Toluene Solutions](/images/section_17/62d1a39568c0a6180ede3a8a1c0e2a64.avif)
 
 Plots of the vapor pressures of benzene (C<sub>6</sub>H<sub>6</sub>) and toluene (C<sub>6</sub>H<sub>5</sub>CH<sub>3</sub>) versus the mole fractions at 20°C are straight lines. For a solution like this, which approximates an ideal solution, the total vapor pressure of the solution (*P*<sub>t</sub>) is the sum of the vapor pressures of the components.
 
@@ -1622,7 +1622,7 @@ The boiling point of a solution with a nonvolatile solute is always greater than
 
 Figure 13.16 Phase Diagrams of Pure Water and an Aqueous Solution of a Nonvolatile Solute
 
-![Figure 13.16 Phase Diagrams of Pure Water and an Aqueous Solution of a Nonvolatile Solute](/images/section_17/4467e77f02a3c745fe5e6df5df9991f8.jpg)
+![Figure 13.16 Phase Diagrams of Pure Water and an Aqueous Solution of a Nonvolatile Solute](/images/section_17/4467e77f02a3c745fe5e6df5df9991f8.avif)
 
 The vaporization curve for the solution lies below the curve for pure water at all temperatures, which results in an increase in the boiling point and a decrease in the freezing point of the solution.
 
@@ -1648,7 +1648,7 @@ where *m* is the concentration of the solute expressed in molality, and *K*<sub>
 
 Figure 13.17 Vapor Pressure Decrease and Boiling Point Increase as Functions of the Mole Fraction of a Nonvolatile Solute
 
-![Figure 13.17 Vapor Pressure Decrease and Boiling Point Increase as Functions of the Mole Fraction of a Nonvolatile Solute](/images/section_17/95ef17234850eaf825f94671816d4c0c.jpg)
+![Figure 13.17 Vapor Pressure Decrease and Boiling Point Increase as Functions of the Mole Fraction of a Nonvolatile Solute](/images/section_17/95ef17234850eaf825f94671816d4c0c.avif)
 
 For relatively dilute solutions, the magnitude of both properties is proportional to the solute concentration.
 
@@ -1707,7 +1707,7 @@ Table 13.7 Boiling Point Elevation Constants (*K*<sub>b</sub>) and Freezing Poin
 
 ````````
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/de509c4c3aa63e86743797575afb4ffa.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/de509c4c3aa63e86743797575afb4ffa.avif)
 
 The concentration of the solute is typically expressed as molality rather than mole fraction or molarity for two reasons. First, because the density of a solution changes with temperature, the value of molarity also varies with temperature. If the boiling point depends on the solute concentration, then by definition the system is not maintained at a constant temperature. Second, molality and mole fraction are proportional for relatively dilute solutions, but molality has a larger numerical value (a mole fraction can be only between zero and one). Using molality allows us to eliminate nonsignificant zeros.
 
@@ -1899,7 +1899,7 @@ Osmosis can be demonstrated using a U-tube like the one shown in [Figure 13.18 \
 
 Figure 13.18 Osmotic Pressure
 
-![Figure 13.18 Osmotic Pressure](/images/section_17/c0d01b7aef63f35303c43d781b0b3d15.jpg)
+![Figure 13.18 Osmotic Pressure](/images/section_17/c0d01b7aef63f35303c43d781b0b3d15.avif)
 
 \(a\) A dilute solution of glucose in water is placed in the right arm of a U-tube, and the left arm is filled to the same height with pure water; a semipermeable membrane separates the two arms. Because the flow of pure solvent through the membrane from left to right (from pure water to the solution) is greater than the flow of solvent in the reverse direction, the level of liquid in the right tube rises. (b) At equilibrium, the pressure differential, equal to the osmotic pressure of the solution (Π<sub>soln</sub>), equalizes the flow rate of solvent in both directions. (c) Applying an external pressure equal to the osmotic pressure of the original glucose solution to the liquid in the right arm reverses the flow of solvent and restores the original situation.
 
@@ -1964,7 +1964,7 @@ The same principle has long been used to preserve fruits and their essential vit
 
 Figure 13.19 Effect on Red Blood Cells of the Surrounding Solution's Osmotic Pressure
 
-![Figure 13.19 Effect on Red Blood Cells of the Surrounding Solution's Osmotic Pressure](/images/section_17/20505958b6d0006e2a327a7d55639991.jpg)
+![Figure 13.19 Effect on Red Blood Cells of the Surrounding Solution's Osmotic Pressure](/images/section_17/20505958b6d0006e2a327a7d55639991.avif)
 
 \(a\) When red blood cells are placed in a dilute salt solution having the same osmotic pressure as the intracellular fluid, the rate of flow of water into and out of the cells is the same and their shape does not change. (b) When cells are placed in distilled water whose osmotic pressure is less than that of the intracellular fluid, the rate of flow of water into the cells is greater than the rate of flow out of the cells. The cells swell and eventually burst. (c) When cells are placed in a concentrated salt solution with an osmotic pressure greater than that of the intracellular fluid, the rate of flow of water out of the cells is greater than the rate of flow into the cells. The cells shrivel and become so deformed that they cannot function.
 
@@ -1976,7 +1976,7 @@ Finally, a process called reverse osmosis[^chem-35] can be used to produce pure 
 
 Figure 13.20 Desalinization of Seawater by Reverse Osmosis
 
-![Figure 13.20 Desalinization of Seawater by Reverse Osmosis](/images/section_17/acab9b493a22feefc4a55dd84acac142.jpg)
+![Figure 13.20 Desalinization of Seawater by Reverse Osmosis](/images/section_17/acab9b493a22feefc4a55dd84acac142.avif)
 
 (top) When the pressure applied to seawater equals its osmotic pressure (Π<sub>soln</sub>), there is no net flow of water across the semipermeable membrane. (bottom) The application of pressure greater than the osmotic pressure of seawater forces water molecules to flow through the membrane, leaving behind a concentrated salt solution. In desalinization plants, seawater is continuously introduced under pressure and pure water is collected, so the process continues indefinitely.
 
@@ -2004,7 +2004,7 @@ The van't Hoff factor is therefore a measure of a deviation from ideal behavior.
 
 Figure 13.21 Ion Pairs
 
-![Figure 13.21 Ion Pairs](/images/section_17/78cd0127e126878d6e0c4ab6418dafe7.jpg)
+![Figure 13.21 Ion Pairs](/images/section_17/78cd0127e126878d6e0c4ab6418dafe7.avif)
 
 In concentrated solutions of electrolytes like NaCl, some of the ions form neutral ion pairs that are not separated by solvent and diffuse as single particles.
 
@@ -2282,7 +2282,7 @@ The **colligative properties** of a solution depend on only the total number of 
 
 17.  
 
-    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/c025b961697c3fd549b1bea5e194e834.jpg) *k*<sub>f</sub> = 1.81(°C·kg)/mol, molecular mass of urea = 60.0 g/mol
+    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/c025b961697c3fd549b1bea5e194e834.avif) *k*<sub>f</sub> = 1.81(°C·kg)/mol, molecular mass of urea = 60.0 g/mol
 
 18. 
 
@@ -2356,7 +2356,7 @@ In some cases, a stable colloid can be transformed to an aggregated suspension b
 
 Figure 13.23 Sickle-Cell Anemia
 
-![Figure 13.23 Sickle-Cell Anemia](/images/section_17/5aaaf9f6bb97e390119b79ed061c0f5f.jpg)
+![Figure 13.23 Sickle-Cell Anemia](/images/section_17/5aaaf9f6bb97e390119b79ed061c0f5f.avif)
 
 The characteristic shape of sickled red blood cells is the result of fibrous aggregation of hemoglobin molecules inside the cell.
 
@@ -2364,7 +2364,7 @@ The characteristic shape of sickled red blood cells is the result of fibrous agg
 
 Figure 13.24 Formation of New Land by the Destabilization of a Colloid Suspension
 
-![Figure 13.24 Formation of New Land by the Destabilization of a Colloid Suspension](/images/section_17/9ec5653cc3368ca638bf70553761da10.jpg)
+![Figure 13.24 Formation of New Land by the Destabilization of a Colloid Suspension](/images/section_17/9ec5653cc3368ca638bf70553761da10.avif)
 
 This satellite photograph shows the Mississippi River delta from New Orleans (*top*) to the Gulf of Mexico (*bottom*). Where seawater mixes with freshwater from the Mississippi River, colloidal clay particles in the river water precipitate (*tan area*).
 
@@ -2374,11 +2374,11 @@ Aggregation and precipitation can also result when the outer, charged layer of a
 
 Emulsions[^chem-46] are colloids formed by the dispersion of a hydrophobic liquid in water, thereby bringing two mutually insoluble liquids, such as oil and water, in close contact. Various agents have been developed to stabilize emulsions, the most successful being molecules that combine a relatively long hydrophobic "tail" with a hydrophilic "head":
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/763098746cf04dc3e83cbd6771ec5e79.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/763098746cf04dc3e83cbd6771ec5e79.avif)
 
 Examples of such emulsifying agents include soaps, which are salts of long-chain carboxylic acids, such as sodium stearate \[CH<sub>3</sub>(CH<sub>2</sub>)<sub>16</sub>CO<sub>2</sub><sup>−</sup>Na<sup>+</sup>\], and detergents, such as sodium dodecyl sulfate \[CH<sub>3</sub>(CH<sub>2</sub>)<sub>11</sub>OSO<sub>3</sub><sup>−</sup>Na<sup>+</sup>\], whose structures are as follows:
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/2961fed436131aa4b494a288c1dfb55e.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/2961fed436131aa4b494a288c1dfb55e.avif)
 
 When you wash your laundry, the hydrophobic tails of soaps and detergents interact with hydrophobic particles of dirt or grease through dispersion forces, dissolving in the interior of the hydrophobic particle. The hydrophilic group is then exposed at the surface of the particle, which enables it to interact with water through ion--dipole forces and hydrogen bonding. This causes the particles of dirt or grease to disperse in the wash water and allows them to be removed by rinsing. Similar agents are used in the food industry to stabilize emulsions such as mayonnaise.
 
@@ -2392,13 +2392,13 @@ Detergents and soaps are surprisingly soluble in water in spite of their hydroph
 
 Figure 13.25 Micelles and a Phospholipid Bilayer
 
-![Figure 13.25 Micelles and a Phospholipid Bilayer](/images/section_17/621cc4db7e182a25086233150fd9bec1.jpg)
+![Figure 13.25 Micelles and a Phospholipid Bilayer](/images/section_17/621cc4db7e182a25086233150fd9bec1.avif)
 
 \(a\) Soaps and detergents, which contain a single hydrophobic tail on each molecule, form spherical micelles with the intertwined tails in the interior and the hydrophilic head groups on the exterior. (b) Phospholipids, which have two hydrophobic tails, tend to form extended double layers in which the hydrophobic tails are sandwiched between the hydrophilic head groups.
 
 A large class of biological molecules called phospholipids[^chem-48] consists of detergent-like molecules with a hydrophilic head and *two* hydrophobic tails, as can be seen in the molecule of phosphatidylcholine. The additional tail results in a cylindrical shape that prevents phospholipids from forming a spherical micelle. Consequently, phospholipids form bilayers[^chem-49], extended sheets consisting of a double layer of molecules. As shown in part (b) in [Figure 13.25 \"Micelles and a Phospholipid Bilayer\"](/chapters/ch-13-solutions.md#src-averill-1-0-ch13-s06-s03-f01), the hydrophobic tails are in the center of the bilayer, where they are not in contact with water, and the hydrophilic heads are on the two surfaces, in contact with the surrounding aqueous solution.
 
-![Chemical illustration from Chapter 13: Solutions](/images/section_17/d3e4f09508ce29e543f92d715b95c4ca.jpg)
+![Chemical illustration from Chapter 13: Solutions](/images/section_17/d3e4f09508ce29e543f92d715b95c4ca.avif)
 
 A cell membrane[^chem-50] is essentially a mixture of phospholipids that form a phospholipid bilayer. One definition of a cell[^chem-51] is a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself. The simplest cells are bacteria, which consist of only a single compartment surrounded by a single membrane. Animal and plant cells are much more complex, however, and contain many different kinds of compartments, each surrounded by a membrane and able to carry out specialized tasks.
 
@@ -2468,7 +2468,7 @@ A **suspension** is a heterogeneous mixture of particles of one substance distri
 
 12. ♦ The liver secretes bile, which is essential for the digestion of fats. As discussed in [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05), fats are biomolecules with long hydrocarbon chains. The globules of fat released by partial digestion of food particles in the stomach and lower intestine are too large to be absorbed by the intestine unless they are emulsified by bile salts, such as glycocholate. Explain why a molecule like glycocholate is effective at creating an aqueous dispersion of fats in the digestive tract.
 
-    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/608e1f574a873dd7aad6de289be9e662.jpg)
+    ![Chemical illustration from Chapter 13: Solutions](/images/section_17/608e1f574a873dd7aad6de289be9e662.avif)
 
 ### Answers
 

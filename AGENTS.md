@@ -20,12 +20,16 @@ npm run start
 npm run verify
 npm run build
 npm run check
+npm run build:pdf
+npm run build:docx
 ```
 
 `npm run check` verifies the import and builds HTML with strict internal link checks.
 `npm run import:source -- /path/to/upstream` repeats the conversion; see README.md.
 
 ## Intentional differences
+
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
 - Converted chapters live in `chapters/ch-NN-*.md`, with `front/` and `appendices/` for other source pages.
 - `source/` retains original combined HTML pages and a revision, checksum, asset, and conversion manifest.

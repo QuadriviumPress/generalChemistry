@@ -6,7 +6,7 @@
 
 [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21) and [Chapter 22 \"The \"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22) described the chemistry of the *s*-block and *p*-block elements. In this chapter, we survey the chemistry of the *d*-block elements, which are also called the *transition metals*. We again use valence electron configurations and periodic trends, as well as the principles of chemical bonding, thermodynamics, and kinetics, as tools to describe the properties and reactivity of these elements. Because all the *d*-block elements are metals, they do not have the extreme variability in chemistry that we saw among the elements of the *p* block. Instead, these elements exhibit significant horizontal and vertical similarities in chemistry, and all have a common set of characteristic properties due to partially filled *d* subshells.
 
-![Titanium metal is light and corrosion resistant. The Guggenheim Museum in Bilbao, Spain, is the largest titanium-clad building in the world. The exterior is covered with 344,000 ft 2 of 0.016-in.-thick titanium pieces, each with a unique shape.](/images/section_27/ee19f2d7ffa3362e4d58cc26271497c5.jpg)
+![Titanium metal is light and corrosion resistant. The Guggenheim Museum in Bilbao, Spain, is the largest titanium-clad building in the world. The exterior is covered with 344,000 ft 2 of 0.016-in.-thick titanium pieces, each with a unique shape.](/images/section_27/ee19f2d7ffa3362e4d58cc26271497c5.avif)
 
 **Titanium metal is light and corrosion resistant.** The Guggenheim Museum in Bilbao, Spain, is the largest titanium-clad building in the world. The exterior is covered with 344,000 ft<sup>2</sup> of 0.016-in.-thick titanium pieces, each with a unique shape.
 
@@ -64,7 +64,7 @@ As we saw in the *s*-block and *p*-block elements, the size of neutral atoms of 
 
 Figure 23.1 The Metallic Radii of the First-, Second-, and Third-Row Transition Metals
 
-![Figure 23.1 The Metallic Radii of the First-, Second-, and Third-Row Transition Metals](/images/section_27/c6516f354c7113d5fb9178ce3e2bab00.jpg)
+![Figure 23.1 The Metallic Radii of the First-, Second-, and Third-Row Transition Metals](/images/section_27/c6516f354c7113d5fb9178ce3e2bab00.avif)
 
 Because of the lanthanide contraction, the second- and third-row transition metals are very similar in size.
 
@@ -74,7 +74,7 @@ As you learned in [Chapter 7 \"The Periodic Table and Periodic Trends\"](/chapte
 
 Figure 23.2 Some Trends in Properties of the Transition Metals
 
-![Figure 23.2 Some Trends in Properties of the Transition Metals](/images/section_27/5abd6e61c284d319c2b46cd3ec0bdedb.jpg)
+![Figure 23.2 Some Trends in Properties of the Transition Metals](/images/section_27/5abd6e61c284d319c2b46cd3ec0bdedb.avif)
 
 The electronegativity of the elements increases, and the hydration energies of the metal cations decrease in magnitude from left to right and from top to bottom of the *d* block. As a result, the metals in the lower right corner of the *d* block are so unreactive that they are often called the "noble metals."
 
@@ -511,7 +511,7 @@ The group 4 dichalcogenides have unusual layered structures with no M--Y bonds h
 
 Figure 23.3 The Layered Structure of TiS<sub>2</sub>
 
-![Figure 23.3 The Layered Structure of TiS 2](/images/section_27/9c0140d79ef94b03a5d73c241487761c.jpg)
+![Figure 23.3 The Layered Structure of TiS 2](/images/section_27/9c0140d79ef94b03a5d73c241487761c.avif)
 
 Each titanium atom is surrounded by an octahedral arrangement of six sulfur atoms that are shared to form extended layers of atoms. Because the layers are held together by only van der Waals forces between adjacent sulfur atoms, rather than covalent bonds, the layers slide past one another relatively easily when a mechanical stress is applied.
 
@@ -631,7 +631,7 @@ As observed in previous groups, the group 6 halides become more covalent as the 
 
 Both Mo and W react with oxygen to form the covalent trioxides (MoO<sub>3</sub> and WO<sub>3</sub>), but Cr reacts to form only the so-called sesquioxide (Cr<sub>2</sub>O<sub>3</sub>). Chromium will form CrO<sub>3</sub>, which is a highly toxic compound that can react explosively with organic materials. All the trioxides are acidic, dissolving in base to form the corresponding oxoanions (\[MO<sub>4</sub>\]<sup>2−</sup>). Consistent with periodic trends, the sesquioxide of the lightest element in the group (Cr<sub>2</sub>O<sub>3</sub>) is amphoteric. The aqueous chemistry of molybdate and tungstate is complex, and at low pH they form a series of polymeric anions called *isopolymetallates*, such as the \[Mo<sub>8</sub>O<sub>26</sub>\]<sup>4−</sup> ion, whose structure is as follows:
 
-![An isopolymolybdate cluster. The \[Mo 8 O 26 \] 4− ion, shown here in both side and top views, is typical of the oxygen-bridged clusters formed by Mo(VI) and W(VI) in aqueous solution.](/images/section_27/d4a2cfed62a56629e3ee72cf6732808c.jpg)
+![An isopolymolybdate cluster. The \[Mo 8 O 26 \] 4− ion, shown here in both side and top views, is typical of the oxygen-bridged clusters formed by Mo(VI) and W(VI) in aqueous solution.](/images/section_27/d4a2cfed62a56629e3ee72cf6732808c.avif)
 
 **An isopolymolybdate cluster.** The \[Mo<sub>8</sub>O<sub>26</sub>\]<sup>4−</sup> ion, shown here in both side and top views, is typical of the oxygen-bridged clusters formed by Mo(VI) and W(VI) in aqueous solution.
 
@@ -649,7 +649,7 @@ All three group 7 elements have seven valence electrons and can form compounds i
 
 Figure 23.5 Compounds of Manganese in Oxidation States +2 to +7
 
-![Five labeled photographs in a row: a flask of pale pink manganese(II) sulfate solution (+2), very dark brown Mn2O3 powder (+3), black MnO2 powder (+4), a beaker of green manganate solution (+6), and a flask of purple permanganate solution (+7)](/images/replacements/manganese-oxidation-states.jpg)
+![Five labeled photographs in a row: a flask of pale pink manganese(II) sulfate solution (+2), very dark brown Mn2O3 powder (+3), black MnO2 powder (+4), a beaker of green manganate solution (+6), and a flask of purple permanganate solution (+7)](/images/replacements/manganese-oxidation-states.avif)
 
 Like vanadium, compounds of manganese in different oxidation states have different numbers of *d* electrons, which leads to compounds with different colors. From left to right: a saturated MnSO<sub>4</sub> solution, pale pink from the Mn<sup>2+</sup>(aq) ion; Mn<sub>2</sub>O<sub>3</sub>, which contains Mn(III), a very dark brown solid; MnO<sub>2</sub>, which contains Mn(IV), a black solid; and aqueous solutions of Mn(VI) and Mn(VII), which contain the green manganate ion \[MnO<sub>4</sub>\]<sup>2−</sup> and the purple permanganate ion \[MnO<sub>4</sub>\]<sup>−</sup>, respectively.
 
@@ -687,7 +687,7 @@ Cobalt is one of the least abundant of the first-row transition metals. Its oxid
 
 Nickel silicates are easily processed; consequently, nickel has been known and used since antiquity. In fact, a 75:25 Cu:Ni alloy was used for more than 2000 years to mint "silver" coins, and the modern US nickel uses the same alloy. In contrast to nickel, palladium and platinum are rare (their terrestrial abundance is about 10--15 ppb), but they are at least an order of magnitude more abundant than the heavier elements of groups 8 and 9. Platinum and palladium are used in jewelry, the former as the pure element and the latter as the Pd/Au alloy known as *white gold*.
 
-![Over 2000 years ago, the Bactrian civilization in Western Asia used a 75:25 alloy of copper and nickel for its coins. A modern US nickel has the same composition, but a modern Canadian nickel is nickel-plated steel and contains only 2.5% nickel by mass.](/images/section_27/66d329936b98ac9adf38f7e0efc66812.jpg)
+![Over 2000 years ago, the Bactrian civilization in Western Asia used a 75:25 alloy of copper and nickel for its coins. A modern US nickel has the same composition, but a modern Canadian nickel is nickel-plated steel and contains only 2.5% nickel by mass.](/images/section_27/66d329936b98ac9adf38f7e0efc66812.avif)
 
 Over 2000 years ago, the Bactrian civilization in Western Asia used a 75:25 alloy of copper and nickel for its coins. A modern US nickel has the same composition, but a modern Canadian nickel is nickel-plated steel and contains only 2.5% nickel by mass.
 
@@ -805,13 +805,13 @@ The groups 8--10 metals form a range of binary nitrides, carbides, and borides. 
 
 The coinage metals---copper, silver, and gold---occur naturally (like the gold nugget shown here); consequently, these were probably the first metals used by ancient humans. For example, decorative gold artifacts dating from the late Stone Age are known, and some gold Egyptian coins are more than 5000 yr old. Copper is almost as ancient, with objects dating to about 5000 BC. Bronze, an alloy of copper and tin that is harder than either of its constituent metals, was used before 3000 BC, giving rise to the Bronze Age. Deposits of silver are much less common than deposits of gold or copper, yet by 3000 BC, methods had been developed for recovering silver from its ores, which allowed silver coins to be widely used in ancient times.
 
-![This 1 kg gold nugget was found in Australia; in 2005, it was for sale in Hong Kong at an asking price of more than US\$64,000.](/images/section_27/e9f64b2999c48f19d152bcf97c76ce2d.jpg)
+![This 1 kg gold nugget was found in Australia; in 2005, it was for sale in Hong Kong at an asking price of more than US\$64,000.](/images/section_27/e9f64b2999c48f19d152bcf97c76ce2d.avif)
 
 This 1 kg gold nugget was found in Australia; in 2005, it was for sale in Hong Kong at an asking price of more than US\$64,000.
 
 Deposits of gold and copper are widespread and numerous, and for many centuries it was relatively easy to obtain large amounts of the pure elements. For example, a single gold nugget discovered in Australia in 1869 weighed more than 150 lb. Because the demand for these elements has outstripped their availability, methods have been developed to recover them economically from even very low-grade ores (as low as 1% Cu content for copper) by operating on a vast scale, as shown in the photo of an open-pit copper mine. Copper is used primarily to manufacture electric wires, but large quantities are also used to produce bronze, brass, and alloys for coins. Much of the silver made today is obtained as a by-product of the manufacture of other metals, especially Cu, Pb, and Zn. In addition to its use in jewelry and silverware, silver is used in Ag/Zn and Ag/Cd button batteries. (For more information on button batteries, see [Chapter 19 \"Electrochemistry\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19), [Section 19.5 \"Commercial Galvanic Cells\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19-s05).) Gold is typically found either as tiny particles of the pure metal or as gold telluride (AuTe<sub>2</sub>). It is used as a currency reserve, in jewelry, in the electronics industry for corrosion-free contacts, and, in very thin layers, as a reflective window coating that minimizes heat transfer.
 
-![The Chuquicamata copper mine in northern Chile, the world's largest open-pit copper mine, is 4.3 km long, 3 km wide, and 825 m deep. Each gigantic truck in the foreground (and barely visible in the lower right center) can hold 330 metric tn (330,000 kg) of copper ore.](/images/section_27/e5ba9f18b1f0e6e16281f3fe2dbd9332.jpg)
+![The Chuquicamata copper mine in northern Chile, the world's largest open-pit copper mine, is 4.3 km long, 3 km wide, and 825 m deep. Each gigantic truck in the foreground (and barely visible in the lower right center) can hold 330 metric tn (330,000 kg) of copper ore.](/images/section_27/e5ba9f18b1f0e6e16281f3fe2dbd9332.avif)
 
 The Chuquicamata copper mine in northern Chile, the world's largest open-pit copper mine, is 4.3 km long, 3 km wide, and 825 m deep. Each gigantic truck in the foreground (and barely visible in the lower right center) can hold 330 metric tn (330,000 kg) of copper ore.
 
@@ -1166,7 +1166,7 @@ Settling and flotation have been used for thousands of years to separate particl
 
 Figure 23.6 Froth Flotation
 
-![Figure 23.6 Froth Flotation](/images/section_27/3510e9c0c8aa77c66efee272a58f722d.jpg)
+![Figure 23.6 Froth Flotation](/images/section_27/3510e9c0c8aa77c66efee272a58f722d.avif)
 
 \(a\) When air is blown through a mixture of a finely ground metal sulfide ore and water, the more hydrophobic metal sulfides form a froth that can be easily removed, allowing them to be separated from more hydrophilic metal oxides and silicates. (b) A froth containing precious metal sulfides is formed as a by-product during the production of metallic nickel. (c) An anionic sulfur additive with hydrophobic "tails" can be used to enhance the hydrophobic character of metal sulfide particles, which causes them to be attracted to the air/water interface in the foam.
 
@@ -1198,7 +1198,7 @@ The actual reductant is CO, which reduces Fe<sub>2</sub>O<sub>3</sub> to give Fe
 
 Figure 23.7 A Blast Furnace for Converting Iron Oxides to Iron Metal
 
-![Figure 23.7 A Blast Furnace for Converting Iron Oxides to Iron Metal](/images/section_27/84f359398c6257235d365409b677f1af.jpg)
+![Figure 23.7 A Blast Furnace for Converting Iron Oxides to Iron Metal](/images/section_27/84f359398c6257235d365409b677f1af.avif)
 
 \(a\) The furnace is charged with alternating layers of iron ore (largely Fe<sub>2</sub>O<sub>3</sub>) and a mixture of coke (C) and limestone (CaCO<sub>3</sub>). Blasting hot air into the mixture from the bottom causes it to ignite, producing CO and raising the temperature of the lower part of the blast furnace to about 2000°C. As the CO that is formed initially rises, it reduces Fe<sub>2</sub>O<sub>3</sub> to form CO<sub>2</sub> and elemental iron, which absorbs heat and melts as it falls into the hottest part of the furnace. Decomposition of CaCO<sub>3</sub> at high temperatures produces CaO (lime) and additional CO<sub>2</sub>, which reacts with excess coke to form more CO. (b) This blast furnace in Magnitogorsk, Russia, was the largest in the world when it was built in 1931.
 
@@ -1208,7 +1208,7 @@ Iron that is obtained directly from a blast furnace has an undesirably low melti
 
 Figure 23.8 A Basic Oxygen Furnace for Converting Crude Iron to Steel
 
-![Figure 23.8 A Basic Oxygen Furnace for Converting Crude Iron to Steel](/images/section_27/7df2bd2d6a41b80a0a56b00ac66ec2a1.jpg)
+![Figure 23.8 A Basic Oxygen Furnace for Converting Crude Iron to Steel](/images/section_27/7df2bd2d6a41b80a0a56b00ac66ec2a1.avif)
 
 \(a\) A blast of oxygen is used to agitate the molten iron and oxidize impurities to products that dissolve in the less dense slag layer. The slag and the molten steel are removed by tilting the entire furnace and pouring the liquids out through the taphole. (b) A basic oxygen furnace is being filled with molten iron from a blast furnace.
 
@@ -1350,13 +1350,13 @@ Coordination compounds are important for at least three reasons. First, most of 
 
 Coordination compounds have been known and used since antiquity; probably the oldest is the deep blue pigment called Prussian blue: KFe<sub>2</sub>(CN)<sub>6</sub>. The chemical nature of these substances, however, was unclear for a number of reasons. For example, many compounds called "double salts" were known, such as AlF<sub>3</sub>·3KF, Fe(CN)<sub>2</sub>·4KCN, and ZnCl<sub>2</sub>·2CsCl, which were combinations of simple salts in fixed and apparently arbitrary ratios. Why should AlF<sub>3</sub>·3KF exist but not AlF<sub>3</sub>·4KF or AlF<sub>3</sub>·2KF? And why should a 3:1 KF:AlF<sub>3</sub> mixture have different chemical and physical properties than either of its components? Similarly, *adducts* of metal salts with neutral molecules such as ammonia were also known---for example, CoCl<sub>3</sub>·6NH<sub>3</sub>, which was first prepared sometime before 1798. Like the double salts, the compositions of these adducts exhibited fixed and apparently arbitrary ratios of the components. For example, CoCl<sub>3</sub>·6NH<sub>3</sub>, CoCl<sub>3</sub>·5NH<sub>3</sub>, CoCl<sub>3</sub>·4NH<sub>3</sub>, and CoCl<sub>3</sub>·3NH<sub>3</sub> were all known and had very different properties, but despite all attempts, chemists could not prepare CoCl<sub>3</sub>·2NH<sub>3</sub> or CoCl<sub>3</sub>·NH<sub>3</sub>.
 
-![The Great Wave Off Kanagawa. The Japanese artist Katsushika Hokusai used Prussian blue to create this famous woodcut.](/images/section_27/1c043fe35358e17beb7df284e8455a1b.jpg)
+![The Great Wave Off Kanagawa. The Japanese artist Katsushika Hokusai used Prussian blue to create this famous woodcut.](/images/section_27/1c043fe35358e17beb7df284e8455a1b.avif)
 
 **The Great Wave Off Kanagawa.** The Japanese artist Katsushika Hokusai used Prussian blue to create this famous woodcut.
 
 Although the chemical *composition* of such compounds was readily established by existing analytical methods, their chemical *nature* was puzzling and highly controversial. The major problem was that what we now call *valence* (i.e., the oxidation state) and *coordination number* were thought to be identical. As a result, highly implausible (to modern eyes at least) structures were proposed for such compounds, including the "Chattanooga choo-choo" model for CoCl<sub>3</sub>·4NH<sub>3</sub> shown here.
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/a3722068f4fab18d3c321b5009bf4603.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/a3722068f4fab18d3c321b5009bf4603.avif)
 
 The modern theory of coordination chemistry is based largely on the work of Alfred Werner (1866--1919; Nobel Prize in Chemistry in 1913). In a series of careful experiments carried out in the late 1880s and early 1890s, he examined the properties of several series of metal halide complexes with ammonia. For example, five different "adducts" of ammonia with PtCl<sub>4</sub> were known at the time: PtCl<sub>4</sub>·*n*NH<sub>3</sub> (*n* = 2--6). Some of Werner's original data on these compounds are shown in [Table 23.8 \"Werner's Data on Complexes of Ammonia with PtCl\"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23-s04-s01-t01). The electrical conductivity of aqueous solutions of these compounds was roughly proportional to the number of ions formed per mole, while the number of chloride ions that could be precipitated as AgCl after adding Ag<sup>+</sup>(aq) was a measure of the number of "free" chloride ions present. For example, Werner's data on PtCl<sub>4</sub>·6NH<sub>3</sub> in [Table 23.8 \"Werner's Data on Complexes of Ammonia with PtCl\"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23-s04-s01-t01) showed that all the chloride ions were present as free chloride. In contrast, PtCl<sub>4</sub>·2NH<sub>3</sub> was a neutral molecule that contained no free chloride ions.
 
@@ -1420,7 +1420,7 @@ Werner's studies on the analogous Co<sup>3+</sup> complexes also allowed him to 
 
 Figure 23.9 Complexes with Different Arrangements of the Same Ligands Have Different Properties
 
-![Figure 23.9 Complexes with Different Arrangements of the Same Ligands Have Different Properties](/images/section_27/a75a3b2ba37981d53b70bc4c93a4c59e.jpg)
+![Figure 23.9 Complexes with Different Arrangements of the Same Ligands Have Different Properties](/images/section_27/a75a3b2ba37981d53b70bc4c93a4c59e.avif)
 
 The \[Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>\]<sup>+</sup> ion can have two different arrangements of the ligands, which results in different colors: if the two Cl<sup>−</sup> ligands are next to each other, the complex is red (a), but if they are opposite each other, the complex is green (b).
 
@@ -1440,7 +1440,7 @@ Sketch each structure, place a B ligand at one vertex, and see how many differen
 
 The three regular six-coordinate structures are shown here, with each coordination position numbered so that we can keep track of the different arrangements of ligands. For each structure, all vertices are equivalent. We begin with a symmetrical MA<sub>6</sub> complex and simply replace two of the A ligands in each structure to give an MA<sub>4</sub>B<sub>2</sub> complex:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/a76e3703a42b689bb40701c8285b5516.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/a76e3703a42b689bb40701c8285b5516.avif)
 
 For the hexagon, we place the first B ligand at position 1. There are now three possible places for the second B ligand: at position 2 (or 6), position 3 (or 5), or position 4. These are the only possible arrangements. The (1, 2) and (1, 6) arrangements are chemically identical because the two B ligands are adjacent to each other. The (1, 3) and (1, 5) arrangements are also identical because in both cases the two B ligands are separated by an A ligand.
 
@@ -1468,49 +1468,49 @@ Compounds with low coordination numbers exhibit the greatest differences in ener
 
 #### Coordination Number 2
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/50d75a93aa9b01657c9b3fd6d0770139.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/50d75a93aa9b01657c9b3fd6d0770139.avif)
 
 Although it is rare for most metals, this coordination number is surprisingly common for *d*<sup>10</sup> metal ions, especially Cu<sup>+</sup>, Ag<sup>+</sup>, Au<sup>+</sup>, and Hg<sup>2+</sup>. An example is the \[Au(CN)<sub>2</sub>\]<sup>−</sup> ion, which is used to extract gold from its ores, as described in [Section 23.3 \"Metallurgy\"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23-s03). As expected based on VSEPR considerations, these complexes have the linear L--M--L structure shown here.
 
 #### Coordination Number 3
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/c31cc496a8ff714dbef453ece91aeb46.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/c31cc496a8ff714dbef453ece91aeb46.avif)
 
 Although it is also rare, this coordination number is encountered with *d*<sup>10</sup> metal ions such as Cu<sup>+</sup> and Hg<sup>2+</sup>. Among the few known examples is the HgI<sub>3</sub><sup>−</sup> ion. Three-coordinate complexes almost always have the trigonal planar structure expected from the VSEPR model.
 
 #### Coordination Number 4
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/99ec4932cdd8ac536ac890d755567de0.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/99ec4932cdd8ac536ac890d755567de0.avif)
 
 Two common structures are observed for four-coordinate metal complexes: tetrahedral and square planar. The tetrahedral structure is observed for all four-coordinate complexes of nontransition metals, such as \[BeF<sub>4</sub>\]<sup>2−</sup>, and *d*<sup>10</sup> ions, such as \[ZnCl<sub>4</sub>\]<sup>2−</sup>. It is also found for four-coordinate complexes of the first-row transition metals, especially those with halide ligands (e.g., \[FeCl<sub>4</sub>\]<sup>−</sup> and \[FeCl<sub>4</sub>\]<sup>2−</sup>). In contrast, square planar structures are routinely observed for four-coordinate complexes of second- and third-row transition metals with *d*<sup>8</sup> electron configurations, such as Rh<sup>+</sup> and Pd<sup>2+</sup>, and they are also encountered in some complexes of Ni<sup>2+</sup> and Cu<sup>2+</sup>.
 
 #### Coordination Number 5
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/95faf1035dbe11125376407678aa37b6.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/95faf1035dbe11125376407678aa37b6.avif)
 
 This coordination number is less common than 4 and 6, but it is still found frequently in two different structures: trigonal bipyramidal and square pyramidal. Because the energies of these structures are usually rather similar for most ligands, many five-coordinate complexes have distorted structures that lie somewhere between the two extremes.
 
 #### Coordination Number 6
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/db2bc24b74a05a3fdd086140d5d12e6b.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/db2bc24b74a05a3fdd086140d5d12e6b.avif)
 
 This coordination number is by far the most common. The six ligands are almost always at the vertices of an octahedron or a distorted octahedron. The only other six-coordinate structure is the trigonal prism, which is very uncommon in simple metal complexes.
 
 #### Coordination Number 7
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/01948d2fabb21146e2aaf3e2d21ae632.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/01948d2fabb21146e2aaf3e2d21ae632.avif)
 
 This relatively uncommon coordination number is generally encountered for only large metals (such as the second- and third-row transition metals, lanthanides, and actinides). At least three different structures are known, two of which are derived from an octahedron or a trigonal prism by adding a ligand to one face of the polyhedron to give a "capped" octahedron or trigonal prism. By far the most common, however, is the pentagonal bipyramid.
 
 #### Coordination Number 8
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/d1e0ff48657e1657c2e4480913cc515f.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/d1e0ff48657e1657c2e4480913cc515f.avif)
 
 This coordination number is relatively common for larger metal ions. The simplest structure is the cube, which is rare because it does not minimize interligand repulsive interactions. Common structures are the square antiprism and the dodecahedron, both of which can be generated from the cube.
 
 #### Coordination Number 9
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/08110311c6f631c893e121f667157723.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/08110311c6f631c893e121f667157723.avif)
 
 This coordination number is found in larger metal ions, and the most common structure is the tricapped trigonal prism, as in \[Nd(H<sub>2</sub>O)<sub>9</sub>\]<sup>3+</sup>.
 
@@ -1579,7 +1579,7 @@ The hard acid--hard base/soft acid--soft base concept also allows us to understa
 
 Ligands like chloride, water, and ammonia are said to be *monodentate* (one-toothed, from the Greek *mono*, meaning "one," and the Latin *dent*-, meaning "tooth"): they are attached to the metal via only a single atom. Ligands can, however, be *bidentate* (two-toothed, from the Greek *di*, meaning "two"), *tridentate* (three-toothed, from the Greek *tri*, meaning "three"), or, in general, *polydentate* (many-toothed, from the Greek *poly*, meaning "many"), indicating that they are attached to the metal at two, three, or several sites, respectively. Ethylenediamine (H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>, often abbreviated as en) and diethylenetriamine (H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NHCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>, often abbreviated as dien) are examples of a bidentate and a tridentate ligand, respectively, because each nitrogen atom has a lone pair that can be shared with a metal ion. When a bidentate ligand such as ethylenediamine binds to a metal such as Ni<sup>2+</sup>, a five-membered ring is formed. A metal-containing ring like that shown is called a *chelate* ring (from the Greek *chele*, meaning "claw"). Correspondingly, a polydentate ligand is a *chelating agent*, and complexes that contain polydentate ligands are called *chelate complexes*.
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/0f89e4dca4008571278e5be50e949ac1.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/0f89e4dca4008571278e5be50e949ac1.avif)
 
 Experimentally, it is observed that metal complexes of polydentate ligands are significantly more stable than the corresponding complexes of chemically similar monodentate ligands; this increase in stability is called the **chelate effect**. For example, the complex of Ni<sup>2+</sup> with three ethylenediamine ligands, \[Ni(en)<sub>3</sub>\]<sup>2+</sup>, should be chemically similar to the Ni<sup>2+</sup> complex with six ammonia ligands, \[Ni(NH<sub>3</sub>)<sub>6</sub>\]<sup>2+</sup>. In fact, the equilibrium constant for the formation of \[Ni(en)<sub>3</sub>\]<sup>2+</sup> is almost 10 orders of magnitude larger than the equilibrium constant for the formation of \[Ni(NH<sub>3</sub>)<sub>6</sub>\]<sup>2+</sup>:
 
@@ -1645,33 +1645,33 @@ Metal complexes that differ only in which ligands are adjacent to one another (c
 
 Because all vertices of a square are equivalent, it does not matter which vertex is occupied by the ligand B in a square planar MA<sub>3</sub>B complex; hence only a single geometrical isomer is possible in this case (and in the analogous MAB<sub>3</sub> case). All four structures shown here are chemically identical because they can be superimposed simply by rotating the complex in space:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/ade5eb2eccaf6e690144c6119d40b7ea.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/ade5eb2eccaf6e690144c6119d40b7ea.avif)
 
 For an MA<sub>2</sub>B<sub>2</sub> complex, there are two possible isomers: either the A ligands can be adjacent to one another (*cis*), in which case the B ligands must also be *cis*, or the A ligands can be across from one another (*trans*), in which case the B ligands must also be *trans*. Even though it is possible to draw the *cis* isomer in four different ways and the *trans* isomer in two different ways, all members of each set are chemically equivalent:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/233d3fd015a693ed5dd2494461bfd44e.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/233d3fd015a693ed5dd2494461bfd44e.avif)
 
 Because there is no way to convert the *cis* structure to the *trans* by rotating or flipping the molecule in space, they are fundamentally different arrangements of atoms in space. Probably the best-known examples of *cis* and *trans* isomers of an MA<sub>2</sub>B<sub>2</sub> square planar complex are *cis*-Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>, also known as cisplatin, and *trans*-Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>, which is actually toxic rather than therapeutic.
 
-![The anticancer drug cisplatin and its inactive trans isomer. Cisplatin is especially effective against tumors of the reproductive organs (the testes in males and the ovaries in females), which primarily affect individuals in their 20s and were notoriously difficult to cure. For example, after being diagnosed with metastasized testicular cancer in 1](/images/section_27/a935753d8b4ae2f5fbf44a2320ba5d51.jpg)
+![The anticancer drug cisplatin and its inactive trans isomer. Cisplatin is especially effective against tumors of the reproductive organs (the testes in males and the ovaries in females), which primarily affect individuals in their 20s and were notoriously difficult to cure. For example, after being diagnosed with metastasized testicular cancer in 1](/images/section_27/a935753d8b4ae2f5fbf44a2320ba5d51.avif)
 
 **The anticancer drug cisplatin and its inactive** *trans* **isomer.** Cisplatin is especially effective against tumors of the reproductive organs (the testes in males and the ovaries in females), which primarily affect individuals in their 20s and were notoriously difficult to cure. For example, after being diagnosed with metastasized testicular cancer in 1991 and given only a 50% chance of survival, Lance Armstrong was cured by treatment with cisplatin and went on to win an unprecedented seven Tour de France bicycle races.
 
 Square planar complexes that contain symmetrical bidentate ligands, such as \[Pt(en)<sub>2</sub>\]<sup>2+</sup>, have only one possible structure, in which curved lines linking the two N atoms indicate the ethylenediamine ligands:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/aa9685381c439000a90524b57c79c28c.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/aa9685381c439000a90524b57c79c28c.avif)
 
 Octahedral complexes also exhibit *cis* and *trans* isomers. Like square planar complexes, only one structure is possible for octahedral complexes in which only one ligand is different from the other five (MA<sub>5</sub>B). Even though we usually draw an octahedron in a way that suggests that the four "in-plane" ligands are different from the two "axial" ligands, in fact all six vertices of an octahedron are equivalent. Consequently, no matter how we draw an MA<sub>5</sub>B structure, it can be superimposed on any other representation simply by rotating the molecule in space. Two of the many possible orientations of an MA<sub>5</sub>B structure are as follows:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/f0e93c031c219280fed98cb2e98bd8b6.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/f0e93c031c219280fed98cb2e98bd8b6.avif)
 
 If two ligands in an octahedral complex are different from the other four, giving an MA<sub>4</sub>B<sub>2</sub> complex, two isomers are possible. The two B ligands can be *cis* or *trans*. *Cis*- and *trans*-\[Co(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub>\]Cl are examples of this type of system:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/6bf65b261c94782b4745ae22a53eedf3.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/6bf65b261c94782b4745ae22a53eedf3.avif)
 
 Replacing another A ligand by B gives an MA<sub>3</sub>B<sub>3</sub> complex for which there are also two possible isomers. In one, the three ligands of each kind occupy opposite triangular faces of the octahedron; this is called the fac[^chem-16] isomer (for facial). In the other, the three ligands of each kind lie on what would be the meridian if the complex were viewed as a sphere; this is called the mer[^chem-17] isomer (for meridional):
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/cfacf00cc00b3e1c003b02be06c083db.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/cfacf00cc00b3e1c003b02be06c083db.avif)
 
 ### Example 6
 
@@ -1685,11 +1685,11 @@ Draw all the possible geometrical isomers for the complex \[Co(H<sub>2</sub>O)<s
 
 This complex contains one bidentate ligand (oxalate), which can occupy only adjacent (cis) positions, and four monodentate ligands, two of which are identical (H<sub>2</sub>O). The easiest way to attack the problem is to go through the various combinations of ligands systematically to determine which ligands can be *trans*. Thus either the water ligands can be *trans* to one another or the two halide ligands can be *trans* to one another, giving the two geometrical isomers shown here:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/bdc051c9c08f26143a5e5550236d7adf.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/bdc051c9c08f26143a5e5550236d7adf.avif)
 
 In addition, two structures are possible in which one of the halides is *trans* to a water ligand. In the first, the chloride ligand is in the same plane as the oxalate ligand and *trans* to one of the oxalate oxygens. Exchanging the chloride and bromide ligands gives the other, in which the bromide ligand is in the same plane as the oxalate ligand and *trans* to one of the oxalate oxygens:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/4766d15f6a82e533a175625db4e8e507.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/4766d15f6a82e533a175625db4e8e507.avif)
 
 This complex can therefore exist as four different geometrical isomers.
 
@@ -1699,7 +1699,7 @@ Draw all the possible geometrical isomers for the complex \[Cr(en)<sub>2</sub>(C
 
 **Answer:**
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/061bd79ff9f3ae5c7fcbc14c4d5e4c58.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/061bd79ff9f3ae5c7fcbc14c4d5e4c58.avif)
 
 Two geometrical isomers are possible: *trans* and *cis*.
 
@@ -1792,7 +1792,7 @@ We begin by considering how the energies of the *d* orbitals of a transition-met
 
 Figure 23.10 An Octahedral Arrangement of Six Negative Charges around a Metal Ion Causes the Five *d* Orbitals to Split into Two Sets with Different Energies
 
-![Figure 23.10 An Octahedral Arrangement of Six Negative Charges around a Metal Ion Causes the Five d Orbitals to Split into Two Sets with Different Energies](/images/section_27/e53189edfc6a50a6861e2106537ac9b3.jpg)
+![Figure 23.10 An Octahedral Arrangement of Six Negative Charges around a Metal Ion Causes the Five d Orbitals to Split into Two Sets with Different Energies](/images/section_27/e53189edfc6a50a6861e2106537ac9b3.avif)
 
 \(a\) Distributing a charge of −6 uniformly over a spherical surface surrounding a metal ion causes the energy of all five *d* orbitals to increase due to electrostatic repulsions, but the five *d* orbitals remain degenerate. Placing a charge of −1 at each vertex of an octahedron causes the *d* orbitals to split into two groups with different energies: the $d_{x^{2} - y^{2}}$ and $d_{z^{2}}$ orbitals increase in energy, while the, *d*<sub>*xy*</sub>, *d*<sub>*xz*</sub>, and *d*<sub>*yz*</sub> orbitals decrease in energy. The *average* energy of the five *d* orbitals is the same as for a spherical distribution of a −6 charge, however. Attractive electrostatic interactions between the negatively charged ligands and the positively charged metal ion (far right) cause all five *d* orbitals to decrease in energy but does not affect the splittings of the orbitals. (b) The two *e*<sub>*g*</sub> orbitals (left) point *directly* at the six negatively charged ligands, which increases their energy compared with a spherical distribution of negative charge. In contrast, the three *t*<sub>2*g*</sub> orbitals (right) point *between* the negatively charged ligands, which decreases their energy compared with a spherical distribution of charge.
 
@@ -1814,7 +1814,7 @@ We can use the *d*-orbital energy-level diagram in [Figure 23.10 \"An Octahedral
 
 Figure 23.11 The Possible Electron Configurations for Octahedral *d*<sup>*n*</sup> Transition-Metal Complexes (*n* = 1--10)
 
-![Figure 23.11 The Possible Electron Configurations for Octahedral d n Transition-Metal Complexes ( n = 1--10)](/images/section_27/fb01ee6b509c632695d226337095e4df.jpg)
+![Figure 23.11 The Possible Electron Configurations for Octahedral d n Transition-Metal Complexes ( n = 1--10)](/images/section_27/fb01ee6b509c632695d226337095e4df.avif)
 
 Two different configurations are possible for octahedral complexes of metals with *d*<sup>4</sup>, *d*<sup>5</sup>, *d*<sup>6</sup>, and *d*<sup>7</sup> configurations; the magnitude of Δ<sub>o</sub> determines which configuration is observed.
 
@@ -1984,7 +1984,7 @@ The striking colors exhibited by transition-metal complexes are caused by excita
 
 Figure 23.12 A *d*--*d* Transition
 
-![Figure 23.12 A d -- d Transition](/images/section_27/6a0013d94fc4692d57fb2e730c13ab22.jpg)
+![Figure 23.12 A d -- d Transition](/images/section_27/6a0013d94fc4692d57fb2e730c13ab22.avif)
 
 In a *d*--*d* transition, an electron in one of the *t*<sub>2*g*</sub> orbitals of an octahedral complex such as the \[Cr(H<sub>2</sub>O)<sub>6</sub>\]<sup>3+</sup> ion absorbs a photon of light with energy equal to Δ<sub>o</sub>, which causes the electron to move to an empty or singly occupied *e*<sub>*g*</sub> orbital.
 
@@ -1992,7 +1992,7 @@ Recall from [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure
 
 We can now understand why emeralds and rubies have such different colors, even though both contain Cr<sup>3+</sup> in an octahedral environment provided by six oxide ions. Although the chemical identity of the six ligands is the same in both cases, the Cr--O distances are different because the compositions of the host lattices are different (Al<sub>2</sub>O<sub>3</sub> in rubies and Be<sub>3</sub>Al<sub>2</sub>Si<sub>6</sub>O<sub>18</sub> in emeralds). In ruby, the Cr--O distances are relatively short because of the constraints of the host lattice, which increases the *d* orbital--ligand interactions and makes Δ<sub>o</sub> relatively large. Consequently, rubies absorb green light and the transmitted or reflected light is red, which gives the gem its characteristic color. In emerald, the Cr--O distances are longer due to relatively large \[Si<sub>6</sub>O<sub>18</sub>\]<sup>12−</sup> silicate rings; this results in decreased *d* orbital--ligand interactions and a smaller Δ<sub>o</sub>. Consequently, emeralds absorb light of a longer wavelength (red), which gives the gem its characteristic green color. It is clear that the environment of the transition-metal ion, which is determined by the host lattice, dramatically affects the spectroscopic properties of a metal ion.
 
-![Gem-quality crystals of ruby and emerald. The colors of both minerals are due to the presence of small amounts of Cr 3+ impurities in octahedral sites in an otherwise colorless metal oxide lattice.](/images/section_27/bd61c3782d66f764a75e13457a3941cc.jpg)
+![Gem-quality crystals of ruby and emerald. The colors of both minerals are due to the presence of small amounts of Cr 3+ impurities in octahedral sites in an otherwise colorless metal oxide lattice.](/images/section_27/bd61c3782d66f764a75e13457a3941cc.avif)
 
 **Gem-quality crystals of ruby and emerald.** The colors of both minerals are due to the presence of small amounts of Cr<sup>3+</sup> impurities in octahedral sites in an otherwise colorless metal oxide lattice.
 
@@ -2112,7 +2112,7 @@ If two *trans* ligands in an octahedral complex are either chemically different 
 
 Figure 23.13 *d*-Orbital Splittings for Tetragonal and Square Planar Complexes
 
-![Figure 23.13 d -Orbital Splittings for Tetragonal and Square Planar Complexes](/images/section_27/55d7544959a0b6c30ca5edca946ca911.jpg)
+![Figure 23.13 d -Orbital Splittings for Tetragonal and Square Planar Complexes](/images/section_27/55d7544959a0b6c30ca5edca946ca911.avif)
 
 Moving the two axial ligands away from the metal ion along the *z* axis initially gives an elongated octahedral complex (center) and eventually produces a square planar complex (right). As shown below the structures, an axial elongation causes the $d_{z^{2}}$ *d*<sub>*xz*</sub> and *d*<sub>*yz*</sub> orbitals to decrease in energy and the $d_{x^{2} - y^{2}}$ and *d*<sub>*xy*</sub> orbitals to increase in energy. As explained in the text, the change in energy is not the same for all five *d* orbitals. Removing the two axial ligands completely causes the energy of the $d_{z^{2}}$ orbital to decrease so much that the order of the $d_{z^{2}}$ and *d*<sub>*xy*</sub> orbitals is reversed.
 
@@ -2124,7 +2124,7 @@ In a tetrahedral arrangement of four ligands around a metal ion, none of the lig
 
 Figure 23.14 *d*-Orbital Splittings for a Tetrahedral Complex
 
-![Figure 23.14 d -Orbital Splittings for a Tetrahedral Complex](/images/section_27/66418ee4646b9e10b822d68dca5ff6f2.jpg)
+![Figure 23.14 d -Orbital Splittings for a Tetrahedral Complex](/images/section_27/66418ee4646b9e10b822d68dca5ff6f2.avif)
 
 \(a\) In a tetrahedral complex, none of the five *d* orbitals points directly at or between the ligands. (b) Because the *d*<sub>*xy*</sub>, *d*<sub>*xz*</sub>, and *d*<sub>*yz*</sub> orbitals (the *t*<sub>2*g*</sub> orbitals) interact more strongly with the ligands than do the $d_{x^{2} - y^{2}}$ and $d_{z^{2}}$ orbitals (the *e*<sub>*g*</sub> orbitals), the order of orbital energies in a tetrahedral complex is the opposite of the order in an octahedral complex.
 
@@ -2201,7 +2201,7 @@ There are two major kinds of structural effects: effects on the ionic radius of 
 
 Figure 23.15 The Effect of *d*-Orbital Splittings on the Radii of the Divalent Ions of the Fourth-Period Metals
 
-![Figure 23.15 The Effect of d -Orbital Splittings on the Radii of the Divalent Ions of the Fourth-Period Metals](/images/section_27/7f61b97f9e57088bd249f19fc04f5b1a.jpg)
+![Figure 23.15 The Effect of d -Orbital Splittings on the Radii of the Divalent Ions of the Fourth-Period Metals](/images/section_27/7f61b97f9e57088bd249f19fc04f5b1a.avif)
 
 Because these radii are based on the structures of octahedral complexes and Cr<sup>2+</sup> and Cu<sup>2+</sup> do not form truly octahedral complexes, the points for these ions are shown as open circles. The dashed line represents the behavior predicted based on the effects of screening and variation in effective nuclear charge (*Z*<sub>eff</sub>), assuming a spherical distribution of the 3*d* electrons.
 
@@ -2227,7 +2227,7 @@ Jahn--Teller distortions are most important for *d*<sup>9</sup> and high-spin *d
 
 Figure 23.16 The Jahn--Teller Effect
 
-![Figure 23.16 The Jahn--Teller Effect](/images/section_27/6940f680f6f243cde5acbb7bda818f74.jpg)
+![Figure 23.16 The Jahn--Teller Effect](/images/section_27/6940f680f6f243cde5acbb7bda818f74.avif)
 
 Increasing the axial metal--ligand distances in an octahedral *d*<sup>9</sup> complex is an example of a Jahn--Teller distortion, which causes the degenerate pair of *e*<sub>*g*</sub> orbitals to split in energy by an amount *δ*<sub>1</sub>; *δ*<sub>1</sub> and *δ*<sub>2</sub> are much smaller than Δ<sub>o</sub>. As a result, the distorted system is more stable (lower in energy) than the undistorted complex by *δ*<sub>1</sub>/2.
 
@@ -2249,7 +2249,7 @@ Although hydration energies cannot be measured directly, they can be calculated 
 
 Figure 23.17 Thermochemical Effects of *d*-Orbital Splittings
 
-![Figure 23.17 Thermochemical Effects of d -Orbital Splittings](/images/section_27/2c8fc024db0f1456ce6bd0b17257225e.jpg)
+![Figure 23.17 Thermochemical Effects of d -Orbital Splittings](/images/section_27/2c8fc024db0f1456ce6bd0b17257225e.avif)
 
 \(a\) A plot of the hydration energies of the divalent fourth-period metal ions versus atomic number (solid circles) shows large deviations from the smooth curve calculated, assuming a spherical distribution of *d* electrons (dashed line). Correcting for CFSE gives the points shown as open circles, which, except for Ti<sup>2+</sup> and Cr<sup>2+</sup>, are close to the calculated values. The apparent deviations for these ions are caused by the fact that solutions of the Ti<sup>2+</sup> ion in water are not stable, and Cr<sup>2+</sup> does not form truly octahedral complexes. (b) A plot of the lattice energies for the fourth-period metal dichlorides versus atomic number shows similar deviations from the smooth curve calculated, assuming a spherical distribution of *d* electrons (dashed lines), again illustrating the importance of CFSEs.
 
@@ -2332,7 +2332,7 @@ In [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-che
 
 Three distinct steps are involved in transition metal uptake. First, the metal must be "mobilized" from the environment and brought into contact with a cell in a form that can be absorbed. Second, the metal must be transported across the cell membrane into the cell. Third, the element must be transported to its point of utilization within a cell or to other cells within the organism. In our discussion, we focus on the uptake, transport, and storage of iron, which illustrates the most important points. Because iron deficiency (anemia) is the most widespread nutritional deficiency known in humans, the uptake of iron is especially well understood.
 
-![Iron complexes in biological systems. Iron(III) forms very stable octahedral complexes with hydroxamate and catecholate ligands.](/images/section_27/244a66cd1e24f7e2aad3ce3c1a7acad7.jpg)
+![Iron complexes in biological systems. Iron(III) forms very stable octahedral complexes with hydroxamate and catecholate ligands.](/images/section_27/244a66cd1e24f7e2aad3ce3c1a7acad7.avif)
 
 **Iron complexes in biological systems.** Iron(III) forms very stable octahedral complexes with hydroxamate and catecholate ligands.
 
@@ -2344,7 +2344,7 @@ Consequently, most microorganisms synthesize and secrete organic molecules calle
 
 Figure 23.18 Siderophores
 
-![Figure 23.18 Siderophores](/images/section_27/767546d1d9b6c5809137183a8d97ceae.jpg)
+![Figure 23.18 Siderophores](/images/section_27/767546d1d9b6c5809137183a8d97ceae.avif)
 
 Ferrichrome (a) and enterobactin (b) are siderophores that use hydroxamate and catecholate ligands, respectively, to bind Fe<sup>3+</sup>. The "wrapped" drawing of enterobactin (c) shows how the cyclic ester framework places the three catecholate ligands in the correct orientation to bind to a single Fe<sup>3+</sup> ion, which is an application of the chelate effect. The actual structure of ferrichrome is similar to that of enterobactin, with the three hydroxamate ligands adjacent to one another for optimal binding of Fe<sup>3+</sup>. Note: For clarity, most or all hydrogen atoms have been omitted in this and the following structures.
 
@@ -2358,7 +2358,7 @@ Iron is released from transferrin by reduction to Fe<sup>2+</sup>, and then it i
 
 Figure 23.19 Ferritin, an Iron Storage Protein
 
-![Figure 23.19 Ferritin, an Iron Storage Protein](/images/section_27/f2f54cafc7638da0c37fc32c62a3dff2.jpg)
+![Figure 23.19 Ferritin, an Iron Storage Protein](/images/section_27/f2f54cafc7638da0c37fc32c62a3dff2.avif)
 
 A schematic drawing of the structure of iron-loaded ferritin, showing the almost spherical protein shell inside which the iron hydroxide/phosphate core is formed.
 
@@ -2366,7 +2366,7 @@ A schematic drawing of the structure of iron-loaded ferritin, showing the almost
 
 A protein that contains one or more metal ions tightly bound to amino acid side chains is called a metalloprotein[^chem-25]; some of the most common ligands provided by amino acids are shown here. A metalloprotein that catalyzes a chemical reaction is a metalloenzyme[^chem-26]. Thus all metalloenzymes are metalloproteins, but the converse is not true. Recent estimates suggest that more than 40% of all known enzymes require at least one metal ion for activity, including almost all the enzymes responsible for the synthesis, duplication, and repair of DNA (deoxyribonucleic acid) and RNA (ribonucleic acid).
 
-![Ligands used in biological systems. These metal ligands are commonly found in metalloproteins.](/images/section_27/e7e810b686f0e18e80232fcfcf4a3246.jpg)
+![Ligands used in biological systems. These metal ligands are commonly found in metalloproteins.](/images/section_27/e7e810b686f0e18e80232fcfcf4a3246.avif)
 
 **Ligands used in biological systems.** These metal ligands are commonly found in metalloproteins.
 
@@ -2438,7 +2438,7 @@ Table 23.12 Some Properties of the Most Common Electron-Transfer Proteins
 
 Figure 23.20 A Blue Copper Protein
 
-![Figure 23.20 A Blue Copper Protein](/images/section_27/de84f7ac09dc3e93bcafdb390cab1e5b.jpg)
+![Figure 23.20 A Blue Copper Protein](/images/section_27/de84f7ac09dc3e93bcafdb390cab1e5b.avif)
 
 In both the oxidized and reduced forms of a blue copper protein, the copper is coordinated by four ligands (two histidine imidazole nitrogen atoms, a cysteine thiolate sulfur, and a thioether sulfur of a methionine) in a roughly tetrahedral arrangement.
 
@@ -2454,7 +2454,7 @@ The cytochromes (from the Greek *cytos*, meaning "cell", and *chroma*, meaning "
 
 All cytochromes contain iron, and the iron atom in all cytochromes is coordinated by a planar array of four nitrogen atoms provided by a cyclic tetradentate ligand called a *porphyrin*. The iron--porphyrin unit is called a *heme* group. The structures of a typical porphyrin (protoporphyrin IX) and its iron complex (protoheme) are shown here. In addition to the four nitrogen atoms of the porphyrin, the iron in a cytochrome is usually bonded to two additional ligands provided by the protein, as shown in [Figure 23.21 \"A Cytochrome \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23-s06-s03-s02-f01).
 
-![A cytochrome. Shown here is protoporphyrin IX and its iron complex, protoheme.](/images/section_27/8c4105b07486221e8a82d08e771cd51c.jpg)
+![A cytochrome. Shown here is protoporphyrin IX and its iron complex, protoheme.](/images/section_27/8c4105b07486221e8a82d08e771cd51c.avif)
 
 **A cytochrome.** Shown here is protoporphyrin IX and its iron complex, protoheme.
 
@@ -2462,7 +2462,7 @@ All cytochromes contain iron, and the iron atom in all cytochromes is coordinate
 
 Figure 23.21 A Cytochrome *c*
 
-![Figure 23.21 A Cytochrome c](/images/section_27/ffc01b4cfc1b94d5215313f3d5c529db.jpg)
+![Figure 23.21 A Cytochrome c](/images/section_27/ffc01b4cfc1b94d5215313f3d5c529db.avif)
 
 In a cytochrome *c*, the heme iron is coordinated to the nitrogen atom of a histidine imidazole and the sulfur atom of a methionine thioether, in addition to the four nitrogen atoms provided by the porphyrin.
 
@@ -2484,7 +2484,7 @@ These properties are due to the presence of four different kinds of iron--sulfur
 
 Figure 23.22 Fe--S Centers in Proteins
 
-![Figure 23.22 Fe--S Centers in Proteins](/images/section_27/71378e6645f7bebbc3ec613f9313523e.jpg)
+![Figure 23.22 Fe--S Centers in Proteins](/images/section_27/71378e6645f7bebbc3ec613f9313523e.avif)
 
 Four kinds of iron--sulfur centers, containing one, two, three, and four iron atoms, respectively, are known in electron-transfer proteins. Although they differ in the number of sulfur atoms provided by cysteine thiolates versus sulfide, in all cases the iron is coordinated to four sulfur ligands in a roughly tetrahedral environment.
 
@@ -2552,7 +2552,7 @@ A vacant coordination site at a metal center in a protein usually indicates that
 
 Figure 23.23 The Structure of Deoxymyoglobin, Showing the Heme Group
 
-![Figure 23.23 The Structure of Deoxymyoglobin, Showing the Heme Group](/images/section_27/2fd893096fd390a15e2e1c9058145cf9.jpg)
+![Figure 23.23 The Structure of Deoxymyoglobin, Showing the Heme Group](/images/section_27/2fd893096fd390a15e2e1c9058145cf9.avif)
 
 The iron in deoxymyoglobin is five-coordinate, with one histidine imidazole ligand from the protein. Oxygen binds at the vacant site on iron.
 
@@ -2560,7 +2560,7 @@ The iron in deoxymyoglobin is five-coordinate, with one histidine imidazole liga
 
 Figure 23.24 Oxygen Binding to Myoglobin and Hemoglobin
 
-![Figure 23.24 Oxygen Binding to Myoglobin and Hemoglobin](/images/section_27/cb5cc187d5f3c957e984d6c0d6feb91b.jpg)
+![Figure 23.24 Oxygen Binding to Myoglobin and Hemoglobin](/images/section_27/cb5cc187d5f3c957e984d6c0d6feb91b.avif)
 
 \(a\) The Fe<sup>2+</sup> ion in deoxymyoglobin is high spin, which makes it too large to fit into the "hole" in the center of the porphyrin. (b) When O<sub>2</sub> binds to deoxymyoglobin, the iron is converted to low-spin Fe<sup>3+</sup>, which is smaller, allowing the iron to move into the plane of the four nitrogen atoms of the porphyrin to form an octahedral complex.
 
@@ -2578,7 +2578,7 @@ In contrast, the O<sub>2</sub>-binding curve of hemoglobin is S shaped ([Figure 
 
 Figure 23.25 The O<sub>2</sub>-Binding Curves of Myoglobin and Hemoglobin
 
-![Figure 23.25 The O 2 -Binding Curves of Myoglobin and Hemoglobin](/images/section_27/4c03b82629075afcfa08072e1981afdb.jpg)
+![Figure 23.25 The O 2 -Binding Curves of Myoglobin and Hemoglobin](/images/section_27/4c03b82629075afcfa08072e1981afdb.avif)
 
 The curve for myoglobin can be described by a simple equilibrium between deoxy- and oxymyoglobin, but the S-shaped curve for hemoglobin can be described only in terms of a cooperative interaction between the four hemes.
 
@@ -2596,7 +2596,7 @@ As shown in [Figure 23.26 \"Binding of O\"](/chapters/ch-23-the-d-block-elements
 
 Figure 23.26 Binding of O<sub>2</sub> and CO to the Iron of Myoglobin
 
-![Figure 23.26 Binding of O 2 and CO to the Iron of Myoglobin](/images/section_27/19125f0e36fa1a182579cd2942f9634f.jpg)
+![Figure 23.26 Binding of O 2 and CO to the Iron of Myoglobin](/images/section_27/19125f0e36fa1a182579cd2942f9634f.avif)
 
 Because the Fe--O--O unit is bent, while the Fe--C--O unit is linear, the imidazole group of the distal histidine in hemoglobin interferes with CO binding and decreases the affinity of hemoglobin for CO.
 
@@ -2662,7 +2662,7 @@ Although this reaction occurs spontaneously in the absence of a catalyst, it is 
 
 Equation 23.21
 
-Zn<sup>2+</sup>--OH<sup>−</sup> + CO<sub>2</sub> ⇌ Zn<sup>2+</sup>--OCO<sub>2</sub>H<sup>−</sup> ⇌ Zn<sup>2+</sup> + HCO<sub>3</sub><sup>−</sup> ![The active site of carbonic anhydrase.](/images/section_27/4b9c08143fef58a5d57d544f9d7e57cc.jpg)
+Zn<sup>2+</sup>--OH<sup>−</sup> + CO<sub>2</sub> ⇌ Zn<sup>2+</sup>--OCO<sub>2</sub>H<sup>−</sup> ⇌ Zn<sup>2+</sup> + HCO<sub>3</sub><sup>−</sup> ![The active site of carbonic anhydrase.](/images/section_27/4b9c08143fef58a5d57d544f9d7e57cc.avif)
 
 **The active site of carbonic anhydrase.**
 
@@ -2678,7 +2678,7 @@ Vitamin B<sub>12</sub> was discovered in the 1940s as the active agent in the cu
 
 Figure 23.27 Vitamin B<sub>12</sub>
 
-![Figure 23.27 Vitamin B 12](/images/section_27/fd5c5b54fac5ea34152637301fc0dd78.jpg)
+![Figure 23.27 Vitamin B 12](/images/section_27/fd5c5b54fac5ea34152637301fc0dd78.avif)
 
 In the body, the axial cyanide ligand found in the vitamin is replaced by a complex organic unit. Heterolytic cleavage of the Co--C bond in the resulting organometallic complex generates an organic radical for the catalysis of rearrangement reactions.
 
@@ -2690,11 +2690,11 @@ $$\left. \text{CoCH}_{2}\text{R}\rightleftharpoons\text{Co}^{2 +}\text{}\cdot \t
 
 Homolytic cleavage of the Co<sup>3+</sup>--CH<sub>2</sub>R bond produces two species, each of which has an unpaired electron: a *d*<sup>7</sup> Co<sup>2+</sup> derivative and an organic radical, ·CH<sub>2</sub>R, which is used by vitamin B<sub>12</sub>-dependent enzymes to catalyze a wide variety of reactions. Virtually all vitamin B<sub>12</sub>-catalyzed reactions are rearrangements in which an H atom and an adjacent substituent exchange positions:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/429129a1beeb125805ed5aedfd08c34b.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/429129a1beeb125805ed5aedfd08c34b.avif)
 
 In the conversion of ethylene glycol to acetaldehyde, the initial product is the hydrated form of acetaldehyde, which rapidly loses water:
 
-![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/6d99eaae1cf65e71d67d07e749207b26.jpg)
+![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/6d99eaae1cf65e71d67d07e749207b26.avif)
 
 The enzyme uses the ·CH<sub>2</sub>R radical to temporarily remove a hydrogen atom from the organic substrate, which then rearranges to give a new radical. Transferring the hydrogen atom back to the rearranged radical gives the product and regenerates the ·CH<sub>2</sub>R radical.
 
@@ -2768,7 +2768,7 @@ Proteins that contain one or more tightly bound metal ions are called **metallop
 
 11. In 1951, G. Wilkinson reported a surprising iron--hydrocarbon compound that is now called *ferrocene*. Ferrocene is orange and has a structure in which the metal is sandwiched between two planar cyclopentadienyl (C<sub>5</sub>H<sub>5</sub><sup>−</sup>) rings. It can be viewed as a compound of Fe<sup>2+</sup> with two C<sub>5</sub>H<sub>5</sub><sup>−</sup> rings. Ferrocene does not contain Fe--C σ bonds but another type of bond formed by the lateral overlap of orbitals. Which metal orbitals are involved? A similar structure is obtained with Ru<sup>2+</sup>. One of these metals forms a sandwich complex that has a staggered conformation, and the other forms a complex that is eclipsed. Which metal produces which conformation? Why?
 
-    ![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/7d48cdce23131688aff1a28087f86f45.jpg)
+    ![Chemical illustration from Chapter 23: The d-Block Elements](/images/section_27/7d48cdce23131688aff1a28087f86f45.avif)
 
 12. The Ziegler--Natta catalyst is used for the polymerization of ethylene to form high-density polyethylene, a widely used lightweight plastic. The active form of the catalyst is believed to be TiCl<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>, and the first step in the polymerization reaction is believed to be binding of the double bond in ethylene to Ti. If you were interested in developing a similar catalyst for this same purpose, would you choose chlorides of Zr, Hf, V, Nb, Ta, Cr, Mo, or W? Why?
 

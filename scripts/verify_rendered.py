@@ -12,23 +12,24 @@ ROOT = Path(__file__).resolve().parents[1]
 class IodineFigure(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.in_figure = False
+        self.depth = 0
         self.photos = []
         self.pairs = []
 
     def handle_starttag(self, tag, attrs):
         if tag == 'figure':
-            self.in_figure = True
-            self.photos = []
-        if self.in_figure and tag == 'img':
+            if self.depth == 0:
+                self.photos = []
+            self.depth += 1
+        if self.depth and tag == 'img':
             src = dict(attrs).get('src', '')
             if '/iodine-' in src and src.endswith('.avif'):
                 self.photos.append(src.split('/')[-1])
 
     def handle_endtag(self, tag):
-        if tag == 'figure':
-            self.in_figure = False
-            if self.photos:
+        if tag == 'figure' and self.depth:
+            self.depth -= 1
+            if self.depth == 0 and self.photos:
                 self.pairs.append(self.photos)
 
 

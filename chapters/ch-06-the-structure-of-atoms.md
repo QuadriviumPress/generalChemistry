@@ -30,7 +30,7 @@ Scientists discovered much of what we know about the structure of the atom by ob
 
 Figure 6.1 A Wave in Water
 
-![Figure 6.1 A Wave in Water](/images/section_10/1fd32a5a7af89ce657a1129e583d47be.jpg)
+![Figure 6.1 A Wave in Water](/images/section_10/1fd32a5a7af89ce657a1129e583d47be.avif)
 
 When a drop of water falls onto a smooth water surface, it generates a set of waves that travel outward in a circular direction.
 
@@ -42,7 +42,7 @@ A wave[^chem-1] is a periodic oscillation that transmits energy through space. A
 
 Figure 6.2 Important Properties of Waves
 
-![Figure 6.2 Important Properties of Waves](/images/section_10/2095c8810bc9e0034ea09f6fab94a1e3.jpg)
+![Figure 6.2 Important Properties of Waves](/images/section_10/2095c8810bc9e0034ea09f6fab94a1e3.avif)
 
 \(a\) Wavelength (λ), frequency (ν, labeled in Hz), and amplitude are indicated on this drawing of a wave. (b) The wave with the shortest wavelength has the greatest number of wavelengths per unit time (i.e., the highest frequency). If two waves have the same frequency and speed, the one with the greater amplitude has the higher energy.
 
@@ -68,7 +68,7 @@ Water waves transmit energy through space by the periodic oscillation of matter 
 
 Figure 6.3 The Nature of Electromagnetic Radiation
 
-![Figure 6.3 The Nature of Electromagnetic Radiation](/images/section_10/40e36bb375b3849544da98d03a00f649.jpg)
+![Figure 6.3 The Nature of Electromagnetic Radiation](/images/section_10/40e36bb375b3849544da98d03a00f649.avif)
 
 All forms of electromagnetic radiation consist of perpendicular oscillating electric and magnetic fields.
 
@@ -89,7 +89,7 @@ For example, the frequency of radio waves is about 10<sup>8</sup> Hz, whereas th
 
 Figure 6.4 The Electromagnetic Spectrum
 
-![Figure 6.4 The Electromagnetic Spectrum](/images/section_10/8d4e0e72466bee4ef6a8faaad3f9f7d3.jpg)
+![Figure 6.4 The Electromagnetic Spectrum](/images/section_10/8d4e0e72466bee4ef6a8faaad3f9f7d3.avif)
 
 \(a\) This diagram shows the wavelength and frequency ranges of electromagnetic radiation. The visible portion of the electromagnetic spectrum is the narrow region with wavelengths between about 400 and 700 nm. (b) When white light is passed through a prism, it is split into light of different wavelengths, whose colors correspond to the visible spectrum.
 
@@ -273,7 +273,7 @@ One phenomenon that seemed to contradict the theories of classical physics was b
 
 Figure 6.5 Blackbody Radiation
 
-![Figure 6.5 Blackbody Radiation](/images/section_10/d42306bf288063c96266de0eb4d36eb1.jpg)
+![Figure 6.5 Blackbody Radiation](/images/section_10/d42306bf288063c96266de0eb4d36eb1.avif)
 
 When heated, all objects emit electromagnetic radiation whose wavelength (and color) depends on the temperature of the object. A relatively low-temperature object, such as an electric stove element, on a low setting appears red, whereas a higher-temperature object, such as the filament of an incandescent light bulb, appears yellow or white.
 
@@ -283,7 +283,7 @@ The *intensity* of radiation is a measure of the energy emitted per unit area. A
 
 Figure 6.6 Relationship between the Temperature of an Object and the Spectrum of Blackbody Radiation It Emits
 
-![Figure 6.6 Relationship between the Temperature of an Object and the Spectrum of Blackbody Radiation It Emits](/images/section_10/9469e9ec92fcdd65227d9055e7ae0639.jpg)
+![Figure 6.6 Relationship between the Temperature of an Object and the Spectrum of Blackbody Radiation It Emits](/images/section_10/9469e9ec92fcdd65227d9055e7ae0639.avif)
 
 At relatively low temperatures, most radiation is emitted at wavelengths longer than 700 nm, which is in the infrared portion of the spectrum. The dull red glow of the electric stove element in [Figure 6.5 \"Blackbody Radiation\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s02-s01-f01) is due to the small amount of radiation emitted at wavelengths less than 700 nm, which the eye can detect. As the temperature of the object increases, the maximum intensity shifts to shorter wavelengths, successively resulting in orange, yellow, and finally white light. At high temperatures, all wavelengths of visible light are emitted with approximately equal intensities. The white light spectrum shown for an object at 6000 K closely approximates the spectrum of light emitted by the sun ([Figure 6.14 \"The Visible Spectrum of Sunlight\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s03-s03-f01)). Note the sharp decrease in the intensity of radiation emitted at wavelengths below 400 nm, which constituted the ultraviolet catastrophe. The classical prediction fails to fit the experimental curves entirely and does not have a maximum intensity.
 
@@ -319,7 +319,7 @@ Only five years after he proposed it, Planck's quantization hypothesis was used 
 
 Figure 6.7 The Photoelectric Effect
 
-![Figure 6.7 The Photoelectric Effect](/images/section_10/6337086965df13de4035b25757a12915.jpg)
+![Figure 6.7 The Photoelectric Effect](/images/section_10/6337086965df13de4035b25757a12915.avif)
 
 \(a\) Irradiating a metal surface with photons of sufficiently high energy causes electrons to be ejected from the metal. (b) A photocell that uses the photoelectric effect, similar to those found in automatic door openers. When light strikes the metal cathode, electrons are emitted and attracted to the anode, resulting in a flow of electrical current. If the incoming light is interrupted by, for example, a passing person, the current drops to zero. (c) In contrast to predictions using classical physics, no electrons are emitted when photons of light with energy less than *E*<sub>o</sub>, such as red light, strike the cathode. The energy of violet light is above the threshold frequency, so the number of emitted photons is proportional to the light's intensity.
 
@@ -347,7 +347,7 @@ Recently, scientists have theorized that even our sense of smell has its basis i
 
 Figure 6.8 A Beam of Red Light Emitted by a Ruby Laser
 
-![Figure 6.8 A Beam of Red Light Emitted by a Ruby Laser](/images/section_10/70880f9a7dc6821f3f9fd6a8045075bf.jpg)
+![Figure 6.8 A Beam of Red Light Emitted by a Ruby Laser](/images/section_10/70880f9a7dc6821f3f9fd6a8045075bf.avif)
 
 Ruby lasers, which emit red light at a wavelength of 694.3 nm, are used to read bar codes. When used for commercial applications, such lasers are generally designed to emit radiation over a narrow range of wavelengths to reduce their cost.
 
@@ -554,7 +554,7 @@ where $\mathcal{R}$ is the Rydberg constant, *h* is Planck's constant, *c* is th
 
 Figure 6.10 The Bohr Model of the Hydrogen Atom
 
-![Figure 6.10 The Bohr Model of the Hydrogen Atom](/images/section_10/b41f497c2cb9e9af76e0a1617b8a4543.jpg)
+![Figure 6.10 The Bohr Model of the Hydrogen Atom](/images/section_10/b41f497c2cb9e9af76e0a1617b8a4543.avif)
 
 \(a\) The distance of the orbit from the nucleus increases with increasing *n*. (b) The energy of the orbit becomes increasingly less negative with increasing *n*.
 
@@ -562,7 +562,7 @@ Figure 6.10 The Bohr Model of the Hydrogen Atom
 
 Figure 6.11 The Emission of Light by a Hydrogen Atom in an Excited State
 
-![Figure 6.11 The Emission of Light by a Hydrogen Atom in an Excited State](/images/section_10/191f6551113db14ecde90a88d9f13d9a.jpg)
+![Figure 6.11 The Emission of Light by a Hydrogen Atom in an Excited State](/images/section_10/191f6551113db14ecde90a88d9f13d9a.avif)
 
 \(a\) Light is emitted when the electron undergoes a transition from an orbit with a higher value of *n* (at a higher energy) to an orbit with a lower value of *n* (at lower energy). (b) The Balmer series of emission lines is due to transitions from orbits with *n* ≥ 3 to the orbit with *n* = 2. The differences in energy between these levels corresponds to light in the visible portion of the electromagnetic spectrum.
 
@@ -596,7 +596,7 @@ We can now understand the physical basis for the Balmer series of lines in the e
 
 Figure 6.12 Electron Transitions Responsible for the Various Series of Lines Observed in the Emission Spectrum of Hydrogen
 
-![Figure 6.12 Electron Transitions Responsible for the Various Series of Lines Observed in the Emission Spectrum of Hydrogen](/images/section_10/96ab7ad43a8411f966e5390c6781c1d0.jpg)
+![Figure 6.12 Electron Transitions Responsible for the Various Series of Lines Observed in the Emission Spectrum of Hydrogen](/images/section_10/96ab7ad43a8411f966e5390c6781c1d0.avif)
 
 The Lyman series of lines is due to transitions from higher-energy orbits to the lowest-energy orbit (*n* = 1); these transitions release a great deal of energy, corresponding to radiation in the ultraviolet portion of the electromagnetic spectrum. The Paschen, Brackett, and Pfund series of lines are due to transitions from higher-energy orbits to orbits with *n* = 3, 4, and 5, respectively; these transitions release substantially less energy, corresponding to infrared radiation. (Orbits are not drawn to scale.)
 
@@ -670,7 +670,7 @@ When an atom emits light, it decays to a lower energy state; when an atom absorb
 
 If white light is passed through a sample of hydrogen, hydrogen atoms absorb energy as an electron is excited to higher energy levels (orbits with *n* ≥ 2). If the light that emerges is passed through a prism, it forms a continuous spectrum with *black* lines (corresponding to no light passing through the sample) at 656, 468, 434, and 410 nm. These wavelengths correspond to the *n* = 2 to *n* = 3, *n* = 2 to *n* = 4, *n* = 2 to *n* = 5, and *n* = 2 to *n* = 6 transitions. Any given element therefore has both a characteristic emission spectrum and a characteristic absorption spectrum, which are essentially complementary images.
 
-![Absorption of light by a hydrogen atom. (a) When a hydrogen atom absorbs a photon of light, an electron is excited to an orbit that has a higher energy and larger value of n . (b) Images of the emission and absorption spectra of hydrogen are shown here.](/images/section_10/b9bbdd38b91f87f39070da7115830b86.jpg)
+![Absorption of light by a hydrogen atom. (a) When a hydrogen atom absorbs a photon of light, an electron is excited to an orbit that has a higher energy and larger value of n . (b) Images of the emission and absorption spectra of hydrogen are shown here.](/images/section_10/b9bbdd38b91f87f39070da7115830b86.avif)
 
 **Absorption of light by a hydrogen atom.** (a) When a hydrogen atom absorbs a photon of light, an electron is excited to an orbit that has a higher energy and larger value of *n*. (b) Images of the emission and absorption spectra of hydrogen are shown here.
 
@@ -680,13 +680,13 @@ Emission and absorption spectra form the basis of *spectroscopy*, which uses spe
 
 Figure 6.14 The Visible Spectrum of Sunlight
 
-![Figure 6.14 The Visible Spectrum of Sunlight](/images/section_10/1c6d27a73443b05b3de40bc49186d18b.jpg)
+![Figure 6.14 The Visible Spectrum of Sunlight](/images/section_10/1c6d27a73443b05b3de40bc49186d18b.avif)
 
 The characteristic dark lines are mostly due to the absorption of light by elements that are present in the cooler outer part of the sun's atmosphere; specific elements are indicated by the labels. The lines at 628 and 687 nm, however, are due to the absorption of light by oxygen molecules in Earth's atmosphere.
 
 The familiar red color of "neon" signs used in advertising is due to the emission spectrum of neon shown in part (b) in [Figure 6.13 \"The Emission Spectra of Elements Compared with Hydrogen\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s03-s02-f04). Similarly, the blue and yellow colors of certain street lights are caused, respectively, by mercury and sodium discharges. In all these cases, an electrical discharge excites neutral atoms to a higher energy state, and light is emitted when the atoms decay to the ground state. In the case of mercury, most of the emission lines are below 450 nm, which produces a blue light (part (c) in [Figure 6.13 \"The Emission Spectra of Elements Compared with Hydrogen\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s03-s02-f04)). In the case of sodium, the most intense emission lines are at 589 nm, which produces an intense yellow light.
 
-![Sodium and mercury spectra. Many street lights use bulbs that contain sodium or mercury vapor. Due to the very different emission spectra of these elements, they emit light of different colors.](/images/section_10/af911bf8d940a988dc0aff0e374fedef.jpg)
+![Sodium and mercury spectra. Many street lights use bulbs that contain sodium or mercury vapor. Due to the very different emission spectra of these elements, they emit light of different colors.](/images/section_10/af911bf8d940a988dc0aff0e374fedef.avif)
 
 **Sodium and mercury spectra.** Many street lights use bulbs that contain sodium or mercury vapor. Due to the very different emission spectra of these elements, they emit light of different colors.
 
@@ -696,7 +696,7 @@ The familiar red color of "neon" signs used in advertising is due to the emissio
 
 Figure 6.15 The Chemistry of Fireworks
 
-![Figure 6.15 The Chemistry of Fireworks](/images/section_10/3bcd8a787ec9c5bf8c713b065e81144e.jpg)
+![Figure 6.15 The Chemistry of Fireworks](/images/section_10/3bcd8a787ec9c5bf8c713b065e81144e.avif)
 
 \(a\) In the "multibreak" shell used for fireworks, the chambers contain mixtures of fuels and oxidizers plus compounds for special effects ("stars") connected by time-delay fuses so that the chambers explode in stages. (b) The finale of a fireworks display usually consists of many shells fired simultaneously to give a dazzling multicolor display. The labels indicate the substances that are responsible for the colors of some of the fireworks shown.
 
@@ -752,7 +752,7 @@ Table 6.2 Common Chemicals Used in the Manufacture of Fireworks\*
 
 Most light emitted by atoms is *polychromatic*---containing more than one wavelength. In contrast, *lasers* (from *l*ight *a*mplification by *s*timulated *e*mission of *r*adiation) emit *monochromatic* light---a single wavelength only. Lasers have many applications in fiber-optic telecommunications, the reading and recording of compact discs (CDs) and digital video discs (DVDs), steel cutting, and supermarket checkout scanners. Laser beams are generated by the same general phenomenon that gives rise to emission spectra, with one difference: only a single excited state is produced, which in principle results in only a single frequency of emitted light. In practice, however, inexpensive commercial lasers actually emit light with a very narrow range of wavelengths.
 
-![How a CD player uses a laser to read a CD. Inside a CD is a flat, light-reflecting layer called "land." On the land are many "pits" recorded in a spiral-shaped track. (From the laser's point of view, pits are actually the "bumps" shown here because the master disc with pits is duplicated negatively, turning the pits into bumps.) Pits have the same ](/images/section_10/a5f336981a0c86f8c460cb33ccde16d6.jpg)
+![How a CD player uses a laser to read a CD. Inside a CD is a flat, light-reflecting layer called "land." On the land are many "pits" recorded in a spiral-shaped track. (From the laser's point of view, pits are actually the "bumps" shown here because the master disc with pits is duplicated negatively, turning the pits into bumps.) Pits have the same ](/images/section_10/a5f336981a0c86f8c460cb33ccde16d6.avif)
 
 **How a CD player uses a laser to read a CD.** Inside a CD is a flat, light-reflecting layer called "land." On the land are many "pits" recorded in a spiral-shaped track. (From the laser's point of view, pits are actually the "bumps" shown here because the master disc with pits is duplicated negatively, turning the pits into bumps.) Pits have the same light-reflecting surface as land, but there are differences in the frequencies of the reflected light in the pit and the land, making light reflected by pits relatively dark compared with light reflected by land.
 
@@ -762,7 +762,7 @@ The operation of a ruby laser, the first type of laser used commercially, is sho
 
 Figure 6.16 A Ruby Laser
 
-![Figure 6.16 A Ruby Laser](/images/section_10/16fa8010753f93c33b628613f15d3a25.jpg)
+![Figure 6.16 A Ruby Laser](/images/section_10/16fa8010753f93c33b628613f15d3a25.avif)
 
 \(a\) This cutaway view of a ruby laser shows the ruby rod, the flash lamp used to excite the Cr<sup>3+</sup> ions in the ruby, and the totally and partially reflective mirrors. (b) This schematic drawing illustrates how light from the flash lamp excites the Cr<sup>3+</sup> ions to a short-lived excited state, which is followed by decay to a longer-lived excited state that is responsible for the stimulated in-phase emission of light by the laser.
 
@@ -818,7 +818,7 @@ Most light is polychromatic and contains light of many wavelengths. Light that h
 
 7.  The emission spectrum of helium is shown. What change in energy (Δ*E*) in kilojoules per mole gives rise to each line?
 
-    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/6d97f47e1fbbbaf01e7f5aa0b64d0c70.jpg)
+    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/6d97f47e1fbbbaf01e7f5aa0b64d0c70.avif)
 
 8.  Removing an electron from solid potassium requires 222 kJ/mol. Would you expect to observe a photoelectric effect for potassium using a photon of blue light (λ = 485 nm)? What is the longest wavelength of energy capable of ejecting an electron from potassium? What is the corresponding color of light of this wavelength?
 
@@ -928,7 +928,7 @@ As you calculated in Example 4, objects such as a baseball or a neutron have suc
 
 Figure 6.17 A Comparison of Images Obtained Using a Light Microscope and an Electron Microscope
 
-![Figure 6.17 A Comparison of Images Obtained Using a Light Microscope and an Electron Microscope](/images/section_10/1479190a2b6f34e5b0992accfc3e979b.jpg)
+![Figure 6.17 A Comparison of Images Obtained Using a Light Microscope and an Electron Microscope](/images/section_10/1479190a2b6f34e5b0992accfc3e979b.avif)
 
 Because of their shorter wavelength, high-energy electrons have a higher resolving power than visible light. Consequently, an electron microscope (b) is able to resolve finer details than a light microscope (a). (Radiolaria, which are shown here, are unicellular planktonic organisms.)
 
@@ -955,7 +955,7 @@ where *n* has any integral value. Thus the vibrational energy of the string is q
 
 Figure 6.18 Standing Waves on a Vibrating String
 
-![Figure 6.18 Standing Waves on a Vibrating String](/images/section_10/d7d6077cda061c03591398212effebdf.jpg)
+![Figure 6.18 Standing Waves on a Vibrating String](/images/section_10/d7d6077cda061c03591398212effebdf.avif)
 
 The vibration with *n* = 1 is the fundamental and contains no nodes. Vibrations with higher values of *n* are called overtones; they contain *n* − 1 nodes.
 
@@ -975,7 +975,7 @@ Standing waves are often observed on rivers, reservoirs, ponds, and lakes when s
 
 Figure 6.19 Standing Circular Wave and Destructive Interference
 
-![Figure 6.19 Standing Circular Wave and Destructive Interference](/images/section_10/210c78bb88b8b08f318dd62c87a3977a.jpg)
+![Figure 6.19 Standing Circular Wave and Destructive Interference](/images/section_10/210c78bb88b8b08f318dd62c87a3977a.avif)
 
 \(a\) In a standing circular wave with *n* = 5, the circumference of the circle corresponds to exactly five wavelengths, which results in constructive interference of the wave with itself when overlapping occurs. (b) If the circumference of the circle is not equal to an integral multiple of wavelengths, then the wave does not overlap exactly with itself, and the resulting destructive interference will result in cancellation of the wave. Consequently, a standing wave cannot exist under these conditions.
 
@@ -1095,7 +1095,7 @@ The modern model for the electronic structure of the atom is based on recognizin
 
 5.  The development of ideas frequently builds on the work of predecessors. Complete the following chart by filling in the names of those responsible for each theory shown.
 
-    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/eec3edcba602abe7e6b3a4d10ea15e41.jpg)
+    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/eec3edcba602abe7e6b3a4d10ea15e41.avif)
 
 ### Answer
 
@@ -1103,7 +1103,7 @@ The modern model for the electronic structure of the atom is based on recognizin
 2.  
 3.  
 4.  
-5.  ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/32f4a599188357c8486cf71b88736af3.jpg)
+5.  ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/32f4a599188357c8486cf71b88736af3.avif)
 
 ### Numerical Problems
 
@@ -1167,7 +1167,7 @@ A wave function (Ψ)[^chem-28][^chem-29] is a mathematical function that relates
 
 Figure 6.20 The Four Variables (Latitude, Longitude, Depth, and Time) Required to Precisely Locate an Object
 
-![Figure 6.20 The Four Variables (Latitude, Longitude, Depth, and Time) Required to Precisely Locate an Object](/images/section_10/8da9d0ff88cb09f1cd9e4eefdf11fa9c.jpg)
+![Figure 6.20 The Four Variables (Latitude, Longitude, Depth, and Time) Required to Precisely Locate an Object](/images/section_10/8da9d0ff88cb09f1cd9e4eefdf11fa9c.avif)
 
 If you are the captain of a ship trying to intercept an enemy submarine, you need to deliver your depth charge to the right location at the right time.
 
@@ -1178,7 +1178,7 @@ If you are the captain of a ship trying to intercept an enemy submarine, you nee
 
 Figure 6.21 Probability of Finding the Electron in the Ground State of the Hydrogen Atom at Different Points in Space
 
-![Figure 6.21 Probability of Finding the Electron in the Ground State of the Hydrogen Atom at Different Points in Space](/images/section_10/359c8df2d49e88c22e2d424545b0e215.jpg)
+![Figure 6.21 Probability of Finding the Electron in the Ground State of the Hydrogen Atom at Different Points in Space](/images/section_10/359c8df2d49e88c22e2d424545b0e215.avif)
 
 \(a\) The density of the dots shows electron probability. (b) In this plot of Ψ<sup>2</sup> versus *r* for the ground state of the hydrogen atom, the electron probability density is greatest at *r* = 0 (the nucleus) and falls off with increasing *r*. Because the line never actually reaches the horizontal axis, the probability of finding the electron at very large values of *r* is very small but *not* zero.
 
@@ -1368,7 +1368,7 @@ In contrast, we can calculate the *radial probability* (the probability of findi
 
 Figure 6.22 Most Probable Radius for the Electron in the Ground State of the Hydrogen Atom
 
-![Figure 6.22 Most Probable Radius for the Electron in the Ground State of the Hydrogen Atom](/images/section_10/cbe91c18cdd1c06a7d5e1e0b74970b3d.jpg)
+![Figure 6.22 Most Probable Radius for the Electron in the Ground State of the Hydrogen Atom](/images/section_10/cbe91c18cdd1c06a7d5e1e0b74970b3d.avif)
 
 \(a\) Imagine dividing the atom's total volume into very thin concentric shells as shown in the onion drawing. (b) A plot of electron probability density Ψ<sup>2</sup> versus *r* shows that the electron probability density is greatest at *r* = 0 and falls off smoothly with increasing *r*. The density of the dots is therefore greatest in the innermost shells of the onion. (c) The surface area of each shell, given by 4π*r*<sup>2</sup>, increases rapidly with increasing *r*. (d) If we count the number of dots in each spherical shell, we obtain the total probability of finding the electron at a given value of *r*. Because the surface area of each shell increases more rapidly with increasing *r* than the electron probability density decreases, a plot of electron probability versus *r* (the *radial probability*) shows a peak. This peak corresponds to the most probable radius for the electron, 52.9 pm, which is exactly the radius predicted by Bohr's model of the hydrogen atom.
 
@@ -1380,7 +1380,7 @@ For the hydrogen atom, the peak in the radial probability plot occurs at *r* = 0
 
 Figure 6.23 Probability Densities for the 1*s*, 2*s*, and 3*s* Orbitals of the Hydrogen Atom
 
-![Figure 6.23 Probability Densities for the 1 s , 2 s , and 3 s Orbitals of the Hydrogen Atom](/images/section_10/9b0ea297c83419c78eee347ed4c74dd2.jpg)
+![Figure 6.23 Probability Densities for the 1 s , 2 s , and 3 s Orbitals of the Hydrogen Atom](/images/section_10/9b0ea297c83419c78eee347ed4c74dd2.avif)
 
 \(a\) The electron probability density in any plane that contains the nucleus is shown. Note the presence of circular regions, or nodes, where the probability density is zero. (b) Contour surfaces enclose 90% of the electron probability, which illustrates the different sizes of the 1*s*, 2*s*, and 3*s* orbitals. The cutaway drawings give partial views of the internal spherical nodes. The orange color corresponds to regions of space where the phase of the wave function is positive, and the blue color corresponds to regions of space where the phase of the wave function is negative. (c) In these plots of electron probability as a function of distance from the nucleus (*r*) in all directions (radial probability), the most probable radius increases as *n* increases, but the 2*s* and 3*s* orbitals have regions of significant electron probability at small values of *r*.
 
@@ -1402,7 +1402,7 @@ Only *s* orbitals are spherically symmetrical. As the value of *l* increases, th
 
 Figure 6.24 Electron Probability Distribution for a Hydrogen 2*p* Orbital
 
-![Figure 6.24 Electron Probability Distribution for a Hydrogen 2 p Orbital](/images/section_10/00ac2017bb3905dbceccab9e61c9ffba.jpg)
+![Figure 6.24 Electron Probability Distribution for a Hydrogen 2 p Orbital](/images/section_10/00ac2017bb3905dbceccab9e61c9ffba.avif)
 
 The nodal plane of zero electron density separates the two lobes of the 2*p* orbital. As in [Figure 6.23 \"Probability Densities for the 1\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s03-f02), the colors correspond to regions of space where the phase of the wave function is positive (orange) and negative (blue).
 
@@ -1412,7 +1412,7 @@ The electron probability distribution for one of the hydrogen 2*p* orbitals is s
 
 Figure 6.25 The Three Equivalent 2*p* Orbitals of the Hydrogen Atom
 
-![Figure 6.25 The Three Equivalent 2 p Orbitals of the Hydrogen Atom](/images/section_10/0c20bd61007a2b2733732eb1b1b27033.jpg)
+![Figure 6.25 The Three Equivalent 2 p Orbitals of the Hydrogen Atom](/images/section_10/0c20bd61007a2b2733732eb1b1b27033.avif)
 
 The surfaces shown enclose 90% of the total electron probability for the 2*p*<sub>*x*</sub>, 2*p*<sub>*y*</sub>, and 2*p*<sub>*z*</sub> orbitals. Each orbital is oriented along the axis indicated by the subscript and a nodal plane that is perpendicular to that axis bisects each 2*p* orbital. The phase of the wave function is positive (orange) in the region of space where *x*, *y*, or *z* is positive and negative (blue) where *x*, *y*, or *z* is negative.
 
@@ -1426,7 +1426,7 @@ Subshells with *l* = 2 have five *d* orbitals; the first principal shell to have
 
 Figure 6.26 The Five Equivalent 3*d* Orbitals of the Hydrogen Atom
 
-![Figure 6.26 The Five Equivalent 3 d Orbitals of the Hydrogen Atom](/images/section_10/e74241a7f09f0952511cff1994da750c.jpg)
+![Figure 6.26 The Five Equivalent 3 d Orbitals of the Hydrogen Atom](/images/section_10/e74241a7f09f0952511cff1994da750c.avif)
 
 The surfaces shown enclose 90% of the total electron probability for the five hydrogen 3*d* orbitals. Four of the five 3*d* orbitals consist of four lobes arranged in a plane that is intersected by two perpendicular nodal planes. These four orbitals have the same shape but different orientations. The fifth 3*d* orbital, $3d_{z^{2}}$, has a distinct shape even though it is mathematically equivalent to the others. The phase of the wave function for the different lobes is indicated by color: orange for positive and blue for negative.
 
@@ -1446,7 +1446,7 @@ The relative energies of the atomic orbitals with *n* ≤ 4 for a hydrogen atom 
 
 Figure 6.27 Orbital Energy Level Diagram for the Hydrogen Atom
 
-![Figure 6.27 Orbital Energy Level Diagram for the Hydrogen Atom](/images/section_10/1003fc438e320e884f5a5c48ac173c5a.jpg)
+![Figure 6.27 Orbital Energy Level Diagram for the Hydrogen Atom](/images/section_10/1003fc438e320e884f5a5c48ac173c5a.avif)
 
 Each box corresponds to one orbital. Note that the difference in energy between orbitals decreases rapidly with increasing values of *n*.
 
@@ -1470,7 +1470,7 @@ If an electron is far from the nucleus (i.e., if the distance *r* between the nu
 
 Figure 6.28 Relationship between the Effective Nuclear Charge *Z*<sub>eff</sub> and the Atomic Number *Z* for the Outer Electrons of the Elements of the First Three Rows of the Periodic Table
 
-![Figure 6.28 Relationship between the Effective Nuclear Charge Z eff and the Atomic Number Z for the Outer Electrons of the Elements of the First Three Rows of the Periodic Table](/images/section_10/8a6a8f261135bcd65d54c8e0467f5f3b.jpg)
+![Figure 6.28 Relationship between the Effective Nuclear Charge Z eff and the Atomic Number Z for the Outer Electrons of the Elements of the First Three Rows of the Periodic Table](/images/section_10/8a6a8f261135bcd65d54c8e0467f5f3b.avif)
 
 Except for hydrogen, *Z*<sub>eff</sub> is *always* less than *Z*, and *Z*<sub>eff</sub> increases from left to right as you go across a row.
 
@@ -1486,7 +1486,7 @@ Due to electron shielding, Z<sub>eff</sub> increases more rapidly going across a
 
 Figure 6.29 Orbital Energy Level Diagram for a Typical Multielectron Atom
 
-![Figure 6.29 Orbital Energy Level Diagram for a Typical Multielectron Atom](/images/section_10/ac662f17f8c173fdb82c3bd7d35b81f2.jpg)
+![Figure 6.29 Orbital Energy Level Diagram for a Typical Multielectron Atom](/images/section_10/ac662f17f8c173fdb82c3bd7d35b81f2.avif)
 
 Because of the effects of shielding and the different radial distributions of orbitals with the same value of *n* but different values of *l*, the different subshells are not degenerate in a multielectron atom. (Compare this with [Figure 6.27 \"Orbital Energy Level Diagram for the Hydrogen Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s04-f01).) For a given value of *n*, the *ns* orbital is always lower in energy than the *np* orbitals, which are lower in energy than the *nd* orbitals, and so forth. As a result, some subshells with higher principal quantum numbers are actually lower in energy than subshells with a lower value of *n*; for example, the 4*s* orbital is lower in energy than the 3*d* orbitals for most atoms.
 
@@ -1494,7 +1494,7 @@ Because of the effects of shielding and the different radial distributions of or
 
 Figure 6.30 Orbital Penetration
 
-![Figure 6.30 Orbital Penetration](/images/section_10/4858a5e15319821597514881b601833b.jpg)
+![Figure 6.30 Orbital Penetration](/images/section_10/4858a5e15319821597514881b601833b.avif)
 
 A comparison of the radial probability distribution of the 2*s* and 2*p* orbitals for various states of the hydrogen atom shows that the 2*s* orbital penetrates inside the 1*s* orbital more than the 2*p* orbital does. Consequently, when an electron is in the small inner lobe of the 2*s* orbital, it experiences a relatively large value of *Z*<sub>eff</sub>, which causes the energy of the 2*s* orbital to be lower than the energy of the 2*p* orbital.
 
@@ -1714,7 +1714,7 @@ When scientists analyzed the emission and absorption spectra of the elements mor
 
 Figure 6.31 Electron Spin
 
-![Figure 6.31 Electron Spin](/images/section_10/a099e02893dbe7684308e61389fbd611.jpg)
+![Figure 6.31 Electron Spin](/images/section_10/a099e02893dbe7684308e61389fbd611.avif)
 
 In a magnetic field, an electron has two possible orientations with different energies, one with spin up, aligned with the magnetic field, and one with spin down, aligned against it. All other orientations are forbidden.
 
@@ -1764,53 +1764,53 @@ The electron configuration[^chem-47] of an element is the arrangement of its ele
 
 We construct the periodic table by following the aufbau principle[^chem-48] (from German, meaning "building up"). First we determine the number of electrons in the atom; then we add electrons one at a time to the lowest-energy orbital available *without violating the Pauli principle*. We use the orbital energy diagram of [Figure 6.29 \"Orbital Energy Level Diagram for a Typical Multielectron Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s05-f02), recognizing that each orbital can hold two electrons, one with spin up ↑, corresponding to *m*<sub>*s*</sub> = +½, which is arbitrarily written first, and one with spin down ↓, corresponding to *m*<sub>*s*</sub> = −½. A filled orbital is indicated by ↑↓, in which the electron spins are said to be *paired*. Here is a schematic orbital diagram for a hydrogen atom in its ground state:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d997d5e5ff758c530b4126fc6e573191.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d997d5e5ff758c530b4126fc6e573191.avif)
 
 From the orbital diagram, we can write the electron configuration in an abbreviated form in which the occupied orbitals are identified by their principal quantum number *n* and their value of *l* (*s*, *p*, *d*, or *f*), with the number of electrons in the subshell indicated by a superscript. For hydrogen, therefore, the single electron is placed in the 1*s* orbital, which is the orbital lowest in energy ([Figure 6.29 \"Orbital Energy Level Diagram for a Typical Multielectron Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s05-f02)), and the electron configuration is written as 1*s*<sup>1</sup> and read as "one-s-one."
 
 A neutral helium atom, with an atomic number of 2 (*Z* = 2), has two electrons. We place one electron in the orbital that is lowest in energy, the 1*s* orbital. From the Pauli exclusion principle, we know that an orbital can contain two electrons with opposite spin, so we place the second electron in the same orbital as the first but pointing down, so that the electrons are paired. The orbital diagram for the helium atom is therefore
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/288de44d0f554f390dbe1541fd9a84fd.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/288de44d0f554f390dbe1541fd9a84fd.avif)
 
 written as 1*s*<sup>2</sup>, where the superscript 2 implies the pairing of spins. Otherwise, our configuration would violate the Pauli principle.
 
 The next element is lithium, with *Z* = 3 and three electrons in the neutral atom. We know that the 1*s* orbital can hold two of the electrons with their spins paired. [Figure 6.29 \"Orbital Energy Level Diagram for a Typical Multielectron Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s05-f02) tells us that the next lowest energy orbital is 2*s*, so the orbital diagram for lithium is
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/8fe2c07b011158a46048ec28f318ac92.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/8fe2c07b011158a46048ec28f318ac92.avif)
 
 This electron configuration is written as 1*s*<sup>2</sup>2*s*<sup>1</sup>.
 
 The next element is beryllium, with *Z* = 4 and four electrons. We fill both the 1*s* and 2*s* orbitals to achieve a 1*s*<sup>2</sup>2*s*<sup>2</sup> electron configuration:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/bccfc0b298ba9e2c9b4b28601ba5b7a0.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/bccfc0b298ba9e2c9b4b28601ba5b7a0.avif)
 
 When we reach boron, with *Z* = 5 and five electrons, we must place the fifth electron in one of the 2*p* orbitals. Because all three 2*p* orbitals are degenerate, it doesn't matter which one we select. The electron configuration of boron is 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>1</sup>:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/4e5657c0344f4fc4490c6812d764e5d8.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/4e5657c0344f4fc4490c6812d764e5d8.avif)
 
 At carbon, with *Z* = 6 and six electrons, we are faced with a choice. Should the sixth electron be placed in the same 2*p* orbital that already has an electron, or should it go in one of the empty 2*p* orbitals? If it goes in an empty 2*p* orbital, will the sixth electron have its spin aligned with or be opposite to the spin of the fifth? In short, which of the following three orbital diagrams is correct for carbon, remembering that the 2*p* orbitals are degenerate?
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/34fa3c4a9465e2d7c518b2475d098d4d.jpg) ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d4376862c8780c562bbfc3ac76a837c8.jpg) ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ab83394da5a5b1bf4ec147490eeef520.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/34fa3c4a9465e2d7c518b2475d098d4d.avif) ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d4376862c8780c562bbfc3ac76a837c8.avif) ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ab83394da5a5b1bf4ec147490eeef520.avif)
 
 Because of electron-electron repulsions, it is more favorable energetically for an electron to be in an unoccupied orbital than in one that is already occupied; hence we can eliminate choice a. Similarly, experiments have shown that choice b is slightly higher in energy (less stable) than choice c because electrons in degenerate orbitals prefer to line up with their spins parallel; thus, we can eliminate choice b. Choice c illustrates Hund's rule[^chem-49] (named after the German physicist Friedrich H. Hund, 1896--1997), which today says that the lowest-energy electron configuration for an atom is the one that has the maximum number of electrons with parallel spins in degenerate orbitals. By Hund's rule, the electron configuration of carbon, which is 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>2</sup>, is understood to correspond to the orbital diagram shown in c. Experimentally, it is found that the ground state of a neutral carbon atom does indeed contain two unpaired electrons.
 
 When we get to nitrogen (*Z* = 7, with seven electrons), Hund's rule tells us that the lowest-energy arrangement is
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/00517047867a8e7cdda768ee84e57050.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/00517047867a8e7cdda768ee84e57050.avif)
 
 with three unpaired electrons. The electron configuration of nitrogen is thus 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>3</sup>.
 
 At oxygen, with *Z* = 8 and eight electrons, we have no choice. One electron must be paired with another in one of the 2*p* orbitals, which gives us two unpaired electrons and a 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>4</sup> electron configuration. Because all the 2*p* orbitals are degenerate, it doesn't matter which one has the pair of electrons.
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/af26b06ad87644bda0711d829ee66ce4.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/af26b06ad87644bda0711d829ee66ce4.avif)
 
 Similarly, fluorine has the electron configuration 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>5</sup>:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/59edda5feef8276a9314152d407f4850.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/59edda5feef8276a9314152d407f4850.avif)
 
 When we reach neon, with *Z* = 10, we have filled the 2*p* subshell, giving a 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>6</sup> electron configuration:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ac8d1e3974fc47dd378e64a86594f64d.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ac8d1e3974fc47dd378e64a86594f64d.avif)
 
 Notice that for neon, as for helium, all the orbitals through the 2*p* level are completely filled. This fact is very important in dictating both the chemical reactivity and the bonding of helium and neon, as you will see.
 
@@ -1868,15 +1868,15 @@ Draw an orbital diagram and use it to derive the electron configuration of phosp
 
 **B** The additional five electrons are placed in the next available orbitals, which [Figure 6.29 \"Orbital Energy Level Diagram for a Typical Multielectron Atom\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s05-s05-f02) tells us are the 3*s* and 3*p* orbitals:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/f1911a0ce53848500c72f1a3a63fb04e.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/f1911a0ce53848500c72f1a3a63fb04e.avif)
 
 Because the 3*s* orbital is lower in energy than the 3*p* orbitals, we fill it first:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/e41f66a2e1e582bbf2b88f5e95dee993.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/e41f66a2e1e582bbf2b88f5e95dee993.avif)
 
 Hund's rule tells us that the remaining three electrons will occupy the degenerate 3*p* orbitals separately but with their spins aligned:
 
-![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ad37ea9d57885f324b45efd5e9cfdc0c.jpg)
+![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/ad37ea9d57885f324b45efd5e9cfdc0c.avif)
 
 The electron configuration is \[Ne\]3*s*<sup>2</sup>3*p*<sup>3</sup>.
 
@@ -1894,7 +1894,7 @@ The general order in which orbitals are filled is depicted in [Figure 6.32 \"Pre
 
 Figure 6.32 Predicting the Order in Which Orbitals Are Filled in Multielectron Atoms
 
-![Figure 6.32 Predicting the Order in Which Orbitals Are Filled in Multielectron Atoms](/images/section_10/b4a023028c90cfde8191ad2739f1cfaa.jpg)
+![Figure 6.32 Predicting the Order in Which Orbitals Are Filled in Multielectron Atoms](/images/section_10/b4a023028c90cfde8191ad2739f1cfaa.avif)
 
 If you write the subshells for each value of the principal quantum number on successive lines, the observed order in which they are filled is indicated by a series of diagonal lines running from the upper right to the lower left.
 
@@ -1974,7 +1974,7 @@ Because each orbital can have a maximum of 2 electrons, there are 2 columns in t
 
 Figure 6.33 The Periodic Table, Showing How the Elements Are Grouped According to the Kind of Subshell (*s*, *p*, *d*, *f*) Being Filled with Electrons in the Valence Shell of Each Element
 
-![Figure 6.33 The Periodic Table, Showing How the Elements Are Grouped According to the Kind of Subshell ( s , p , d , f ) Being Filled with Electrons in the Valence Shell of Each Element](/images/section_10/cfc09e4254ec9da140ab9a0af29f322a.jpg)
+![Figure 6.33 The Periodic Table, Showing How the Elements Are Grouped According to the Kind of Subshell ( s , p , d , f ) Being Filled with Electrons in the Valence Shell of Each Element](/images/section_10/cfc09e4254ec9da140ab9a0af29f322a.avif)
 
 The electron configurations of the elements are in [Figure 6.34 \"Electron Configurations of the Elements\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06-s06-s04-f02).
 
@@ -1984,7 +1984,7 @@ Hydrogen and helium are placed somewhat arbitrarily. Although hydrogen is not an
 
 Figure 6.34 Electron Configurations of the Elements
 
-![Figure 6.34 Electron Configurations of the Elements](/images/section_10/9dc094f77bbed0a0e1c0d845af6d6168.jpg)
+![Figure 6.34 Electron Configurations of the Elements](/images/section_10/9dc094f77bbed0a0e1c0d845af6d6168.avif)
 
 The electron configurations of elements indicated in red are exceptions due to the added stability associated with half-filled and filled subshells. The electron configurations of the elements indicated in blue are also anomalous, but the reasons for the observed configurations are more complex. For elements after No, the electron configurations are tentative.
 
@@ -2268,11 +2268,11 @@ In addition to the three quantum numbers (*n*, *l*, *m*<sub>*l*</sub>) dictated 
 
 6.  The magnitude of the energy gap between an excited state and a ground state determines the color of visible light that is absorbed. The observed color of an object is not the color of the light it absorbs but rather the complement of that color. The accompanying rosette, first developed by Isaac Newton, shows the colors increasing in energy from red to violet. Any two colors that are opposite each other are said to be *complementary* (e.g., red and green are complementary).
 
-    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d4e464930933cb2a2ea7bfdd5cd23416.jpg)
+    ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/d4e464930933cb2a2ea7bfdd5cd23416.avif)
 
     1.  Given the absorption spectra and following table, what are the colors of the objects that produce spectra A, B, and C?
 
-        ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/1f8a6b61e055a6ac6442537264727cae.jpg)
+        ![Chemical illustration from Chapter 6: The Structure of Atoms](/images/section_10/1f8a6b61e055a6ac6442537264727cae.avif)
 
         ````````{list-table}
         :header-rows: 1

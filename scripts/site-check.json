@@ -6,5 +6,6 @@
     "sources": false
   },
   "maxWebBytes": 262000000,
-  "maxExportBytes": 1000000
+  "maxExportBytes": 420000000,
+  "themeColor": "#336092"
 }

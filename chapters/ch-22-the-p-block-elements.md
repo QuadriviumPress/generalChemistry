@@ -6,7 +6,7 @@
 
 We continue our discussion of the chemistry of the main group elements with the *p* block of the periodic table. We will use the systematic approach developed in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), which is based on valence electron configurations and periodic trends in atomic properties, while applying the unifying principles of chemical bonding, thermodynamics, and kinetics. The line that divides metals from nonmetals in the periodic table crosses the *p* block diagonally. As a result, the differences between metallic and nonmetallic properties are evident within each group, even though all members of each group have the same valence electron configuration. The *p* block is the only portion of the periodic table where we encounter the inert-pair effect. Moreover, as with the *s*-block elements, the chemistry of the lightest member of each group in the *p* block differs sharply from that of its heavier congeners but is similar to that of the element immediately below and to the right of it in the next group. Thus diagonal similarities in chemistry are seen across the *p* block.
 
-![An artist's sketch of tetragonal boron, showing the linked B 12 icosahedra. The artist, Roger Hayward, served as Linus Pauling's illustrator for several decades, most notably in The Architecture of Molecules , which was published by W. H. Freeman in 1964.](/images/section_26/b66f666e7dbe5b61189c511a21621fb6.jpg)
+![An artist's sketch of tetragonal boron, showing the linked B 12 icosahedra. The artist, Roger Hayward, served as Linus Pauling's illustrator for several decades, most notably in The Architecture of Molecules , which was published by W. H. Freeman in 1964.](/images/section_26/b66f666e7dbe5b61189c511a21621fb6.avif)
 
 **An artist's sketch of tetragonal boron, showing the linked B**<sub>**12**</sub>**icosahedra.** The artist, Roger Hayward, served as Linus Pauling's illustrator for several decades, most notably in *The Architecture of Molecules*, which was published by W. H. Freeman in 1964.
 
@@ -46,7 +46,7 @@ $$\text{B}_{\text{2}}\text{O}_{\text{3}}\text{(s)~} + 3\text{Mg(s)}\overset{\Del
 
 Figure 22.1 Borax Deposits
 
-![Figure 22.1 Borax Deposits](/images/section_26/6a7b05797afad4e0b86a51684bb3cb19.jpg)
+![Figure 22.1 Borax Deposits](/images/section_26/6a7b05797afad4e0b86a51684bb3cb19.avif)
 
 \(a\) Concentrated deposits of crystalline borax \[Na<sub>2</sub>B<sub>4</sub>O<sub>5</sub>(OH)<sub>4</sub>·8H<sub>2</sub>O\] are found in ancient lake beds, such as the Mojave Desert and Death Valley in the western United States. (b) Borax is used in various cleaning products, including 20 Mule Team Borax, a laundry detergent named for the teams of 20 mules that hauled wagons full of borax from desert deposits to railroad terminals in the 1880s.
 
@@ -72,7 +72,7 @@ Equation 22.5
 
 Thermal dehydration of Al(OH)<sub>3</sub> produces Al<sub>2</sub>O<sub>3</sub>, and metallic aluminum is obtained by the electrolytic reduction of Al<sub>2</sub>O<sub>3</sub> using the *Hall--Heroult process* described in [Chapter 19 \"Electrochemistry\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19). Of the group 13 elements, only aluminum is used on a large scale: for example, each Boeing 777 airplane is about 50% aluminum by mass.
 
-![Pie chart of US aluminum use in 2003, 6,129,000 metric tons in total: transportation 36%, containers and packaging 23%, construction 16%, consumer durables 7%, electrical 7%, machinery and equipment 7%, other 4%.](/images/section_26/05f4fa5a07c3518f83059a9716e63b4f.jpg)
+![Pie chart of US aluminum use in 2003, 6,129,000 metric tons in total: transportation 36%, containers and packaging 23%, construction 16%, consumer durables 7%, electrical 7%, machinery and equipment 7%, other 4%.](/images/section_26/05f4fa5a07c3518f83059a9716e63b4f.avif)
 
 Source: Thomas D. Kelly and Grecia R. Matos, "Historical Statistics for Mineral and Material Commodities in the United States," *US Geological Survey Data Series 140*, 2010, accessed July 20, 2011, <http://pubs.usgs.gov/ds/2005/140/>.
 
@@ -274,7 +274,7 @@ $$2\text{B(s)~} + \text{~3X}_{2}\text{(g)}\overset{\Delta}{\rightarrow}2\text{BX
 
 Figure 22.2 Solid Boron Contains B<sub>12</sub> Icosahedra
 
-![Figure 22.2 Solid Boron Contains B 12 Icosahedra](/images/section_26/6fb95f29a29cb0bcce29f24dbdd23f93.jpg)
+![Figure 22.2 Solid Boron Contains B 12 Icosahedra](/images/section_26/6fb95f29a29cb0bcce29f24dbdd23f93.avif)
 
 Unlike metallic solids, elemental boron consists of a regular array of B<sub>12</sub> icosahedra rather than individual boron atoms. Note that each boron atom in the B<sub>12</sub> icosahedron is connected to *five* other boron atoms within the B<sub>12</sub> unit. (a) The allotrope of boron with the simplest structure is α-rhombohedral boron, which consists of B<sub>12</sub> octahedra in an almost cubic close-packed lattice. (b) A side view of the structure shows that icosahedra do not pack as efficiently as spheres, making the density of solid boron less than expected.
 
@@ -282,7 +282,7 @@ As is typical of elements lying near the dividing line between metals and nonmet
 
 Boron nitride is similar in many ways to elemental carbon. With eight electrons, the B--N unit is *isoelectronic* with the C--C unit, and B and N have the same average size and electronegativity as C. The most stable form of BN is similar to graphite, containing six-membered B<sub>3</sub>N<sub>3</sub> rings arranged in layers. At high temperature and pressure, hexagonal BN converts to a cubic structure similar to diamond, which is one of the hardest substances known. Boron oxide (B<sub>2</sub>O<sub>3</sub>) contains layers of trigonal planar BO<sub>3</sub> groups (analogous to BX<sub>3</sub>) in which the oxygen atoms bridge two boron atoms. It dissolves many metal and nonmetal oxides, including SiO<sub>2</sub>, to give a wide range of commercially important borosilicate glasses. A small amount of CoO gives the deep blue color characteristic of "cobalt blue" glass.
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/5177202fa636a8c502ffdf107304cd75.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/5177202fa636a8c502ffdf107304cd75.avif)
 
 At high temperatures, boron also reacts with virtually all metals to give *metal borides* that contain regular three-dimensional networks, or *clusters*, of boron atoms. The structures of two metal borides---ScB<sub>12</sub> and CaB<sub>6</sub>---are shown in [Figure 22.3 \"The Structures of ScB\"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22-s01-s02-f02). Because metal-rich borides such as ZrB<sub>2</sub> and TiB<sub>2</sub> are hard and corrosion resistant even at high temperatures, they are used in applications such as turbine blades and rocket nozzles.
 
@@ -290,7 +290,7 @@ At high temperatures, boron also reacts with virtually all metals to give *metal
 
 Figure 22.3 The Structures of ScB<sub>12</sub> and CaB<sub>6</sub>, Two Boron-Rich Metal Borides
 
-![Figure 22.3 The Structures of ScB 12 and CaB 6 , Two Boron-Rich Metal Borides](/images/section_26/684d31d3654f5cc00a9e5a3f0f486413.jpg)
+![Figure 22.3 The Structures of ScB 12 and CaB 6 , Two Boron-Rich Metal Borides](/images/section_26/684d31d3654f5cc00a9e5a3f0f486413.avif)
 
 \(a\) The structure of ScB<sub>12</sub> consists of B<sub>12</sub> clusters and Sc atoms arranged in a faced-centered cubic lattice similar to that of NaCl, with B<sub>12</sub> units occupying the anion positions and scandium atoms the cation positions. The B<sub>12</sub> units here are not icosahedra but *cubooctahedra*, with alternating square and triangular faces. (b) The structure of CaB<sub>6</sub> consists of octahedral B<sub>6</sub> clusters and calcium atoms arranged in a body-centered cubic lattice similar to that of CsCl, with B<sub>6</sub> units occupying the anion positions and calcium atoms the cation positions.
 
@@ -300,11 +300,11 @@ Boron hydrides were not discovered until the early 20th century, when the German
 
 Figure 22.4 The Structures of Diborane (B<sub>2</sub>H<sub>6</sub>) and Aluminum Chloride (Al<sub>2</sub>Cl<sub>6</sub>)
 
-![Figure 22.4 The Structures of Diborane (B 2 H 6 ) and Aluminum Chloride (Al 2 Cl 6 )](/images/section_26/418b379c42e3c01273bf2dd9589bdec1.jpg)
+![Figure 22.4 The Structures of Diborane (B 2 H 6 ) and Aluminum Chloride (Al 2 Cl 6 )](/images/section_26/418b379c42e3c01273bf2dd9589bdec1.avif)
 
 \(a\) The hydrogen-bridged dimer B<sub>2</sub>H<sub>6</sub> contains two three-center, two-electron bonds as described for the B<sub>2</sub>H<sub>7</sub><sup>−</sup> ion in [Figure 21.5 \"A Three-Center Bond Uses Two Electrons to Link Three Atoms\"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21-s02-s02-f03). (b) In contrast, the bonding in the halogen-bridged dimer Al<sub>2</sub>Cl<sub>6</sub> can be described in terms of electron-pair bonds, in which a chlorine atom bonded to one aluminum atom acts as a Lewis base by donating a lone pair of electrons to another aluminum atom, which acts as a Lewis acid.
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/063f06e121f1558e77a7be1416a3cd2c.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/063f06e121f1558e77a7be1416a3cd2c.avif)
 
 A related class of polyhedral clusters, the carboranes, contain both CH and BH units; an example is shown here. Replacing the hydrogen atoms bonded to carbon with organic groups produces substances with novel properties, some of which are currently being investigated for their use as liquid crystals and in cancer chemotherapy.
 
@@ -414,7 +414,7 @@ Boron has a relatively limited tendency to form complexes, but aluminum, gallium
 
 Equation 22.14
 
-\[M(H<sub>2</sub>O)<sub>6</sub>\]<sup>3+</sup>(aq) → M(H<sub>2</sub>O)<sub>5</sub>(OH)<sup>2+</sup>(aq) + H<sup>+</sup>(aq) ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/110cab6ae326cd00f3137e6725fb5d18.jpg)
+\[M(H<sub>2</sub>O)<sub>6</sub>\]<sup>3+</sup>(aq) → M(H<sub>2</sub>O)<sub>5</sub>(OH)<sup>2+</sup>(aq) + H<sup>+</sup>(aq) ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/110cab6ae326cd00f3137e6725fb5d18.avif)
 
 Group 13 metal ions also form stable complexes with species that contain two or more negatively charged groups, such as the oxalate ion. The stability of such complexes increases as the number of coordinating groups provided by the ligand increases.
 
@@ -664,7 +664,7 @@ The elements of group 14 show a greater range of chemical behavior than any othe
 
 Figure 22.5 Very Small Particles of Noncrystalline Carbon Are Used to Make Black Ink
 
-![Figure 22.5 Very Small Particles of Noncrystalline Carbon Are Used to Make Black Ink](/images/section_26/93e5ebe315f9eab51b60ae9d19ff2857.jpg)
+![Figure 22.5 Very Small Particles of Noncrystalline Carbon Are Used to Make Black Ink](/images/section_26/93e5ebe315f9eab51b60ae9d19ff2857.avif)
 
 \(a\) Since ancient times, ink sticks have been the major source of black ink in Asia. Plant oils or resinous woods such as pine are burned, and the resulting soot (lampblack) is collected, mixed with binders such as animal glues and minerals, compressed into a solid stick, and allowed to dry. Liquid ink is made by rubbing the ink stick against the surface of a special stone ink dish with small amounts of water. (b) A 19th-century Japanese painting illustrates how ink is made from an ink stick.
 
@@ -694,7 +694,7 @@ The most common sources of diamonds on Earth are ancient volcanic pipes that con
 
 Figure 22.6 Crystalline Samples of Carbon and Silicon, the Lightest Group 14 Elements
 
-![Figure 22.6 Crystalline Samples of Carbon and Silicon, the Lightest Group 14 Elements](/images/section_26/f40aaf90fde4bdb3cd06b11ad545a9c6.jpg)
+![Figure 22.6 Crystalline Samples of Carbon and Silicon, the Lightest Group 14 Elements](/images/section_26/f40aaf90fde4bdb3cd06b11ad545a9c6.avif)
 
 \(a\) The 78.86-carat Ahmadabad diamond, a historic Indian gem purchased in Gujarat in the 17th century by the French explorer Jean-Baptiste Tavernier and sold in 1995 for \$4.3 million, is a rare example of a large single crystal of diamond, the less-stable allotrope of carbon. (b) Large single crystals of highly purified silicon are the basis of the modern electronics industry. They are sliced into very thin wafers that are highly polished and then cut into smaller pieces for use as chips.
 
@@ -898,7 +898,7 @@ Although all the carbon tetrahalides (CX<sub>4</sub>) are known, they are genera
 
 Equation 22.21
 
-CH<sub>4</sub>(g) + 4X<sub>2</sub>(g) → CX<sub>4</sub>(l,s) + 4HX(g) ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/49e46f70c817ac83d95f7286fa0a7c1e.jpg)
+CH<sub>4</sub>(g) + 4X<sub>2</sub>(g) → CX<sub>4</sub>(l,s) + 4HX(g) ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/49e46f70c817ac83d95f7286fa0a7c1e.avif)
 
 The carbon tetrahalides all have the tetrahedral geometry predicted by the valence-shell electron-pair repulsion (VSEPR) model, as shown for CCl<sub>4</sub> and CI<sub>4</sub>. Their stability decreases rapidly as the halogen increases in size because of poor orbital overlap and increased crowding. Because the C--F bond is about 25% stronger than a C--H bond, fluorocarbons are thermally and chemically more stable than the corresponding hydrocarbons, while having a similar hydrophobic character. A polymer of tetrafluoroethylene (F<sub>2</sub>C=CF<sub>2</sub>), analogous to polyethylene, is the nonstick Teflon lining found on many cooking pans, and similar compounds are used to make fabrics stain resistant (such as Scotch-Gard) or waterproof but breathable (such as Gore-Tex).
 
@@ -938,7 +938,7 @@ Pi bonds between carbon and the heavier chalcogenides are weak due to poor orbit
 
 Binary compounds of carbon with less electronegative elements are called *carbides*. The chemical and physical properties of carbides depend strongly on the identity of the second element, resulting in three general classes: ionic carbides, interstitial carbides, and covalent carbides. The reaction of carbon at high temperatures with electropositive metals such as those of groups 1 and 2 and aluminum produces *ionic carbides*, which contain discrete metal cations and carbon anions. The identity of the anions depends on the size of the second element. For example, smaller elements such as beryllium and aluminum give *methides* such as Be<sub>2</sub>C and Al<sub>4</sub>C<sub>3</sub>, which formally contain the C<sup>4−</sup> ion derived from methane (CH<sub>4</sub>) by losing all four H atoms as protons. In contrast, larger metals such as sodium and calcium give carbides with stoichiometries of Na<sub>2</sub>C<sub>2</sub> and CaC<sub>2</sub>. Because these carbides contain the C<sup>4−</sup> ion, which is derived from acetylene (HC≡CH) by losing both H atoms as protons, they are more properly called *acetylides*. As discussed in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), [Section 21.4 \"The Alkaline Earth Metals (Group 2)\"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21-s04), reacting ionic carbides with dilute aqueous acid results in protonation of the anions to give the parent hydrocarbons: CH<sub>4</sub> or C<sub>2</sub>H<sub>2</sub>. For many years, miners' lamps used the reaction of calcium carbide with water to produce a steady supply of acetylene, which was ignited to provide a portable lantern.
 
-![19th-century miner's lamp. The lamp uses burning acetylene, produced by the slow reaction of calcium carbide with water, to provide light.](/images/section_26/e04d9b420629e730a98038ce40a59a22.jpg)
+![19th-century miner's lamp. The lamp uses burning acetylene, produced by the slow reaction of calcium carbide with water, to provide light.](/images/section_26/e04d9b420629e730a98038ce40a59a22.avif)
 
 **19th-century miner's lamp.** The lamp uses burning acetylene, produced by the slow reaction of calcium carbide with water, to provide light.
 
@@ -1030,7 +1030,7 @@ Because the Si--O bond is even stronger than the C--O bond (∼452 kJ/mol versus
 
 Figure 22.7 Pi Bonding between Silicon and Oxygen
 
-![Figure 22.7 Pi Bonding between Silicon and Oxygen](/images/section_26/97aad27bb73536ad02a6b26d095fa8b5.jpg)
+![Figure 22.7 Pi Bonding between Silicon and Oxygen](/images/section_26/97aad27bb73536ad02a6b26d095fa8b5.avif)
 
 Silicon has relatively low-energy, empty 3*d* orbitals that can interact with filled 2*p* hybrid orbitals on oxygen. This interaction results in a partial π bond in which both electrons are supplied by oxygen, giving the Si--O bond partial double bond character and making it significantly stronger (and shorter) than expected for a single bond.
 
@@ -1042,11 +1042,11 @@ Because silicon--oxygen bonds are unusually strong, silicon--oxygen compounds do
 
 Compounds with anions that contain only silicon and oxygen are called *silicates*, whose basic building block is the SiO<sub>4</sub><sup>4−</sup> unit:
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/c38186d3e51dd741e6749ce0c3235a5a.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/c38186d3e51dd741e6749ce0c3235a5a.avif)
 
 The number of oxygen atoms shared between silicon atoms and the way in which the units are linked vary considerably in different silicates. Converting one of the oxygen atoms from terminal to bridging generates chains of silicates, while converting two oxygen atoms from terminal to bridging generates double chains. In contrast, converting three or four oxygens to bridging generates a variety of complex layered and three-dimensional structures, respectively.
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/b7e5d58fff5ad6187aa55baff91ca0de.jpg) ![Opal gemstones.](/images/section_26/0a491e317f884533d6c8890f94c460f6.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/b7e5d58fff5ad6187aa55baff91ca0de.avif) ![Opal gemstones.](/images/section_26/0a491e317f884533d6c8890f94c460f6.avif)
 
 **Opal gemstones.**
 
@@ -1056,7 +1056,7 @@ The silicates include many glasses as well as the gemstone known as *opal*, whic
 
 Figure 22.8 Zeolites Are Aluminosilicates with Large Cavities Connected by Channels
 
-![Figure 22.8 Zeolites Are Aluminosilicates with Large Cavities Connected by Channels](/images/section_26/6c5fcfe190ae298102abb868d9410705.jpg)
+![Figure 22.8 Zeolites Are Aluminosilicates with Large Cavities Connected by Channels](/images/section_26/6c5fcfe190ae298102abb868d9410705.avif)
 
 The cavities normally contain hydrated cations that are loosely bound to the oxygen atoms of the negatively charged framework by electrostatic interactions. The sizes and arrangements of the channels and cavities differ in different types of zeolites. For example, in zeolite A the aluminosilicate cages are arranged in a cubic fashion, and the channels connecting the cavities intersect at right angles. In contrast, the cavities in faujasite are much larger, and the channels intersect at 120° angles. In these idealized models, the oxygen atoms that connect each pair of silicon atoms have been omitted.
 
@@ -1090,11 +1090,11 @@ Compounds that contain Si--C and Si--O bonds are stable and important. High-mole
 
 Figure 22.9 Silicones Are Polymers with Long Chains of Alternating Silicon and Oxygen Atoms
 
-![Figure 22.9 Silicones Are Polymers with Long Chains of Alternating Silicon and Oxygen Atoms](/images/section_26/c1da25c3e9e116526e15ccfc03a8faf5.jpg)
+![Figure 22.9 Silicones Are Polymers with Long Chains of Alternating Silicon and Oxygen Atoms](/images/section_26/c1da25c3e9e116526e15ccfc03a8faf5.avif)
 
 The structure of a linear silicone polymer is similar to that of quartz, but two of the oxygen atoms attached to each silicon atom are replaced by the carbon atoms of organic groups, such as the methyl groups (--CH<sub>3</sub>) shown here. The terminal silicon atoms are bonded to three methyl groups. Silicones can be oily, waxy, flexible, or elastic, depending on the chain length, the extent of cross-linking between the chains, and the type of organic group.
 
-![A child playing with Silly Putty, a silicone polymer with unusual mechanical properties. Gentle pressure causes Silly Putty to flow or stretch, but it cannot be flattened when hit with a hammer.](/images/section_26/342a3300b0b0286e5228ae5c6777a4a1.jpg)
+![A child playing with Silly Putty, a silicone polymer with unusual mechanical properties. Gentle pressure causes Silly Putty to flow or stretch, but it cannot be flattened when hit with a hammer.](/images/section_26/342a3300b0b0286e5228ae5c6777a4a1.avif)
 
 **A child playing with Silly Putty, a silicone polymer with unusual mechanical properties.** Gentle pressure causes Silly Putty to flow or stretch, but it cannot be flattened when hit with a hammer.
 
@@ -1217,7 +1217,7 @@ Antimony (Sb) was probably the first of the pnicogens to be obtained in elementa
 
 Figure 22.10 The Ancient Egyptians Used Finely Ground Antimony Sulfide for Eye Makeup
 
-![Figure 22.10 The Ancient Egyptians Used Finely Ground Antimony Sulfide for Eye Makeup](/images/section_26/d6a1ccd29c9198bace03d2bbefc60f4c.jpg)
+![Figure 22.10 The Ancient Egyptians Used Finely Ground Antimony Sulfide for Eye Makeup](/images/section_26/d6a1ccd29c9198bace03d2bbefc60f4c.avif)
 
 \(a\) Crystals of the soft black mineral stibnite (Sb<sub>2</sub>S<sub>3</sub>) on a white mineral matrix. (b) A fragment of an Egyptian painting on limestone from the 16th--13th centuries BC shows the use of ground stibnite ("kohl") as black eye shadow. Small vases of ground stibnite have been found among the funeral goods buried with Egyptian pharaohs.
 
@@ -1425,7 +1425,7 @@ Equation 22.29
 
 Nitrogen also forms N<sub>2</sub>O (dinitrogen monoxide, or nitrous oxide), a linear molecule that is isoelectronic with CO<sub>2</sub> and can be represented as <sup>−</sup>N=N<sup>+</sup>=O. Like the other two oxides of nitrogen, nitrous oxide is thermodynamically unstable. The structures of the three common oxides of nitrogen are as follows:
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/25d741a87b5de56a7110c7758e141b61.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/25d741a87b5de56a7110c7758e141b61.avif)
 
 ````````````{important} Note the Pattern
 
@@ -1529,7 +1529,7 @@ With energetically accessible *d* orbitals, phosphorus and, to a lesser extent, 
 
 Figure 22.11 The Structures of Some Cage Compounds of Phosphorus
 
-![Figure 22.11 The Structures of Some Cage Compounds of Phosphorus](/images/section_26/7d67a2e10392b0227add6769ac08db5d.jpg)
+![Figure 22.11 The Structures of Some Cage Compounds of Phosphorus](/images/section_26/7d67a2e10392b0227add6769ac08db5d.avif)
 
 (a, b) The structures of P<sub>4</sub>O<sub>6</sub> and P<sub>4</sub>O<sub>10</sub> are both derived from the structure of white phosphorus (P<sub>4</sub>) by inserting an oxygen atom into each of the six edges of the P<sub>4</sub> tetrahedron; P<sub>4</sub>O<sub>10</sub> contains an additional terminal oxygen atom bonded to each phosphorus atom. (c) The structure of P<sub>4</sub>S<sub>3</sub> is also derived from the structure of P<sub>4</sub> by inserting three sulfur atoms into three adjacent edges of the tetrahedron.
 
@@ -1687,7 +1687,7 @@ Group 16 is the first group in the *p* block with no stable metallic elements.
 
 Oxygen was not discovered until 1771, when the Swedish pharmacist Carl Wilhelm Scheele found that heating compounds such as KNO<sub>3</sub>, Ag<sub>2</sub>CO<sub>3</sub>, and HgO produced a colorless, odorless gas that supported combustion better than air. The results were not published immediately, however, so Scheele's work remained unknown until 1777. Unfortunately, this was nearly two years *after* a paper by the English chemist Joseph Priestley had been published, describing the isolation of the same gas by using a magnifying glass to focus the sun's rays on a sample of HgO. Oxygen is used primarily in the steel industry during the conversion of crude iron to steel using the Bessemer process. (For more information on the Bessemer process, see [Chapter 23 \"The \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23).) Another important industrial use of oxygen is in the production of TiO<sub>2</sub>, which is commonly used as a white pigment in paints, paper, and plastics.
 
-![A crystalline sulfur deposit. This sulfur deposit is located around a volcanic vent in Kilauea Crater, Hawaii.](/images/section_26/7830b2f76e933abd61dd7c22c8148c3c.jpg)
+![A crystalline sulfur deposit. This sulfur deposit is located around a volcanic vent in Kilauea Crater, Hawaii.](/images/section_26/7830b2f76e933abd61dd7c22c8148c3c.avif)
 
 **A crystalline sulfur deposit.** This sulfur deposit is located around a volcanic vent in Kilauea Crater, Hawaii.
 
@@ -1705,7 +1705,7 @@ Berzelius was born into a well-educated Swedish family, but both parents died wh
 
 Figure 22.12 The Chemistry of Photocopying
 
-![Figure 22.12 The Chemistry of Photocopying](/images/section_26/b77db05d04767618f27474ccd917890f.jpg)
+![Figure 22.12 The Chemistry of Photocopying](/images/section_26/b77db05d04767618f27474ccd917890f.avif)
 
 Because amorphous selenium is a photosensitive semiconductor, exposing an electrostatically charged Se film to light causes the positive charge on the film to be discharged in all areas that are white in the original. Dark areas in the original block the light and generate an invisible, positively charged image. To produce an image on paper, negatively charged toner particles are attracted to the positive image, transferred to a negatively charged sheet of blank paper, and fused with the paper at high temperature to give a permanent image.
 
@@ -1725,7 +1725,7 @@ $$2\text{KClO}_{3}\text{(s)}\underset{\Delta}{\overset{\text{MnO}_{2}\text{(s)}}
 
 Unlike oxygen, sulfur is not very abundant, but it is found as elemental sulfur in rock formations overlying salt domes, which often accompany petroleum deposits ([Figure 2.22 \"Top 25 Chemicals Produced in the United States in 2002\*\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06-f01)). Sulfur is also recovered from H<sub>2</sub>S and organosulfur compounds in crude oil and coal and from metal sulfide ores such as *pyrite* (FeS<sub>2</sub>).
 
-![Pyrite (FeS 2 ). Because of its lustrous golden yellow cubic crystals, FeS 2 is sometimes mistaken for gold, giving rise to its common name "fool's gold." Real gold, however, is much denser than FeS 2 , and gold is soft and malleable rather than hard and brittle.](/images/section_26/2b591c07ed4705b24ea74c5bb22c6868.jpg)
+![Pyrite (FeS 2 ). Because of its lustrous golden yellow cubic crystals, FeS 2 is sometimes mistaken for gold, giving rise to its common name "fool's gold." Real gold, however, is much denser than FeS 2 , and gold is soft and malleable rather than hard and brittle.](/images/section_26/2b591c07ed4705b24ea74c5bb22c6868.avif)
 
 **Pyrite (FeS**<sub>**2**</sub>**).** Because of its lustrous golden yellow cubic crystals, FeS<sub>2</sub> is sometimes mistaken for gold, giving rise to its common name "fool's gold." Real gold, however, is much denser than FeS<sub>2</sub>, and gold is soft and malleable rather than hard and brittle.
 
@@ -2001,7 +2001,7 @@ Fluorine reacts directly with all chalcogens except oxygen to produce the hexafl
 
 Figure 22.13 The Structures of the Known Fluorides of Sulfur
 
-![Figure 22.13 The Structures of the Known Fluorides of Sulfur](/images/section_26/f6dee278af0727c4b68554031716a36c.jpg)
+![Figure 22.13 The Structures of the Known Fluorides of Sulfur](/images/section_26/f6dee278af0727c4b68554031716a36c.avif)
 
 Five stable sulfur fluorides are known, containing sulfur in oxidation states ranging from +1 to +6. All are volatile molecular compounds that vary tremendously in stability and toxicity. Although both SF<sub>6</sub> and S<sub>2</sub>F<sub>10</sub> are very stable, S<sub>2</sub>F<sub>10</sub> is toxic and SF<sub>6</sub> is not. The other three are highly reactive substances.
 
@@ -2045,7 +2045,7 @@ Classify the type of reaction. Using periodic trends in atomic properties, therm
 
 1.  One of the reactants (Cl<sub>2</sub>) is an oxidant. If the other reactant can be oxidized, then a redox reaction is likely. Sulfur dioxide contains sulfur in the +4 oxidation state, which is 2 less than its maximum oxidation state. Sulfur dioxide is also known to be a mild reducing agent in aqueous solution, producing sulfuric acid as the oxidation product. Hence a redox reaction is probable. The simplest reaction is the formation of SO<sub>2</sub>Cl<sub>2</sub> (sulfuryl chloride), which is a tetrahedral species with two S--Cl and two S=O bonds.
 
-    ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/25c2576c281ad57cc0564b624add0b1b.jpg)
+    ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/25c2576c281ad57cc0564b624add0b1b.avif)
 
 2.  Sulfur hexafluoride is a nonmetallic halide. Such compounds normally react vigorously with water to produce an oxoacid of the nonmetal and the corresponding hydrohalic acid. In this case, however, we have a highly stable species, presumably because all of sulfur's available orbitals are bonding orbitals. Thus SF<sub>6</sub> is not likely to react with water.
 
@@ -2206,7 +2206,7 @@ Chlorine was the first halogen to be obtained in pure form. In 1774, Carl Wilhel
 
 Because of the unique properties of its compounds, fluorine was believed to exist long before it was actually isolated. The mineral fluorspar (now called *fluorite* \[CaF<sub>2</sub>\]) had been used since the 16th century as a "flux," a low-melting-point substance that could dissolve other minerals and ores. In 1670, a German glass cutter discovered that heating fluorspar with strong acid produced a solution that could etch glass. The solution was later recognized to contain the acid of a new element, which was named fluorine in 1812. Elemental fluorine proved to be very difficult to isolate, however, because both HF and F<sub>2</sub> are extraordinarily reactive and toxic. After being poisoned three times while trying to isolate the element, the French chemist Henri Moissan succeeded in 1886 in electrolyzing a sample of KF in anhydrous HF to produce a pale green gas ([Figure 22.14 \"Isolation of Elemental Fluorine\"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22-s05-f01)). For this achievement, among others, Moissan narrowly defeated Mendeleev for the Nobel Prize in Chemistry in 1906. Large amounts of fluorine are now consumed in the production of *cryolite* (Na<sub>3</sub>AlF<sub>6</sub>), a key intermediate in the production of aluminum metal. Fluorine is also found in teeth as *fluoroapatite* \[Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F\], which is formed by reacting hydroxyapatite \[Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH\] in tooth enamel with fluoride ions in toothpastes, rinses, and drinking water.
 
-![A transparent purple fluorite crystal with well-defined faces](/images/replacements/fluorite.jpg)
+![A transparent purple fluorite crystal with well-defined faces](/images/replacements/fluorite.avif)
 
 **Fluorite (CaF<sub>2</sub>).** A purple crystal of the mineral fluorite.
 
@@ -2216,7 +2216,7 @@ Because of the unique properties of its compounds, fluorine was believed to exis
 
 Figure 22.14 Isolation of Elemental Fluorine
 
-![Figure 22.14 Isolation of Elemental Fluorine](/images/section_26/9481f48f81a66c642d07c0dd6ddc245d.jpg)
+![Figure 22.14 Isolation of Elemental Fluorine](/images/section_26/9481f48f81a66c642d07c0dd6ddc245d.avif)
 
 The French chemist Henri Moissan was the first person to isolate elemental fluorine. A reproduction of the U-shaped electrolysis cell with which Moissan first isolated elemental fluorine in 1866 is shown with samples of cryolite (left) and fluorspar (right). Fluorspar is the raw material from which anhydrous hydrofluoric acid (HF) is prepared. Cryolite is a rare mineral that contains the fluoride ion.
 
@@ -2242,7 +2242,7 @@ Fluorine is one of the most powerful oxidants known, and both F<sub>2</sub> and 
 
 Figure 22.15 A Subterranean Salt Mine
 
-![Figure 22.15 A Subterranean Salt Mine](/images/section_26/800ba857745c9754cd9d705ff6ce9d89.jpg)
+![Figure 22.15 A Subterranean Salt Mine](/images/section_26/800ba857745c9754cd9d705ff6ce9d89.avif)
 
 Subterranean deposits of rock salt are located worldwide, such as this one at Petralia in Sicily.
 
@@ -2448,7 +2448,7 @@ As the oxidation state of the metal increases, the covalent character of the cor
 
 All halogens react vigorously with hydrogen to give the hydrogen halides (HX). Because the H--F bond in HF is highly polarized (H<sup>δ+</sup>--F<sup>δ−</sup>), liquid HF has extensive hydrogen bonds, giving it an unusually high boiling point and a high dielectric constant. As a result, liquid HF is a polar solvent that is similar in some ways to water and liquid ammonia; after a reaction, the products can be recovered simply by evaporating the HF solvent. (Hydrogen fluoride must be handled with extreme caution, however, because contact of HF with skin causes extraordinarily painful burns that are slow to heal.) Because fluoride has a high affinity for silicon, aqueous hydrofluoric acid is used to etch glass, dissolving SiO<sub>2</sub> to give solutions of the stable SiF<sub>6</sub><sup>2−</sup> ion.
 
-![Glass etched with hydrogen flouride.](/images/section_26/cf35516bcd96f1f6e9292e5cf7a01b19.jpg)
+![Glass etched with hydrogen flouride.](/images/section_26/cf35516bcd96f1f6e9292e5cf7a01b19.avif)
 
 **Glass etched with hydrogen flouride.**
 
@@ -2803,11 +2803,11 @@ For many years, it was thought that the only compounds the noble gases could for
 
 Figure 22.16 The Structure of Xenon Hydrate, a Clathrate
 
-![Figure 22.16 The Structure of Xenon Hydrate, a Clathrate](/images/section_26/e166b0d0c1644493cdafde5a37d9081f.jpg)
+![Figure 22.16 The Structure of Xenon Hydrate, a Clathrate](/images/section_26/e166b0d0c1644493cdafde5a37d9081f.avif)
 
 Small gaseous atoms or molecules such as Xe or CH<sub>4</sub> can occupy cavities in a lattice of hydrogen-bonded water molecules to produce a stable structure with a fixed stoichiometry (in this case, Xe·5.75H<sub>2</sub>O). (The hydrogen atoms of the water molecules have been omitted for clarity.) Warming the solid hydrate or decreasing the pressure of the gas causes it to collapse, with the evolution of gas and the formation of liquid water.
 
-!["Burning snowballs." Like xenon, methane (CH 4 ) forms a crystalline clathrate with water: methane hydrate. When the solid is warmed, methane is released and can be ignited to give what appears to be burning snow.](/images/section_26/4ed9a909b21e31d65ecac9190b09340c.jpg)
+!["Burning snowballs." Like xenon, methane (CH 4 ) forms a crystalline clathrate with water: methane hydrate. When the solid is warmed, methane is released and can be ignited to give what appears to be burning snow.](/images/section_26/4ed9a909b21e31d65ecac9190b09340c.avif)
 
 **"Burning snowballs."** Like xenon, methane (CH<sub>4</sub>) forms a crystalline clathrate with water: methane hydrate. When the solid is warmed, methane is released and can be ignited to give what appears to be burning snow.
 
@@ -2821,7 +2821,7 @@ Xe(g) + PtF<sub>6</sub>(g) → \[XeF<sup>+</sup>\]\[PtF<sub>5</sub><sup>−</s
 
 Figure 22.17 The Synthesis of the First Chemical Compound of Xenon
 
-![Figure 22.17 The Synthesis of the First Chemical Compound of Xenon](/images/section_26/7153ca05651146da3a5528247485f407.jpg)
+![Figure 22.17 The Synthesis of the First Chemical Compound of Xenon](/images/section_26/7153ca05651146da3a5528247485f407.avif)
 
 \(a\) An apparatus containing platinum hexafluoride, the red vapor at the bottom left, and xenon, the colorless gas in the small tube at the upper right. (b) When the glass seal separating the two gases is broken and the gases are allowed to mix, a bright yellow solid is formed, which is best described as XeF<sup>+</sup>PtF<sub>5</sub><sup>−</sup>.
 
@@ -2851,7 +2851,7 @@ $$2\text{CsXeF}_{7}\text{(s)}\overset{\Delta}{\rightarrow}\text{Cs}_{2}\text{XeF
 
 The XeF<sub>8</sub><sup>2−</sup> ion contains eight-coordinate xenon and has the square antiprismatic structure shown here, which is essentially identical to that of the IF<sub>8</sub><sup>−</sup> ion. Cs<sub>2</sub>XeF<sub>8</sub> is surprisingly stable for a polyatomic ion that contains xenon in the +6 oxidation state, decomposing only at temperatures greater than 300°C. Major factors in the stability of Cs<sub>2</sub>XeF<sub>8</sub> are almost certainly the formation of a stable ionic lattice and the high coordination number of xenon, which protects the central atom from attack by other species. (Recall from [Section 22.4 \"The Elements of Group 16 (The Chalcogens)\"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22-s04) that this latter effect is responsible for the extreme stability of SF<sub>6</sub>.)
 
-![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/6e7266951e26dd014141e60740794755.jpg)
+![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/6e7266951e26dd014141e60740794755.avif)
 
 For a previously "inert" gas, xenon has a surprisingly high affinity for oxygen, presumably because of π bonding between O and Xe. Consequently, xenon forms an extensive series of oxides and oxoanion salts. For example, hydrolysis of either XeF<sub>4</sub> or XeF<sub>6</sub> produces XeO<sub>3</sub>, an explosive white solid:
 
@@ -3073,7 +3073,7 @@ The noble gases have a closed-shell valence electron configuration. The ionizati
 
 7.  1.  Three resonance structures for the azide ion may be reasonably drawn:
 
-        ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/2bd550c292774ae175522acb5d8884ac.jpg)
+        ![Chemical illustration from Chapter 22: The p-Block Elements](/images/section_26/2bd550c292774ae175522acb5d8884ac.avif)
 
     2.  $2\text{NaN}_{3}\text{(s)}\overset{\Delta}{\rightarrow}2\text{Na(s)~} + 3\text{N}_{2}\text{(g)}$
 

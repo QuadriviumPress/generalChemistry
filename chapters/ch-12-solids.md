@@ -22,11 +22,11 @@ With few exceptions, the particles that compose a solid material, whether ionic,
 
 Crystalline solids, or *crystals*, have distinctive internal structures that in turn lead to distinctive flat surfaces, or *faces*. The faces intersect at angles that are characteristic of the substance. When exposed to x-rays, each structure also produces a distinctive pattern that can be used to identify the material (see [Section 12.3 \"Structures of Simple Binary Compounds\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s03)). The characteristic angles do not depend on the size of the crystal; they reflect the regular repeating arrangement of the component atoms, molecules, or ions in space. When an ionic crystal is cleaved ([Figure 12.1 \"Cleaving a Crystal of an Ionic Compound along a Plane of Ions\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s01-f01)), for example, repulsive interactions cause it to break along fixed planes to produce new faces that intersect at the same angles as those in the original crystal. In a covalent solid such as a cut diamond, the angles at which the faces meet are also not arbitrary but are determined by the arrangement of the carbon atoms in the crystal.
 
-![Crystalline faces. The faces of crystals can intersect at right angles, as in galena (PbS) and pyrite (FeS 2 ), or at other angles, as in quartz.](/images/section_16/2c79db38ec75b1dc00d8c036e8ba2382.jpg)
+![Crystalline faces. The faces of crystals can intersect at right angles, as in galena (PbS) and pyrite (FeS 2 ), or at other angles, as in quartz.](/images/section_16/2c79db38ec75b1dc00d8c036e8ba2382.avif)
 
 **Crystalline faces.** The faces of crystals can intersect at right angles, as in galena (PbS) and pyrite (FeS<sub>2</sub>), or at other angles, as in quartz.
 
-![Cleavage surfaces of an amorphous solid. Obsidian, a volcanic glass with the same chemical composition as granite (typically KAlSi 3 O 8 ), tends to have curved, irregular surfaces when cleaved.](/images/section_16/a57642ae8b9c4811839b032b92a4c58b.jpg)
+![Cleavage surfaces of an amorphous solid. Obsidian, a volcanic glass with the same chemical composition as granite (typically KAlSi 3 O 8 ), tends to have curved, irregular surfaces when cleaved.](/images/section_16/a57642ae8b9c4811839b032b92a4c58b.avif)
 
 **Cleavage surfaces of an amorphous solid.** Obsidian, a volcanic glass with the same chemical composition as granite (typically KAlSi<sub>3</sub>O<sub>8</sub>), tends to have curved, irregular surfaces when cleaved.
 
@@ -34,7 +34,7 @@ Crystalline solids, or *crystals*, have distinctive internal structures that in 
 
 Figure 12.1 Cleaving a Crystal of an Ionic Compound along a Plane of Ions
 
-![Figure 12.1 Cleaving a Crystal of an Ionic Compound along a Plane of Ions](/images/section_16/27cdfcab90e30285567bc779caab2540.jpg)
+![Figure 12.1 Cleaving a Crystal of an Ionic Compound along a Plane of Ions](/images/section_16/27cdfcab90e30285567bc779caab2540.avif)
 
 Deformation of the ionic crystal causes one plane of atoms to slide along another. The resulting repulsive interactions between ions with like charges cause the layers to separate.
 
@@ -42,7 +42,7 @@ Crystals tend to have relatively sharp, well-defined melting points because all 
 
 Amorphous solids have two characteristic properties. When cleaved or broken, they produce fragments with irregular, often curved surfaces; and they have poorly defined patterns when exposed to x-rays because their components are not arranged in a regular array. An amorphous, translucent solid is called a glass[^chem-4]. Almost any substance can solidify in amorphous form if the liquid phase is cooled rapidly enough. Some solids, however, are intrinsically amorphous, because either their components cannot fit together well enough to form a stable crystalline lattice or they contain impurities that disrupt the lattice. For example, although the chemical composition and the basic structural units of a quartz crystal and quartz glass are the same---both are SiO<sub>2</sub> and both consist of linked SiO<sub>4</sub> tetrahedra---the arrangements of the atoms in space are not. Crystalline quartz contains a highly ordered arrangement of silicon and oxygen atoms, but in quartz glass the atoms are arranged almost randomly. When molten SiO<sub>2</sub> is cooled rapidly (4 K/min), it forms quartz glass, whereas the large, perfect quartz crystals sold in mineral shops have had cooling times of thousands of years. In contrast, aluminum crystallizes much more rapidly. Amorphous aluminum forms only when the liquid is cooled at the extraordinary rate of 4 × 10<sup>13</sup> K/s, which prevents the atoms from arranging themselves into a regular array.
 
-![The lattice of crystalline quartz (SiO 2 ). The atoms form a regular arrangement in a structure that consists of linked tetrahedra.](/images/section_16/44b26ffd1d5836cc75c941feff7b5c57.jpg)
+![The lattice of crystalline quartz (SiO 2 ). The atoms form a regular arrangement in a structure that consists of linked tetrahedra.](/images/section_16/44b26ffd1d5836cc75c941feff7b5c57.avif)
 
 **The lattice of crystalline quartz (SiO**<sub>**2**</sub>**).** The atoms form a regular arrangement in a structure that consists of linked tetrahedra.
 
@@ -127,7 +127,7 @@ Unit cells are easiest to visualize in two dimensions. In many cases, more than 
 
 Figure 12.2 Unit Cells in Two Dimensions
 
-![Figure 12.2 Unit Cells in Two Dimensions](/images/section_16/f308f5fa8b788a19e605de61909641cd.jpg)
+![Figure 12.2 Unit Cells in Two Dimensions](/images/section_16/f308f5fa8b788a19e605de61909641cd.avif)
 
 (a--c) Three two-dimensional lattices illustrate the possible choices of the unit cell. The unit cells differ in their relative locations or orientations within the lattice, but they are all valid choices because repeating them in any direction fills the overall pattern of dots. (d) The triangle is not a valid unit cell because repeating it in space fills only half of the space in the pattern.
 
@@ -135,7 +135,7 @@ Figure 12.2 Unit Cells in Two Dimensions
 
 Figure 12.3 Unit Cells in Three Dimensions
 
-![Figure 12.3 Unit Cells in Three Dimensions](/images/section_16/229e472883a3ee734c5a24bbf54ae3fa.jpg)
+![Figure 12.3 Unit Cells in Three Dimensions](/images/section_16/229e472883a3ee734c5a24bbf54ae3fa.avif)
 
 These images show (a) a three-dimensional unit cell and (b) the resulting regular three-dimensional lattice.
 
@@ -147,7 +147,7 @@ There are seven fundamentally different kinds of unit cells, which differ in the
 
 Figure 12.4 The General Features of the Seven Basic Unit Cells
 
-![Figure 12.4 The General Features of the Seven Basic Unit Cells](/images/section_16/1515632bbc85bb39c97d670ec224945d.jpg)
+![Figure 12.4 The General Features of the Seven Basic Unit Cells](/images/section_16/1515632bbc85bb39c97d670ec224945d.avif)
 
 The lengths of the edges of the unit cells are indicated by *a*, *b*, and *c*, and the angles are defined as follows: α, the angle between *b* and *c*; β, the angle between *a* and *c*; and γ, the angle between *a* and *b*.
 
@@ -157,7 +157,7 @@ If the cubic unit cell consists of eight component atoms, molecules, or ions loc
 
 Figure 12.5 The Three Kinds of Cubic Unit Cell
 
-![Figure 12.5 The Three Kinds of Cubic Unit Cell](/images/section_16/4390e1822a2f60946e201acbdac91c27.jpg)
+![Figure 12.5 The Three Kinds of Cubic Unit Cell](/images/section_16/4390e1822a2f60946e201acbdac91c27.avif)
 
 For the three kinds of cubic unit cells, simple cubic (a), body-centered cubic (b), and face-centered cubic (c), there are three representations for each: a ball-and-stick model, a space-filling cutaway model that shows the portion of each atom that lies within the unit cell, and an aggregate of several unit cells.
 
@@ -235,7 +235,7 @@ Our discussion of the three-dimensional structures of solids has considered only
 
 The arrangement of the atoms in a solid that has a simple cubic unit cell was shown in part (a) in [Figure 12.5 \"The Three Kinds of Cubic Unit Cell\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s02-s01-f02). Each atom in the lattice has only six nearest neighbors in an octahedral arrangement. Consequently, the simple cubic lattice is an inefficient way to pack atoms together in space: only 52% of the total space is filled by the atoms. The only element that crystallizes in a simple cubic unit cell is polonium. Simple cubic unit cells are, however, common among binary ionic compounds, where each cation is surrounded by six anions and vice versa.
 
-![The arrangement of atoms in a simple cubic unit cell. Each atom in the lattice has six nearest neighbors in an octahedral arrangement.](/images/section_16/7df2ed0c419138a6a44af9b2778e43a8.jpg)
+![The arrangement of atoms in a simple cubic unit cell. Each atom in the lattice has six nearest neighbors in an octahedral arrangement.](/images/section_16/7df2ed0c419138a6a44af9b2778e43a8.avif)
 
 **The arrangement of atoms in a simple cubic unit cell.** Each atom in the lattice has six nearest neighbors in an octahedral arrangement.
 
@@ -251,7 +251,7 @@ The most efficient way to pack spheres is the close-packed arrangement, which ha
 
 Figure 12.6 Close-Packed Layers of Spheres
 
-![Figure 12.6 Close-Packed Layers of Spheres](/images/section_16/c72504457cfe11e978f2f2be6951e29f.jpg)
+![Figure 12.6 Close-Packed Layers of Spheres](/images/section_16/c72504457cfe11e978f2f2be6951e29f.avif)
 
 \(a\) In this single layer of close-packed spheres, each sphere is surrounded by six others in a hexagonal arrangement. (b) Placing an atom at a B position prohibits placing an atom at *any* of the adjacent C positions and results in all the atoms in the second layer occupying the B positions. (c) Placing the atoms in the third layer over the atoms at A positions in the first layer gives the hexagonal close-packed structure. Placing the third-layer atoms over the C positions gives the cubic close-packed structure.
 
@@ -261,7 +261,7 @@ If we place the second layer of spheres at the B positions in part (a) in [Figur
 
 Figure 12.7 Close-Packed Structures: hcp and ccp
 
-![Figure 12.7 Close-Packed Structures: hcp and ccp](/images/section_16/fa9f0257855ea743c83357c97b6eaac9.jpg)
+![Figure 12.7 Close-Packed Structures: hcp and ccp](/images/section_16/fa9f0257855ea743c83357c97b6eaac9.avif)
 
 The illustrations in (a) show an exploded view, a side view, and a top view of the hcp structure. The simple hexagonal unit cell is outlined in the side and top views. Note the similarity to the hexagonal unit cell shown in [Figure 12.4 \"The General Features of the Seven Basic Unit Cells\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s02-s01-f01). The ccp structure in (b) is shown in an exploded view, a side view, and a rotated view. The rotated view emphasizes the fcc nature of the unit cell (outlined). The line that connects the atoms in the first and fourth layers of the ccp structure is the body diagonal of the cube.
 
@@ -401,7 +401,7 @@ As shown in part (a) in [Figure 12.8 \"Holes in Cubic Lattices\"](/chapters/ch-1
 
 Figure 12.8 Holes in Cubic Lattices
 
-![Figure 12.8 Holes in Cubic Lattices](/images/section_16/94fa1b3ac0f7e74b7cd7416ec5369962.jpg)
+![Figure 12.8 Holes in Cubic Lattices](/images/section_16/94fa1b3ac0f7e74b7cd7416ec5369962.avif)
 
 The three illustrations show (a) the cubic hole that is in the center of a simple cubic lattice of anions, (b) the locations of the octahedral holes in a face-centered cubic lattice of anions, and (c) the locations of the tetrahedral holes in a face-centered cubic lattice of anions.
 
@@ -409,7 +409,7 @@ The three illustrations show (a) the cubic hole that is in the center of a simpl
 
 Figure 12.9 The Cesium Chloride Structure
 
-![Figure 12.9 The Cesium Chloride Structure](/images/section_16/40c7d5991f8d49eb92a3d1d802cd3004.jpg)
+![Figure 12.9 The Cesium Chloride Structure](/images/section_16/40c7d5991f8d49eb92a3d1d802cd3004.avif)
 
 The Cs<sup>+</sup> ion occupies the cubic hole in the center of a cube of Cl<sup>−</sup> ions. The drawings at the right are horizontal cross-sections through the unit cell at the bottom (*z* = 0) and halfway between the bottom and top (*z* = 0.5). A top cross-section (*z* = 1) is identical to *z* = 0. Such cross-sections often help us visualize the arrangement of atoms or ions in the unit cell more easily.
 
@@ -449,7 +449,7 @@ The most common structure based on a fcc lattice is the sodium chloride structur
 
 Figure 12.10 The Sodium Chloride Structure
 
-![Figure 12.10 The Sodium Chloride Structure](/images/section_16/05113e8680fd70859bfb3733f7bdd81b.jpg)
+![Figure 12.10 The Sodium Chloride Structure](/images/section_16/05113e8680fd70859bfb3733f7bdd81b.avif)
 
 In NaCl, the Na<sup>+</sup> ions occupy the octahedral holes in an fcc lattice of Cl<sup>−</sup> ions, resulting in an fcc array of Na<sup>+</sup> ions as well.
 
@@ -459,7 +459,7 @@ The structure shown in [Figure 12.11 \"The Zinc Blende Structure\"](/chapters/ch
 
 Figure 12.11 The Zinc Blende Structure
 
-![Figure 12.11 The Zinc Blende Structure](/images/section_16/00ecb07828f299c134552d4ff7fb1d36.jpg)
+![Figure 12.11 The Zinc Blende Structure](/images/section_16/00ecb07828f299c134552d4ff7fb1d36.avif)
 
 Zn<sup>2+</sup> ions occupy every other tetrahedral hole in the fcc array of S<sup>2−</sup> ions. Each Zn<sup>2+</sup> ion is surrounded by four S<sup>2−</sup> ions in a tetrahedral arrangement.
 
@@ -497,7 +497,7 @@ We examine only one other structure of the many that are known, the perovskite s
 
 Figure 12.12 The Perovskite Structure of CaTiO<sub>3</sub>
 
-![Figure 12.12 The Perovskite Structure of CaTiO 3](/images/section_16/dc6166e23af2788602f2cea78a7f41aa.jpg)
+![Figure 12.12 The Perovskite Structure of CaTiO 3](/images/section_16/dc6166e23af2788602f2cea78a7f41aa.avif)
 
 Two equivalent views are shown: (a) a view with the Ti atom at the center and (b) an alternative view with the Ca atom at the center.
 
@@ -509,7 +509,7 @@ As you learned in [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-str
 
 Figure 12.13 X-Ray Diffraction
 
-![Figure 12.13 X-Ray Diffraction](/images/section_16/001d1d5ffbf2105c11ed7932a64ec215.jpg)
+![Figure 12.13 X-Ray Diffraction](/images/section_16/001d1d5ffbf2105c11ed7932a64ec215.avif)
 
 These illustrations show (a) a schematic drawing of x-ray diffraction and (b) the x-ray diffraction pattern of a zinc blende crystalline solid captured on photographic film.
 
@@ -527,7 +527,7 @@ Equation 12.1
 
 Figure 12.14 The Reflection of X-Rays from Two Adjacent Planes of Atoms Can Result in Constructive Interference of the X-Rays
 
-![Figure 12.14 The Reflection of X-Rays from Two Adjacent Planes of Atoms Can Result in Constructive Interference of the X-Rays](/images/section_16/d5809366fdfe47609df023a2553c602a.jpg)
+![Figure 12.14 The Reflection of X-Rays from Two Adjacent Planes of Atoms Can Result in Constructive Interference of the X-Rays](/images/section_16/d5809366fdfe47609df023a2553c602a.avif)
 
 \(a\) The x-ray diffracted by the lower layer of atoms must travel a distance that is longer by 2*d* sin θ than the distance traveled by the x-ray diffracted by the upper layer of atoms. Only if this distance (*BC* plus *CD*) equals an integral number of wavelengths of the x-rays (i.e., only if λ = 2*d* sin θ) will the x-rays arrive at the detector in phase. (b) In a solid, many different sets of planes of atoms can diffract x-rays. Each has a different interplanar distance and therefore diffracts the x-rays at a different angle θ, which produces a characteristic pattern of spots.
 
@@ -611,13 +611,13 @@ The structures of most binary compounds are dictated by the packing arrangement 
 
 4.  Zinc and oxygen form a compound that is used as both a semiconductor and a paint pigment. This compound has the following structure:
 
-    ![Chemical illustration from Chapter 12: Solids](/images/section_16/d6ff5c1b97216a00ae802fdd65a2fa45.jpg)
+    ![Chemical illustration from Chapter 12: Solids](/images/section_16/d6ff5c1b97216a00ae802fdd65a2fa45.avif)
 
     What is the empirical formula of this compound?
 
 5.  Here are two representations of the perovskite structure:
 
-    ![Chemical illustration from Chapter 12: Solids](/images/section_16/0e11efc90f9e3fa51fab28218f90d5b4.jpg)
+    ![Chemical illustration from Chapter 12: Solids](/images/section_16/0e11efc90f9e3fa51fab28218f90d5b4.avif)
 
     Are they identical? What is the empirical formula corresponding to each representation?
 
@@ -629,7 +629,7 @@ The structures of most binary compounds are dictated by the packing arrangement 
 
 9.  Cadmium chloride is used in paints as a yellow pigment. Is the following structure consistent with an empirical formula of CdCl<sub>2</sub>? If not, what is the empirical formula of the structure shown?
 
-    ![Chemical illustration from Chapter 12: Solids](/images/section_16/388badab98a5d12413a1af1eef30c644.jpg)
+    ![Chemical illustration from Chapter 12: Solids](/images/section_16/388badab98a5d12413a1af1eef30c644.avif)
 
 10. Use the information in the following table to decide whether the cation will occupy a tetrahedral hole, an octahedral hole, or a cubic hole in each case.
 
@@ -701,7 +701,7 @@ Metals can have various types of defects. A point defect[^chem-25] is any defect
 
 Figure 12.15 Common Defects in Crystals
 
-![Figure 12.15 Common Defects in Crystals](/images/section_16/d91b436089f90f5e6df5964f29c9e04b.jpg)
+![Figure 12.15 Common Defects in Crystals](/images/section_16/d91b436089f90f5e6df5964f29c9e04b.avif)
 
 In this two-dimensional representation of a crystal lattice containing substitutional and interstitial impurities, vacancies, and line defects, a dashed line and arrows indicate the position of the line defect.
 
@@ -775,7 +775,7 @@ Inserting an extra plane of atoms into a crystal lattice produces an edge disloc
 
 Figure 12.16 Edge Dislocations
 
-![Figure 12.16 Edge Dislocations](/images/section_16/904abc68c3536fccd2d37a244a757705.jpg)
+![Figure 12.16 Edge Dislocations](/images/section_16/904abc68c3536fccd2d37a244a757705.avif)
 
 Shown are two examples of edge dislocations: (a) an edge dislocation in an ear of corn and (b) a three-dimensional representation of an edge dislocation in a solid, illustrating how an edge dislocation can be viewed as a simple line defect arising from the insertion of an extra set of atoms into the lattice. In both cases, the origin of the edge dislocation is indicated by the symbol $\bot\text{.}$
 
@@ -785,7 +785,7 @@ Deformation[^chem-32] occurs when a dislocation moves through a crystal. To illu
 
 Figure 12.17 The Role of Dislocation in the Motion of One Planar Object across Another
 
-![Figure 12.17 The Role of Dislocation in the Motion of One Planar Object across Another](/images/section_16/a821899b60fcf402799e1e940c3f1894.jpg)
+![Figure 12.17 The Role of Dislocation in the Motion of One Planar Object across Another](/images/section_16/a821899b60fcf402799e1e940c3f1894.avif)
 
 \(a\) Pushing a wrinkle across the rug results in a net movement of the rug with relatively little expenditure of energy because at any given time only a very small amount of the rug is not in contact with the floor. (b) A second intersecting wrinkle prevents movement of the first by "pinning" it.
 
@@ -797,7 +797,7 @@ If an interstitial impurity forms polar covalent bonds to the host atoms, the la
 
 Most materials are polycrystalline, which means they consist of many microscopic individual crystals called *grains* that are randomly oriented with respect to one another. The place where two grains intersect is called a grain boundary[^chem-34]. The movement of a deformation through a solid tends to stop at a grain boundary. Consequently, controlling the grain size in solids is critical for obtaining desirable mechanical properties; fine-grained materials are usually much stronger than coarse-grained ones.
 
-![Grain boundaries. As a polycrystalline material solidifies, grains with irregular shapes form. The interfaces between grains constitute grain boundaries. (Squares represent unit cells within grains.)](/images/section_16/83be5c32b2492e3c1e2be3a3eb139c87.jpg)
+![Grain boundaries. As a polycrystalline material solidifies, grains with irregular shapes form. The interfaces between grains constitute grain boundaries. (Squares represent unit cells within grains.)](/images/section_16/83be5c32b2492e3c1e2be3a3eb139c87.avif)
 
 **Grain boundaries.** As a polycrystalline material solidifies, grains with irregular shapes form. The interfaces between grains constitute grain boundaries. (Squares represent unit cells within grains.)
 
@@ -811,7 +811,7 @@ The compound NiTi, popularly known as "memory metal" or nitinol (*ni*ckel--*ti*t
 
 The high-temperature phase has the cubic cesium chloride structure, in which a Ti atom is embedded in the center of a cube of Ni atoms (or vice versa). The low-temperature phase has a related but kinked structure, in which one of the angles of the unit cell is no longer 90°. Bending an object made of the low-temperature (kinked) phase creates defects that change the pattern of kinks within the structure. If the object is heated to a temperature greater than about 50°C, the material undergoes a transition to the cubic high-temperature phase, causing the object to return to its original shape. The shape of the object above 50°C is controlled by a complex set of defects and dislocations that can be relaxed or changed only by the thermal motion of the atoms.
 
-![Memory metal. Flexon is a fatigue-resistant alloy of Ti and Ni that is used as a frame for glasses because of its durability and corrosion resistance.](/images/section_16/dc49f4b234c204dfd82598c4104d88cc.jpg)
+![Memory metal. Flexon is a fatigue-resistant alloy of Ti and Ni that is used as a frame for glasses because of its durability and corrosion resistance.](/images/section_16/dc49f4b234c204dfd82598c4104d88cc.avif)
 
 **Memory metal.** Flexon is a fatigue-resistant alloy of Ti and Ni that is used as a frame for glasses because of its durability and corrosion resistance.
 
@@ -851,13 +851,13 @@ The most straightforward variant is a substitutional impurity in which a cation 
 
 Virtually all the colored gems used in jewelry are due to substitutional impurities in simple oxide structures. For example, α-Al<sub>2</sub>O<sub>3</sub>, a hard white solid called *corundum* that is used as an abrasive in fine sandpaper, is the primary component, or *matrix*, of a wide variety of gems. Because many trivalent transition metal ions have ionic radii only a little larger than the radius of Al<sup>3+</sup> (ionic radius = 53.5 pm), they can replace Al<sup>3+</sup> in the octahedral holes of the oxide lattice. Substituting small amounts of Cr<sup>3+</sup> ions (ionic radius = 75 pm) for Al<sup>3+</sup> gives the deep red color of ruby, and a mixture of impurities (Fe<sup>2+</sup>, Fe<sup>3+</sup>, and Ti<sup>4+</sup>) gives the deep blue of sapphire. True amethyst contains small amounts of Fe<sup>3+</sup> in an SiO<sub>2</sub> (quartz) matrix. The same metal ion substituted into different mineral lattices can produce very different colors. For example, Fe<sup>3+</sup> ions are responsible for the yellow color of topaz and the violet color of amethyst. The distinct environments cause differences in *d* orbital energies, enabling the Fe<sup>3+</sup> ions to absorb light of different frequencies, a topic we describe in more detail in [Chapter 23 \"The \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23).
 
-![The same cation in different environments. An Fe 3+ substitutional impurity produces substances with strikingly different colors.](/images/section_16/bea32c573e04f108625db4120a90e178.jpg)
+![The same cation in different environments. An Fe 3+ substitutional impurity produces substances with strikingly different colors.](/images/section_16/bea32c573e04f108625db4120a90e178.avif)
 
 **The same cation in different environments.** An Fe<sup>3+</sup> substitutional impurity produces substances with strikingly different colors.
 
 Substitutional impurities are also observed in *molecular* crystals if the structure of the impurity is similar to the host, and they can have major effects on the properties of the crystal. Pure anthracene, for example, is an electrical conductor, but the transfer of electrons through the molecule is much slower if the anthracene crystal contains even very small amounts of tetracene despite their strong structural similarities.
 
-![Chemical illustration from Chapter 12: Solids](/images/section_16/19184ccd58767bb76d8e3c0f0db7c730.jpg)
+![Chemical illustration from Chapter 12: Solids](/images/section_16/19184ccd58767bb76d8e3c0f0db7c730.avif)
 
 If a cation or an anion is simply missing, leaving a vacant site in an ionic crystal, then for the crystal to be electrically neutral, there must be a corresponding vacancy of the ion with the opposite charge somewhere in the crystal. In compounds such as KCl, the charges are equal but opposite, so one anion vacancy is sufficient to compensate for each cation vacancy. In compounds such as CaCl<sub>2</sub>, however, *two* Cl<sup>−</sup> anion sites must be vacant to compensate for each missing Ca<sup>2+</sup> cation. These pairs (or sets) of vacancies are called Schottky defects[^chem-36] and are particularly common in simple alkali metal halides such as KCl (part (a) in [Figure 12.18 \"The Two Most Common Defects in Ionic Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s04-s03-f01)). Many microwave diodes, which are devices that allow a current to flow in a single direction, are composed of materials with Schottky defects.
 
@@ -865,7 +865,7 @@ If a cation or an anion is simply missing, leaving a vacant site in an ionic cry
 
 Figure 12.18 The Two Most Common Defects in Ionic Solids
 
-![Figure 12.18 The Two Most Common Defects in Ionic Solids](/images/section_16/aca1e1d7a3a93520612603f58533ae52.jpg)
+![Figure 12.18 The Two Most Common Defects in Ionic Solids](/images/section_16/aca1e1d7a3a93520612603f58533ae52.avif)
 
 \(a\) A Schottky defect in KCl shows the missing cation/anion pair. (b) A Frenkel defect in AgI shows a misplaced Ag<sup>+</sup> cation.
 
@@ -1053,7 +1053,7 @@ The **lattice energy**, the energy required to separate 1 mol of a crystalline i
 
 Molecular solids[^chem-41] consist of atoms or molecules held to each other by dipole--dipole interactions, London dispersion forces, or hydrogen bonds, or any combination of these, which were discussed in [Chapter 11 \"Liquids\"](/chapters/ch-11-liquids.md#src-averill-1-0-ch11). The arrangement of the molecules in solid benzene is as follows:
 
-![The structure of solid benzene. In solid benzene, the molecules are not arranged with their planes parallel to one another but at 90° angles.](/images/section_16/3696995f821f483b82652db29353cdd6.jpg)
+![The structure of solid benzene. In solid benzene, the molecules are not arranged with their planes parallel to one another but at 90° angles.](/images/section_16/3696995f821f483b82652db29353cdd6.avif)
 
 **The structure of solid benzene.** In solid benzene, the molecules are not arranged with their planes parallel to one another but at 90° angles.
 
@@ -1061,7 +1061,7 @@ Because the intermolecular interactions in a molecular solid are relatively weak
 
 Self-healing rubber is an example of a molecular solid with the potential for significant commercial applications. The material can stretch, but when snapped into pieces it can bond back together again through reestablishment of its hydrogen-bonding network without showing any sign of weakness. Among other applications, it is being studied for its use in adhesives and bicycle tires that will self-heal.
 
-![Toluene and m -xylene. The methyl groups attached to the phenyl ring in toluene and m -xylene prevent the rings from packing together as in solid benzene.](/images/section_16/4f98981acf6c6242df4c91145191f68b.jpg)
+![Toluene and m -xylene. The methyl groups attached to the phenyl ring in toluene and m -xylene prevent the rings from packing together as in solid benzene.](/images/section_16/4f98981acf6c6242df4c91145191f68b.avif)
 
 **Toluene and *m*-xylene.** The methyl groups attached to the phenyl ring in toluene and *m*-xylene prevent the rings from packing together as in solid benzene.
 
@@ -1073,7 +1073,7 @@ Covalent solids[^chem-42] are formed by networks or chains of atoms or molecules
 
 Figure 12.19 The Structures of Diamond and Graphite
 
-![Figure 12.19 The Structures of Diamond and Graphite](/images/section_16/a815dce344e259b59ab4ffbb61c2f476.jpg)
+![Figure 12.19 The Structures of Diamond and Graphite](/images/section_16/a815dce344e259b59ab4ffbb61c2f476.avif)
 
 \(a\) Diamond consists of *sp*<sup>3</sup> hybridized carbon atoms, each bonded to four other carbon atoms. The tetrahedral array forms a giant network in which carbon atoms form six-membered rings. (b) These side (left) and top (right) views of the graphite structure show the layers of fused six-membered rings and the arrangement of atoms in alternate layers of graphite. The rings in alternate layers are staggered, such that every other carbon atom in one layer lies directly under (and above) the center of a six-membered ring in an adjacent layer.
 
@@ -1129,7 +1129,7 @@ A somewhat oversimplified way to describe the bonding in a metallic crystal is t
 
 Figure 12.20 The Electron-Sea Model of Bonding in Metals
 
-![Figure 12.20 The Electron-Sea Model of Bonding in Metals](/images/section_16/94d3d9c54b178fd573109542172cc1c7.jpg)
+![Figure 12.20 The Electron-Sea Model of Bonding in Metals](/images/section_16/94d3d9c54b178fd573109542172cc1c7.avif)
 
 Fixed, positively charged metal nuclei from group 1 (a) or group 2 (b) are surrounded by a "sea" of mobile valence electrons. Because a group 2 metal has twice the number of valence electrons as a group 1 metal, it should have a higher melting point.
 
@@ -1344,7 +1344,7 @@ If the distance between the metal atoms is short enough for the orbitals to inte
 
 Figure 12.21 The Molecular Orbital Energy-Level Diagram for a Linear Arrangement of *n* Atoms, Each of Which Contains a Singly Occupied *s* Orbital
 
-![Figure 12.21 The Molecular Orbital Energy-Level Diagram for a Linear Arrangement of n Atoms, Each of Which Contains a Singly Occupied s Orbital](/images/section_16/e780a3ac7cfd8d5de73ef229e53efbbd.jpg)
+![Figure 12.21 The Molecular Orbital Energy-Level Diagram for a Linear Arrangement of n Atoms, Each of Which Contains a Singly Occupied s Orbital](/images/section_16/e780a3ac7cfd8d5de73ef229e53efbbd.avif)
 
 This is the same diagram as [Figure 9.35 \"Bonding in Ozone\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s04-s02-f01), with the addition of the far right-hand portion, corresponding to *n* = 30 and *n* = ∞. As *n* becomes very large, the energy separation between adjacent levels becomes so small that a single continuous band of allowed energy levels results. The lowest-energy molecular orbital corresponds to positive overlap between all the atomic orbitals to give a totally bonding combination, whereas the highest-energy molecular orbital contains a node between each pair of atoms and is thus totally antibonding.
 
@@ -1364,7 +1364,7 @@ Because the 1*s*, 2*s*, and 2*p* orbitals of a period 3 atom are filled core lev
 
 Figure 12.22 The Band Structures of the Period 3 Metals Na, Mg, and Al
 
-![Figure 12.22 The Band Structures of the Period 3 Metals Na, Mg, and Al](/images/section_16/eb9cc28b284746002043ce6a56fd8a1c.jpg)
+![Figure 12.22 The Band Structures of the Period 3 Metals Na, Mg, and Al](/images/section_16/eb9cc28b284746002043ce6a56fd8a1c.avif)
 
 The 3*s* and 3*p* valence bands overlap in energy to form a continuous set of energy levels that can hold a maximum of eight electrons per atom.
 
@@ -1392,7 +1392,7 @@ In contrast to metals, electrical insulators[^chem-55] are materials that conduc
 
 Figure 12.23 Energy-Band Diagrams for Diamond, Silicon, and Germanium
 
-![Figure 12.23 Energy-Band Diagrams for Diamond, Silicon, and Germanium](/images/section_16/054f8da5dfc1c6235f4e032a9b9b9851.jpg)
+![Figure 12.23 Energy-Band Diagrams for Diamond, Silicon, and Germanium](/images/section_16/054f8da5dfc1c6235f4e032a9b9b9851.avif)
 
 The band gap gets smaller from C to Ge.
 
@@ -1411,13 +1411,13 @@ Consequently, Si is a much better electrical conductor than diamond, and Ge is e
 
 Figure 12.24 A Logarithmic Scale Illustrating the Enormous Range of Electrical Conductivities of Solids
 
-![Figure 12.24 A Logarithmic Scale Illustrating the Enormous Range of Electrical Conductivities of Solids](/images/section_16/ad0eb893261ec6966c7201f636d72bdd.jpg)
+![Figure 12.24 A Logarithmic Scale Illustrating the Enormous Range of Electrical Conductivities of Solids](/images/section_16/ad0eb893261ec6966c7201f636d72bdd.avif)
 
 (src-averill-1-0-ch12-s06-s04-f02)=
 
 Figure 12.25 A Comparison of the Key Features of the Band Structures of Metals, Semiconductors, and Insulators
 
-![Figure 12.25 A Comparison of the Key Features of the Band Structures of Metals, Semiconductors, and Insulators](/images/section_16/fa16422f21491587fc2633abe061c723.jpg)
+![Figure 12.25 A Comparison of the Key Features of the Band Structures of Metals, Semiconductors, and Insulators](/images/section_16/fa16422f21491587fc2633abe061c723.avif)
 
 Metallic behavior can arise either from the presence of a single partially filled band or from two overlapping bands (one full and one empty).
 
@@ -1429,7 +1429,7 @@ Because thermal energy can excite electrons across the band gap in a semiconduct
 
 Figure 12.26 The Temperature Dependence of the Electrical Conductivity of a Metal versus a Semiconductor
 
-![Figure 12.26 The Temperature Dependence of the Electrical Conductivity of a Metal versus a Semiconductor](/images/section_16/01fc46a6c22f2b3ef9915d1bc4ff6e18.jpg)
+![Figure 12.26 The Temperature Dependence of the Electrical Conductivity of a Metal versus a Semiconductor](/images/section_16/01fc46a6c22f2b3ef9915d1bc4ff6e18.avif)
 
 The conductivity of the metal (tungsten) decreases relatively slowly with increasing temperature, whereas the conductivity of the semiconductor (silicon) increases much more rapidly.
 
@@ -1447,7 +1447,7 @@ Doping[^chem-58] is a process used to tune the electrical properties of commerci
 
 Figure 12.27 Structures and Band Diagrams of *n*-Type and *p*-Type Semiconductors
 
-![Figure 12.27 Structures and Band Diagrams of n -Type and p -Type Semiconductors](/images/section_16/6520efadc9fafd08d3043572e61e9765.jpg)
+![Figure 12.27 Structures and Band Diagrams of n -Type and p -Type Semiconductors](/images/section_16/6520efadc9fafd08d3043572e61e9765.avif)
 
 \(a\) Doping silicon with a group 15 element results in a new *filled* level between the valence and conduction bands of the host. (b) Doping silicon with a group 13 element results in a new *empty* level between the valence and conduction bands of the host. In both cases, the effective band gap is substantially decreased, and the electrical conductivity at a given temperature increases dramatically.
 
@@ -1467,7 +1467,7 @@ Because silicon does not stand up well to temperatures above approximately 100°
 
 A crystalline solid has the following band structure, with the purple areas representing regions occupied by electrons. The lower band is completely occupied by electrons, and the upper level is about one-third filled with electrons.
 
-![Chemical illustration from Chapter 12: Solids](/images/section_16/68406adeb8bebb3359a7001b8c744d84.jpg)
+![Chemical illustration from Chapter 12: Solids](/images/section_16/68406adeb8bebb3359a7001b8c744d84.avif)
 
 1.  Predict the electrical properties of this solid.
 2.  What would happen to the electrical properties if all of the electrons were removed from the upper band? Would you use a chemical oxidant or reductant to effect this change?
@@ -1495,7 +1495,7 @@ Exercise
 
 A substance has the following band structure, in which the lower band is half-filled with electrons (purple area) and the upper band is empty.
 
-![Chemical illustration from Chapter 12: Solids](/images/section_16/bc5f5ac4a6f641606fb09af01819f581.jpg)
+![Chemical illustration from Chapter 12: Solids](/images/section_16/bc5f5ac4a6f641606fb09af01819f581.avif)
 
 1.  Predict the electrical properties of the solid.
 2.  What would happen to the electrical properties if all of the electrons were removed from the lower band? Would you use a chemical oxidant or reductant to effect this change?
@@ -1583,7 +1583,7 @@ In 1911, Onnes discovered that at about 4 K, the resistivity of metallic mercury
 
 Figure 12.28 The Temperature Dependence of the Electrical Resistivity of a Normal Metal and a Superconductor
 
-![Figure 12.28 The Temperature Dependence of the Electrical Resistivity of a Normal Metal and a Superconductor](/images/section_16/da2cef0da1881901e46de69b6b22de01.jpg)
+![Figure 12.28 The Temperature Dependence of the Electrical Resistivity of a Normal Metal and a Superconductor](/images/section_16/da2cef0da1881901e46de69b6b22de01.avif)
 
 The superconducting transition temperature (*T*<sub>c</sub>) is the temperature at which the resistivity of a superconductor drops to zero.
 
@@ -1591,7 +1591,7 @@ The superconducting transition temperature (*T*<sub>c</sub>) is the temperature 
 
 Figure 12.29 The Meissner Effect
 
-![Figure 12.29 The Meissner Effect](/images/section_16/a225a02d77985b9d4a15140ba1bf64fb.jpg)
+![Figure 12.29 The Meissner Effect](/images/section_16/a225a02d77985b9d4a15140ba1bf64fb.avif)
 
 \(a\) Below its *T*<sub>c</sub>, a superconductor completely expels magnetic lines of force from its interior. (b) In magnetic levitation, a small magnet "floats" over a disk of a high-temperature superconducting material (YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−*x*</sub>) cooled in liquid nitrogen.
 
@@ -1623,7 +1623,7 @@ As shown in [Figure 12.30 \"The Relationship of the Structure of a Superconducto
 
 Figure 12.30 The Relationship of the Structure of a Superconductor Consisting of Y-Ba-Cu-O to a Simple Perovskite Structure
 
-![Figure 12.30 The Relationship of the Structure of a Superconductor Consisting of Y-Ba-Cu-O to a Simple Perovskite Structure](/images/section_16/325d7dea6e61fe0624b90f1b825079ec.jpg)
+![Figure 12.30 The Relationship of the Structure of a Superconductor Consisting of Y-Ba-Cu-O to a Simple Perovskite Structure](/images/section_16/325d7dea6e61fe0624b90f1b825079ec.avif)
 
 \(a\) Stacking three unit cells of the Ca-centered CaTiO<sub>3</sub> perovskite structure (part (b) in [Figure 12.12 \"The Perovskite Structure of CaTiO\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s03-s01-f05)) together with (b) replacement of all Ti atoms by Cu, replacement of Ca in the top and bottom cubes by Ba, and replacement of Ca in the central cube by Y gives a YBa<sub>2</sub>Cu<sub>3</sub>O<sub>9</sub> stoichiometry. (c) The removal of two oxygen atoms per unit cell gives the nominal YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7</sub> stoichiometry of the superconducting material.
 
@@ -1727,7 +1727,7 @@ Most of the solids discussed so far have been molecules or ions with low molecul
 
 Figure 12.31 Polymer Formation
 
-![Figure 12.31 Polymer Formation](/images/section_16/3087a92a0fd6133f7f44bbc87d3d26b2.jpg)
+![Figure 12.31 Polymer Formation](/images/section_16/3087a92a0fd6133f7f44bbc87d3d26b2.avif)
 
 During a polymerization reaction, a large number of monomers become connected by covalent bonds to form a single long molecule, a polymer.
 
@@ -1741,11 +1741,11 @@ Polymers are formed via condensation or addition reactions.
 
 Polymers that occur naturally are crucial components of all organisms and form the fabric of our lives. Hair, silk, skin, feathers, muscle, and connective tissue are all primarily composed of proteins, the most familiar kind of naturally occurring, or biological, polymer. The monomers of many biological polymers are the amino acids introduced in [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05), [Section 5.4 \"Thermochemistry and Nutrition\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s04), each called an *amino acid residue*. The residues are linked together by amide bonds, also called peptide bonds, via a condensation reaction where H<sub>2</sub>O is eliminated:
 
-![Chemical illustration from Chapter 12: Solids](/images/section_16/c4122dec050f4f83cbccda759bf15c5f.jpg)
+![Chemical illustration from Chapter 12: Solids](/images/section_16/c4122dec050f4f83cbccda759bf15c5f.avif)
 
 In the above equation, R represents an alkyl or aryl group, or hydrogen, depending on the amino acid. We write the structural formula of the product with the free amino group on the left (the *N-terminus*) and the free carboxylate group on the right (the *C-terminus*). For example, the structural formula for the product formed from the amino acids glycine and valine (glycyl-valine) is as follows:
 
-![Chemical illustration from Chapter 12: Solids](/images/section_16/bb0257a5a1e0b4c105e709f0a0f92b1c.jpg)
+![Chemical illustration from Chapter 12: Solids](/images/section_16/bb0257a5a1e0b4c105e709f0a0f92b1c.avif)
 
 The most important difference between synthetic and naturally occurring polymers is that the former usually contain very few different monomers, whereas biological polymers can have as many as 20 different kinds of amino acid residues arranged in many different orders. Chains with less than about 50 amino acid residues are called peptides[^chem-72], whereas those with more than about 50 amino acid residues are called proteins[^chem-73]. Many proteins are enzymes[^chem-74], which are catalysts that increase the rate of a biological reaction.
 
@@ -1767,11 +1767,11 @@ Probably the best-known example of a synthetic polymer is *nylon* ([Figure 12.32
 
 Figure 12.32 The Synthesis of Nylon
 
-![Figure 12.32 The Synthesis of Nylon](/images/section_16/280200d3d5c5d6c64135f1c416c4751c.jpg)
+![Figure 12.32 The Synthesis of Nylon](/images/section_16/280200d3d5c5d6c64135f1c416c4751c.avif)
 
 Nylon is a synthetic condensation polymer created by the reaction of a dicarboxylic acid and a diamine to form amide bonds and water.
 
-![A fiberglass mat (left) and a Kevlar vest (right).](/images/section_16/2f783d00f53963a828e9f3507518ebac.jpg)
+![A fiberglass mat (left) and a Kevlar vest (right).](/images/section_16/2f783d00f53963a828e9f3507518ebac.avif)
 
 **A fiberglass mat (left) and a Kevlar vest (right).**
 
@@ -1882,7 +1882,7 @@ All modern ceramics are hard, lightweight, and stable at very high temperatures.
 
 Figure 12.33 Sintering
 
-![Figure 12.33 Sintering](/images/section_16/42fbb119a549d5ed10183b3c094fad9c.jpg)
+![Figure 12.33 Sintering](/images/section_16/42fbb119a549d5ed10183b3c094fad9c.avif)
 
 These photos show the effects of sintering magnesium oxide grains: (a) the microstructure before sintering; (b) the microstructure of the ceramic after sintering for two hours at 1250°C; and (c) the microstructure after sintering for two hours at 1450°C. During the sintering process, the grains fuse, forming a dense and strong material.
 
@@ -1934,7 +1934,7 @@ Three distinct types of composite material are generally recognized, distinguish
 
 Figure 12.34 Some Possible Arrangements of Fibers in Fiber-Reinforced Composite Materials
 
-![Figure 12.34 Some Possible Arrangements of Fibers in Fiber-Reinforced Composite Materials](/images/section_16/8882fbc6dd149b00fd526c4bca61c2a7.jpg)
+![Figure 12.34 Some Possible Arrangements of Fibers in Fiber-Reinforced Composite Materials](/images/section_16/8882fbc6dd149b00fd526c4bca61c2a7.avif)
 
 The arrangements shown range from discontinuous and randomly oriented to continuous and aligned. The fibers limit the growth of cracks by pinning defects within the matrix.
 
@@ -2036,14 +2036,14 @@ In designing a new generation of space shuttle, National Aeronautics and Space A
 
 7.  ♦ The carbon--carbon bond distances in polyacetylene (--CH=CH--)<sub>*n*</sub> alternate between short and long, resulting in the following band structure:
 
-    ![Chemical illustration from Chapter 12: Solids](/images/section_16/b5e9bcf92f657c27e473c6f177026fc8.jpg)
+    ![Chemical illustration from Chapter 12: Solids](/images/section_16/b5e9bcf92f657c27e473c6f177026fc8.avif)
 
     1.  Is polyacetylene a metal, a semiconductor, or an insulator?
     2.  Based on its band structure, how would treating polyacetylene with a potent oxidant affect its electrical conductivity? What would be the effect of treating polyacetylene with small amounts of a powerful reductant? Explain your answers.
 
 8.  Enkephalins are pentapeptides, short biopolymers that are synthesized by humans to control pain. Enkephalins bind to certain receptors in brain cells, which are also known to bind morphine and heroin. One enkephalin has the structure tyrosine--glycine--glycine--phenylalanine--methionine. Draw its structure.
 
-    ![Chemical illustration from Chapter 12: Solids](/images/section_16/cc8491ee4eb6938db43276ce3244a365.jpg)
+    ![Chemical illustration from Chapter 12: Solids](/images/section_16/cc8491ee4eb6938db43276ce3244a365.avif)
 
 9.  A polymerization reaction is used to synthesize Saran, a flexible material used in packaging film and seat covers. The monomeric unit for Saran is 1,1-dichloroethylene (CH<sub>2</sub>=CCl<sub>2</sub>), also known as vinylidene chloride. Draw a reasonable structure for the polymer. Why do pieces of Saran "cling" to one another when they are brought in contact?
 

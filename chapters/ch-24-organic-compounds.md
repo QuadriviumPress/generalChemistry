@@ -6,7 +6,7 @@
 
 In [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), you were introduced to the major classes of *organic compounds*, covalent compounds composed primarily of carbon and hydrogen. Organic substances have been used throughout this text to illustrate the differences between ionic and covalent bonding and to demonstrate the intimate connection between the structures of compounds and their chemical reactivity. You learned, for example, that even though NaOH and alcohols (ROH) both have OH in their formula, NaOH is an ionic compound that dissociates completely in water to produce a basic solution containing Na<sup>+</sup> and OH<sup>−</sup> ions, whereas alcohols are covalent compounds that do not dissociate in water and instead form neutral aqueous solutions. You also learned that an amine (RNH<sub>2</sub>), with its lone pairs of electrons, is a base, whereas a carboxylic acid (RCO<sub>2</sub>H), with its dissociable proton, is an acid. (For more information on acids and bases, see [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), [Section 2.5 \"Acids and Bases\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s05).)
 
-![The structure of a solid with a hybrid metal-organic framework. Organic and inorganic groups of the proper structure can be used to synthesize solids with very large pores (central sphere) that can accommodate a variety of small molecules. The rigid benzene rings are used as "props" to hold the metal units (carboxylate-bridged copper dimers) apart.](/images/section_28/1f8b8e628ecb94e02532802d5a2b0829.jpg)
+![The structure of a solid with a hybrid metal-organic framework. Organic and inorganic groups of the proper structure can be used to synthesize solids with very large pores (central sphere) that can accommodate a variety of small molecules. The rigid benzene rings are used as "props" to hold the metal units (carboxylate-bridged copper dimers) apart.](/images/section_28/1f8b8e628ecb94e02532802d5a2b0829.avif)
 
 **The structure of a solid with a hybrid metal-organic framework.** Organic and inorganic groups of the proper structure can be used to synthesize solids with very large pores (central sphere) that can accommodate a variety of small molecules. The rigid benzene rings are used as "props" to hold the metal units (carboxylate-bridged copper dimers) apart. Such solids have potential applications in hydrogen storage for use in fuel cells or automobiles.
 
@@ -26,13 +26,13 @@ In [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecu
 
 Figure 24.1 Major Classes of Organic Compounds
 
-![Figure 24.1 Major Classes of Organic Compounds](/images/section_28/d094ed949b665cc3a7bcc6fa077ae241.jpg)
+![Figure 24.1 Major Classes of Organic Compounds](/images/section_28/d094ed949b665cc3a7bcc6fa077ae241.avif)
 
 The first family listed in [Figure 24.1 \"Major Classes of Organic Compounds\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s01-f01) is the hydrocarbons. These include alkanes, with the general molecular formula C<sub>*n*</sub>H<sub>2*n*+2</sub> where *n* is an integer; alkenes, represented by C<sub>*n*</sub>H<sub>2*n*</sub>; alkynes, represented by C<sub>*n*</sub>H<sub>2*n*−2</sub>; and arenes. Halogen-substituted alkanes, alkenes, and arenes form a second major family of organic compounds, which include the alkyl halides and the aryl halides. Oxygen-containing organic compounds, a third family, may be divided into two main types: those that contain at least one C--O bond, which include alcohols, phenols (derivatives of benzene), and ethers, and those that contain a carbonyl group (C=O), which include aldehydes, ketones, and carboxylic acids. Carboxylic acid derivatives, the fourth family listed, are compounds in which the OH of the --CO<sub>2</sub>H functional group is replaced by either an alkoxy (--OR) group, producing an ester, or by an amido (--NRR′, where R and R′ can be H and/or alkyl groups), forming an amide. Nitrogen-containing organic compounds, the fifth family, include amines; nitriles, which have a C≡N bond; and nitro compounds, which contain the --NO<sub>2</sub> group.
 
 As you learned in [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), [Section 2.4 \"Naming Covalent Compounds\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s04), the systematic nomenclature of organic compounds indicates the positions of substituents using the lowest numbers possible to identify their locations in the carbon chain of the parent compound. If two compounds have the same systematic name, then they are the same compound. Although systematic names are preferred because they are unambiguous, many organic compounds are known by their common names rather than their systematic names. Common nomenclature uses the prefix *form*---for a compound that contains no carbons other than those in the functional group, and *acet*---for those that have one carbon atom in addition \[two in the case of acetone, (CH<sub>3</sub>)<sub>2</sub>C=O\]. Thus methanal and ethanal, respectively, are the systematic names for formaldehyde and acetaldehyde.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/03187457219ac06047813b11f4bbcae0.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/03187457219ac06047813b11f4bbcae0.avif)
 
 Recall that in the systematic nomenclature of aromatic compounds, the positions of groups attached to the aromatic ring are indicated by numbers, starting with 1 and proceeding around the ring in the direction that produces the lowest possible numbers. For example, the position of the first CH<sub>3</sub> group in dimethyl benzene is indicated with a 1, but the second CH<sub>3</sub> group, which can be placed in any one of three positions, produces 1,2-dimethylbenzene, 1,3-dimethylbenzene, or 1,4-dimethylbenzene ([Figure 24.2 \"Common Nomenclature for Aromatic Ring Substitutions\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s01-f02)). In common nomenclature, in contrast, the prefixes *ortho*-, *meta*-, and *para*- are used to describe the relative positions of groups attached to an aromatic ring. If the CH<sub>3</sub> groups in dimethylbenzene, whose common name is xylene, are adjacent to each other, the compound is commonly called *ortho*-xylene, abbreviated *o*-xylene. If they are across from each other on the ring, the compound is commonly called *para*-xylene or *p*-xylene. When the arrangement is intermediate between those of *ortho*- and *para*- compounds, the name is *meta*-xylene or *m*-xylene.
 
@@ -40,7 +40,7 @@ Recall that in the systematic nomenclature of aromatic compounds, the positions 
 
 Figure 24.2 Common Nomenclature for Aromatic Ring Substitutions
 
-![Figure 24.2 Common Nomenclature for Aromatic Ring Substitutions](/images/section_28/a81e09bce128c24cff352c247393a383.jpg)
+![Figure 24.2 Common Nomenclature for Aromatic Ring Substitutions](/images/section_28/a81e09bce128c24cff352c247393a383.avif)
 
 We begin our discussion of the structure and reactivity of organic compounds by exploring structural variations in the simple saturated hydrocarbons known as alkanes. These compounds serve as the scaffolding to which the various functional groups are most often attached.
 
@@ -88,7 +88,7 @@ Conformational isomers differ in their three-dimensional structure due to rotati
 
 Figure 24.3 Carbon--Carbon Bonding in Alkanes
 
-![Figure 24.3 Carbon--Carbon Bonding in Alkanes](/images/section_28/258be47d749353d519d7e578b564e9d5.jpg)
+![Figure 24.3 Carbon--Carbon Bonding in Alkanes](/images/section_28/258be47d749353d519d7e578b564e9d5.avif)
 
 Overlapping *sp*<sup>3</sup> hybrid orbitals on adjacent carbon atoms form a cylindrically symmetrical σ bond. Because rotation about the bond does not affect the overlap of the bonding orbitals, there is no electronic energy barrier to rotation.
 
@@ -98,7 +98,7 @@ The simplest alkane to have a conformational isomer is ethane. Differences betwe
 
 Figure 24.4 Eclipsed and Staggered Conformations of Ethane
 
-![Figure 24.4 Eclipsed and Staggered Conformations of Ethane](/images/section_28/09ab5963da71176f143103e28aa51e59.jpg)
+![Figure 24.4 Eclipsed and Staggered Conformations of Ethane](/images/section_28/09ab5963da71176f143103e28aa51e59.avif)
 
 \(a\) In a Newman projection, the molecule is viewed along a C--C axis. The carbon in front is represented as a vertex, whereas the carbon that is bonded to it is represented as a circle. In ethane, the C--H bonds to each carbon are positioned at 120° from each other. In the fully eclipsed conformation, the C--H bonds on adjacent carbon atoms are parallel and lie in the same plane. In the staggered conformation, the hydrogen atoms are positioned as far apart as possible. (b) The eclipsed conformation is 12.6 kJ/mol higher in energy than the staggered conformation because of electrostatic repulsion between the hydrogen atoms. An infinite number of conformations of intermediate energy exist between the two extremes.
 
@@ -110,7 +110,7 @@ Longer-chain alkanes can also be represented by Newman projections. In more comp
 
 Figure 24.5 Potential Energy Plot and Newman Projections of Eclipsed and Staggered Conformations of *n*-Butane
 
-![Figure 24.5 Potential Energy Plot and Newman Projections of Eclipsed and Staggered Conformations of n -Butane](/images/section_28/02d0dc11556d1fa83096b51487111459.jpg)
+![Figure 24.5 Potential Energy Plot and Newman Projections of Eclipsed and Staggered Conformations of n -Butane](/images/section_28/02d0dc11556d1fa83096b51487111459.avif)
 
 In these projections, the molecule is viewed along the C2--C3 axis. The least stable structure is the eclipsed conformation in which the two methyl groups (C1 and C4) are adjacent to each other. The most stable structure is the staggered conformation in which the methyl groups are as far apart as possible. Because the substituents on each central carbon atom are not all the same, a 120° rotation about the C2--C3 bond generates energetically nonequivalent eclipsed and staggered conformations.
 
@@ -138,7 +138,7 @@ Draw Newman projections showing the staggered and eclipsed conformations of 1,1,
 
 **C** We then attach the H and Cl atoms to the carbon atoms in each conformation as shown.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7ba6db0101ebd98317f3353564b2b442.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7ba6db0101ebd98317f3353564b2b442.avif)
 
 Exercise
 
@@ -146,17 +146,17 @@ Draw Newman projections to illustrate the staggered and eclipsed conformations o
 
 **Answer:**
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/72b7afd47f74cdf5fd4944c11af3b3c9.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/72b7afd47f74cdf5fd4944c11af3b3c9.avif)
 
 ### Structural Isomers
 
 Unlike conformational isomers, which do not differ in connectivity, structural isomers[^chem-3] differ in connectivity, as illustrated here for 1-propanol and 2-propanol. (For more information on structural isomers, see [Chapter 23 \"The \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23), [Section 23.4 \"Coordination Compounds\"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23-s04).) Although these two alcohols have the same molecular formula (C<sub>3</sub>H<sub>8</sub>O), the position of the --OH group differs, which leads to differences in their physical and chemical properties.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/873cac9a3fed64182671c76cf59ceaca.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/873cac9a3fed64182671c76cf59ceaca.avif)
 
 In the conversion of one structural isomer to another, *at least one bond must be broken and reformed at a different position in the molecule*. Consider, for example, the following five structures represented by the formula C<sub>5</sub>H<sub>12</sub>:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/93025d394921a7466b995070376f68de.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/93025d394921a7466b995070376f68de.avif)
 
 Of these structures, (a) and (d) represent the same compound, as do (b) and (c). No bonds have been broken and reformed; the molecules are simply rotated about a 180° vertical axis. Only three---*n*-pentane (a) and (d), 2-methylbutane (b) and (c), and 2,2-dimethylpropane (e)---are structural isomers. Because no bonds are broken in going from (a) to (d) or from (b) to (c), these alternative representations are not structural isomers. The three structural isomers---either (a) or (d), either (b) or (c), and (e)---have distinct physical and chemical properties.
 
@@ -188,15 +188,15 @@ Draw all the structural isomers of C<sub>6</sub>H<sub>14</sub>.
 
 **B** Removing a methyl group from one end and reattaching it to adjacent carbons while substituting hydrogen in its place give two other structures:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/08b7f28cd21939dc02314b44429ad19c.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/08b7f28cd21939dc02314b44429ad19c.avif)
 
 **C** To obtain yet another structural isomer, move two methyl groups to create a molecule with two branches:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/aba0abdafd1b347c319a76fe47ecec08.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/aba0abdafd1b347c319a76fe47ecec08.avif)
 
 We create one more structural isomer by attaching two methyl groups to the same carbon atom:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a329d94529db7f6faccb330a8d17906a.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a329d94529db7f6faccb330a8d17906a.avif)
 
 Thus there are four structural isomers of C<sub>6</sub>H<sub>14</sub>.
 
@@ -206,7 +206,7 @@ Draw all the structural isomers of C<sub>4</sub>H<sub>9</sub>Cl.
 
 **Answer:**
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7efa1b40fed12e047eb972c2b7cc4388.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7efa1b40fed12e047eb972c2b7cc4388.avif)
 
 (src-averill-1-0-ch24-s02-s03)=
 
@@ -226,7 +226,7 @@ Stereoisomers have the same connectivity but different arrangements of atoms in 
 
 Figure 24.6 Chiral and Achiral Objects
 
-![Figure 24.6 Chiral and Achiral Objects](/images/section_28/122a3121b7268f235234e7a9091fc4ea.jpg)
+![Figure 24.6 Chiral and Achiral Objects](/images/section_28/122a3121b7268f235234e7a9091fc4ea.avif)
 
 \(a\) Objects that are nonsuperimposable mirror images of each other are chiral, such as the left and the right hand. (b) The unmarked flask is achiral because it can be superimposed on its mirror image.
 
@@ -236,11 +236,11 @@ Most chiral organic molecules have at least one carbon atom that is bonded to fo
 
 Figure 24.7 Comparison of Chiral and Achiral Molecules
 
-![Figure 24.7 Comparison of Chiral and Achiral Molecules](/images/section_28/8db206d9deaa4b1b4b4af6260048d343.jpg)
+![Figure 24.7 Comparison of Chiral and Achiral Molecules](/images/section_28/8db206d9deaa4b1b4b4af6260048d343.avif)
 
 \(a\) Bromochlorofluoromethane is a chiral molecule whose stereocenter is designated with an asterisk. Rotation of its mirror image does not generate the original structure. To superimpose the mirror images, bonds must be broken and reformed. (b) In contrast, dichlorofluoromethane and its mirror image can be rotated so they are superimposable.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7852b3ea9dfafc37a8b8af34bb0cc324.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7852b3ea9dfafc37a8b8af34bb0cc324.avif)
 
 ### Example 3
 
@@ -261,19 +261,19 @@ Draw the unsubstituted compound corresponding to the systematic name given. Then
 
 1.  The name tells us that this compound contains a five-carbon ring with two methyl groups attached. The 1,3 notation means that the methyl groups are not adjacent in the five-membered ring:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/699ab1fc223f914bd8ed3af930b33fee.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/699ab1fc223f914bd8ed3af930b33fee.avif)
 
     Placing the methyl substituents on the same side of the ring gives the *cis* isomer, whereas placing them on opposite sides of the ring gives the *trans* isomer:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/85b1f4687c0bfdad62d5ac898070631f.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/85b1f4687c0bfdad62d5ac898070631f.avif)
 
 2.  The compound 3-hexene can exist as a *cis* or *trans* isomer:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2a5a8143f1336519a1717940a30eefe9.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2a5a8143f1336519a1717940a30eefe9.avif)
 
     Replacing the hydrogen atoms on the third and fourth carbons by chlorine does not change the overall structures of the isomers:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/836509adb0cb220a3b1c42f3e8219001.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/836509adb0cb220a3b1c42f3e8219001.avif)
 
 Exercise
 
@@ -284,17 +284,17 @@ Draw the *cis* and *trans* isomers of each compound.
 
 **Answer:**
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/30a8a34fa83336cf1fd5ddbc95772e12.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/902e93bf23f2b440ad1d7083af17d422.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/30a8a34fa83336cf1fd5ddbc95772e12.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/902e93bf23f2b440ad1d7083af17d422.avif)
 
 ### Example 4
 
 Which of these compounds exist as at least one pair of enantiomers?
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a9be6809623f6de68de4a98582dc8359.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/19ec23a86f7ed1c82592d51ef7204797.jpg)
-3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/ee69ac4256e13817b9d10d825ef82374.jpg)
-4.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5c17b066bba024fc817182755d8c0df4.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a9be6809623f6de68de4a98582dc8359.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/19ec23a86f7ed1c82592d51ef7204797.avif)
+3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/ee69ac4256e13817b9d10d825ef82374.avif)
+4.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5c17b066bba024fc817182755d8c0df4.avif)
 
 **Given:** organic compounds
 
@@ -315,10 +315,10 @@ Exercise
 
 Which of these compounds have at least one pair of enantiomers?
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/25972b4e2df29887a68f4cf998280b5c.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/548164bed2e3b19dc126bcbb6703c2bb.jpg)
-3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/cad897a0869cb9b319e2cb8b02dd399a.jpg)
-4.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/22f5d39f539f32c11224b06f0ee5f5ed.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/25972b4e2df29887a68f4cf998280b5c.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/548164bed2e3b19dc126bcbb6703c2bb.avif)
+3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/cad897a0869cb9b319e2cb8b02dd399a.avif)
+4.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/22f5d39f539f32c11224b06f0ee5f5ed.avif)
 
 **Answer:**
 
@@ -332,7 +332,7 @@ Although enantiomers have identical densities, melting and boiling points, color
 
 Figure 24.8 Detecting the Optical Activity of Chiral Substances
 
-![Figure 24.8 Detecting the Optical Activity of Chiral Substances](/images/section_28/a337ad5ab915a2785a17ae18073a40a9.jpg)
+![Figure 24.8 Detecting the Optical Activity of Chiral Substances](/images/section_28/a337ad5ab915a2785a17ae18073a40a9.avif)
 
 When polarized light is passed through a solution that contains an achiral compound, there is no net rotation of the plane of polarization of the light. In contrast, when polarized light is passed through a solution that contains one enantiomer of a chiral compound, as shown here, the light is rotated either clockwise \[*dextrorotatory*, (+) enantiomer\] or counterclockwise \[*levorotatory*, (−) enantiomer\] by an angle that depends on the molecular structure and concentration of the compound, the path length, and the wavelength of the light.
 
@@ -350,7 +350,7 @@ The magnitude of the rotation of plane-polarized light is directly proportional 
 
 Figure 24.9 Classification of Stereoisomers
 
-![Figure 24.9 Classification of Stereoisomers](/images/section_28/b5258bba133e5b02768950528e36993f.jpg)
+![Figure 24.9 Classification of Stereoisomers](/images/section_28/b5258bba133e5b02768950528e36993f.avif)
 
 In both types of stereoisomer---geometric and optical---isomeric molecules have identical connectivity, but the arrangement of atoms in space differs. *Cis* and *trans* isomers exhibit different physical and chemical properties, whereas enantiomers differ only in their interaction with plane-polarized light and reactions in asymmetric environments. Depending on the direction in which they rotate polarized light, enantiomers are identified as (+) or (−). The designations L- and D- represent an alternative labeling system.
 
@@ -358,7 +358,7 @@ In both types of stereoisomer---geometric and optical---isomeric molecules have 
 
 In living organisms, virtually every molecule that contains a chiral center is found as a single enantiomer, not a racemic mixture. At the molecular level, our bodies are chiral and interact differently with the individual enantiomers of a particular compound. For example, the two enantiomers of carvone produce very different responses in humans: (−)-carvone is the substance responsible for the smell of spearment oil, and (+)-carvone---the major flavor component of caraway seeds---is responsible for the characteristic aroma of rye bread.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e557331cead7fdde8e83cc7b10e51fc1.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e557331cead7fdde8e83cc7b10e51fc1.avif)
 
 A pharmaceutical example of a chiral compound is ibuprofen, a common analgesic and anti-inflammatory agent that is the active ingredient in pain relievers such as Motrin and Advil ([Figure 24.16 \"Biologically Active Substituted Arenes\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s05-s02-f01)). The drug is sold as a racemic mixture that takes approximately 38 minutes to achieve its full effect in relieving pain and swelling in an adult human. Because only the (+) enantiomer is active in humans, however, the same mass of medication would relieve symptoms in only about 12 minutes if it consisted of only the (+) enantiomer. Unfortunately, isolating only the (+) enantiomer would substantially increase the cost of the drug. Conversion of the (−) to (+) enantiomer in the human body accounts for the delay in feeling the full effects of the drug. A racemic mixture of another drug, the sedative thalidomide, was sold in Europe from 1956 to the early 1960s. It was prescribed to treat nausea during pregnancy, but unfortunately only the (+) enantiomer was safe for that purpose. The (−) enantiomer was discovered to be a relatively potent *teratogen*, a substance that causes birth defects, which caused the children of many women who had taken thalidomide to be born with missing or undeveloped limbs. As a result, thalidomide was quickly banned for this use. It is currently used to treat leprosy, however, and it has also shown promise as a treatment for AIDS (acquired immunodeficiency syndrome).
 
@@ -368,7 +368,7 @@ These examples dramatically illustrate the point that the biological activities 
 
 Figure 24.10 The Interaction of Chiral Molecules with Biological Receptors
 
-![Figure 24.10 The Interaction of Chiral Molecules with Biological Receptors](/images/section_28/2ddb1976eb93d821f1871a1bc7d91e6e.jpg)
+![Figure 24.10 The Interaction of Chiral Molecules with Biological Receptors](/images/section_28/2ddb1976eb93d821f1871a1bc7d91e6e.avif)
 
 Only one enantiomer of a chiral molecule fits into a chiral receptor site, which typically is a small portion of a large protein. The binding of a molecule to its receptor elicits a characteristic response. The other enantiomer cannot fit into the same site and thus elicits no response. It may, however, produce a different response by binding to another site.
 
@@ -440,7 +440,7 @@ Only one enantiomer of a chiral molecule fits into a chiral receptor site, which
 
     2.  Draw Newman projections of the *n*-hexane conformations corresponding to the energy minima and maxima in the diagram, which shows potential energy versus degrees of rotation about the C3--C4 axis.
 
-        ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/198a436be8393134765ee5f067926972.jpg)
+        ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/198a436be8393134765ee5f067926972.avif)
 
 2.  Sketch all the structural isomers of each compound.
 
@@ -485,14 +485,14 @@ Only one enantiomer of a chiral molecule fits into a chiral receptor site, which
 
 9.  Draw the structures of the enantiomers of each compound.
 
-    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/db41f0bee7012e543782c5edee847293.jpg)
-    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/15e2e3ec77c91dabdd2383445770b405.jpg)
+    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/db41f0bee7012e543782c5edee847293.avif)
+    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/15e2e3ec77c91dabdd2383445770b405.avif)
 
 10. Draw the structures of the enantiomers of each compound.
 
-    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/75f579d05f00b3a6d0ca998e8c4cfaa2.jpg)
-    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/092b947d428f08c23ce5171386e12df5.jpg)
-    3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5aac193e85073a674512d2675620e87e.jpg)
+    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/75f579d05f00b3a6d0ca998e8c4cfaa2.avif)
+    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/092b947d428f08c23ce5171386e12df5.avif)
+    3.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5aac193e85073a674512d2675620e87e.avif)
 
 ### Answers
 
@@ -502,14 +502,14 @@ Only one enantiomer of a chiral molecule fits into a chiral receptor site, which
 
 3.   
 
-    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/09fbaf59c082b09e93c86786eaa061e1.jpg)
-    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5f65288d23564761fb73fb515c8145f4.jpg)
+    1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/09fbaf59c082b09e93c86786eaa061e1.avif)
+    2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5f65288d23564761fb73fb515c8145f4.avif)
 
 4.  
 
 5.  \(b\) and (d);
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3b840f438e249ae2ce97224c58e8440a.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3b840f438e249ae2ce97224c58e8440a.avif)
 
 6.  
 
@@ -537,7 +537,7 @@ Nearly all chemical reactions, whether organic or inorganic, proceed because ato
 
 Chemists often find that the reactivity of a molecule is affected by the degree of substitution of a carbon that is bonded to a functional group. These carbons are designated as *primary*, *secondary*, or *tertiary*. A primary carbon is bonded to only one other carbon and a functional group, a secondary carbon is bonded to two other carbons and a functional group, and a tertiary carbon is bonded to three other carbons and a functional group.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1fc4967b8a89df755b0bc4e859ca7571.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1fc4967b8a89df755b0bc4e859ca7571.avif)
 
 ### Reactive Intermediates
 
@@ -555,7 +555,7 @@ Adding one electron to a carbocation produces a neutral species called a radical
 
 Figure 24.11 Transient Intermediates in Organic Reactions
 
-![Figure 24.11 Transient Intermediates in Organic Reactions](/images/section_28/ed1f1b9efc370e134a47845ff4c701d0.jpg)
+![Figure 24.11 Transient Intermediates in Organic Reactions](/images/section_28/ed1f1b9efc370e134a47845ff4c701d0.avif)
 
 \(a\) The simplest carbocation is the methyl cation (CH<sub>3</sub><sup>+</sup>), which has six valence electrons and is an electrophile. Its structure is trigonal planar, with an *sp*<sup>2</sup> hybridized carbon and a vacant *p* orbital. (b) The methyl radical (·CH<sub>3</sub>) is a radical that, like the carbocation, is trigonal planar and an electrophile. It is also *sp*<sup>2</sup> hybridized, but there is a single electron in the unhybridized *p* orbital. (c) The simplest organic carbanion is CH<sub>3</sub><sup>−</sup>, which has a trigonal pyramidal structure with an *sp*<sup>3</sup> hybridized carbon that has a lone pair of electrons. Because it has a strong tendency to share its lone pair with another atom or molecule, a carbanion is a nucleophile.
 
@@ -692,7 +692,7 @@ One type of nucleophilic substitution reaction is shown in [Equation 24.1](/chap
 
 Figure 24.12
 
-![Reaction mechanism: OH⁻ attacks the partly positive carbon of CH₃Cl. In the negatively charged transition state, carbon is partly bonded to both HO and Cl. The products are CH₃OH and Cl⁻.](/images/section_28/abafac0e4f240eb350733f750a96b8ef.jpg)
+![Reaction mechanism: OH⁻ attacks the partly positive carbon of CH₃Cl. In the negatively charged transition state, carbon is partly bonded to both HO and Cl. The products are CH₃OH and Cl⁻.](/images/section_28/abafac0e4f240eb350733f750a96b8ef.avif)
 
  
 
@@ -704,7 +704,7 @@ In nucleophilic substitution reactions, the nucleophile must possess a pair of e
 
 The convention for writing such a mechanism is to draw arrows showing the direction of electron flow---that is, from the electron-rich center (the nucleophile) to the electron-poor center (the electrophile). The intermediate species, enclosed by square brackets, represents a transient arrangement of atoms that is only postulated to exist. If the atom under attack (in this case, the partially positively charged carbon atom) had --CH<sub>3</sub> groups bonded to it rather than H atoms, the bulky methyl groups would interfere with the attack by OH<sup>−</sup>, making the reaction *sterically hindered*. The reaction would then proceed in two discrete steps in a second type of substitution reaction: the C--Cl bond would break, forming the (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup> carbocation (the electrophile), which would then react with hydroxide (the nucleophile) in a separate step to give the product, (CH<sub>3</sub>)<sub>3</sub>COH.
 
-![Mustard gas.](/images/section_28/b92a2eef66c667df5cdc30d3d91d0202.jpg)
+![Mustard gas.](/images/section_28/b92a2eef66c667df5cdc30d3d91d0202.avif)
 
 **Mustard gas.**
 
@@ -718,7 +718,7 @@ Some reactions involve the removal, or "elimination," of adjacent atoms from a m
 
 Figure 24.13
 
-![Elimination reaction: a two-carbon chain with A on one CH₂ and B on the other gives CH₂=CH₂ plus A–B.](/images/section_28/59090ef413518abfe13159ecc60b14ce.jpg)
+![Elimination reaction: a two-carbon chain with A on one CH₂ and B on the other gives CH₂=CH₂ plus A–B.](/images/section_28/59090ef413518abfe13159ecc60b14ce.avif)
 
  
 
@@ -756,7 +756,7 @@ An addition reaction is the reverse of an elimination reaction.
 
 Although a multiple bond is stronger than a single bond, the π bonds of the multiple bond are weaker than the σ bond. The high electron density located between multiply bonded carbon atoms, however, causes alkenes and alkynes to behave like nucleophiles, where nucleophilic attack occurs from the more weakly bound π electrons. Hence alkenes and alkynes are regarded as functional groups. Nucleophilic attack occurs on the H<sup>δ+</sup> atom of the polar HCl bond, initially producing a species with a carbon that has only three bonds, a carbocation. In a second nucleophilic attack, Cl<sup>−</sup>, the electrophile in [Equation 24.3](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s03-eq01), attacks the carbocation:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/00f56bf93772efca732d834528019a20.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/00f56bf93772efca732d834528019a20.avif)
 
 Alcohols, an important class of organic compounds, are often produced by addition reactions. Initial attack by the π bond of an alkene on a H<sup>δ+</sup> of H<sub>3</sub>O<sup>+</sup> produces a carbocation. The carbocation then undergoes nucleophilic attack by a lone pair of electrons from H<sub>2</sub>O followed by elimination of H<sup>+</sup> to form the alcohol.
 
@@ -804,7 +804,7 @@ Because radicals are highly reactive, radical reactions are usually not very sel
 
 Figure 24.14 The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups
 
-![Figure 24.14 The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups](/images/section_28/adc196b30a58161040dd8d0780406ccb.jpg)
+![Figure 24.14 The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups](/images/section_28/adc196b30a58161040dd8d0780406ccb.avif)
 
 \(a\) In a hydrocarbon, oxidation is indicated by an increase in the number of oxygen atoms or carbon--oxygen bonds or a decrease in the number of hydrogen atoms. (b) In nitrogen-containing compounds, the number of carbon--nitrogen bonds changes with the oxidation state of carbon.
 
@@ -835,11 +835,11 @@ Use the mechanisms described to show how the indicated products are formed from 
 
 2.  In the electrophilic addition of a hydrogen halide to an alkene, the reaction is as follows:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3e58ffe05ad01c29aa9951241ba7b6fc.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3e58ffe05ad01c29aa9951241ba7b6fc.avif)
 
     The first step is nucleophilic attack of the π electrons of the double bond on the electrophilic hydrogen of the polar H--Br bond to generate the transient carbocation, followed by nucleophilic attack by the halide to give the product. Thus the alkene is the nucleophile, and the proton of the acid is the electrophile.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/72b86542c7d31868607aad25654d623b.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/72b86542c7d31868607aad25654d623b.avif)
 
 Exercise
 
@@ -852,7 +852,7 @@ Write an equation to describe each reaction. In each reaction, identify the elec
 
 1.  $\left. \underset{\text{methoxide~ion}}{\text{OCH}_{3}{}^{-}} + \underset{\text{benzyl~bromide}}{\text{C}_{6}\text{H}_{5}\text{CH}_{2}\text{Br}}\rightarrow\underset{\text{benzylmethyl~ether}}{\text{C}_{6}\text{H}_{5}\text{CH}_{2}\text{OCH}_{3} + \text{~Br}^{-}} \right.$; OCH<sub>3</sub><sup>--</sup> is the nucleophile, and C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>Br is the electrophile.
 
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a43a5685afc4af1ddb88152fe970625f.jpg)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/a43a5685afc4af1ddb88152fe970625f.avif)
 
     Cyclopentene is the nucleophile, and H<sub>3</sub>O<sup>+</sup> is the electrophile.
 
@@ -1011,33 +1011,33 @@ Recombination of these radicals (a termination step) can produce ethane, propane
 
 Radicals are also produced during the combustion of alkanes, with CO<sub>2</sub> and H<sub>2</sub>O as the final products. As discussed in [Section 24.3 \"Reactivity of Organic Molecules\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s03), radicals are stabilized by the presence of multiple carbon substituents that can donate electron density to the electron-deficient carbon. The chemical explanation of octane ratings, as described in [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02), [Section 2.6 \"Industrially Important Chemicals\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06), rests partly on the stability of radicals produced from the different hydrocarbon fuels. Recall that *n*-heptane, which does not burn smoothly, has an octane rating of 0, and 2,2,4-trimethylpentane ("isooctane"), which burns quite smoothly, has a rating of 100 ([Figure 2.25 \"The Octane Ratings of Some Hydrocarbons and Common Additives\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02-s06-s01-s02-f02)). Isooctane has a branched structure and is capable of forming tertiary radicals that are comparatively stable.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5d72451aa00f45cdc1fb031f1a52b81e.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5d72451aa00f45cdc1fb031f1a52b81e.avif)
 
 In contrast, the radicals formed during the combustion of *n*-heptane, whether primary or secondary, are less stable and hence more reactive, which partly explains why burning *n*-heptane causes premature ignition and engine knocking.
 
 In [Section 24.2 \"Isomers of Organic Compounds\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s02), we explained that rotation about the carbon--carbon multiple bonds of alkenes and alkynes cannot occur without breaking a π bond, which therefore constitutes a large energy barrier to rotation ([Figure 24.15 \"Carbon--Carbon Bonding in Alkenes and Interconversion of \"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s05-s01-f01)). Consequently, the *cis* and *trans* isomers of alkenes generally behave as distinct compounds with different chemical and physical properties. A four-carbon alkene has four possible isomeric forms: three structural isomers, which differ in their connectivity, plus a pair of geometric isomers from one structural isomer (2-butene). These two geometric isomers are *cis*-2-butene and *trans*-2-butene. The four isomers have significantly different physical properties.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e480509f799412fa982cf40f4703ed04.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e480509f799412fa982cf40f4703ed04.avif)
 
 (src-averill-1-0-ch24-s05-s01-f01)=
 
 Figure 24.15 Carbon--Carbon Bonding in Alkenes and Interconversion of *Cis* and *Trans* Isomers
 
-![Figure 24.15 Carbon--Carbon Bonding in Alkenes and Interconversion of Cis and Trans Isomers](/images/section_28/c6618382b6a7b03807726bad6fbe0a10.jpg)
+![Figure 24.15 Carbon--Carbon Bonding in Alkenes and Interconversion of Cis and Trans Isomers](/images/section_28/c6618382b6a7b03807726bad6fbe0a10.avif)
 
 In butane, there is only a small energy barrier to rotation about the C2--C3 σ bond. In the formation of *cis*- or *trans*-2-butene from butane, the *p* orbitals on C2 and C3 overlap to form a π bond. To convert *cis*-2-butene to *trans*-2-butene or vice versa through rotation about the double bond, the π bond must be broken. Because this interconversion is energetically unfavorable, *cis* and *trans* isomers are distinct compounds that generally have different physical and chemical properties.
 
 Alkynes in which the triple bond is located at one end of a carbon chain are called *terminal alkynes* and contain a hydrogen atom attached directly to a triply bonded carbon: R--C≡C--H. Terminal alkynes are unusual in that the hydrogen atom can be removed relatively easily as H<sup>+</sup>, forming an *acetylide ion* (R--C≡C<sup>−</sup>). Acetylide ions are potent nucleophiles that are especially useful reactants for making longer carbon chains by a nucleophilic substitution reaction. As in earlier examples of such reactions, the nucleophile attacks the partially positively charged atom in a polar bond, which in the following reaction is the carbon of the Br--C bond:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/ceec9ce423198df33a4db85ba235ae16.jpg) ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/de731efbea8c65b25827e68ed887d962.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/ceec9ce423198df33a4db85ba235ae16.avif) ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/de731efbea8c65b25827e68ed887d962.avif)
 
 Alkenes and alkynes are most often prepared by elimination reactions ([Figure 24.13](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s02-f01)). A typical example is the preparation of 2-methyl-1-propene, whose derivative, 3-chloro-2-methyl-1-propene, is used as a fumigant and insecticide. The parent compound can be prepared from either 2-hydroxy-2-methylpropane or 2-bromo-2-methylpropane:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/384bed51bb2c1ce5db06396fd3ccb816.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/384bed51bb2c1ce5db06396fd3ccb816.avif)
 
 The reaction on the left proceeds by eliminating the elements of water (H<sup>+</sup> plus OH<sup>−</sup>), so it is a dehydration reaction[^chem-15]. If an alkane contains *two* properly located functional groups, such as --OH or --X, both of them may be removed as H<sub>2</sub>O or HX with the formation of a carbon--carbon triple bond:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/b223519f595c0f54b6e9794c0954a8f9.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/b223519f595c0f54b6e9794c0954a8f9.avif)
 
 ````````````{important} Note the Pattern
 
@@ -1051,11 +1051,11 @@ Most arenes that contain a single six-membered ring are volatile liquids, such a
 
 Certain aromatic hydrocarbons, such as benzene and benz\[a\]pyrene, are potent liver toxins and carcinogens. In 1775, a British physician, Percival Pott, described the high incidence of cancer of the scrotum among small boys used as chimney sweeps and attributed it to their exposure to soot. His conclusions were correct: benz\[a\]pyrene, a component of chimney soot, charcoal-grilled meats, and cigarette smoke, was the first chemical carcinogen to be identified.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/307c6e0ecbfe1404b0dc09d99ffa1494.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/307c6e0ecbfe1404b0dc09d99ffa1494.avif)
 
 Although arenes are usually drawn with three C=C bonds, benzene is about 150 kJ/mol more stable than would be expected if it contained three double bonds. This increased stability is due to the delocalization of the π electron density over all the atoms of the ring. (For more information on delocalization, see [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09), [Section 9.3 \"Delocalized Bonding and Molecular Orbitals\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s03).) Compared with alkenes, arenes are poor nucleophiles. Consequently, they do not undergo addition reactions like alkenes; instead, they undergo a variety of electrophilic aromatic substitution reactions[^chem-16] that involve the replacement of --H on the arene by a group --E, such as --NO<sub>2</sub>, --SO<sub>3</sub>H, a halogen, or an alkyl group, in a two-step process. The first step involves addition of the electrophile (E) to the π system of benzene, forming a carbocation. In the second step, a proton is lost from the adjacent carbon on the ring:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c7386cfc83d6dfd41157dce9cbf0b677.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c7386cfc83d6dfd41157dce9cbf0b677.avif)
 
 The carbocation formed in the first step is stabilized by resonance.
 
@@ -1071,13 +1071,13 @@ Many substituted arenes have potent biological activity. Some examples include c
 
 Figure 24.16 Biologically Active Substituted Arenes
 
-![Figure 24.16 Biologically Active Substituted Arenes](/images/section_28/708616318905ee7f9ac49581868f1e68.jpg)
+![Figure 24.16 Biologically Active Substituted Arenes](/images/section_28/708616318905ee7f9ac49581868f1e68.avif)
 
 Aspirin (antifever activity), ibuprofen (antifever and anti-inflammatory activity), and amphetamine (stimulant) have pharmacological effects. Phenylalanine is an amino acid. Adrenaline is a hormone that elicits the "fight or flight" response to stress. Chiral centers are indicated with an asterisk.
 
 ### Alcohols and Ethers
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e3f2524a4c77202f2766795393fd5d02.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/e3f2524a4c77202f2766795393fd5d02.avif)
 
 Both alcohols and ethers can be thought of as derivatives of water in which at least one hydrogen atom has been replaced by an organic group, as shown here. Because of the electronegative oxygen atom, the individual O--H bond dipoles in alcohols cannot cancel one another, resulting in a substantial dipole moment that allows alcohols to form hydrogen bonds. Alcohols therefore have significantly higher boiling points than alkanes or alkenes of comparable molecular mass, whereas ethers, without a polar O--H bond, have intermediate boiling points due to the presence of a small dipole moment ([Table 24.2 \"Boiling Points of Alkanes, Ethers, and Alcohols of Comparable Molecular Mass\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s05-s03-t01)). The larger the alkyl group in the molecule, however, the more "alkane-like" the alcohol is in its properties. Because of their polar nature, alcohols and ethers tend to be good solvents for a wide range of organic compounds.
 
@@ -1143,11 +1143,11 @@ Table 24.2 Boiling Points of Alkanes, Ethers, and Alcohols of Comparable Molecul
 
 Alcohols are usually prepared by adding water across a carbon--carbon double bond or by a nucleophilic substitution reaction of an alkyl halide using hydroxide, a potent nucleophile ([Figure 24.12](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s01-f01)). As you will see in [Section 24.6 \"The Molecules of Life\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s06), alcohols can also be prepared by reducing compounds that contain the carbonyl functional group (C=O; part (a) in [Figure 24.14 \"The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s05-f01)). Alcohols are classified as primary, secondary, or tertiary, depending on whether the --OH group is bonded to a primary, secondary, or tertiary carbon. For example, the compound 5-methyl-3-hexanol is a secondary alcohol.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/329c2d1d34e20b2e44833a01c7423542.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/329c2d1d34e20b2e44833a01c7423542.avif)
 
 Ethers, especially those with two different alkyl groups (ROR′), can be prepared by a substitution reaction in which a nucleophilic alkoxide ion (RO<sup>−</sup>) attacks the partially positively charged carbon atom of the polar C--X bond of an alkyl halide (R′X):
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/41f4f89280ba5207727a32f1f6125260.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/41f4f89280ba5207727a32f1f6125260.avif)
 
 Although both alcohols and phenols have an --OH functional group, phenols are 10<sup>6</sup>--10<sup>8</sup> more acidic than alcohols. This is largely because simple alcohols have the --OH unit attached to an *sp*<sup>3</sup> hybridized carbon, whereas phenols have an *sp*<sup>2</sup> hybridized carbon atom bonded to the oxygen atom. The negative charge of the phenoxide ion can therefore interact with the π electrons in the ring, thereby delocalizing and stabilizing the negative charge through resonance. (For more information on resonance, see [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), [Section 8.5 \"Lewis Structures and Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s05).) In contrast, the negative charge on an alkoxide ion cannot be stabilized by these types of interactions.
 
@@ -1165,7 +1165,7 @@ Alcohols undergo two major types of reactions: cleavage of the O--H bond and cle
 
 Cleavage of the C--O bond in alcohols occurs under acidic conditions. The --OH is first protonated, and nucleophilic substitution follows:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/509d2c064c3a260065ff7068311f9cc7.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/509d2c064c3a260065ff7068311f9cc7.avif)
 
 In the absence of a nucleophile, however, elimination can occur, producing an alkene ([Figure 24.13](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s02-f01)).
 
@@ -1179,7 +1179,7 @@ Aromatic aldehydes, which have intense and characteristic flavors and aromas, ar
 
 Figure 24.17 Some Familiar Aldehydes and Their Uses
 
-![Figure 24.17 Some Familiar Aldehydes and Their Uses](/images/section_28/01d88092da8d46d2be417a81ed6bd4a0.jpg) ![In compounds containing a carbonyl group, nucleophilic attack can occur at the carbon atom of the carbonyl, whereas electrophilic attack occurs at oxygen.](/images/section_28/c2987b242c869f3b56e76e2fe96c0e56.jpg)
+![Figure 24.17 Some Familiar Aldehydes and Their Uses](/images/section_28/01d88092da8d46d2be417a81ed6bd4a0.avif) ![In compounds containing a carbonyl group, nucleophilic attack can occur at the carbon atom of the carbonyl, whereas electrophilic attack occurs at oxygen.](/images/section_28/c2987b242c869f3b56e76e2fe96c0e56.avif)
 
 In compounds containing a carbonyl group, nucleophilic attack can occur at the carbon atom of the carbonyl, whereas electrophilic attack occurs at oxygen.
 
@@ -1240,7 +1240,7 @@ Nucleophilic attack occurs at the partially positively charged carbon of a carbo
 
 Aldehydes and ketones react with many organometallic compounds that contain stabilized carbanions. One of the most important classes of such compounds are the Grignard reagents[^chem-17], organomagnesium compounds with the formula RMgX (X is Cl, Br, or I) that are so strongly polarized that they can be viewed as containing R<sup>−</sup> and MgX<sup>+</sup>. These reagents are named for the French chemist Victor Grignard (1871--1935), who won a Nobel Prize in Chemistry in 1912 for their development. In a Grignard reaction, the carbonyl functional group is converted to an alcohol, and the carbon chain of the carbonyl compound is lengthened by the addition of the R group from the Grignard reagent. One example is reacting cyclohexylmagnesium chloride, a Grignard reagent, with formaldehyde:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/351e974516539bf5529960c0e7b7acdd.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/351e974516539bf5529960c0e7b7acdd.avif)
 
 The nucleophilic carbanion of the cyclohexyl ring attacks the electrophilic carbon atom of the carbonyl group. Acidifying the solution results in protonation of the intermediate to give the alcohol. Aldehydes can also be prepared by reducing a carboxylic acid group (--CO<sub>2</sub>H) (part (a) in [Figure 24.14 \"The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s05-f01)), and ketones can be prepared by reacting a carboxylic acid derivative with a Grignard reagent. The former reaction requires a powerful reducing agent, such as a metal hydride.
 
@@ -1248,8 +1248,8 @@ The nucleophilic carbanion of the cyclohexyl ring attacks the electrophilic carb
 
 Explain how each reaction proceeds to form the indicated product.
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/73b211de1d193e6deeb6f5ceeb2989a9.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/803141206bc076967618a99bc0347bac.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/73b211de1d193e6deeb6f5ceeb2989a9.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/803141206bc076967618a99bc0347bac.avif)
 
 **Given:** chemical reaction
 
@@ -1267,17 +1267,17 @@ Explain how each reaction proceeds to form the indicated product.
 
     **B** In the product, a bromide group is substituted for a hydroxyl group. The first step in this reaction must therefore be protonation of the --OH group of the alcohol by H<sup>+</sup> of HBr, followed by the elimination of water to give the carbocation:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2636c4cf833da47e64bf84653644b9d7.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2636c4cf833da47e64bf84653644b9d7.avif)
 
     The bromide ion is a good nucleophile that can react with the carbocation to give an alkyl bromide:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/49d88823cffe1082a8bce224881e6c85.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/49d88823cffe1082a8bce224881e6c85.avif)
 
 2.  **A** One reactant is a Grignard reagent, and the other contains a carbonyl functional group. Carbonyl compounds act as electrophiles, undergoing nucleophilic attack at the carbonyl carbon.
 
     **B** The nucleophile is the phenyl carbanion of the Grignard reagent:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/f22e1664f97eb72e9ab1dca3aff16c64.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/f22e1664f97eb72e9ab1dca3aff16c64.avif)
 
     The product is benzyl alcohol.
 
@@ -1285,13 +1285,13 @@ Exercise
 
 Predict the product of each reaction.
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0ab13ce373d1006188818cf5ab2eaea3.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/8ee9a0467ff98d0b64bed774e27e3188.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0ab13ce373d1006188818cf5ab2eaea3.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/8ee9a0467ff98d0b64bed774e27e3188.avif)
 
 **Answer:**
 
-1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/eb29270d1e9fd011ac6d1b2e9320483f.jpg)
-2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/830c8897cf7acb52616348c4132cffcc.jpg)
+1.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/eb29270d1e9fd011ac6d1b2e9320483f.avif)
+2.  ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/830c8897cf7acb52616348c4132cffcc.avif)
 
 ### Carboxylic Acids
 
@@ -1299,11 +1299,11 @@ The pungent odors of many carboxylic acids are responsible for the smells we ass
 
 Compounds that contain the carboxyl functional group are acidic because carboxylic acids can easily lose a proton: the negative charge in the carboxylate ion (RCO<sub>2</sub><sup>−</sup>) is stabilized by delocalization of the π electrons:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/63a6d34f188bf29b926062005dd44f23.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/63a6d34f188bf29b926062005dd44f23.avif)
 
 As a result, carboxylic acids are about 10<sup>10</sup> times more acidic than the corresponding simple alcohols whose anions (RO<sup>−</sup>) are not stabilized through resonance.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/51ef301ac38e70f14049716e927789dc.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/51ef301ac38e70f14049716e927789dc.avif)
 
 Carboxylic acids are typically prepared by oxidizing the corresponding alcohols and aldehydes (part (a) in [Figure 24.14 \"The Oxidation State of Carbon in Oxygen- and Nitrogen-Containing Functional Groups\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04-s05-f01)). They can also be prepared by reacting a Grignard reagent with CO<sub>2</sub>, followed by acidification:
 
@@ -1313,7 +1313,7 @@ $$\left. \text{CO}_{2} + \text{~RMgCl}\rightarrow\overset{\text{H}_{3}\text{O}^{
 
 The initial step in the reaction is nucleophilic attack by the R<sup>−</sup> group of the Grignard reagent on the electrophilic carbon of CO<sub>2</sub>:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7417a68faf6baa6853166818e9406ff3.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7417a68faf6baa6853166818e9406ff3.avif)
 
 Delocalization of π bonding over three atoms (O--C--O) makes carboxylic acids and their derivatives less susceptible to nucleophilic attack than aldehydes and ketones with their single π bond. The reactions of carboxylic acids are dominated by two factors: their polar --CO<sub>2</sub>H group and their acidity. Reaction with strong bases, for example, produce carboxylate salts, such as sodium stearate:
 
@@ -1339,7 +1339,7 @@ Replacing the --OH of a carboxylic acid with groups that have different tendenci
 
 Esters have the general formula RCO<sub>2</sub>R′, where R and R′ can be virtually any alkyl or aryl group. Esters are often prepared by reacting an alcohol (R′OH) with a carboxylic acid (RCO<sub>2</sub>H) in the presence of a catalytic amount of strong acid. (For more information on esters and catalysts, see [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), [Section 3.5 \"Classifying Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s05).) The purpose of the acid (an electrophile) is to protonate the doubly bonded oxygen atom of the carboxylic acid (a nucleophile) to give a species that is *more* electrophilic than the parent carboxylic acid.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1d87fe3cbb2e2b2d39eae6ba54567152.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1d87fe3cbb2e2b2d39eae6ba54567152.avif)
 
 The nucleophilic oxygen atom of the alcohol attacks the electrophilic carbon atom of the protonated carboxylic acid to form a new C--O bond. The overall reaction can be written as follows:
 
@@ -1347,7 +1347,7 @@ The nucleophilic oxygen atom of the alcohol attacks the electrophilic carbon ato
 
 Figure 24.18
 
-![Chemical equation: a protonated carboxylic acid, RC(OH)₂⁺, plus the alcohol R′OH loses H⁺ to give the ester RCO₂R′ plus H₂O.](/images/section_28/6e82f4f44e460973ed4469d06fc45d86.jpg)
+![Chemical equation: a protonated carboxylic acid, RC(OH)₂⁺, plus the alcohol R′OH loses H⁺ to give the ester RCO₂R′ plus H₂O.](/images/section_28/6e82f4f44e460973ed4469d06fc45d86.avif)
 
  
 
@@ -1355,13 +1355,13 @@ Because water is eliminated, this is a dehydration reaction. If an aqueous solut
 
 As stated earlier, esters are familiar to most of us as fragrances, such as banana and pineapple. Other esters with intense aromas function as sex attractants, or *pheromones*, such as the pheromone from the oriental fruit fly. Research on using synthetic insect pheromones as a safer alternative to insecticides for controlling insect populations, such as cockroaches, is a rapidly growing field in organic chemistry.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/43ebb686febd4e3a4591a5798b21b2ac.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/43ebb686febd4e3a4591a5798b21b2ac.avif)
 
 #### Amides
 
 In the general structure of an amide,
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/89d6a8147d6ab5ad0ee50cff5d18d806.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/89d6a8147d6ab5ad0ee50cff5d18d806.avif)
 
 the two substituents on the amide nitrogen can be hydrogen atoms, alkyl groups, aryl groups, or any combination of those species. Although amides appear to be derived from an acid and an amine, in practice they usually cannot be prepared by this synthetic route. In principle, nucleophilic attack by the lone electron pair of the amine on the carbon of the carboxylic acid could occur, but because carboxylic acids are weak acids and amines are weak bases, an acid--base reaction generally occurs instead:
 
@@ -1379,13 +1379,13 @@ Amides are the least reactive of the carboxylic acid derivatives because amides 
 
 ````````````
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2c1d28970527f57da45d80ccc0bab24f.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/2c1d28970527f57da45d80ccc0bab24f.avif)
 
 (src-averill-1-0-ch24-s05-s06-s02-f01)=
 
 Figure 24.19 The Electronic Structure of an Amide
 
-![Figure 24.19 The Electronic Structure of an Amide](/images/section_28/8488cfdee040f1ed50e1c4015d279794.jpg)
+![Figure 24.19 The Electronic Structure of an Amide](/images/section_28/8488cfdee040f1ed50e1c4015d279794.avif)
 
 \(a\) An unhybridized 2*p*<sub>*z*</sub> orbital on nitrogen, containing a lone electron pair of electrons, can interact with the π orbital of the carbonyl group to give a three-center, four-electron bond. This interaction reduces the reactivity of the amide, making amides the least reactive of the carboxylic acid derivatives. (b) A comparison of the electrostatic potential maps of acetaldehyde and formamide shows that the negative charge (indicated in blue) is more localized on the oxygen atom of acetaldehyde than it is in formamide. Formamide is therefore less reactive.
 
@@ -1435,7 +1435,7 @@ The reactions of amines are dominated by their ability to act as weak bases and 
 
 Figure 24.20 Structures and Basicity of Aniline and Cyclohexylamine
 
-![Figure 24.20 Structures and Basicity of Aniline and Cyclohexylamine](/images/section_28/39e26ac6fad93a65682735bb651ab0e6.jpg)
+![Figure 24.20 Structures and Basicity of Aniline and Cyclohexylamine](/images/section_28/39e26ac6fad93a65682735bb651ab0e6.avif)
 
 Delocalization of the lone electron pair on N over the benzene ring reduces the basicity of aryl amines, such as aniline, compared with that of alkylamines, such as cyclohexylamine. These electrostatic potential maps show that the electron density on the N of cyclohexylamine is more localized than it is in aniline, which makes cyclohexylamine a stronger base.
 
@@ -1447,7 +1447,7 @@ Predict the products formed in each reaction and show the initial site of attack
 
 2.   
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/63bbdaa7f23e12858d0dd8b88eb07d4a.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/63bbdaa7f23e12858d0dd8b88eb07d4a.avif)
 
 **Given:** reactants
 
@@ -1462,7 +1462,7 @@ Use the strategy outlined in Example 7.
 1.  The proton on the carboxylic acid functional group is acidic. Thus reacting a carboxylic acid with a strong base is an acid--base reaction, whose products are a salt---in this case, C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>CO<sub>2</sub><sup>−</sup>K<sup>+</sup>---and water.
 2.  The nitrogen of cyclohexylamine contains a lone pair of electrons, making it an excellent nucleophile, whereas the carbonyl carbon of ethyl acetate is a good electrophile. We therefore expect a reaction in which nucleophilic attack on the carbonyl carbon of the ester produces an amide and ethanol. The initial site of attack and the reaction products are as follows:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/def51433c48a821732aad12a64d999df.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/def51433c48a821732aad12a64d999df.avif)
 
 Exercise
 
@@ -1475,11 +1475,11 @@ Predict the products of each reaction. State the initial site of attack.
 
 1.  Initial attack occurs with protonation of the oxygen of the carbonyl. The products are:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/db738d25a559f326e2c7ccf26e59b7cd.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/db738d25a559f326e2c7ccf26e59b7cd.avif)
 
 2.  Initial attack occurs at the carbon of the carbonyl group. The products are:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/b20af0d786805d28fb4c56ea71db9383.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/b20af0d786805d28fb4c56ea71db9383.avif)
 
 Reactions like we have discussed in this section and [Section 24.4 \"Common Classes of Organic Reactions\"](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s04) are used to synthesize a wide range of organic compounds. When chemists plan the synthesis of an organic molecule, however, they must take into consideration various factors, such as the availability and cost of reactants, the need to minimize the formation of undesired products, and the proper sequencing of reactions to maximize the yield of the target molecule and minimize the formation of undesired products. Because the synthesis of many organic molecules requires multiple steps, in designing a synthetic scheme for such molecules, chemists must often work backward from the desired product in a process called *retrosynthesis*. Using this process, they can identify the reaction steps needed to synthesize the desired product from the available reactants.
 
@@ -1649,7 +1649,7 @@ All the functional groups described in this chapter are found in the organic mol
 
 In [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12), [Section 12.8 \"Polymeric Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12-s08), we described proteins[^chem-19] as biologically active polymers formed from amino acids linked together by amide bonds. In addition to an amine group and a carboxylic acid group, each amino acid contains a characteristic R group ([Figure 5.16 \"The Structures of 10 Amino Acids\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s04-f01)). In the simplest amino acid, glycine, the R group is hydrogen (--H), but in other naturally occurring amino acids, the R group may be an alkyl group or a substituted alkyl group, a carboxylic group, or an aryl group. The nature of the R group determines the particular chemical properties of each amino acid. In [Figure 5.16 \"The Structures of 10 Amino Acids\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05-s04-f01), all the amino acids found in proteins except glycine are chiral compounds, which suggests that their interactions with other chiral compounds are selective. Some proteins, called enzymes, catalyze biological reactions, whereas many others have structural, contractile, or signaling functions. Because we have described proteins previously, we will not discuss them further.
 
-![The general structure of an amino acid. An amino acid is chiral except when R is an H atom.](/images/section_28/fa37fcecb45a3e3e764d48c545279fc1.jpg)
+![The general structure of an amino acid. An amino acid is chiral except when R is an H atom.](/images/section_28/fa37fcecb45a3e3e764d48c545279fc1.avif)
 
 **The general structure of an amino acid.** An amino acid is chiral except when R is an H atom.
 
@@ -1669,23 +1669,23 @@ At age 14, Walter Norman Haworth left school to join his father to learn linoleu
 
 Figure 24.21 Fischer Projection and Haworth Projection of Glucose
 
-![Figure 24.21 Fischer Projection and Haworth Projection of Glucose](/images/section_28/5a1ba14cbd0935c5390da3ac122830c7.jpg)
+![Figure 24.21 Fischer Projection and Haworth Projection of Glucose](/images/section_28/5a1ba14cbd0935c5390da3ac122830c7.avif)
 
 In solution, simple sugars exist predominantly in the ring form, the product of nucleophilic attack by the oxygen of a hydroxyl group on the electrophilic carbon of the carbonyl group. The α and β forms, called anomers, differ in the configuration at C1.
 
 Carbohydrates are classified according to the number of single *saccharide*, or sugar, units they contain (from the Latin *saccharum*, meaning "sugar"). The simplest are *monosaccharides*; a *disaccharide* consists of two linked monosaccharide units; a *trisaccharide* has three linked monosaccharide units; and so forth. Glucose is a monosaccharide, and sucrose (common table sugar) is a disaccharide. The hydrolysis of sucrose produces glucose and another monosaccharide, fructose, in a reaction catalyzed by an enzyme or by acid:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/f0f6277e0c4dace26ef79cc96dd9fd7b.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/f0f6277e0c4dace26ef79cc96dd9fd7b.avif)
 
 *Polysaccharides* hydrolyze to produce more than 10 monosaccharide units.
 
 The common monosaccharides contain several chiral carbons and exist in several isomeric forms. One isomer of glucose, for example, is galactose, which differs from glucose in the position of the --OH bond at carbon-4:
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/30452eb880d069484d3d34ed999f9fd2.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/30452eb880d069484d3d34ed999f9fd2.avif)
 
 Because carbons-2, -3, -4, and -5 of glucose are chiral, changing the position of the --OH on carbon-4 does not produce an enantiomer of glucose but a different compound, galactose, with distinct physical and chemical properties. Galactose is a hydrolysis product of lactose, a disaccharide found in milk. People who suffer from *galactosemia* lack the enzyme needed to convert galactose to glucose, which is then metabolized to CO<sub>2</sub> and H<sub>2</sub>O, releasing energy. Galactose accumulates in their blood and tissues, leading to mental retardation, cataracts, and cirrhosis of the liver.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c91df79e3a223c6b4f865ed8ec10183c.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c91df79e3a223c6b4f865ed8ec10183c.avif)
 
 Because carbohydrates have a carbonyl functional group and several hydroxyl groups, they can undergo a variety of biochemically important reactions. The carbonyl group, for example, can be oxidized to form a carboxylic acid or reduced to form an alcohol. The hydroxyl groups can undergo substitution reactions, resulting in derivatives of the original compound. One such derivative is Sucralose, an artificial sweetener that is six times sweeter than sucrose; it is made by replacing two of the hydroxyl groups on sucrose with chlorine. Carbohydrates can also eliminate hydroxyl groups, producing alkenes.
 
@@ -1701,7 +1701,7 @@ Two familiar polysaccharides are *starch* and *cellulose*, which both hydrolyze 
 
 Figure 24.22 The Polysaccharides Starch and Cellulose
 
-![Figure 24.22 The Polysaccharides Starch and Cellulose](/images/section_28/375309482701ccb1e9424f114005c3be.jpg)
+![Figure 24.22 The Polysaccharides Starch and Cellulose](/images/section_28/375309482701ccb1e9424f114005c3be.avif)
 
 Starches (a) and cellulose (b) differ in the connection between glucose units and the amount of branching in the molecule. Starches can be coiled or branched, whereas cellulose, the primary structural material of plants, has long, unbranched chains held together by hydrogen bonds.
 
@@ -1711,7 +1711,7 @@ Cellulose is the primary structural material of plants and one of the most abund
 
 The Fischer projection of xylose, found in many varieties of apples, is shown. Draw the ring form (Haworth projection) of xylose.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/6f2bf8532ef6f224bee13e42b5f30338.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/6f2bf8532ef6f224bee13e42b5f30338.avif)
 
 **Given:** Fischer projection of a sugar
 
@@ -1729,7 +1729,7 @@ The Fischer projection of xylose, found in many varieties of apples, is shown. D
 
 **B** Because of rotation about the bond between C1 and C2, ring formation gives both a and b anomers, with the following structures (H atoms have been omitted for clarity):
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7fed8c25238b6993197b42d84c4033eb.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/7fed8c25238b6993197b42d84c4033eb.avif)
 
 Exercise
 
@@ -1737,7 +1737,7 @@ Draw the cyclic form(s) of galactose, whose Fischer projection is shown in the p
 
 **Answer:**
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1229b8cb77bc1ba99cfd503c7e281198.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/1229b8cb77bc1ba99cfd503c7e281198.avif)
 
 ### Lipids
 
@@ -1747,7 +1747,7 @@ Lipids[^chem-21] (from the Greek *lipos*, meaning "fat" or "lard") are character
 
 Figure 24.23 Fatty Acids, the Simplest Class of Lipids
 
-![Figure 24.23 Fatty Acids, the Simplest Class of Lipids](/images/section_28/c470886faf62689519573e9fb8587dba.jpg)
+![Figure 24.23 Fatty Acids, the Simplest Class of Lipids](/images/section_28/c470886faf62689519573e9fb8587dba.avif)
 
 Fatty acids are composed of a long chain that terminates in a carboxylic acid functional group. (a) Molecules of saturated fatty acids, which contain no carbon--carbon double bonds, can stack in a regular array. (b) Molecules of unsaturated fatty acids, which contain one or more *cis* carbon--carbon double bonds, have kinked structures that cannot pack closely together.
 
@@ -1769,11 +1769,11 @@ Unsaturated fatty acids are the starting compounds for the biosynthesis of *pros
 
 *Waxes* are esters produced by the nucleophilic attack of an alcohol on the carbonyl carbon of a long-chain carboxylic acid ([Figure 24.18](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s05-s06-s01-f01)). For example, the wax used in shoe polish and wax paper, which is derived from beeswax, is formed from a straight-chain alcohol with 15 carbon atoms and a fatty acid with 31 carbon atoms. *Triacylglycerols* are a particularly important type of ester in living systems; they are used by the body to store fats and oils. These compounds are formed from one molecule of glycerol (1,2,3-trihydroxypropane) and three fatty acid molecules. During warmer months of the year, animals that hibernate consume large quantities of plants, seeds, and nuts that have a high fat and oil content. They convert the fatty acids to triacylglycerols and store them. Hydrolysis of stored triacylglycerols during hibernation (the reverse of [Figure 24.18](/chapters/ch-24-organic-compounds.md#src-averill-1-0-ch24-s05-s06-s01-f01)) releases alcohols and carboxylic acids that the animal uses to generate energy for maintaining cellular activity, respiration, and heart rate. Derivatives of triacylglycerols with a phosphate group are major components of all cell membranes.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/353accf19bde633bc54b4562482b22a7.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/353accf19bde633bc54b4562482b22a7.avif)
 
 *Steroids* are lipids whose structure is composed of three cyclohexane rings and one cyclopentane ring fused together. The presence of various substituents, including double bonds, on the basic steroid ring structure produces a large family of steroid compounds with different biological activities. For example, *cholesterol*, a steroid found in cellular membranes, contains a double bond in one ring and four substituents: a hydroxyl group, two methyl groups, and a hydrocarbon chain.
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c7d6431b60688ce56628ac74278b6a1c.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c7d6431b60688ce56628ac74278b6a1c.avif)
 
 Cholesterol is the starting point for the biosynthesis of steroid hormones, including testosterone, the primary male sex hormone, and progesterone, which helps maintain pregnancy. These cholesterol derivatives lack the long hydrocarbon side chain, and most contain one or more ketone groups.
 
@@ -1783,7 +1783,7 @@ Cholesterol is synthesized in the human body in a multistep pathway that begins 
 
 Figure 24.24 Plaque in an Artery
 
-![Figure 24.24 Plaque in an Artery](/images/section_28/0f3e20f71e09a4438fc3933bcbe95d97.jpg)
+![Figure 24.24 Plaque in an Artery](/images/section_28/0f3e20f71e09a4438fc3933bcbe95d97.avif)
 
 Plaque, a lipid deposit, forms from excess cholesterol in the body. This artery is nearly blocked by a thick deposit of plaque, which greatly increases the risk of a heart attack due to reduced blood flow to the heart.
 
@@ -1791,7 +1791,7 @@ Plaque, a lipid deposit, forms from excess cholesterol in the body. This artery 
 
 Nucleic acids[^chem-22] are the basic structural components of DNA (deoxyribonucleic acid) and RNA (ribonucleic acid), the biochemical substances found in the nuclei of all cells that transmit the information needed to direct cellular growth and reproduction. Their structures are derived from cyclic nitrogen-containing compounds called *pyrimidines* and *purines*, which can engage in hydrogen bonding through the lone electron pair on nitrogen (in pyrimidine and purine) or through the hydrogen of the amine (in purine):
 
-![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0c97add32c3088ef9e504c151d69ad99.jpg)
+![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0c97add32c3088ef9e504c151d69ad99.avif)
 
 The same cyclic structures are found in substances such as caffeine, a purine that is a stimulant, and the antifungal agent flucytosine, a pyrimidine. (For more information on the structure of caffeine, see [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), [Section 3.2 \"Determining Empirical and Molecular Formulas\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s02).)
 
@@ -1803,7 +1803,7 @@ While the function of DNA is to preserve genetic information, RNA translates the
 
 Figure 24.25 The Formation of Nucleic Acids
 
-![Figure 24.25 The Formation of Nucleic Acids](/images/section_28/3a8421f85648970c9ad0310bf95915da.jpg)
+![Figure 24.25 The Formation of Nucleic Acids](/images/section_28/3a8421f85648970c9ad0310bf95915da.avif)
 
 \(a\) When pyrimidine or purine and a sugar react to form a glycosidic bond, a nucleoside is produced. Adding a phosphoric acid group to the sugar of a nucleoside produces a nucleotide. (b) Nucleotides link together to form long polymeric chains. A DNA molecule consists of two such chains held together by hydrogen bonding between the purine and pyrimidine components on different chains.
 
@@ -1849,7 +1849,7 @@ The four major classes of organic compounds found in biology are proteins, carbo
 
 1.  Use a condensation reaction:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/d671b4efd3ec96e3984a868c93abc88d.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/d671b4efd3ec96e3984a868c93abc88d.avif)
 
 2.  
 
@@ -1864,29 +1864,29 @@ The four major classes of organic compounds found in biology are proteins, carbo
 
 1.  After exercise, the concentration of lactic acid increases in both muscle tissue and blood. In fact, it is responsible for muscle cramps that may develop after vigorous exercise. Using the structure of lactic acid shown here, draw the conformational isomers of lactic acid as viewed along the C2--C3 axis, where C3 is the carbon of the methyl group. Which would you predict to be the most stable conformation? Why?
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/17b3c88450742a1f94a74b62369d8c8c.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/17b3c88450742a1f94a74b62369d8c8c.avif)
 
 2.  Cyclohexanecarboxylic acid is a liquid used in insecticide formulations. A derivative of this compound, 2-methylcyclohexanecarboxylic acid is shown here. Sketch the *cis* and *trans* isomers of this derivative. Arrange the conformations of its geometric isomers in order of increasing energy.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0d7c855ef0b9761d0429d2fe403f1212.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/0d7c855ef0b9761d0429d2fe403f1212.avif)
 
 3.  Coniine is a naturally occurring compound with insect-paralyzing properties. Ingestion of this compound causes weakness, vomiting, labored respiration, and eventual death. Does coniine have a chiral carbon? If so, indicate the carbon with an asterisk.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/fc30dc75e4c9f66adcc14c16aa6ef72b.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/fc30dc75e4c9f66adcc14c16aa6ef72b.avif)
 
 4.  A compound that has been found to be an effective hypertensive is captopril, sold commercially as Hypertil and Tensoprel, among other names. Captopril has a chiral center at C2. Draw the enantiomers that result from this chiral center. Indicate any other chiral centers in captopril with an asterisk.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5c0f5212d7ac1fde216b1d63cc364251.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/5c0f5212d7ac1fde216b1d63cc364251.avif)
 
 5.  The structure of phenobarbital, a compound used to treat epilepsy, is shown here. Identify the functional groups.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/02d49ae2d8e87a19d1b2a2787f756381.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/02d49ae2d8e87a19d1b2a2787f756381.avif)
 
 6.  The compound 2-amino-2-methyl-1-propanol is used not only in the synthesis of pharmaceuticals but also in cosmetic creams, polishes, and cleaning compounds. Is it a chiral compound?
 
 7.  Glycerol (1,2,3-propanetriol, or 1,2,3-trihydroxypropane) is produced from sugars by fermentation. It also is obtained from oils and fats as a by-product during the manufacture of soaps. Glycerol can be converted to glyceric acid by the following sequence:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/eb1ca14c040ccd85a69aa9d5fabbf070.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/eb1ca14c040ccd85a69aa9d5fabbf070.avif)
 
     Both glyceraldehyde and glyceric acid are derivatives of biochemical intermediates in sugar metabolism.
 
@@ -1902,11 +1902,11 @@ The four major classes of organic compounds found in biology are proteins, carbo
 
 9.  The structure of isophytol is shown here. This compound is used to prepare vitamins E and K. Does isophytol form *cis* and *trans* isomers? If so, draw these isomers.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c2c171b666e96ab15af45c1458a6507c.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/c2c171b666e96ab15af45c1458a6507c.avif)
 
 10. Isopentyl acetate, also known as "oil of banana," has the structure shown here. Show the first step in the mechanism for reaction of isopentyl acetate with C<sub>6</sub>H<sub>5</sub>MgBr, which gives the first ionic adduct.
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3698079c932e0dd593681ef47f6e5ff8.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3698079c932e0dd593681ef47f6e5ff8.avif)
 
 11. An enkephalin is a pentapeptide that controls pain in humans. Enkephalins function by binding to the same specific sites in brain cells that are known to bind morphine and heroin. Methionine enkephalin has the structure Tyr-Gly-Gly-Phe-Met.
 
@@ -1917,13 +1917,13 @@ The four major classes of organic compounds found in biology are proteins, carbo
 
 1.  The first staggered conformation minimizes electrostatic repulsions between adjacent atoms:
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/acca94637590e21978fd09e96e3767a2.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/acca94637590e21978fd09e96e3767a2.avif)
 
 2.  
 
 3.  yes
 
-    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3d4e2c2d394029ca1ebfd0e7b19662c5.jpg)
+    ![Chemical illustration from Chapter 24: Organic Compounds](/images/section_28/3d4e2c2d394029ca1ebfd0e7b19662c5.avif)
 
 4.  
 

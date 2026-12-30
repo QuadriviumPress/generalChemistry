@@ -10,7 +10,7 @@ Nuclear reactions differ from other chemical processes in one critical way: in a
 
 We begin by examining the structure of the atomic nucleus and the factors that determine whether a particular nucleus is stable or decays spontaneously to another element. We then discuss the major kinds of nuclear decay reactions, as well as the properties and uses of the radiation emitted when nuclei decay. You will learn how radioactive emissions can be used to study the mechanisms of chemical reactions and biological processes and how to calculate the amount of energy released during a nuclear reaction. You will also discover why houses are tested for radon gas, how radiation is used to probe organs such as the brain, and how the energy from nuclear reactions can be harnessed to produce electricity. Last, we explore the nuclear chemistry that takes place in stars, and we describe the role that stars play in producing most of the elements in the universe.
 
-![The glow caused by intense radiation. The high-energy particles ejected into the surrounding water or air by an intense radioactive source such as this nuclear reactor core produce a ghostly bluish glow.](/images/section_24/b6afea1b894d76716293c1fa248f43cb.jpg)
+![The glow caused by intense radiation. The high-energy particles ejected into the surrounding water or air by an intense radioactive source such as this nuclear reactor core produce a ghostly bluish glow.](/images/section_24/b6afea1b894d76716293c1fa248f43cb.avif)
 
 **The glow caused by intense radiation.** The high-energy particles ejected into the surrounding water or air by an intense radioactive source such as this nuclear reactor core produce a ghostly bluish glow.
 
@@ -94,7 +94,7 @@ As discussed in [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introd
 
 Figure 20.1 Competing Interactions within the Atomic Nucleus
 
-![Figure 20.1 Competing Interactions within the Atomic Nucleus](/images/section_24/e4f47cbcef36b71999544c0d52ca0643.jpg)
+![Figure 20.1 Competing Interactions within the Atomic Nucleus](/images/section_24/e4f47cbcef36b71999544c0d52ca0643.avif)
 
 Electrostatic repulsions between positively charged protons would normally cause the nuclei of atoms (except H) to fly apart. In stable atomic nuclei, these repulsions are overcome by the strong nuclear force, a short-range but powerful attractive interaction between nucleons. If the attractive interactions due to the strong nuclear force are weaker than the electrostatic repulsions between protons, the nucleus is unstable, and it will eventually decay.
 
@@ -104,7 +104,7 @@ The relationship between the number of protons and the number of neutrons in sta
 
 Figure 20.2 The Relationship between Nuclear Stability and the Neutron-to-Proton Ratio
 
-![Figure 20.2 The Relationship between Nuclear Stability and the Neutron-to-Proton Ratio](/images/section_24/bdcb456214c61f63162fbe680db1e491.jpg)
+![Figure 20.2 The Relationship between Nuclear Stability and the Neutron-to-Proton Ratio](/images/section_24/bdcb456214c61f63162fbe680db1e491.avif)
 
 In this plot of the number of neutrons versus the number of protons, each black point corresponds to a stable nucleus. In this classification, a stable nucleus is arbitrarily defined as one with a half-life longer than 46 billion years (10 times the age of Earth). As the number of protons (the atomic number) increases, the number of neutrons required for a stable nucleus increases even more rapidly. Isotopes shown in red, yellow, green, and blue are progressively less stable and more radioactive; the farther an isotope is from the diagonal band of stable isotopes, the shorter its half-life. The purple dots indicate superheavy nuclei that are predicted to be relatively stable, meaning that they are expected to be radioactive but to have relatively long half-lives. In most cases, these elements have not yet been observed or synthesized.
 
@@ -116,7 +116,7 @@ As shown in [Figure 20.3 \"The Relationship between the Number of Protons and th
 
 Figure 20.3 The Relationship between the Number of Protons and the Number of Neutrons and Nuclear Stability
 
-![Figure 20.3 The Relationship between the Number of Protons and the Number of Neutrons and Nuclear Stability](/images/section_24/fc644f4a0b22d82760802f8ff41ed447.jpg)
+![Figure 20.3 The Relationship between the Number of Protons and the Number of Neutrons and Nuclear Stability](/images/section_24/fc644f4a0b22d82760802f8ff41ed447.avif)
 
 Most stable nuclei contain even numbers of both neutrons and protons.
 
@@ -358,7 +358,7 @@ There are six fundamentally different kinds of nuclear decay reactions, and each
 
 Figure 20.4 Common Modes of Nuclear Decay
 
-![Figure 20.4 Common Modes of Nuclear Decay](/images/section_24/21052210add8d84594c96ca623d39804.jpg)
+![Figure 20.4 Common Modes of Nuclear Decay](/images/section_24/21052210add8d84594c96ca623d39804.avif)
 
 #### Alpha Decay
 
@@ -623,7 +623,7 @@ The nuclei of all elements with atomic numbers greater than 83 are unstable. Thu
 
 Figure 20.5 A Radioactive Decay Series
 
-![Figure 20.5 A Radioactive Decay Series](/images/section_24/60346894cc83fb1ed443a5e618c94bd5.jpg)
+![Figure 20.5 A Radioactive Decay Series](/images/section_24/60346894cc83fb1ed443a5e618c94bd5.avif)
 
 Three naturally occurring radioactive decay series are known to occur currently: the uranium-238 decay series, the decay of uranium-235 to lead-207, and the decay of thorium-232 to lead-208.
 
@@ -655,7 +655,7 @@ $$\left. {{}_{0}^{1}\text{n}} + {{}_{7}^{14}\text{N}}\rightarrow{{}_{6}^{14}\tex
 
 Figure 20.6 A Nuclear Transmutation Reaction
 
-![Figure 20.6 A Nuclear Transmutation Reaction](/images/section_24/3a6a199f5a8d7c46c559e04d47c81294.jpg)
+![Figure 20.6 A Nuclear Transmutation Reaction](/images/section_24/3a6a199f5a8d7c46c559e04d47c81294.avif)
 
 Bombarding a target of one element with high-energy nuclei or subatomic particles can create new elements. Electrostatic repulsions normally prevent a positively charged particle from colliding and reacting with a positively charged nucleus. If the positively charged particle is moving at a very high speed, however, its kinetic energy may be great enough to overcome the electrostatic repulsions, and it may collide with the target nucleus. Such collisions can result in a nuclear transmutation reaction.
 
@@ -697,7 +697,7 @@ $$\left. {{}_{92}^{235}\text{U}} + {{}_{0}^{1}\text{n}}\rightarrow{{}_{92}^{236}
 
 Figure 20.7 Neutron-Induced Nuclear Fission
 
-![Figure 20.7 Neutron-Induced Nuclear Fission](/images/section_24/76a0a494f334a195bab06106babc1e90.jpg)
+![Figure 20.7 Neutron-Induced Nuclear Fission](/images/section_24/76a0a494f334a195bab06106babc1e90.avif)
 
 Collision of a relatively slow-moving neutron with a fissile nucleus can split it into two smaller nuclei with the same or different masses. Neutrons are also released in the process, along with a great deal of energy.
 
@@ -709,7 +709,7 @@ During nuclear fission, the nucleus usually divides asymmetrically rather than i
 
 Figure 20.8 Mass Distribution of Nuclear Fission Products of <sup>235</sup>U
 
-![Figure 20.8 Mass Distribution of Nuclear Fission Products of 235 U](/images/section_24/ca0d2e2d5a1a9a6f34ace942efcc354f.jpg)
+![Figure 20.8 Mass Distribution of Nuclear Fission Products of 235 U](/images/section_24/ca0d2e2d5a1a9a6f34ace942efcc354f.avif)
 
 Nuclear fission usually produces a range of products with different masses and yields, although the mass ratio of each pair of fission products from a fission event is approximately 3:2. As shown in this plot, more than 50 different fission products are known for <sup>235</sup>U.
 
@@ -755,7 +755,7 @@ A device called a *particle accelerator* is used to accelerate positively charge
 
 Figure 20.9 A Linear Particle Accelerator
 
-![Figure 20.9 A Linear Particle Accelerator](/images/section_24/eb701a3e8ec9a55cbdccc63ffef735bf.jpg)
+![Figure 20.9 A Linear Particle Accelerator](/images/section_24/eb701a3e8ec9a55cbdccc63ffef735bf.avif)
 
 \(a\) An aerial view of the SLAC, the longest linear particle accelerator in the world; the overall length of the tunnel is 2 miles. (b) Rapidly reversing the polarity of the electrodes in the tube causes the charged particles to be alternately attracted as they enter one section of the tube and repelled as they leave that section. As a result, the particles are continuously accelerated along the length of the tube.
 
@@ -767,7 +767,7 @@ The length of a linear accelerator and the size of the D-shaped electrodes in a 
 
 Figure 20.10 A Synchrotron
 
-![Figure 20.10 A Synchrotron](/images/section_24/bb21eee49de9b25c6e5c06a48951787b.jpg)
+![Figure 20.10 A Synchrotron](/images/section_24/bb21eee49de9b25c6e5c06a48951787b.avif)
 
 An aerial photograph of what is currently the world's most powerful particle accelerator, the Tevatron at the Fermi National Accelerator Laboratory (Fermilab) in Illinois. The large tube characteristic of a synchrotron is 4 miles in circumference, contains 1000 superconducting magnets cooled by liquid helium, and can accelerate a beam of protons to almost the speed of light, giving them an energy greater than 1 TeV (teraelectronvolt = 10<sup>3</sup> GeV = 10<sup>12</sup> eV) for collisions with other particles.
 
@@ -1120,7 +1120,7 @@ Molecules that have been ionized in this way are often highly reactive, and they
 
 Figure 20.11 Radiation Damage
 
-![Figure 20.11 Radiation Damage](/images/section_24/0d3806807690fe175f70ed5753a47f84.jpg)
+![Figure 20.11 Radiation Damage](/images/section_24/0d3806807690fe175f70ed5753a47f84.avif)
 
 When high-energy particles emitted by radioactive decay interact with matter, they can break bonds or ionize molecules, resulting in changes in physical properties such as ductility or color. The glass electrical insulator on the left has not been exposed to radiation, but the insulator on the right has received intense radiation doses over a long period of time. Radiation damage changed the chemical structure of the glass, causing it to become bright blue.
 
@@ -1139,7 +1139,7 @@ The relative abilities of the various forms of ionizing radiation to penetrate b
 
 Figure 20.12 Depth of Penetration of Ionizing Radiation
 
-![Figure 20.12 Depth of Penetration of Ionizing Radiation](/images/section_24/ca3c1469c0125de81ba0f741c33c8563.jpg)
+![Figure 20.12 Depth of Penetration of Ionizing Radiation](/images/section_24/ca3c1469c0125de81ba0f741c33c8563.avif)
 
 The depth of penetration of alpha, beta, and gamma radiation varies with the particle. Because α particles interact strongly with matter, they do not penetrate deeply into the human body. In contrast, β particles do not interact as strongly with matter and penetrate more deeply. Gamma rays, which have no charge, are stopped by only very dense materials and can pass right through the human body without being absorbed.
 
@@ -1205,7 +1205,7 @@ We are continuously exposed to measurable background radiation from a variety of
 
 Figure 20.13 The Radiation Exposure of a Typical Adult in the United States
 
-![Figure 20.13 The Radiation Exposure of a Typical Adult in the United States](/images/section_24/652806a6034ee73eb60818d70bb171d4.jpg)
+![Figure 20.13 The Radiation Exposure of a Typical Adult in the United States](/images/section_24/652806a6034ee73eb60818d70bb171d4.avif)
 
 The average radiation dose from natural sources for an adult in the United States is about 150--600 mrem/yr. Radon accounts for more than half of an adult's total radiation exposure, whereas background radiation (terrestrial and cosmogenic) and exposure from medical sources account for about 15% each.
 
@@ -1321,7 +1321,7 @@ The tissues most affected by large, whole-body exposures are bone marrow, intest
 
 Figure 20.14 Two Possible Relationships between the Number of Genetic Defects and Radiation Exposure
 
-![Figure 20.14 Two Possible Relationships between the Number of Genetic Defects and Radiation Exposure](/images/section_24/572cdc00cd3c7485a77b37c283c270c8.jpg)
+![Figure 20.14 Two Possible Relationships between the Number of Genetic Defects and Radiation Exposure](/images/section_24/572cdc00cd3c7485a77b37c283c270c8.avif)
 
 Studies on fruit flies show a linear relationship between the number of genetic defects and the magnitude of the radiation dose and exposure time, which is consistent with a cumulative effect of radiation. In contrast, studies on mice show an S-shaped curve, which suggests that the number of defects is lower when radiation exposure occurs over a longer time. Which of these relationships is more applicable to humans is a matter of considerable debate.
 
@@ -1540,7 +1540,7 @@ Just as a molecule is more stable (lower in energy) than its isolated atoms, a n
 
 Figure 20.15 Nuclear Binding Energy in Deuterium
 
-![Figure 20.15 Nuclear Binding Energy in Deuterium](/images/section_24/62fcec204744f7c0e8443849b620daef.jpg)
+![Figure 20.15 Nuclear Binding Energy in Deuterium](/images/section_24/62fcec204744f7c0e8443849b620daef.avif)
 
 The mass of a <sup>2</sup>H atom is less than the sum of the masses of a proton, a neutron, and an electron by 0.002388 amu; the difference in mass corresponds to the nuclear binding energy. The larger the value of the mass defect, the greater the nuclear binding energy and the more stable the nucleus.
 
@@ -1552,7 +1552,7 @@ Because the maximum binding energy per nucleon is reached at <sup>56</sup>Fe, al
 
 Figure 20.16 The Curve of Nuclear Binding Energy
 
-![Figure 20.16 The Curve of Nuclear Binding Energy](/images/section_24/956ec361e0db101a1b57a8b4cb681ab5.jpg)
+![Figure 20.16 The Curve of Nuclear Binding Energy](/images/section_24/956ec361e0db101a1b57a8b4cb681ab5.avif)
 
 This plot of the average binding energy per nucleon as a function of atomic number shows that the binding energy per nucleon increases with increasing atomic number until about *Z* = 26, levels off, and then decreases. The sharp peaks correspond to light nuclei that have equal numbers of protons and neutrons.
 
@@ -1627,7 +1627,7 @@ $$\left. 2{{}_{1}^{2}\text{H}}\rightarrow{{}_{2}^{3}\text{H}}\text{e} + {{}_{0}^
 
 Figure 20.17 A Nuclear Chain Reaction
 
-![Figure 20.17 A Nuclear Chain Reaction](/images/section_24/57f2fddafb9cea04b8ef10e899b54c1b.jpg)
+![Figure 20.17 A Nuclear Chain Reaction](/images/section_24/57f2fddafb9cea04b8ef10e899b54c1b.avif)
 
 The process is initiated by the collision of a single neutron with a <sup>235</sup>U nucleus, which undergoes fission, as shown in [Figure 20.6 \"A Nuclear Transmutation Reaction\"](/chapters/ch-20-nuclear-chemistry.md#src-averill-1-0-ch20-s02-s04-f01). Because each neutron released can cause the fission of another <sup>235</sup>U nucleus, the rate of a fission reaction accelerates geometrically. Each series of events is a generation.
 
@@ -1643,13 +1643,13 @@ $$\left. {{}_{1}^{2}\text{H}} + {{}_{1}^{3}\text{H}}\rightarrow{{}_{2}^{4}\text{
 
 Figure 20.18 Nuclear Fusion
 
-![Figure 20.18 Nuclear Fusion](/images/section_24/157ce93b82c2ccf811e29e4aa6f91c30.jpg)
+![Figure 20.18 Nuclear Fusion](/images/section_24/157ce93b82c2ccf811e29e4aa6f91c30.avif)
 
 In a nuclear fusion reaction, lighter nuclei combine to produce a heavier nucleus. As shown, fusion of <sup>3</sup>H and <sup>2</sup>H to give <sup>4</sup>He and a neutron releases an enormous amount of energy. In principle, nuclear fusion can produce much more energy than fission, but very high kinetic energy is required to overcome electrostatic repulsions between the positively charged nuclei and initiate the fusion reaction.
 
 Initiating these reactions, however, requires a temperature comparable to that in the interior of the sun (approximately 1.5 × 10<sup>7</sup> K). Currently, the only method available on Earth to achieve such a temperature is the detonation of a fission bomb. For example, the so-called hydrogen bomb (or H bomb) is actually a deuterium--tritium bomb (a D--T bomb), which uses a nuclear fission reaction to create the very high temperatures needed to initiate fusion of solid lithium deuteride (<sup>6</sup>LiD), which releases neutrons that then react with <sup>6</sup>Li, producing tritium. The deuterium-tritium reaction releases energy explosively. Example 9 and its corresponding exercise demonstrate the enormous amounts of energy produced by nuclear fission and fusion reactions. In fact, fusion reactions are the power sources for all stars, including our sun.
 
-![Chemical illustration from Chapter 20: Nuclear Chemistry](/images/section_24/d1096dd38d4020bbc69ca6a5aa3ceddd.jpg)
+![Chemical illustration from Chapter 20: Nuclear Chemistry](/images/section_24/d1096dd38d4020bbc69ca6a5aa3ceddd.avif)
 
 ### Example 9
 
@@ -1841,7 +1841,7 @@ Nuclear reactions are accompanied by large changes in energy, which result in de
 
 The ever-increasing energy needs of modern societies have led scientists and engineers to develop ways of harnessing the energy released by nuclear reactions. To date, all practical applications of nuclear power have been based on nuclear fission reactions. Although nuclear fusion offers many advantages in principle, technical difficulties in achieving the high energies required to initiate nuclear fusion reactions have thus far precluded using fusion for the controlled release of energy. In this section, we describe the various types of nuclear power plants that currently generate electricity from nuclear reactions, along with some possible ways to harness fusion energy in the future. In addition, we discuss some of the applications of nuclear radiation and radioisotopes, which have innumerable uses in medicine, biology, chemistry, and industry.
 
-![Pitchblende. Pitchblende, the major uranium ore, consisting mainly of uranium oxide.](/images/section_24/5edfd99f3740a6b7b0deed30c6230625.jpg)
+![Pitchblende. Pitchblende, the major uranium ore, consisting mainly of uranium oxide.](/images/section_24/5edfd99f3740a6b7b0deed30c6230625.avif)
 
 **Pitchblende.** Pitchblende, the major uranium ore, consisting mainly of uranium oxide.
 
@@ -1855,7 +1855,7 @@ There is compelling evidence that uncontrolled nuclear chain reactions occurred 
 
 Figure 20.19 A "Fossil Nuclear Reactor" in a Uranium Mine Near Oklo in Gabon, West Africa
 
-![Figure 20.19 A "Fossil Nuclear Reactor" in a Uranium Mine Near Oklo in Gabon, West Africa](/images/section_24/f38232efc02555f5cb74ff46b90069ca.jpg)
+![Figure 20.19 A "Fossil Nuclear Reactor" in a Uranium Mine Near Oklo in Gabon, West Africa](/images/section_24/f38232efc02555f5cb74ff46b90069ca.avif)
 
 More than a billion years ago, a number of uranium-rich deposits in West Africa apparently "went critical," initiating uncontrolled nuclear fission reactions that may have continued intermittently for more than 100,000 years, until the concentration of uranium-235 became too low to support a chain reaction. This photo shows a geologist standing in a mine dug to extract the concentrated uranium ore. Commercial interest waned rapidly after it was recognized that the uranium ore was severely depleted in uranium-235, the isotope of interest.
 
@@ -1865,7 +1865,7 @@ In addition to the incident in Japan, another recent instance of an uncontrolled
 
 Figure 20.20 The Chernobyl Nuclear Power Plant
 
-![Figure 20.20 The Chernobyl Nuclear Power Plant](/images/section_24/96f76e08723cff512db0aee4dede86b7.jpg)
+![Figure 20.20 The Chernobyl Nuclear Power Plant](/images/section_24/96f76e08723cff512db0aee4dede86b7.avif)
 
 In 1986, mechanical and operational failures during testing at the Chernobyl power plant in the USSR (now in the Ukraine) caused an uncontrolled nuclear chain reaction. The resulting fire destroyed much of the facility and severely damaged the core of the reactor, resulting in the release of large amounts of radiation that was spread over the surrounding area by the prevailing winds. The effects were devastating to the health of the population in the region and to the Soviet economy.
 
@@ -1879,7 +1879,7 @@ We begin our description of nuclear power plants with light-water reactors, whic
 
 Figure 20.21 A Light-Water Nuclear Fission Reactor for the Production of Electric Power
 
-![Figure 20.21 A Light-Water Nuclear Fission Reactor for the Production of Electric Power](/images/section_24/062d5908cd3b10cc932db958255c5d2a.jpg)
+![Figure 20.21 A Light-Water Nuclear Fission Reactor for the Production of Electric Power](/images/section_24/062d5908cd3b10cc932db958255c5d2a.avif)
 
 The fuel rods are made of a corrosion-resistant alloy that encases the partially enriched uranium fuel; controlled fission of <sup>235</sup>U in the fuel produces heat. Water surrounds the fuel rods and moderates the kinetic energy of the neutrons, slowing them to increase the probability that they will induce fission. Control rods that contain elements such as boron, cadmium, or hafnium, which are very effective at absorbing neutrons, are used to control the rate of the fission reaction. A heat exchanger is used to boil water in a secondary cooling system, creating steam to drive the turbine and produce electricity. The large hyperbolic cooling tower, which is the most visible portion of the facility, condenses the steam in the secondary cooling circuit; it is often located at some distance from the actual reactor.
 
@@ -1914,7 +1914,7 @@ Although nuclear fusion reactions, such as those in [Equation 20.38](/chapters/c
 
 Figure 20.22 Two Possible Designs for a Nuclear Fusion Reactor
 
-![Figure 20.22 Two Possible Designs for a Nuclear Fusion Reactor](/images/section_24/13083d6a8c045702e60b587397ab0b73.jpg)
+![Figure 20.22 Two Possible Designs for a Nuclear Fusion Reactor](/images/section_24/13083d6a8c045702e60b587397ab0b73.avif)
 
 The extraordinarily high temperatures needed to initiate a nuclear fusion reaction would immediately destroy a container made of any known material. (a) One way to avoid contact with the container walls is to use a high-energy plasma as the fuel. Because plasma is essentially a gas composed of ionized particles, it can be confined using a strong magnetic field shaped like a torus (a hollow donut). (b) Another approach to nuclear fusion is inertial confinement, which uses an icosahedral array of powerful lasers to heat and compress a tiny fuel pellet (a mixture of solid LiD and LiT) to induce fusion.
 
@@ -1930,7 +1930,7 @@ In modern *radiation therapy*, radiation is often delivered by a source planted 
 
 Figure 20.23 Medical Imaging and Treatment with Radioisotopes
 
-![Figure 20.23 Medical Imaging and Treatment with Radioisotopes](/images/section_24/cf078a625372e93a76141edae68d3be7.jpg)
+![Figure 20.23 Medical Imaging and Treatment with Radioisotopes](/images/section_24/cf078a625372e93a76141edae68d3be7.avif)
 
 \(a\) Radioactive iodine is used both to obtain images of the thyroid and to treat thyroid cancer. Injected iodine-123 or iodine-131 is selectively taken up by the thyroid gland, where it is incorporated into the thyroid hormone: thyroxine. Because iodine-131 emits low-energy β particles that are absorbed by the surrounding tissue, it can be used to destroy malignant tissue in the thyroid. In contrast, iodine-123 emits higher-energy γ rays that penetrate tissues readily, enabling it to image the thyroid gland, as shown here. (b) Some technetium compounds are selectively absorbed by cancerous cells within bones. The yellow spots show that a primary cancer has metastasized (spread) to the patient's spine (lower center) and ribs (right center).
 
@@ -1993,7 +1993,7 @@ Another major health-related use of ionizing radiation is the irradiation of foo
 
 Figure 20.24 The Preservation of Strawberries with Ionizing Radiation
 
-![Figure 20.24 The Preservation of Strawberries with Ionizing Radiation](/images/section_24/d184e82dda3d7f4c7a5a7667ede1ad1d.jpg)
+![Figure 20.24 The Preservation of Strawberries with Ionizing Radiation](/images/section_24/d184e82dda3d7f4c7a5a7667ede1ad1d.avif)
 
 Fruits such as strawberries can be irradiated by high-energy γ rays to kill bacteria and prolong their storage life. The nonirradiated strawberries on the left are completely spoiled after 15 days in storage, but the irradiated strawberries on the right show no visible signs of spoilage under the same conditions.
 
@@ -2007,7 +2007,7 @@ In addition to the medical uses of radioisotopes, radioisotopes have literally h
 
 Figure 20.25 Using Radiation to Control the Thickness of a Material
 
-![Figure 20.25 Using Radiation to Control the Thickness of a Material](/images/section_24/7a2c080c5ff3e410fc938a443eb64615.jpg)
+![Figure 20.25 Using Radiation to Control the Thickness of a Material](/images/section_24/7a2c080c5ff3e410fc938a443eb64615.avif)
 
 Because the amount of radiation absorbed by a material is proportional to its thickness, radiation can be used to control the thickness of plastic film, tin foil, or paper. As shown, a beta emitter is placed on one side of the material being produced and a detector on the other. An increase in the amount of radiation that reaches the detector indicates a decrease in the thickness of the material and vice versa. The output of the detector can thus be used to control the thickness of the material.
 
@@ -2085,7 +2085,7 @@ The relative abundances of the elements in the known universe and on Earth relat
 
 Figure 20.26 The Relative Abundances of the Elements in the Universe and on Earth
 
-![Figure 20.26 The Relative Abundances of the Elements in the Universe and on Earth](/images/section_24/bc1c6759b280959c3a58f2860ed57d42.jpg)
+![Figure 20.26 The Relative Abundances of the Elements in the Universe and on Earth](/images/section_24/bc1c6759b280959c3a58f2860ed57d42.avif)
 
 In this logarithmic plot, the relative abundances of the elements relative to that of silicon (arbitrarily set equal to 1) in the universe (green bars) and on Earth (purple bars) are shown as a function of atomic number. Elements with even atomic numbers are generally more abundant in the universe than elements with odd atomic numbers. Also, the relative abundances of many elements in the universe are *very* different from their relative abundances on Earth.
 
@@ -2141,7 +2141,7 @@ Elements are synthesized in discrete stages during the lifetime of a star, and s
 
 Figure 20.27 Nuclear Reactions during the Life Cycle of a Massive Star
 
-![Figure 20.27 Nuclear Reactions during the Life Cycle of a Massive Star](/images/section_24/70dbcc9186297dddae58f3c12eb6ffc6.jpg)
+![Figure 20.27 Nuclear Reactions during the Life Cycle of a Massive Star](/images/section_24/70dbcc9186297dddae58f3c12eb6ffc6.avif)
 
 At each stage in the lifetime of a star, a different fuel is used for nuclear fusion, resulting in the formation of different elements. Fusion of hydrogen to give helium is the primary fusion reaction in young stars. As the star ages, helium accumulates and begins to "burn," undergoing fusion to form heavier elements such as carbon and oxygen. As the adolescent star matures, significant amounts of iron and nickel are formed by fusion of the heavier elements formed previously. The heaviest elements are formed only during the final death throes of the star---the formation of a nova or supernova.
 
@@ -2207,7 +2207,7 @@ $$\left. {{}_{26}^{56}\text{F}}\text{e} + 64{{}_{0}^{1}\text{n}}\rightarrow{{}_{
 
 Figure 20.28 A Supernova
 
-![Figure 20.28 A Supernova](/images/section_24/3d360699cb4c6a1af04dd8a5d6d46be6.jpg)
+![Figure 20.28 A Supernova](/images/section_24/3d360699cb4c6a1af04dd8a5d6d46be6.avif)
 
 A view of the remains of Supernova 1987A, located in the Large Magellanic Cloud, showing the circular halo of expanding debris produced by the explosion. Multiple neutron-capture events occur during a supernova explosion, forming both the heaviest elements and many of the less stable nuclides.
 
@@ -2305,7 +2305,7 @@ By far the most abundant element in the universe is hydrogen. The fusion of hydr
 
 3.  Spent fuel elements in a nuclear reactor contain radioactive fission products in addition to heavy metals. The conversion of nuclear fuel in a reactor is shown here:
 
-    ![Chemical illustration from Chapter 20: Nuclear Chemistry](/images/section_24/e6bca18857df33d61358feeffee3881a.jpg)
+    ![Chemical illustration from Chapter 20: Nuclear Chemistry](/images/section_24/e6bca18857df33d61358feeffee3881a.avif)
 
     Neglecting the fission products, write balanced nuclear reactions for the conversion of the original fuel to each product.
 

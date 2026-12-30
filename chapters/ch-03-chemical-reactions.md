@@ -6,7 +6,7 @@
 
 [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02) introduced you to a wide variety of chemical compounds, many of which have interesting applications. For example, nitrous oxide, a mild anesthetic, is also used as the propellant in cans of whipped cream, while copper(I) oxide is used as both a red glaze for ceramics and in antifouling bottom paints for boats. In addition to the physical properties of substances, chemists are also interested in their chemical reactions[^chem-1], processes in which a substance is converted to one or more other substances with different compositions and properties. Our very existence depends on chemical reactions, such as those between oxygen in the air we breathe and nutrient molecules in the foods we eat. Other reactions cook those foods, heat our homes, and provide the energy to run our cars. Many of the materials and pharmaceuticals that we take for granted today, such as silicon nitride for the sharp edge of cutting tools and antibiotics such as amoxicillin, were unknown only a few years ago. Their development required that chemists understand how substances combine in certain ratios and under specific conditions to produce a new substance with particular properties.
 
-![Sodium metal on a watch glass with a shiny freshly cut surface](/images/replacements/sodium-metal.jpg)
+![Sodium metal on a watch glass with a shiny freshly cut surface](/images/replacements/sodium-metal.avif)
 
 **Sodium metal.** A freshly cut surface is shiny; the older exposed surface is dull.
 
@@ -77,7 +77,7 @@ Exercise
 
 Calculate the molecular mass of trichlorofluoromethane, also known as Freon-11, whose condensed structural formula is CCl<sub>3</sub>F. Until recently, it was used as a refrigerant. The structure of a molecule of Freon-11 is as follows:
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/cb5c2d42f01ca4770e6e33b0aa6d14b4.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/cb5c2d42f01ca4770e6e33b0aa6d14b4.avif)
 
 **Answer:** 137.368 amu
 
@@ -229,7 +229,7 @@ Be sure to pay attention to the units when converting between mass and moles.
 
 Figure 3.2 A Flowchart for Converting between Mass; the Number of Moles; and the Number of Atoms, Molecules, or Formula Units
 
-![Figure 3.2 A Flowchart for Converting between Mass; the Number of Moles; and the Number of Atoms, Molecules, or Formula Units](/images/section_07/6f244d8d68e1c24d267d2fc64fe5bedc.jpg)
+![Figure 3.2 A Flowchart for Converting between Mass; the Number of Moles; and the Number of Atoms, Molecules, or Formula Units](/images/section_07/6f244d8d68e1c24d267d2fc64fe5bedc.avif)
 
 ### Example 3
 
@@ -437,61 +437,61 @@ The **molecular mass** and the **formula mass** of a compound are obtained by ad
 
     1.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/365e4fdb2181cc512e3a58c4d5944b2c.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/365e4fdb2181cc512e3a58c4d5944b2c.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/5d9c39b7727a54ce1c3415255de5211e.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/5d9c39b7727a54ce1c3415255de5211e.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/fd24dd63189b87027b8a5b960cbb3217.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/fd24dd63189b87027b8a5b960cbb3217.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/f2e248cc154d489de7d00eae3bace0b1.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/f2e248cc154d489de7d00eae3bace0b1.avif)
 
     5.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b673105a875957db30c0c71192137b65.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b673105a875957db30c0c71192137b65.avif)
 
 5.  Calculate the molar mass of each compound.
 
     1.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/2dd43ad3662053883ce6466dc17b1520.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/2dd43ad3662053883ce6466dc17b1520.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/42656b6d16868416cb1e891589b45160.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/42656b6d16868416cb1e891589b45160.avif)
 
     3.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/dce61ce144a50b2a888e845a166c90e9.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/dce61ce144a50b2a888e845a166c90e9.avif)
 
     4.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/7b39f0471a56b7257f0a893b744087c4.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/7b39f0471a56b7257f0a893b744087c4.avif)
 
 6.  For each compound, write the condensed formula, name the compound, and give its molar mass.
 
     1.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d7710388b88c53894076de8a63fb5b41.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d7710388b88c53894076de8a63fb5b41.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/9c4172ea0ebe3a224b901b1569e2a72a.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/9c4172ea0ebe3a224b901b1569e2a72a.avif)
 
 7.  For each compound, write the condensed formula, name the compound, and give its molar mass.
 
     1.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b94ba0ad8a79c1b0772cc74d4870a26e.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b94ba0ad8a79c1b0772cc74d4870a26e.avif)
 
     2.   
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/da102bca9063124661903ebbdd938ec0.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/da102bca9063124661903ebbdd938ec0.avif)
 
 8.  Calculate the number of moles in 5.00 × 10<sup>2</sup> g of each substance. How many molecules or formula units are present in each sample?
 
@@ -654,7 +654,7 @@ You can check your work by verifying that the sum of the percentages of all the 
 
 If the sum is not 100%, you have made an error in your calculations. (Rounding to the correct number of decimal places can, however, cause the total to be slightly different from 100%.) Thus 100.00 g of sucrose contains 42.12 g of carbon, 6.48 g of hydrogen, and 51.41 g of oxygen; to two decimal places, the percent composition of sucrose is indeed 42.12% carbon, 6.48% hydrogen, and 51.41% oxygen.
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d59e0a50a4d588e2e662c9694ade7155.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d59e0a50a4d588e2e662c9694ade7155.avif)
 
 We could also calculate the mass percentages using atomic masses and molecular masses, with atomic mass units. Because the answer we are seeking is a ratio, expressed as a percentage, the units of mass cancel whether they are grams (using molar masses) or atomic mass units (using atomic and molecular masses).
 
@@ -662,7 +662,7 @@ We could also calculate the mass percentages using atomic masses and molecular m
 
 Aspartame is the artificial sweetener sold as NutraSweet and Equal. Its molecular formula is C<sub>14</sub>H<sub>18</sub>N<sub>2</sub>O<sub>5</sub>.
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ddf03d4083033d5552e6dfc4b05c359e.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ddf03d4083033d5552e6dfc4b05c359e.avif)
 
 1.  Calculate the mass percentage of each element in aspartame.
 2.  Calculate the mass of carbon in a 1.00 g packet of Equal, assuming it is pure aspartame.
@@ -730,7 +730,7 @@ In 1928, Alexander Fleming, a young microbiologist at the University of London, 
 
 Figure 3.3 *Penicillium*
 
-![Figure 3.3 Penicillium](/images/section_07/5ab6694188604c7969842f4a14045c42.jpg)
+![Figure 3.3 Penicillium](/images/section_07/5ab6694188604c7969842f4a14045c42.avif)
 
 \(a\) *Penicillium* mold is growing in a culture dish; the photo shows its effect on bacterial growth. (b) In this photomicrograph of *Penicillium*, its rod- and pencil-shaped branches are visible. The name comes from the Latin *penicillus*, meaning "paintbrush."
 
@@ -769,7 +769,7 @@ The empirical formula of penicillin G is therefore C<sub>16</sub>H<sub>17</sub>N
 
 Figure 3.4 Structural Formula and Ball-and-Stick Model of the Anion of Penicillin G
 
-![Figure 3.4 Structural Formula and Ball-and-Stick Model of the Anion of Penicillin G](/images/section_07/48da8115076217f5ce75e6636bd427fc.jpg)
+![Figure 3.4 Structural Formula and Ball-and-Stick Model of the Anion of Penicillin G](/images/section_07/48da8115076217f5ce75e6636bd427fc.avif)
 
 In some cases, one or more of the subscripts in a formula calculated using this procedure may not be integers. Does this mean that the compound of interest contains a nonintegral number of atoms? No; rounding errors in the calculations as well as experimental errors in the data can result in nonintegral ratios. When this happens, you must exercise some judgment in interpreting the results, as illustrated in Example 6. In particular, ratios of 1.50, 1.33, or 1.25 suggest that you should multiply *all* subscripts in the formula by 2, 3, or 4, respectively. Only if the ratio is within 5% of an integral value should you consider rounding to the nearest integer.
 
@@ -825,7 +825,7 @@ One of the most common ways to determine the elemental composition of an unknown
 
 Figure 3.5 Steps for Obtaining an Empirical Formula from Combustion Analysis
 
-![Figure 3.5 Steps for Obtaining an Empirical Formula from Combustion Analysis](/images/section_07/e7a2fd610337d8fac02ee8b74600b372.jpg)
+![Figure 3.5 Steps for Obtaining an Empirical Formula from Combustion Analysis](/images/section_07/e7a2fd610337d8fac02ee8b74600b372.avif)
 
 ### Example 7
 
@@ -921,7 +921,7 @@ Each glucose contains six CH<sub>2</sub>O formula units, which gives a molecular
 
 Figure 3.6 Structural Formulas and Ball-and-Stick Models of (a) Formaldehyde and (b) Glucose
 
-![Figure 3.6 Structural Formulas and Ball-and-Stick Models of (a) Formaldehyde and (b) Glucose](/images/section_07/aac0c9656d3053e560984fee2ea76287.jpg)
+![Figure 3.6 Structural Formulas and Ball-and-Stick Models of (a) Formaldehyde and (b) Glucose](/images/section_07/aac0c9656d3053e560984fee2ea76287.avif)
 
 ### Example 8
 
@@ -974,7 +974,7 @@ $$\frac{\text{196~g/mol}}{\text{97}\text{.096~g/C}_{\text{4}}\text{H}_{\text{5}}
 
 **C** There are two C<sub>4</sub>H<sub>5</sub>N<sub>2</sub>O formula units in caffeine, so the molecular formula must be (C<sub>4</sub>H<sub>5</sub>N<sub>2</sub>O)<sub>2</sub> = C<sub>8</sub>H<sub>10</sub>N<sub>4</sub>O<sub>2</sub>. The structure of caffeine is as follows:
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/793192366898bcf5349e586062e78614.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/793192366898bcf5349e586062e78614.avif)
 
 Exercise
 
@@ -1115,19 +1115,19 @@ The empirical formula of a substance can be calculated from the experimentally d
 
 19. How many moles of CO<sub>2</sub> and H<sub>2</sub>O will be produced by combustion analysis of 0.010 mol of styrene?
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b27e5dc6a851783133afffdbdb57f13c.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/b27e5dc6a851783133afffdbdb57f13c.avif)
 
 20. How many moles of CO<sub>2</sub>, H<sub>2</sub>O, and N<sub>2</sub> will be produced by combustion analysis of 0.0080 mol of aniline?
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/7a25f9d16f5b98c31c4f1113752409d7.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/7a25f9d16f5b98c31c4f1113752409d7.avif)
 
 21. How many moles of CO<sub>2</sub>, H<sub>2</sub>O, and N<sub>2</sub> will be produced by combustion analysis of 0.0074 mol of aspartame?
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d22d50a484b342dbab0b5c8aecb368b9.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/d22d50a484b342dbab0b5c8aecb368b9.avif)
 
 22. How many moles of CO<sub>2</sub>, H<sub>2</sub>O, N<sub>2</sub>, and SO<sub>2</sub> will be produced by combustion analysis of 0.0060 mol of penicillin G?
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/53da296e14706c9f866d08f008d5ea84.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/53da296e14706c9f866d08f008d5ea84.avif)
 
 23. Combustion of a 34.8 mg sample of benzaldehyde, which contains only carbon, hydrogen, and oxygen, produced 101 mg of CO<sub>2</sub> and 17.7 mg of H<sub>2</sub>O.
 
@@ -1319,7 +1319,7 @@ In addition to providing qualitative information about the identities and physic
 
 Figure 3.8 The Relationships among Moles, Masses, and Formula Units of Compounds in the Balanced Chemical Reaction for the Ammonium Dichromate Volcano
 
-![Figure 3.8 The Relationships among Moles, Masses, and Formula Units of Compounds in the Balanced Chemical Reaction for the Ammonium Dichromate Volcano](/images/section_07/94946f29a0b163430981c0ed15be41b7.jpg)
+![Figure 3.8 The Relationships among Moles, Masses, and Formula Units of Compounds in the Balanced Chemical Reaction for the Ammonium Dichromate Volcano](/images/section_07/94946f29a0b163430981c0ed15be41b7.avif)
 
 These are all *chemically equivalent* ways of stating the information given in the balanced chemical equation, using the concepts of the mole, molar or formula mass, and Avogadro's number. The ratio of the number of moles of one substance to the number of moles of another is called the mole ratio[^chem-16]. For example, the mole ratio of H<sub>2</sub>O to N<sub>2</sub> in [Equation 3.9](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s03-eq01) is 4:1. The total mass of reactants equals the total mass of products, as predicted by Dalton's law of conservation of mass: 252 g of (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> yields 152 + 28 + 72 = 252 g of products. The chemical equation does *not*, however, show the rate of the reaction (rapidly, slowly, or not at all) or whether energy in the form of heat or light is given off. We will consider these issues in more detail in later chapters.
 
@@ -1478,7 +1478,7 @@ Construct a table showing how to interpret the information in the equation in te
 
 ````````
 
-![Ammonium nitrate can be hazardous. This aerial photograph of Texas City, Texas, shows the devastation caused by the explosion of a shipload of ammonium nitrate on April 16, 1947.](/images/section_07/8538d5d62176d558d27a3f24f2d81c5c.jpg)
+![Ammonium nitrate can be hazardous. This aerial photograph of Texas City, Texas, shows the devastation caused by the explosion of a shipload of ammonium nitrate on April 16, 1947.](/images/section_07/8538d5d62176d558d27a3f24f2d81c5c.avif)
 
 **Ammonium nitrate can be hazardous.** This aerial photograph of Texas City, Texas, shows the devastation caused by the explosion of a shipload of ammonium nitrate on April 16, 1947.
 
@@ -1512,7 +1512,7 @@ The wax in a candle is a high-molecular-mass hydrocarbon, which produces gaseous
 
 Figure 3.10 Balancing Equations
 
-![Figure 3.10 Balancing Equations](/images/section_07/56003dacffd2782b0ea9790daa88861b.jpg)
+![Figure 3.10 Balancing Equations](/images/section_07/56003dacffd2782b0ea9790daa88861b.avif)
 
 You cannot change subscripts in a chemical formula to balance a chemical equation; you can change only the coefficients. Changing subscripts changes the ratios of atoms in the molecule and the resulting chemical properties. For example, water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) are chemically distinct substances. H<sub>2</sub>O<sub>2</sub> decomposes to H<sub>2</sub>O and O<sub>2</sub> gas when it comes in contact with the metal platinum, whereas no such reaction occurs between water and platinum.
 
@@ -1636,7 +1636,7 @@ Exercise
 
 Fermentation is a biochemical process that enables yeast cells to live in the absence of oxygen. Humans have exploited it for centuries to produce wine and beer and make bread rise. In fermentation, sugars such as glucose are converted to ethanol and carbon dioxide. Write a balanced chemical reaction for the fermentation of glucose.
 
-![Commercial use of fermentation. (a) Microbrewery vats are used to prepare beer. (b) The fermentation of glucose by yeast cells is the reaction that makes beer production possible.](/images/section_07/b1eb783faa67c31ada14581e6baa0c55.jpg)
+![Commercial use of fermentation. (a) Microbrewery vats are used to prepare beer. (b) The fermentation of glucose by yeast cells is the reaction that makes beer production possible.](/images/section_07/b1eb783faa67c31ada14581e6baa0c55.avif)
 
 **Commercial use of fermentation.** (a) Microbrewery vats are used to prepare beer. (b) The fermentation of glucose by yeast cells is the reaction that makes beer production possible.
 
@@ -1761,7 +1761,7 @@ Converting amounts of substances to moles---and vice versa---is the key to all s
 
 Figure 3.11 A Flowchart for Stoichiometric Calculations Involving Pure Substances
 
-![Figure 3.11 A Flowchart for Stoichiometric Calculations Involving Pure Substances](/images/section_07/ad5779e7879742495eeb43ea41506295.jpg)
+![Figure 3.11 A Flowchart for Stoichiometric Calculations Involving Pure Substances](/images/section_07/ad5779e7879742495eeb43ea41506295.avif)
 
 The molar masses of the reactants and the products are used as conversion factors so that you can calculate the mass of product from the mass of reactant and vice versa.
 
@@ -1805,7 +1805,7 @@ We just used the balanced chemical equation to calculate the mass of product tha
 
 The combustion of hydrogen with oxygen to produce gaseous water is extremely vigorous, producing one of the hottest flames known. Because so much energy is released for a given mass of hydrogen or oxygen, this reaction was used to fuel the NASA (National Aeronautics and Space Administration) space shuttles, which have recently been retired from service. NASA engineers calculated the exact amount of each reactant needed for the flight to make sure that the shuttles did not carry excess fuel into orbit. Calculate how many tons of hydrogen a space shuttle needed to carry for each 1.00 tn of oxygen (1 tn = 2000 lb).
 
-![The US space shuttle Discovery during liftoff. The large cylinder in the middle contains the oxygen and hydrogen that fueled the shuttle's main engine.](/images/section_07/6f35d591685db159716649783fa155e7.jpg)
+![The US space shuttle Discovery during liftoff. The large cylinder in the middle contains the oxygen and hydrogen that fueled the shuttle's main engine.](/images/section_07/6f35d591685db159716649783fa155e7.avif)
 
 **The US space shuttle *Discovery* during liftoff.** The large cylinder in the middle contains the oxygen and hydrogen that fueled the shuttle's main engine.
 
@@ -1888,7 +1888,7 @@ If you have a dozen eggs, which ingredient will determine the number of batches 
 
 Figure 3.12 The Concept of a Limiting Reactant in the Preparation of Brownies
 
-![Figure 3.12 The Concept of a Limiting Reactant in the Preparation of Brownies](/images/section_07/c790a451e58d96bd1e04dcf1ecc7057d.jpg)
+![Figure 3.12 The Concept of a Limiting Reactant in the Preparation of Brownies](/images/section_07/c790a451e58d96bd1e04dcf1ecc7057d.avif)
 
 Let's now turn to a chemical example of a limiting reactant: the production of pure titanium. This metal is fairly light (45% lighter than steel and only 60% heavier than aluminum) and has great mechanical strength (as strong as steel and twice as strong as aluminum). Because it is also highly resistant to corrosion and can withstand extreme temperatures, titanium has many applications in the aerospace industry. Titanium is also used in medical implants and portable computer housings because it is light and resistant to corrosion. Although titanium is the ninth most common element in Earth's crust, it is relatively difficult to extract from its ores. In the first step of the extraction process, titanium-containing oxide minerals react with solid carbon and chlorine gas to form titanium tetrachloride (TiCl<sub>4</sub>) and carbon dioxide. Titanium tetrachloride is then converted to metallic titanium by reaction with magnesium metal at high temperature:
 
@@ -1900,7 +1900,7 @@ TiCl<sub>4</sub>(g) + 2Mg(l) → Ti(s) + 2MgCl<sub>2</sub>(l)
 
 Because titanium ores, carbon, and chlorine are all rather inexpensive, the high price of titanium (about \$100 per kilogram) is largely due to the high cost of magnesium metal. Under these circumstances, magnesium metal is the limiting reactant in the production of metallic titanium.
 
-![Medical use of titanium. Here is an example of its successful use in joint replacement implants.](/images/section_07/aee687834e11bbe430825273ab3698a3.jpg)
+![Medical use of titanium. Here is an example of its successful use in joint replacement implants.](/images/section_07/aee687834e11bbe430825273ab3698a3.avif)
 
 **Medical use of titanium.** Here is an example of its successful use in joint replacement implants.
 
@@ -1960,7 +1960,7 @@ As you learned in [](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-
 
 Ethyl acetate (CH<sub>3</sub>CO<sub>2</sub>C<sub>2</sub>H<sub>5</sub>) is the solvent in many fingernail polish removers and is used to decaffeinate coffee beans and tea leaves. It is prepared by reacting ethanol (C<sub>2</sub>H<sub>5</sub>OH) with acetic acid (CH<sub>3</sub>CO<sub>2</sub>H); the other product is water. A small amount of sulfuric acid is used to accelerate the reaction, but the sulfuric acid is not consumed and does not appear in the balanced chemical equation. Given 10.0 mL each of acetic acid and ethanol, how many grams of ethyl acetate can be prepared from this reaction? The densities of acetic acid and ethanol are 1.0492 g/mL and 0.7893 g/mL, respectively.
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/041392f15f971203740d61544ca1d94d.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/041392f15f971203740d61544ca1d94d.avif)
 
 **Given:** reactants, products, and volumes and densities of reactants
 
@@ -2050,7 +2050,7 @@ $$\underset{p\text{-aminobenzoic~acid}}{\text{C}_{\text{7}}\text{H}_{\text{7}}\t
 
 If we carried out this reaction using 10.0 g of *p*-aminobenzoic acid and 10.0 g of 2-diethylaminoethanol, and we isolated 15.7 g of procaine, what was the percent yield?
 
-![The preparation of procaine. A reaction of p -aminobenzoic acid with 2-diethylaminoethanol yields procaine and water.](/images/section_07/01f94d7526ba34c009b35738be6ecb52.jpg)
+![The preparation of procaine. A reaction of p -aminobenzoic acid with 2-diethylaminoethanol yields procaine and water.](/images/section_07/01f94d7526ba34c009b35738be6ecb52.avif)
 
 **The preparation of procaine.** A reaction of *p*-aminobenzoic acid with 2-diethylaminoethanol yields procaine and water.
 
@@ -2099,9 +2099,9 @@ PbO(s) + C(s) → Pb(l) + CO(g)
 
 If 93.3 kg of PbO is heated with excess charcoal and 77.3 kg of pure lead is obtained, what is the percent yield?
 
-![Crystalline galena with cubic faces](/images/replacements/galena.jpg)
+![Crystalline galena with cubic faces](/images/replacements/galena.avif)
 
-![An ultrapure metallic lead bead](/images/replacements/lead-metal.jpg)
+![An ultrapure metallic lead bead](/images/replacements/lead-metal.avif)
 
 **Galena and lead.** First photograph: crystalline galena (PbS), an important ore of lead. Second photograph: a bead of metallic lead. The ore and the metal have different compositions and physical properties.
 
@@ -2559,7 +2559,7 @@ Assigning oxidation states to the elements in binary ionic compounds is straight
 
 Figure 3.13 The Reaction of a Neutral Sodium Atom with a Neutral Chlorine Atom
 
-![Figure 3.13 The Reaction of a Neutral Sodium Atom with a Neutral Chlorine Atom](/images/section_07/bc779aea262f6991d515f6f8928bd425.jpg)
+![Figure 3.13 The Reaction of a Neutral Sodium Atom with a Neutral Chlorine Atom](/images/section_07/bc779aea262f6991d515f6f8928bd425.avif)
 
 The result is the transfer of one electron from sodium to chlorine, forming the ionic compound NaCl.
 
@@ -2717,7 +2717,7 @@ Although this reaction also has the general form of a condensation reaction, hyd
 
 Not all condensation reactions are redox reactions. The reaction of an amine with a carboxylic acid, for example, is a variant of a condensation reaction (A + B → A′B′ + C): two large fragments condense to form a single molecule, and a much smaller molecule, such as H<sub>2</sub>O, is eliminated. In this reaction, the −OH from the carboxylic acid group and −H from the amine group are eliminated as H<sub>2</sub>O, and the reaction forms an *amide bond* (also called a *peptide bond*) that links the two fragments. Amide bonds are the essential structural unit linking the building blocks of proteins and many polymers together, as described in [Chapter 12 \"Solids\"](/chapters/ch-12-solids.md#src-averill-1-0-ch12). Nylon, for example, is produced from a condensation reaction ([Figure 3.14 \"The Production of Nylon\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s05-s02-f01)).
 
-![Amide bonds. The reaction of an amine with a carboxylic acid proceeds by eliminating water and forms a new C--N (amide) bond.](/images/section_07/a78cc43305be0d8d073e164562ddb4c3.jpg)
+![Amide bonds. The reaction of an amine with a carboxylic acid proceeds by eliminating water and forms a new C--N (amide) bond.](/images/section_07/a78cc43305be0d8d073e164562ddb4c3.avif)
 
 **Amide bonds.** The reaction of an amine with a carboxylic acid proceeds by eliminating water and forms a new C--N (amide) bond.
 
@@ -2725,7 +2725,7 @@ Not all condensation reactions are redox reactions. The reaction of an amine wit
 
 Figure 3.14 The Production of Nylon
 
-![Figure 3.14 The Production of Nylon](/images/section_07/4f3e037f1c71efb12ccf579cc92e8858.jpg)
+![Figure 3.14 The Production of Nylon](/images/section_07/4f3e037f1c71efb12ccf579cc92e8858.avif)
 
 ### Example 15
 
@@ -2789,7 +2789,7 @@ The following reactions have important industrial applications. Using [Table 3.1
 
     The oxidation state of lead changes from 0 in Pb and +4 in PbO<sub>2</sub> (both reactants) to +2 in PbSO<sub>4</sub>. This is also a redox reaction, in which elemental lead is the reductant, and PbO<sub>2</sub> is the oxidant. Which description is correct? Both.
 
-![Schematic drawing of a 12-volt car battery. The locations of the reactants (lead metal in a spongy form with large surface area) and PbO 2 are shown. The product (PbSO 4 ) forms as a white solid between the plates.](/images/section_07/65baf587c7ea924df6b29999448dccc5.jpg)
+![Schematic drawing of a 12-volt car battery. The locations of the reactants (lead metal in a spongy form with large surface area) and PbO 2 are shown. The product (PbSO 4 ) forms as a white solid between the plates.](/images/section_07/65baf587c7ea924df6b29999448dccc5.avif)
 
 **Schematic drawing of a 12-volt car battery.** The locations of the reactants (lead metal in a spongy form with large surface area) and PbO<sub>2</sub> are shown. The product (PbSO<sub>4</sub>) forms as a white solid between the plates.
 
@@ -2817,7 +2817,7 @@ Using [Table 3.1 \"Basic Types of Chemical Reactions\"](/chapters/ch-03-chemical
 
 Many chemical reactions, including some of those discussed previously, occur more rapidly in the presence of a catalyst[^chem-37], which is a substance that participates in a reaction and causes it to occur more rapidly but can be recovered unchanged at the end of a reaction and reused. Because catalysts are not involved in the stoichiometry of a reaction, they are usually shown above the arrow in a net chemical equation. Chemical processes in industry rely heavily on the use of catalysts, which are usually added to a reaction mixture in trace amounts, and most biological reactions do not take place without a biological catalyst or enzyme[^chem-38]. Examples of catalyzed reactions in industry are the use of platinum in petroleum cracking and reforming, the reaction of SO<sub>2</sub> and O<sub>2</sub> in the presence of V<sub>2</sub>O<sub>5</sub> to produce SO<sub>3</sub> in the industrial synthesis of sulfuric acid, and the use of sulfuric acid in the synthesis of compounds such as ethyl acetate and procaine. Not only do catalysts greatly increase the rates of reactions, but in some cases such as in petroleum refining, they also control which products are formed. The acceleration of a reaction by a catalyst is called catalysis[^chem-39].
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/86f6b017c638d7a7bccba9d7f3cf063f.jpg) ![A heterogeneous catalyst. This large circular gauze, woven from rhodium-platinum wire, is a heterogeneous catalyst in the commercial production of nitric acid by the oxidation of ammonia.](/images/section_07/b6f4de907140b108121042c7208f09bc.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/86f6b017c638d7a7bccba9d7f3cf063f.avif) ![A heterogeneous catalyst. This large circular gauze, woven from rhodium-platinum wire, is a heterogeneous catalyst in the commercial production of nitric acid by the oxidation of ammonia.](/images/section_07/b6f4de907140b108121042c7208f09bc.avif)
 
 **A heterogeneous catalyst.** This large circular gauze, woven from rhodium-platinum wire, is a heterogeneous catalyst in the commercial production of nitric acid by the oxidation of ammonia.
 
@@ -3028,7 +3028,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
     3.  the reaction of ethylene and oxygen at elevated temperature in the presence of a silver catalyst to produce ethylene oxide
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/3b9e6598100ac8be1dada9fd4ceac469.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/3b9e6598100ac8be1dada9fd4ceac469.avif)
 
     4.  ZnS(s) + H<sub>2</sub>SO<sub>4</sub>(aq) + O<sub>2</sub>(g) → ZnSO<sub>4</sub>(aq) + S<sub>8</sub>(s) + H<sub>2</sub>O(l)
 
@@ -3050,7 +3050,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
 14. The reaction of A<sub>2</sub> (blue) with B<sub>2</sub> (yellow) is shown below. The initial reaction mixture is shown on the left and the mixture after the reaction has gone to completion is shown on the right.
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/6fcb8bb720415f5d11ec6985b3e79856.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/6fcb8bb720415f5d11ec6985b3e79856.avif)
 
     1.  Write a balanced chemical equation for the reaction.
     2.  Which is the limiting reactant in the initial reaction mixture?
@@ -3058,7 +3058,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
 15. The reaction of X<sub>4</sub> (orange) with Y<sub>2</sub> (black) is shown below. The initial reaction mixture is shown on the left and the mixture after the reaction has gone to completion is shown on the right.
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/96e41426e8a5b14a7a98bb06c4dc5e58.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/96e41426e8a5b14a7a98bb06c4dc5e58.avif)
 
     1.  Write a balanced chemical equation for the reaction.
     2.  Which is the limiting reactant in the initial reaction mixture?
@@ -3110,7 +3110,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
     9.  butanol:
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/26befeb4208c8d68e27d172428c51982.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/26befeb4208c8d68e27d172428c51982.avif)
 
         O,−2; H, +1
 
@@ -3142,7 +3142,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
         Hexanol
 
-        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/a781133d046eda2bca4d027740913bc6.jpg)
+        ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/a781133d046eda2bca4d027740913bc6.avif)
 
         O,−2; H, +1
 
@@ -3203,7 +3203,7 @@ Chemical reactions may be classified as an a**cid--base reaction**, an **exchang
 
 [Section 3.5 \"Classifying Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s05) described different classes of chemical reactions. Of the many different chemical reactions that occur in Earth's atmosphere, some are important and controversial because they affect our quality of life and health. The atmospheric reactions presented in this section provide examples of the various classes of reactions introduced in this chapter that are implicated in the destruction of Earth's protective ozone layer[^chem-42].
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ee3d8de7e08c7d982615ff0d2e2a6335.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ee3d8de7e08c7d982615ff0d2e2a6335.avif)
 
 Each year since the mid-1970s, scientists have noted a disappearance of approximately 70% of the ozone (O<sub>3</sub>) layer above Antarctica during the Antarctic spring, creating what is commonly known as the "ozone hole." Ozone[^chem-43] is an unstable form of oxygen that consists of three oxygen atoms bonded together. In September 2009, the Antarctic ozone hole reached 24.1 million km<sup>2</sup> (9.3 million mi<sup>2</sup>), about the size of North America. The largest area ever recorded was in the year 2000, when the hole measured 29.9 million km<sup>2</sup> and for the first time extended over a populated area---the city of Punta Arenas, Chile (population 154,000; [Figure 3.15 \"Satellite Photos of Earth Reveal the Sizes of the Antarctic Ozone Hole over Time\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s06-f01)). A less extensive zone of depletion has been detected over the Arctic as well. Years of study from the ground, from the air, and from satellites in space have shown that chlorine from industrial chemicals used in spray cans, foam packaging, and refrigeration materials is largely responsible for the catalytic depletion of ozone through a series of condensation, cleavage, and oxidation--reduction reactions.
 
@@ -3211,7 +3211,7 @@ Each year since the mid-1970s, scientists have noted a disappearance of approxim
 
 Figure 3.15 Satellite Photos of Earth Reveal the Sizes of the Antarctic Ozone Hole over Time
 
-![Figure 3.15 Satellite Photos of Earth Reveal the Sizes of the Antarctic Ozone Hole over Time](/images/section_07/a65ec778d189d695b41eb4db4694bdf9.jpg)
+![Figure 3.15 Satellite Photos of Earth Reveal the Sizes of the Antarctic Ozone Hole over Time](/images/section_07/a65ec778d189d695b41eb4db4694bdf9.avif)
 
 Dark blue colors correspond to the thinnest ozone; light blue, green, yellow, orange, and red indicate progressively thicker ozone. In September 2000, the Antarctic ozone hole briefly approached a record 30 million km<sup>2</sup>.
 
@@ -3275,7 +3275,7 @@ Table 3.2 The Composition of Earth's Atmosphere at Sea Level\*
 
 Figure 3.16 Variation of Temperature with Altitude in Earth's Atmosphere
 
-![Figure 3.16 Variation of Temperature with Altitude in Earth's Atmosphere](/images/section_07/84656db9833b291483e7f5d457a41c62.jpg)
+![Figure 3.16 Variation of Temperature with Altitude in Earth's Atmosphere](/images/section_07/84656db9833b291483e7f5d457a41c62.avif)
 
 Note the important chemical species present in each layer. The yellow line indicates the temperature at various altitudes.
 
@@ -3402,7 +3402,7 @@ Stratospheric ozone levels decreased about 2.5% from 1978 to 1988, which coincid
 
 Figure 3.17 Projected Effects of International Agreements on Atmospheric Chlorine Levels
 
-![Figure 3.17 Projected Effects of International Agreements on Atmospheric Chlorine Levels](/images/section_07/7d2c6330560f09d5e410d51e6b8dc24e.jpg)
+![Figure 3.17 Projected Effects of International Agreements on Atmospheric Chlorine Levels](/images/section_07/7d2c6330560f09d5e410d51e6b8dc24e.avif)
 
 The graph plots atmospheric chlorine content in chlorine atoms per 10<sup>9</sup> molecules of O<sub>2</sub> plus N<sub>2</sub> from 1960 to 1990 (actual data) and 1990 to 2080 (estimated for various schemes for regulating CFC emissions).
 
@@ -3433,7 +3433,7 @@ Table 3.4 Selected HCFCs and HFCs
 
 ````````
 
-![HFCs are used as a replacement for CFCs. The molecular structure of HFC-134a is shown in this ball-and-stick model.](/images/section_07/f39267ccc097b4ad3c1159b5b977d6a1.jpg)
+![HFCs are used as a replacement for CFCs. The molecular structure of HFC-134a is shown in this ball-and-stick model.](/images/section_07/f39267ccc097b4ad3c1159b5b977d6a1.avif)
 
 **HFCs are used as a replacement for CFCs.** The molecular structure of HFC-134a is shown in this ball-and-stick model.
 
@@ -3467,7 +3467,7 @@ Exercise
 
 An industrial manufacturer proposed that halons such as CF<sub>3</sub>Br could be used as replacements for CFC propellants. Do you think that this is a reasonable suggestion or is there a potential problem with such a use?
 
-![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ab634e240f8f8b9614b0f233317ab43d.jpg)
+![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/ab634e240f8f8b9614b0f233317ab43d.avif)
 
 **Answer:** Because the compound CF<sub>3</sub>Br contains carbon, fluorine, and a bromine atom that is chemically similar to chlorine, it is likely that it would also be a catalyst for ozone destruction. There is therefore a potential problem with its use.
 
@@ -3798,13 +3798,13 @@ Solution
 
 17. Sodium saccharin, which is approximately 500 times sweeter than sucrose, is frequently used as a sugar substitute. What are the percentages of carbon, oxygen, and sulfur in this artificial sweetener?
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/55dc3ff2c92f047f2adcac6cb23c0799.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/55dc3ff2c92f047f2adcac6cb23c0799.avif)
 
 18. Lactic acid, found in sour milk, dill pickles, and sauerkraut, has the functional groups of both an alcohol and a carboxylic acid. The empirical formula for this compound is CH<sub>2</sub>O, and its molar mass is 90 g/mol. If this compound were sent to a laboratory for elemental analysis, what results would you expect for carbon, hydrogen, and oxygen content?
 
 19. The compound 2-nonenal is a cockroach repellant that is found in cucumbers, watermelon, and carrots. Determine its molecular mass.
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/5917fef056f3f191498563954119f38a.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/5917fef056f3f191498563954119f38a.avif)
 
 20. You have obtained a 720 mg sample of what you believe to be pure fructose, although it is possible that the sample has been contaminated with formaldehyde. Fructose and formaldehyde both have the empirical formula CH<sub>2</sub>O. Could you use the results from combustion analysis to determine whether your sample is pure?
 
@@ -3821,7 +3821,7 @@ Solution
 
 22. ♦ One of the byproducts of the manufacturing of soap is glycerol. In 1847, it was discovered that the reaction of glycerol with nitric acid produced nitroglycerin according to the following unbalanced chemical equation:
 
-    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/0c782d40bf663450bba89de505c1496a.jpg)
+    ![Chemical illustration from Chapter 3: Chemical Reactions](/images/section_07/0c782d40bf663450bba89de505c1496a.avif)
 
     Nitroglycerine is both an explosive liquid and a blood vessel dilator that is used to treat a heart condition known as angina.
 

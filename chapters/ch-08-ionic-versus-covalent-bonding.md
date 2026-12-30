@@ -90,7 +90,7 @@ Energy is released when a bond is formed.
 
 Figure 8.1 A Plot of Potential Energy versus Internuclear Distance for the Interaction between a Gaseous Na<sup>+</sup> Ion and a Gaseous Cl<sup>−</sup> Ion
 
-![Figure 8.1 A Plot of Potential Energy versus Internuclear Distance for the Interaction between a Gaseous Na + Ion and a Gaseous Cl − Ion](/images/section_12/95236acc5635a15c238054d04d2d320e.jpg)
+![Figure 8.1 A Plot of Potential Energy versus Internuclear Distance for the Interaction between a Gaseous Na + Ion and a Gaseous Cl − Ion](/images/section_12/95236acc5635a15c238054d04d2d320e.avif)
 
 The energy of the system reaches a minimum at a particular distance (*r*<sub>0</sub>) when the attractive and repulsive interactions are balanced.
 
@@ -212,7 +212,7 @@ The strength of the electrostatic attraction between ions with opposite charges 
 
 3.   
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2574049ba51b62ac68e11d0d6f836f73.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2574049ba51b62ac68e11d0d6f836f73.avif)
 
     At *r \< r*<sub>0</sub>, the energy of the system increases due to electron--electron repulsions between the overlapping electron distributions on *adjacent* ions. At very short internuclear distances, electrostatic repulsions between adjacent *nuclei* also become important.
 
@@ -291,13 +291,13 @@ Because the lattice energy depends on the *product* of the charges of the ions, 
 
 Because lattice energy is *inversely* related to the internuclear distance, it is also inversely proportional to the size of the ions. This effect is illustrated in [Figure 8.2 \"A Plot of Lattice Energy versus the Identity of the Halide for the Lithium, Sodium, and Potassium Halides\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s03-s01-f01), which shows that lattice energy decreases for the series LiX, NaX, and KX as the radius of X<sup>−</sup> increases. Because *r*<sub>0</sub> in [Equation 8.4](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s03-s01-eq01) is the sum of the ionic radii of the cation and the anion (*r*<sub>0</sub> = *r*<sup>+</sup> + *r*<sup>−</sup>), *r*<sub>0</sub> increases as the cation becomes larger in the series, so the magnitude of *U* decreases. A similar effect is seen when the anion becomes larger in a series of compounds with the same cation.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5a57df6ca4340c198c6f07477dd93ad2.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5a57df6ca4340c198c6f07477dd93ad2.avif)
 
 (src-averill-1-0-ch08-s03-s01-f01)=
 
 Figure 8.2 A Plot of Lattice Energy versus the Identity of the Halide for the Lithium, Sodium, and Potassium Halides
 
-![Figure 8.2 A Plot of Lattice Energy versus the Identity of the Halide for the Lithium, Sodium, and Potassium Halides](/images/section_12/a32700f7dd7e0f2e24edb0e9f6654a96.jpg)
+![Figure 8.2 A Plot of Lattice Energy versus the Identity of the Halide for the Lithium, Sodium, and Potassium Halides](/images/section_12/a32700f7dd7e0f2e24edb0e9f6654a96.avif)
 
 Because the ionic radii of the cations decrease in the order K<sup>+</sup> \> Na<sup>+</sup> \> Li<sup>+</sup> for a given halide ion, the lattice energy decreases smoothly from Li<sup>+</sup> to K<sup>+</sup>. Conversely, for a given alkali metal ion, the fluoride salt always has the highest lattice energy and the iodide salt the lowest.
 
@@ -337,7 +337,7 @@ The magnitude of the forces that hold an ionic substance together has a dramatic
 
 Figure 8.3 A Plot of Melting Point versus the Identity of the Halide for the Sodium Halides
 
-![Figure 8.3 A Plot of Melting Point versus the Identity of the Halide for the Sodium Halides](/images/section_12/e30dae25cf80d46acaeb21714efc9411.jpg)
+![Figure 8.3 A Plot of Melting Point versus the Identity of the Halide for the Sodium Halides](/images/section_12/e30dae25cf80d46acaeb21714efc9411.avif)
 
 The melting points follow the same trend as the magnitude of the lattice energies in [Figure 8.2 \"A Plot of Lattice Energy versus the Identity of the Halide for the Lithium, Sodium, and Potassium Halides\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s03-s01-f01).
 
@@ -371,7 +371,7 @@ The Born--Haber cycle for calculating the lattice energy of cesium fluoride is s
 
 Figure 8.4 The Born--Haber Cycle Illustrating the Enthalpy Changes Involved in the Formation of Solid Cesium Fluoride from Its Elements
 
-![Figure 8.4 The Born--Haber Cycle Illustrating the Enthalpy Changes Involved in the Formation of Solid Cesium Fluoride from Its Elements](/images/section_12/729ccc48408d0c64f2c6d1231ed6ca86.jpg)
+![Figure 8.4 The Born--Haber Cycle Illustrating the Enthalpy Changes Involved in the Formation of Solid Cesium Fluoride from Its Elements](/images/section_12/729ccc48408d0c64f2c6d1231ed6ca86.avif)
 
 *Reaction 1*
 
@@ -481,7 +481,7 @@ Equation 8.8
 
 Substituting for the individual Δ*H*s, we obtain
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8d10769e37bda96c41adc576f84d7c80.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8d10769e37bda96c41adc576f84d7c80.avif)
 
 Substituting the appropriate values into this equation gives
 
@@ -538,7 +538,7 @@ whose Born--Haber cycle is compared with that for the formation of CsF in [Figur
 
 Figure 8.5 Comparison of the Enthalpy Changes Involved in the Formation of Solid CsF and BaO from Their Elements
 
-![Figure 8.5 Comparison of the Enthalpy Changes Involved in the Formation of Solid CsF and BaO from Their Elements](/images/section_12/1a54512aab714eced0d3f2c159791c1a.jpg)
+![Figure 8.5 Comparison of the Enthalpy Changes Involved in the Formation of Solid CsF and BaO from Their Elements](/images/section_12/1a54512aab714eced0d3f2c159791c1a.avif)
 
 The lattice energy of BaO, with a dipositive cation and a dinegative anion, dominates the Born--Haber cycle.
 
@@ -732,13 +732,13 @@ Ionic compounds have strong electrostatic attractions between oppositely charged
 
 At the beginning of the 20th century, the American chemist G. N. Lewis (1875--1946) devised a system of symbols---now called Lewis electron dot symbols[^chem-12], often shortened to *Lewis dot symbols*---that can be used for predicting the number of bonds formed by most elements in their compounds ([Figure 8.6 \"G. N. Lewis and the Octet Rule\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s04-f01)). Each Lewis dot symbol consists of the chemical symbol for an element surrounded by dots that represent its valence electrons. Cesium, for example, has the electron configuration \[Xe\]6*s*<sup>1</sup>, which indicates one valence electron outside a closed shell. In the Lewis dot symbol, this single electron is represented as a single dot:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8fcc6bad410ff70ef2edc090e2dc4b52.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8fcc6bad410ff70ef2edc090e2dc4b52.avif)
 
 (src-averill-1-0-ch08-s04-f01)=
 
 Figure 8.6 G. N. Lewis and the Octet Rule
 
-![Figure 8.6 G. N. Lewis and the Octet Rule](/images/section_12/e45815668df1142c5935032afb9b7a3b.jpg)
+![Figure 8.6 G. N. Lewis and the Octet Rule](/images/section_12/e45815668df1142c5935032afb9b7a3b.avif)
 
 \(a\) Lewis is working in the laboratory. (b) In Lewis's original sketch for the octet rule, he initially placed the electrons at the corners of a cube rather than placing them as we do now.
 
@@ -746,7 +746,7 @@ Figure 8.6 G. N. Lewis and the Octet Rule
 
 To write an element's Lewis dot symbol, we place dots representing its valence electrons, one at a time, around the element's chemical symbol. Up to four dots are placed above, below, to the left, and to the right of the symbol (in any order, as long as elements with four or fewer valence electrons have no more than one dot in each position). The next dots, for elements with more than four valence electrons, are again distributed one at a time, each paired with one of the first four. Fluorine, for example, with the electron configuration \[He\]2*s*<sup>2</sup>2*p*<sup>5</sup>, has seven valence electrons, so its Lewis dot symbol is constructed as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f6efc0a487bff1101402615c8379d9a4.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f6efc0a487bff1101402615c8379d9a4.avif)
 
 The number of dots in the Lewis dot symbol is the same as the number of valence electrons, which is the same as the last digit of the element's group number in the periodic table. Lewis dot symbols for the elements in period 2 are given in [Figure 8.7 \"Lewis Dot Symbols for the Elements in Period 2\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s04-s01-f01).
 
@@ -756,7 +756,7 @@ Lewis used the unpaired dots to predict the number of bonds that an element will
 
 Figure 8.7 Lewis Dot Symbols for the Elements in Period 2
 
-![Figure 8.7 Lewis Dot Symbols for the Elements in Period 2](/images/section_12/7cb901b8789434b3fcfc280bcccb25b0.jpg)
+![Figure 8.7 Lewis Dot Symbols for the Elements in Period 2](/images/section_12/7cb901b8789434b3fcfc280bcccb25b0.avif)
 
 ### The Octet Rule
 
@@ -764,7 +764,7 @@ Lewis's major contribution to bonding theory was to recognize that atoms tend to
 
 Lewis dot symbols can also be used to represent the ions in ionic compounds. The reaction of cesium with fluorine, for example, to produce the ionic compound CsF can be written as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ada870a8c95e8543b42e7a38b9b22aaa.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ada870a8c95e8543b42e7a38b9b22aaa.avif)
 
 No dots are shown on Cs<sup>+</sup> in the product because cesium has lost its single valence electron to fluorine. The transfer of this electron produces the Cs<sup>+</sup> ion, which has the valence electron configuration of Xe, and the F<sup>−</sup> ion, which has a total of eight valence electrons (an octet) and the Ne electron configuration. This description is consistent with the statement in [Chapter 7 \"The Periodic Table and Periodic Trends\"](/chapters/ch-07-the-periodic-table-and-periodi.md#src-averill-1-0-ch07) that among the main group elements, ions in simple binary ionic compounds generally have the electron configurations of the nearest noble gas. The charge of each ion is written in the product, and the anion and its electrons are enclosed in brackets. This notation emphasizes that the ions are associated electrostatically; no electrons are shared between the two elements.
 
@@ -823,7 +823,7 @@ We begin our discussion of the relationship between structure and bonding in cov
 
 Figure 8.8 Attractive and Repulsive Interactions between Electrons and Nuclei in the Hydrogen Molecule
 
-![Figure 8.8 Attractive and Repulsive Interactions between Electrons and Nuclei in the Hydrogen Molecule](/images/section_12/49a66e9a29539a54a004621c4cdf64f5.jpg)
+![Figure 8.8 Attractive and Repulsive Interactions between Electrons and Nuclei in the Hydrogen Molecule](/images/section_12/49a66e9a29539a54a004621c4cdf64f5.avif)
 
 Electron--electron and proton--proton interactions are repulsive; electron--proton interactions are attractive. At the observed bond distance, the repulsive and attractive interactions are balanced.
 
@@ -833,7 +833,7 @@ A plot of the potential energy of the system as a function of the internuclear d
 
 Figure 8.9 A Plot of Potential Energy versus Internuclear Distance for the Interaction between Two Gaseous Hydrogen Atoms
 
-![Figure 8.9 A Plot of Potential Energy versus Internuclear Distance for the Interaction between Two Gaseous Hydrogen Atoms](/images/section_12/ca0d2b71bb959680f1f040ad574f1ad1.jpg)
+![Figure 8.9 A Plot of Potential Energy versus Internuclear Distance for the Interaction between Two Gaseous Hydrogen Atoms](/images/section_12/ca0d2b71bb959680f1f040ad574f1ad1.avif)
 
 At long distances, both attractive and repulsive interactions are small. As the distance between the atoms decreases, the attractive electron--proton interactions dominate, and the energy of the system decreases. At the observed bond distance, the repulsive electron--electron and proton--proton interactions just balance the attractive interactions, preventing a further decrease in the internuclear distance. At very short internuclear distances, the repulsive interactions dominate, making the system less stable than the isolated atoms.
 
@@ -841,17 +841,17 @@ At long distances, both attractive and repulsive interactions are small. As the 
 
 The valence electron configurations of the constituent atoms of a covalent compound are important factors in determining its structure, stoichiometry, and properties. For example, chlorine, with seven valence electrons, is one electron short of an octet. If two chlorine atoms share their unpaired electrons by making a covalent bond and forming Cl<sub>2</sub>, they can each complete their valence shell:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/99cbb09f87af5a4b09dd56499e843e08.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/99cbb09f87af5a4b09dd56499e843e08.avif)
 
 Each chlorine atom now has an octet. The electron pair being shared by the atoms is called a bonding pair[^chem-15]; the other three pairs of electrons on each chlorine atom are called lone pairs[^chem-16]. Lone pairs are not involved in covalent bonding. If both electrons in a covalent bond come from the same atom, the bond is called a coordinate covalent bond[^chem-17]. Examples of this type of bonding are presented in [Section 8.6 \"Exceptions to the Octet Rule\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s06) when we discuss atoms with less than an octet of electrons.
 
 We can illustrate the formation of a water molecule from two hydrogen atoms and an oxygen atom using Lewis dot symbols:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/254015a5c4a159aa4e955da701127624.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/254015a5c4a159aa4e955da701127624.avif)
 
 The structure on the right is the *Lewis electron structure*, or *Lewis structure*, for H<sub>2</sub>O. With two bonding pairs and two lone pairs, the oxygen atom has now completed its octet. Moreover, by sharing a bonding pair with oxygen, each hydrogen atom now has a full valence shell of two electrons. Chemists usually indicate a bonding pair by a single line, as shown here for our two examples:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/67f67edbdb9eef2f11217fe1ff08c85b.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/67f67edbdb9eef2f11217fe1ff08c85b.avif)
 
 The following procedure can be used to construct Lewis electron structures for more complex molecules and ions:
 
@@ -887,7 +887,7 @@ Now let's apply this procedure to some particular compounds, beginning with one 
 
 5\. Adding the remaining 4 electrons to the oxygen (as two lone pairs) gives the following structure:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f6d9a24622184ca561822f70eb85e58b.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f6d9a24622184ca561822f70eb85e58b.avif)
 
 This is the Lewis structure we drew earlier. Because it gives oxygen an octet and each hydrogen two electrons, we do not need to use step 6.
 
@@ -901,7 +901,7 @@ This is the Lewis structure we drew earlier. Because it gives oxygen an octet an
 
 4\. If we place six electrons (as three lone pairs) on each atom, we obtain the following structure:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7129216d30dabf7573f148e54f8dcc51.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7129216d30dabf7573f148e54f8dcc51.avif)
 
 Each atom now has an octet of electrons, so steps 5 and 6 are not needed. The Lewis electron structure is drawn within brackets as is customary for an ion, with the overall charge indicated outside the brackets, and the bonding pair of electrons is indicated by a solid line. OCl<sup>−</sup> is the hypochlorite ion, the active ingredient in chlorine laundry bleach and swimming pool disinfectant.
 
@@ -909,19 +909,19 @@ Each atom now has an octet of electrons, so steps 5 and 6 are not needed. The Le
 
 1\. Because carbon is less electronegative than oxygen and hydrogen is normally terminal, C must be the central atom. One possible arrangement is as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ef5c576c0c84ded384007a33c963a2e1.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ef5c576c0c84ded384007a33c963a2e1.avif)
 
 2\. Each hydrogen atom (group 1) has one valence electron, carbon (group 14) has 4 valence electrons, and oxygen (group 16) has 6 valence electrons, for a total of \[(2)(1) + 4 + 6\] = 12 valence electrons.
 
 3\. Placing a bonding pair of electrons between each pair of bonded atoms gives the following:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c30b4f42355f76f67e81f90a19a8f0bd.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c30b4f42355f76f67e81f90a19a8f0bd.avif)
 
 Six electrons are used, and 6 are left over.
 
 4\. Adding all 6 remaining electrons to oxygen (as three lone pairs) gives the following:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c8ddcf2f0df54fc20f18d0e60408951c.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c8ddcf2f0df54fc20f18d0e60408951c.avif)
 
 Although oxygen now has an octet and each hydrogen has 2 electrons, carbon has only 6 electrons.
 
@@ -929,7 +929,7 @@ Although oxygen now has an octet and each hydrogen has 2 electrons, carbon has o
 
 6\. To give carbon an octet of electrons, we use one of the lone pairs of electrons on oxygen to form a carbon--oxygen double bond:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2f734e95e4e4513e5106a1b61e604cc8.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2f734e95e4e4513e5106a1b61e604cc8.avif)
 
 Both the oxygen and the carbon now have an octet of electrons, so this is an acceptable Lewis electron structure. The O has two bonding pairs and two lone pairs, and C has four bonding pairs. This is the structure of formaldehyde, which is used in embalming fluid.
 
@@ -955,31 +955,31 @@ Use the six-step procedure to write the Lewis electron structure for each specie
 
 1.  Nitrogen is less electronegative than chlorine, and halogen atoms are usually terminal, so nitrogen is the central atom. The nitrogen atom (group 15) has 5 valence electrons and each chlorine atom (group 17) has 7 valence electrons, for a total of 26 valence electrons. Using 2 electrons for each N--Cl bond and adding three lone pairs to each Cl account for (3 × 2) + (3 × 2 × 3) = 24 electrons. Rule 5 leads us to place the remaining 2 electrons on the central N:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/579121db32b7b48c36ae54dcf17ee6d8.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/579121db32b7b48c36ae54dcf17ee6d8.avif)
 
     Nitrogen trichloride is an unstable oily liquid once used to bleach flour; this use is now prohibited in the United States.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/e9847c1f1728e285bb9dee914470d140.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/e9847c1f1728e285bb9dee914470d140.avif)
 
 2.  In a diatomic molecule or ion, we do not need to worry about a central atom. Each sulfur atom (group 16) contains 6 valence electrons, and we need to add 2 electrons for the −2 charge, giving a total of 14 valence electrons. Using 2 electrons for the S--S bond, we arrange the remaining 12 electrons as three lone pairs on each sulfur, giving each S atom an octet of electrons:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6e69300f5796dbb06798c387bd7bcc89.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6e69300f5796dbb06798c387bd7bcc89.avif)
 
 3.  Because nitrogen is less electronegative than oxygen or chlorine, it is the central atom. The N atom (group 15) has 5 valence electrons, the O atom (group 16) has 6 valence electrons, and the Cl atom (group 17) has 7 valence electrons, giving a total of 18 valence electrons. Placing one bonding pair of electrons between each pair of bonded atoms uses 4 electrons and gives the following:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/dc6a5041bcdabb91cb727522339fe44b.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/dc6a5041bcdabb91cb727522339fe44b.avif)
 
     Adding three lone pairs each to oxygen and to chlorine uses 12 more electrons, leaving 2 electrons to place as a lone pair on nitrogen:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/312e28bcf7eb8ae248c0e7fa83ea0f22.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/312e28bcf7eb8ae248c0e7fa83ea0f22.avif)
 
     Because this Lewis structure has only 6 electrons around the central nitrogen, a lone pair of electrons on a terminal atom must be used to form a bonding pair. We could use a lone pair on either O or Cl. Because we have seen many structures in which O forms a double bond but none with a double bond to Cl, it is reasonable to select a lone pair from O to give the following:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/56192089dcd6a3ab3cfc307d5c85f9b0.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/56192089dcd6a3ab3cfc307d5c85f9b0.avif)
 
     All atoms now have octet configurations. This is the Lewis electron structure of nitrosyl chloride, a highly corrosive, reddish-orange gas.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5880b3fce5aac0e0cc466c9d707c9ee6.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5880b3fce5aac0e0cc466c9d707c9ee6.avif)
 
 Exercise
 
@@ -987,18 +987,18 @@ Write Lewis electron structures for CO<sub>2</sub> and SCl<sub>2</sub>, a vile-s
 
 **Answer:**
 
-1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/03bae19e91ea497c755e3fb932ed38d6.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/83b695097f238c87d66b81488d2c724a.jpg)
-2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5a3bdca4a8ddf4937091e34428109a33.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1f1706c3f1e84e24caca141d0bcf5843.jpg)
+1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/03bae19e91ea497c755e3fb932ed38d6.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/83b695097f238c87d66b81488d2c724a.avif)
+2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5a3bdca4a8ddf4937091e34428109a33.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1f1706c3f1e84e24caca141d0bcf5843.avif)
 
 ### Using Lewis Electron Structures to Explain Stoichiometry
 
 Lewis dot symbols provide a simple rationalization of why elements form compounds with the observed stoichiometries. In the Lewis model, the number of bonds formed by an element in a neutral compound is the same as the number of unpaired electrons it must share with other atoms to complete its octet of electrons. For the elements of group 17 (the halogens), this number is one; for the elements of group 16 (the chalcogens), it is two; for group 15, three; and for group 14, four. These requirements are illustrated by the following Lewis structures for the hydrides of the lightest members of each group:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e0de53265d4b2a9a5972894ac92e3e0.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e0de53265d4b2a9a5972894ac92e3e0.avif)
 
 Elements may form multiple bonds to complete an octet. In ethylene, for example, each carbon contributes two electrons to the double bond, giving each carbon an octet (two electrons/bond × four bonds = eight electrons). Neutral structures with fewer or more bonds exist, but they are unusual and violate the octet rule.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/4d2f07b20057c25f9c776be5edf6ff77.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/4d2f07b20057c25f9c776be5edf6ff77.avif)
 
 Allotropes of an element can have very different physical and chemical properties because of different three-dimensional arrangements of the atoms; the number of bonds formed by the component atoms, however, is always the same. As noted at the beginning of the chapter, diamond is a hard, transparent solid; graphite is a soft, black solid; and the fullerenes have open cage structures. Despite these differences, the carbon atoms in all three allotropes form four bonds, in accordance with the octet rule. Elemental phosphorus also exists in three forms: white phosphorus, a toxic, waxy substance that initially glows and then spontaneously ignites on contact with air; red phosphorus, an amorphous substance that is used commercially in safety matches, fireworks, and smoke bombs; and black phosphorus, an unreactive crystalline solid with a texture similar to graphite ([Figure 8.10 \"The Three Allotropes of Phosphorus: White, Red, and Black\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s05-s02-f01)). Nonetheless, the phosphorus atoms in all three forms obey the octet rule and form three bonds per phosphorus atom.
 
@@ -1012,7 +1012,7 @@ Lewis structures explain why the elements of groups 14--17 form neutral compound
 
 Figure 8.10 The Three Allotropes of Phosphorus: White, Red, and Black
 
-![Figure 8.10 The Three Allotropes of Phosphorus: White, Red, and Black](/images/section_12/a681ccdb827906d5c9485b6ae6338873.jpg)
+![Figure 8.10 The Three Allotropes of Phosphorus: White, Red, and Black](/images/section_12/a681ccdb827906d5c9485b6ae6338873.avif)
 
 All three forms contain only phosphorus atoms, but they differ in the arrangement and connectivity of their atoms. White phosphorus contains P<sub>4</sub> tetrahedra, red phosphorus is a network of linked P<sub>8</sub> and P<sub>9</sub> units, and black phosphorus forms sheets of six-membered rings. As a result, their physical and chemical properties differ dramatically.
 
@@ -1035,7 +1035,7 @@ $$\text{formal~charge} = \underset{\text{(free~atom)}}{\text{valence~}\text{e}^{
 
 To illustrate this method, let's calculate the formal charge on the atoms in ammonia (NH<sub>3</sub>) whose Lewis electron structure is as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/768e2d063688200c5482e54c7905ab81.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/768e2d063688200c5482e54c7905ab81.avif)
 
 A neutral nitrogen atom has five valence electrons (it is in group 15). From its Lewis electron structure, the nitrogen atom in ammonia has one lone pair and shares three bonding pairs with hydrogen atoms, so nitrogen itself is assigned a total of five electrons \[2 nonbonding e<sup>−</sup> + (6 bonding e<sup>−</sup>/2)\]. Substituting into [Equation 8.11](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s05-s03-eq01), we obtain
 
@@ -1069,7 +1069,7 @@ Identify the number of valence electrons in each atom in the NH<sub>4</sub><sup>
 
 The Lewis electron structure for the NH<sub>4</sub><sup>+</sup> ion is as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/67c2f8a9e1f13d7325f739b98bcc30e9.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/67c2f8a9e1f13d7325f739b98bcc30e9.avif)
 
 The nitrogen atom shares four bonding pairs of electrons, and a neutral nitrogen atom has five valence electrons. Using [Equation 8.11](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s05-s03-eq01), the formal charge on the nitrogen atom is therefore
 
@@ -1081,7 +1081,7 @@ $$\text{formal~charge~(H)} = 1 - \left( {0 + \frac{2}{2}} \right) = 0$$
 
 The formal charges on the atoms in the NH<sub>4</sub><sup>+</sup> ion are thus
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5e0f7f069aee8f92ef91dd65654d5a9c.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5e0f7f069aee8f92ef91dd65654d5a9c.avif)
 
 Adding together the formal charges on the atoms should give us the total charge on the molecule or ion. In this case, the sum of the formal charges is 0 + 1 + 0 + 0 + 0 = +1.
 
@@ -1091,7 +1091,7 @@ Write the formal charges on all atoms in BH<sub>4</sub><sup>−</sup>.
 
 **Answer:**
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c36560409246c6322bb1d1a06fed7586.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c36560409246c6322bb1d1a06fed7586.avif)
 
 If an atom in a molecule or ion has the number of bonds that is typical for that atom (e.g., four bonds for carbon), its formal charge is zero.
 
@@ -1115,7 +1115,7 @@ As an example of how formal charges can be used to determine the most stable Lew
 
 4\. Dividing the remaining electrons between the O atoms gives three lone pairs on each atom:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2e184f83e0554f7763706e62c4cac493.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2e184f83e0554f7763706e62c4cac493.avif)
 
 This structure has an octet of electrons around each O atom but only 4 electrons around the C atom.
 
@@ -1123,11 +1123,11 @@ This structure has an octet of electrons around each O atom but only 4 electrons
 
 6\. To give the carbon atom an octet of electrons, we can convert two of the lone pairs on the oxygen atoms to bonding electron pairs. There are, however, two ways to do this. We can either take one electron pair from each oxygen to form a symmetrical structure or take both electron pairs from a single oxygen atom to give an asymmetrical structure:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/953bde827ee40a4f9b2f65dc8de4f90a.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/953bde827ee40a4f9b2f65dc8de4f90a.avif)
 
 Both Lewis electron structures give all three atoms an octet. How do we decide between these two possibilities? The formal charges for the two Lewis electron structures of CO<sub>2</sub> are as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6b2663b9111b53775052ac27c63f60db.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6b2663b9111b53775052ac27c63f60db.avif)
 
 Both Lewis structures have a net formal charge of zero, but the structure on the right has a +1 charge on the more electronegative atom (O). Thus the symmetrical Lewis structure on the left is predicted to be more stable, and it is, in fact, the structure observed experimentally. Remember, though, that formal charges do *not* represent the actual charges on atoms in a molecule or ion. They are used simply as a bookkeeping method for predicting the most stable Lewis structure for a compound.
 
@@ -1157,7 +1157,7 @@ The thiocyanate ion (SCN<sup>−</sup>), which is used in printing and as a corr
 
 **A** Possible Lewis structures for the SCN<sup>−</sup> ion are as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ab56216b8fdfa8b4be145f90f26bc72e.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ab56216b8fdfa8b4be145f90f26bc72e.avif)
 
 **B** We must calculate the formal charges on each atom to identify the more stable structure. If we begin with carbon, we notice that the carbon atom in each of these structures shares four bonding pairs, the number of bonds typical for carbon, so it has a formal charge of zero. Continuing with sulfur, we observe that in (a) the sulfur atom shares one bonding pair and has three lone pairs and has a total of six valence electrons. The formal charge on the sulfur atom is therefore $6 - \left( {6 + \frac{2}{2}} \right) = - 1.$ In (b), the sulfur atom has two bonding pairs and two lone pairs, giving it a formal charge of zero. In (c), sulfur has a formal charge of +1. Completing our calculations with nitrogen, in (a) the nitrogen atom has three bonding pairs, giving it a formal charge of zero. In (b), the nitrogen atom has two lone pairs and shares two bonding pairs, giving it a formal charge of $5 - \left( {4 + \frac{4}{2}} \right) = - 1.$ In (c), nitrogen has a formal charge of −2.
 
@@ -1169,7 +1169,7 @@ Salts containing the fulminate ion (CNO<sup>−</sup>) are used in explosive det
 
 **Answer:**
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b8461925b8631574db7a41c2b7a2f0ac.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b8461925b8631574db7a41c2b7a2f0ac.avif)
 
 The second structure is predicted to be more stable.
 
@@ -1181,35 +1181,35 @@ Sometimes, even when formal charges are considered, the bonding in some molecule
 
 1\. We know that ozone has a V-shaped structure, so one O atom is central:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88758c95f785542fa2f8da9a77c28e5f.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88758c95f785542fa2f8da9a77c28e5f.avif)
 
 2\. Each O atom has 6 valence electrons, for a total of 18 valence electrons.
 
 3\. Assigning one bonding pair of electrons to each oxygen--oxygen bond gives
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6e707fb4bcf79f13d3a017e163650dd8.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/6e707fb4bcf79f13d3a017e163650dd8.avif)
 
 with 14 electrons left over.
 
 4\. If we place three lone pairs of electrons on each terminal oxygen, we obtain
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0dba2719a1c946313e50598da82f3343.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0dba2719a1c946313e50598da82f3343.avif)
 
 and have 2 electrons left over.
 
 5\. At this point, both terminal oxygen atoms have octets of electrons. We therefore place the last 2 electrons on the central atom:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/324d4b4f680e700765c50b3e5ae1b825.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/324d4b4f680e700765c50b3e5ae1b825.avif)
 
 6\. The central oxygen has only 6 electrons. We must convert one lone pair on a terminal oxygen atom to a bonding pair of electrons---but which one? Depending on which one we choose, we obtain either
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/db9cf47bed755c41dd8c100bc67b7c41.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/db9cf47bed755c41dd8c100bc67b7c41.avif)
 
 Which is correct? In fact, neither is correct. Both predict one O--O single bond and one O=O double bond. As you will learn in [Section 8.8 \"Properties of Covalent Bonds\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s08), if the bonds were of different types (one single and one double, for example), they would have different lengths. It turns out, however, that both O--O bond distances are identical, 127.2 pm, which is shorter than a typical O--O single bond (148 pm) and longer than the O=O double bond in O<sub>2</sub> (120.7 pm).
 
 Equivalent Lewis dot structures, such as those of ozone, are called resonance structures[^chem-19]. The position of the *atoms* is the same in the various resonance structures of a compound, but the position of the *electrons* is different. Double-headed arrows link the different resonance structures of a compound:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/746dfd0700de81b298835a0e84e128a9.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/746dfd0700de81b298835a0e84e128a9.avif)
 
 The double-headed arrow indicates that the actual electronic structure is an *average* of those shown, not that the molecule oscillates between the two structures.
 
@@ -1225,27 +1225,27 @@ Like ozone, the electronic structure of the carbonate ion cannot be described by
 
 1\. Because carbon is the least electronegative element, we place it in the central position:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/62631ab04cf387e8f3a8baccfe446f9a.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/62631ab04cf387e8f3a8baccfe446f9a.avif)
 
 2\. Carbon has 4 valence electrons, each oxygen has 6 valence electrons, and there are 2 more for the −2 charge. This gives 4 + (3 × 6) + 2 = 24 valence electrons.
 
 3\. Six electrons are used to form three bonding pairs between the oxygen atoms and the carbon:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a24107f743253b06a88b174c9e95a1b0.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a24107f743253b06a88b174c9e95a1b0.avif)
 
 4\. We divide the remaining 18 electrons equally among the three oxygen atoms by placing three lone pairs on each and indicating the −2 charge:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/3db195f257b28a739f1b1d7ffa50877c.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/3db195f257b28a739f1b1d7ffa50877c.avif)
 
 5\. No electrons are left for the central atom.
 
 6\. At this point, the carbon atom has only 6 valence electrons, so we must take one lone pair from an oxygen and use it to form a carbon--oxygen double bond. In this case, however, there are *three* possible choices:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8fe84f925f60984bb8ba98b378d0b9ee.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8fe84f925f60984bb8ba98b378d0b9ee.avif)
 
 As with ozone, none of these structures describes the bonding exactly. Each predicts one carbon--oxygen double bond and two carbon--oxygen single bonds, but experimentally all C--O bond lengths are identical. We can write resonance structures (in this case, three of them) for the carbonate ion:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2cde63f59c8c431b668b7be757af0420.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2cde63f59c8c431b668b7be757af0420.avif)
 
 The actual structure is an average of these three resonance structures.
 
@@ -1269,23 +1269,23 @@ Benzene is a common organic solvent that was previously used in gasoline; it is 
 
 **A** Each hydrogen atom contributes 1 valence electron, and each carbon atom contributes 4 valence electrons, for a total of (6 × 1) + (6 × 4) = 30 valence electrons. If we place a single bonding electron pair between each pair of carbon atoms and between each carbon and a hydrogen atom, we obtain the following:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ba6cb60e595d3bbb3a83517d9e8b4669.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ba6cb60e595d3bbb3a83517d9e8b4669.avif)
 
 Each carbon atom in this structure has only 6 electrons and has a formal charge of +1, but we have used only 24 of the 30 valence electrons.
 
 **B** If the 6 remaining electrons are uniformly distributed pairwise on alternate carbon atoms, we obtain the following:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0465b1775e6980116b7582aed7577764.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0465b1775e6980116b7582aed7577764.avif)
 
 Three carbon atoms now have an octet configuration and a formal charge of −1, while three carbon atoms have only 6 electrons and a formal charge of +1. We can convert each lone pair to a bonding electron pair, which gives each atom an octet of electrons and a formal charge of 0, by making three C=C double bonds.
 
 **C** There are, however, two ways to do this:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ff5776f9f311c1157b67d84e3468a7c4.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ff5776f9f311c1157b67d84e3468a7c4.avif)
 
 Each structure has alternating double and single bonds, but experimentation shows that each carbon--carbon bond in benzene is identical, with bond lengths (139.9 pm) intermediate between those typically found for a C--C single bond (154 pm) and a C=C double bond (134 pm). We can describe the bonding in benzene using the two resonance structures, but the actual electronic structure is an average of the two. The existence of multiple resonance structures for aromatic hydrocarbons like benzene is often indicated by drawing either a circle or dashed lines inside the hexagon:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c7d7af4d5e17d7590132bd3fd07bfe57.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c7d7af4d5e17d7590132bd3fd07bfe57.avif)
 
 Exercise
 
@@ -1293,7 +1293,7 @@ The sodium salt of nitrite is used to relieve muscle spasms. Draw two resonance 
 
 **Answer:**
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e6377431bae8a12f8127b8b1bf7588c.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e6377431bae8a12f8127b8b1bf7588c.avif)
 
 Resonance structures are particularly common in oxoanions of the *p*-block elements, such as sulfate and phosphate, and in aromatic hydrocarbons, such as benzene and naphthalene.
 
@@ -1440,13 +1440,13 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 16. While reviewing her notes, a student noticed that she had drawn the following structure in her notebook for acetic acid:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/aff4e9834967a88a37ffd16268168ca0.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/aff4e9834967a88a37ffd16268168ca0.avif)
 
     Why is this structure not feasible? Draw an acceptable Lewis structure for acetic acid. Show the formal charges of all nonhydrogen atoms in both the correct and incorrect structures.
 
 17. A student proposed the following Lewis structure shown for acetaldehyde.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/11d3d48fd37f6b4cfbe771a441be5c65.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/11d3d48fd37f6b4cfbe771a441be5c65.avif)
 
     Why is this structure not feasible? Draw an acceptable Lewis structure for acetaldehyde. Show the formal charges of all nonhydrogen atoms in both the correct and incorrect structures.
 
@@ -1466,7 +1466,7 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 25. Explain why the following Lewis structure for SO<sub>3</sub><sup>2−</sup> is or is not reasonable.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/90fae2bdaa82041cac21333bee3719b7.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/90fae2bdaa82041cac21333bee3719b7.avif)
 
 26. Draw all the resonance structures for each ion.
 
@@ -1477,31 +1477,31 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 1.  1.  \[Ar\]4*s*<sup>2</sup>3*d*<sup>10</sup>4*p*<sup>4</sup>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d28dcbab6cd7610ccfea6219a2ff2cc4.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d28dcbab6cd7610ccfea6219a2ff2cc4.avif)
 
         Selenium can accommodate two more electrons, giving the Se<sup>2−</sup> ion.
 
     2.  \[Ar\]4*s*<sup>2</sup>3*d*<sup>10</sup>4*p*<sup>6</sup>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d12521d5d9fdd9a94e98f69e6c0b4b56.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d12521d5d9fdd9a94e98f69e6c0b4b56.avif)
 
         Krypton has a closed shell electron configuration, so it cannot accommodate any additional electrons.
 
     3.  1*s*<sup>2</sup>2*s*<sup>1</sup>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b51e83e711bfc4696e698d6b8e303cb6.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b51e83e711bfc4696e698d6b8e303cb6.avif)
 
         Lithium can accommodate one additional electron in its 2*s* orbital, giving the Li<sup>−</sup> ion.
 
     4.  \[Kr\]5*s*<sup>2</sup>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f1677c779cfc1a3030fd6d6f367ec45f.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/f1677c779cfc1a3030fd6d6f367ec45f.avif)
 
         Strontium has a filled 5*s* subshell, and additional electrons would have to be placed in an orbital with a higher energy. Thus strontium has no tendency to accept an additional electron.
 
     5.  1*s*<sup>1</sup>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c3043255efba55862427c39dc2530bd7.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c3043255efba55862427c39dc2530bd7.avif)
 
         Hydrogen can accommodate one additional electron in its 1*s* orbital, giving the H<sup>−</sup> ion.
 
@@ -1528,30 +1528,30 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 9.   
 
-    1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e6c51a9f912b1b1e26431089edef37d.jpg)
-    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c2b755357a97ca90c0980d0a538aebfb.jpg)
-    3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d749bc908f730c0701e4b4f25e8d89ce.jpg)
-    4.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b59d833fbc80e53bb8fae06ec2bb71a9.jpg)
-    5.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/551dc4acea5ad7066a058c47c6772c4f.jpg)
-    6.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/4bd3f067fd5a7f02237278098dfa4bc0.jpg)
+    1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/1e6c51a9f912b1b1e26431089edef37d.avif)
+    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c2b755357a97ca90c0980d0a538aebfb.avif)
+    3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/d749bc908f730c0701e4b4f25e8d89ce.avif)
+    4.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/b59d833fbc80e53bb8fae06ec2bb71a9.avif)
+    5.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/551dc4acea5ad7066a058c47c6772c4f.avif)
+    6.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/4bd3f067fd5a7f02237278098dfa4bc0.avif)
 
 10. 
 
 11.  
 
-    1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/255eaaee720a80470c9015dccd15513d.jpg)
+    1.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/255eaaee720a80470c9015dccd15513d.avif)
 
         K is the reductant; S is the oxidant. The final stoichiometry is K<sub>2</sub>S.
 
-    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2e7216eec579404b3a544a7df9cf6d9f.jpg)
+    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/2e7216eec579404b3a544a7df9cf6d9f.avif)
 
         Sr is the reductant; Br is the oxidant. The final stoichiometry is SrBr<sub>2</sub>.
 
-    3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8081bb18ebbf3999ae6d64a0e61e851b.jpg)
+    3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/8081bb18ebbf3999ae6d64a0e61e851b.avif)
 
         Al is the reductant; O is the oxidant. The final stoichiometry is Al<sub>2</sub>O<sub>3</sub>.
 
-    4.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fff33ba7e50ec106710b58c3fdbe10c6.jpg)
+    4.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fff33ba7e50ec106710b58c3fdbe10c6.avif)
 
         Mg is the reductant; Cl is the oxidant. The final stoichiometry is MgCl<sub>2</sub>.
 
@@ -1563,29 +1563,29 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 15. The only structure that gives both oxygen and carbon an octet of electrons is the following:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fb49f495d893f267e1f65c689433995e.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fb49f495d893f267e1f65c689433995e.avif)
 
 16. 
 
 17. The student's proposed structure has two flaws: the hydrogen atom with the double bond has four valence electrons (H can only accommodate two electrons), and the carbon bound to oxygen only has six valence electrons (it should have an octet). An acceptable Lewis structure is
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/84f44017cc1a54f4f2749aa296f21283.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/84f44017cc1a54f4f2749aa296f21283.avif)
 
     The formal charges on the correct and incorrect structures are as follows:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/3b3308a7505b51566481e83d7bb8beef.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/3b3308a7505b51566481e83d7bb8beef.avif)
 
 18. 
 
 19. The most plausible Lewis structure for NO<sub>3</sub><sup>−</sup> is:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/dd5d6be9d7c1d39d9fa5ca6c3a1588a7.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/dd5d6be9d7c1d39d9fa5ca6c3a1588a7.avif)
 
     There are three equivalent resonance structures for nitrate (only one is shown), in which nitrogen is doubly bonded to one of the three oxygens. In each resonance structure, the formal charge of N is +1; for each singly bonded O, it is −1; and for the doubly bonded oxygen, it is 0.
 
     The following is an example of a Lewis structure that is *not* plausible:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/09255b6340088575909714e0d86417fb.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/09255b6340088575909714e0d86417fb.avif)
 
     This structure nitrogen has six bonds (nitrogen can form only four bonds) and a formal charge of --1.
 
@@ -1597,7 +1597,7 @@ A plot of the overall energy of a covalent bond as a function of internuclear di
 
 23. Yes. This is a reasonable Lewis structure, because the formal charge on all atoms is zero, and each atom (except H) has an octet of electrons.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5697aed29bfe3cfa7e8874eb6d3f9c9c.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5697aed29bfe3cfa7e8874eb6d3f9c9c.avif)
 
 24. 
 
@@ -1627,7 +1627,7 @@ The most common exception to the octet rule is a molecule or an ion with at leas
 
 Let's look at sulfur hexafluoride (SF<sub>6</sub>), whose Lewis structure must accommodate a total of 48 valence electrons \[6 + (6 × 7) = 48\]. If we arrange the atoms and electrons symmetrically, we obtain a structure with six bonds to sulfur; that is, it is *six-coordinate*. Each fluorine atom has an octet, but the sulfur atom has 12 electrons surrounding it rather than 8.[^chem-21]
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/779b779b75a7e32064626901e203eb4e.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/804c5c92a234fb9769f03f88402ac4e8.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/779b779b75a7e32064626901e203eb4e.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/804c5c92a234fb9769f03f88402ac4e8.avif)
 
 The octet rule is based on the fact that each valence orbital (typically, one *ns* and three *np* orbitals) can accommodate only two electrons. To accommodate more than eight electrons, sulfur must be using not only the *ns* and *np* valence orbitals but additional orbitals as well. Sulfur has an \[Ne\]3*s*<sup>2</sup>3*p*<sup>4</sup>3*d*<sup>0</sup> electron configuration, so in principle it could accommodate more than eight valence electrons by using one or more *d* orbitals. Thus species such as SF<sub>6</sub> are often called expanded-valence molecules[^chem-22]. Whether or not such compounds really do use *d* orbitals in bonding is controversial, but this model explains why compounds exist with more than an octet of electrons around an atom.
 
@@ -1635,7 +1635,7 @@ There is no correlation between the stability of a molecule or an ion and whethe
 
 An expanded valence shell is often written for oxoanions of the heavier *p*-block elements, such as sulfate (SO<sub>4</sub><sup>2−</sup>) and phosphate (PO<sub>4</sub><sup>3−</sup>). Sulfate, for example, has a total of 32 valence electrons \[6 + (4 × 6) + 2\]. If we use a single pair of electrons to connect the sulfur and each oxygen, we obtain the four-coordinate Lewis structure (a). We know that sulfur can accommodate more than eight electrons by using its empty valence *d* orbitals, just as in SF<sub>6</sub>. An alternative structure (b) can be written with S=O double bonds, making the sulfur again six-coordinate. We can draw five other resonance structures equivalent to (b) that vary only in the arrangement of the single and double bonds. In fact, experimental data show that the S-to-O bonds in the SO<sub>4</sub><sup>2−</sup> ion are intermediate in length between single and double bonds, as expected for a system whose resonance structures all contain two S--O single bonds and two S=O double bonds. When calculating the formal charges on structures (a) and (b), we see that the S atom in (a) has a formal charge of +2, whereas the S atom in (b) has a formal charge of 0. Thus by using an expanded octet, a +2 formal charge on S can be eliminated.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0fbbbb49d80c22dc1284b50e8fd40be0.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0fbbbb49d80c22dc1284b50e8fd40be0.avif)
 
 ````````````{important} Note the Pattern
 
@@ -1647,11 +1647,11 @@ In oxoanions of the heavier *p*-block elements, the central atom often has an ex
 
 Molecules with atoms that possess less than an octet of electrons generally contain the lighter *s*- and *p*-block elements, especially beryllium, typically with just four electrons around the central atom, and boron, typically with six. One example, boron trichloride (BCl<sub>3</sub>) is used to produce fibers for reinforcing high-tech tennis rackets and golf clubs. The compound has 24 valence electrons and the following Lewis structure:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ff6be5db5310200b2f6a79fd4d09ba0f.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/ff6be5db5310200b2f6a79fd4d09ba0f.avif)
 
 The boron atom has only six valence electrons, while each chlorine atom has eight. A reasonable solution might be to use a lone pair from one of the chlorine atoms to form a B-to-Cl double bond:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5d4447b206c3ba1a3744ea1017872cb3.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5d4447b206c3ba1a3744ea1017872cb3.avif)
 
 This resonance structure, however, results in a formal charge of +1 on the doubly bonded Cl atom and −1 on the B atom. The high electronegativity of Cl makes this separation of charge unlikely and suggests that this is not the most important resonance structure for BCl<sub>3</sub>. This conclusion is shown to be valid based on the three equivalent B--Cl bond lengths of 173 pm that have no double bond character. Electron-deficient compounds such as BCl<sub>3</sub> have a strong tendency to gain an additional pair of electrons by reacting with species with a lone pair of electrons.
 
@@ -1667,7 +1667,7 @@ Electron-deficient compounds have a strong tendency to gain electrons in their r
 
 ````````````
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/da334decbc612cd6075961ccfa34a1e7.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/da334decbc612cd6075961ccfa34a1e7.avif)
 
 ### Example 8
 
@@ -1692,17 +1692,17 @@ Include resonance structures where appropriate.
 
 1.  **A** Because it is the least electronegative element, Be is the central atom. The molecule has 16 valence electrons (2 from Be and 7 from each Cl). Drawing two Be--Cl bonds and placing three lone pairs on each Cl gives the following structure:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/43b65bfbfe0b42ef756473ab8ea46541.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/43b65bfbfe0b42ef756473ab8ea46541.avif)
 
     **B** Although this arrangement gives beryllium only 4 electrons, it is an acceptable Lewis structure for BeCl<sub>2</sub>. Beryllium is known to form compounds in which it is surrounded by less than an octet of electrons.
 
 2.  **A** Sulfur is the central atom because it is less electronegative than fluorine. The molecule has 34 valence electrons (6 from S and 7 from each F). The S--F bonds use 8 electrons, and another 24 are placed around the F atoms:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a3c782432b6da6fccbf5039585fb0ad1.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a3c782432b6da6fccbf5039585fb0ad1.avif)
 
     The only place to put the remaining 2 electrons is on the sulfur, giving sulfur 10 valence electrons:
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/80fc5d93e4e2bd80d979da137482758d.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/80fc5d93e4e2bd80d979da137482758d.avif)
 
     **B** Sulfur can accommodate more than an octet, so this is an acceptable Lewis structure.
 
@@ -1712,7 +1712,7 @@ Draw Lewis dot structures for XeF<sub>4</sub>.
 
 **Answer:**
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c9a0c2f38215e2e8a924b76a5d5011b2.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c9a0c2f38215e2e8a924b76a5d5011b2.avif)
 
 ````````````{important} Summary
 
@@ -1742,7 +1742,7 @@ Molecules with an odd number of electrons are relatively rare in the *s* and *p*
 
 2.  The compound aluminum trichloride consists of Al<sub>2</sub>Cl<sub>6</sub> molecules with the following structure (lone pairs of electrons removed for clarity):
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/bef5d7349a36c6abfe09927feabc09c8.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/bef5d7349a36c6abfe09927feabc09c8.avif)
 
     Does this structure satisfy the octet rule? What is the formal charge on each atom? Given the chemical similarity between aluminum and boron, what is a plausible explanation for the fact that aluminum trichloride forms a dimeric structure rather than the monomeric trigonal planar structure of BCl<sub>3</sub>?
 
@@ -1766,13 +1766,13 @@ Molecules with an odd number of electrons are relatively rare in the *s* and *p*
 
 3.  ClO<sub>4</sub><sup>−</sup> (one of four equivalent resonance structures)
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88f167a6623928cf270d36390a612bb9.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88f167a6623928cf270d36390a612bb9.avif)
 
 4.  
 
 5.   
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/89f5e51200d3a00fd83e909fdd35e985.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/89f5e51200d3a00fd83e909fdd35e985.avif)
 
     The formal charge on phosphorus is 0, while three oxygen atoms have a formal charge of −1 and one has a formal charge of zero.
 
@@ -1780,7 +1780,7 @@ Molecules with an odd number of electrons are relatively rare in the *s* and *p*
 
 7.   
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fb0332e73c51e054d2cb1d6711dad891.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fb0332e73c51e054d2cb1d6711dad891.avif)
 
 8.  
 
@@ -1806,21 +1806,21 @@ Electron-deficient molecules (those with less than an octet of electrons) are Le
 
 A general Brønsted--Lowry acid--base reaction can be depicted in Lewis electron symbols as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5c6d53b82a8d0a9d9461ccd69288f2b1.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5c6d53b82a8d0a9d9461ccd69288f2b1.avif)
 
 The proton (H<sup>+</sup>), which has no valence electrons, is a Lewis acid because it accepts a lone pair of electrons on the base to form a bond. The proton, however, is just one of many electron-deficient species that are known to react with bases. For example, neutral compounds of boron, aluminum, and the other group 13 elements, which possess only six valence electrons, have a very strong tendency to gain an additional electron pair. Such compounds are therefore potent Lewis acids that react with an electron-pair donor such as ammonia to form an acid--base adduct[^chem-26], a new covalent bond, as shown here for boron trifluoride (BF<sub>3</sub>):
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/de08ea2fc05ef4662a06a7368aec1360.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c2f67676db3ef243dd6d813ef5164031.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/de08ea2fc05ef4662a06a7368aec1360.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/c2f67676db3ef243dd6d813ef5164031.avif)
 
 The bond formed between a Lewis acid and a Lewis base is a *coordinate covalent bond* because both electrons are provided by only one of the atoms (N, in the case of F<sub>3</sub>B:NH<sub>3</sub>). After it is formed, however, a coordinate covalent bond behaves like any other covalent single bond.
 
 Species that are very weak Brønsted--Lowry bases can be relatively strong Lewis bases. For example, many of the group 13 trihalides are highly soluble in ethers (R--O--R′) because the oxygen atom in the ether contains two lone pairs of electrons, just as in H<sub>2</sub>O. Hence the predominant species in solutions of electron-deficient trihalides in ether solvents is a Lewis acid--base adduct. A reaction of this type is shown in [Equation 8.19](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s09-s02-eq04) for boron trichloride and diethyl ether:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/710b8f893ea2d4158fdee7c1c816edeb.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7aa3a7df9cf0d2fc70b2860149f270b8.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/710b8f893ea2d4158fdee7c1c816edeb.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7aa3a7df9cf0d2fc70b2860149f270b8.avif)
 
 Many molecules with multiple bonds can act as Lewis acids. In these cases, the Lewis base typically donates a pair of electrons to form a bond to the central atom of the molecule, while a pair of electrons displaced from the multiple bond becomes a lone pair on a terminal atom. A typical example is the reaction of the hydroxide ion with carbon dioxide to give the bicarbonate ion, as shown in Equation 8.21. The highly electronegative oxygen atoms pull electron density away from carbon, so the carbon atom acts as a Lewis acid. Arrows indicate the direction of electron flow.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/db1ae621e0e7054cc6283a5fe03aecd8.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/db1ae621e0e7054cc6283a5fe03aecd8.avif)
 
 ### Example 9
 
@@ -1915,7 +1915,7 @@ In proposing his theory that octets can be completed by two atoms sharing electr
 
 When we draw Lewis structures, we place one, two, or three pairs of electrons between adjacent atoms. In the Lewis bonding model, the number of electron pairs that hold two atoms together is called the bond order[^chem-27]. For a single bond, such as the C--C bond in H<sub>3</sub>C--CH<sub>3</sub>, the bond order is one. For a double bond (such as H<sub>2</sub>C=CH<sub>2</sub>), the bond order is two. For a triple bond, such as HC≡CH, the bond order is three.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/9def2c77f932afc3562ac3a012c3f045.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/9def2c77f932afc3562ac3a012c3f045.avif)
 
 When analogous bonds in similar compounds are compared, bond length decreases as bond order increases. The bond length data in [Table 8.5 \"Bond Lengths and Bond Dissociation Energies for Bonds with Different Bond Orders in Selected Gas-Phase Molecules at 298 K\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s08-s01-t01), for example, show that the C--C distance in H<sub>3</sub>C--CH<sub>3</sub> (153.5 pm) is longer than the distance in H<sub>2</sub>C=CH<sub>2</sub> (133.9 pm), which in turn is longer than that in HC≡CH (120.3 pm). Additionally, as noted in [Section 8.5 \"Lewis Structures and Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s05), molecules or ions whose bonding must be described using resonance structures usually have bond distances that are intermediate between those of single and double bonds, as we demonstrated with the C--C distances in benzene. The relationship between bond length and bond order is not linear, however. A double bond is not half as long as a single bond, and the length of a C=C bond is not the average of the lengths of C≡C and C--C bonds. Nevertheless, as bond orders increase, bond lengths generally decrease.
 
@@ -2183,7 +2183,7 @@ Bonds between hydrogen and atoms in a given column in the periodic table are wea
 
 Figure 8.11 The Strength of Covalent Bonds Depends on the Overlap between the Valence Orbitals of the Bonded Atoms
 
-![Figure 8.11 The Strength of Covalent Bonds Depends on the Overlap between the Valence Orbitals of the Bonded Atoms](/images/section_12/d678cf9a1b30d53cf378c91256c43af5.jpg)
+![Figure 8.11 The Strength of Covalent Bonds Depends on the Overlap between the Valence Orbitals of the Bonded Atoms](/images/section_12/d678cf9a1b30d53cf378c91256c43af5.avif)
 
 The relative sizes of the region of space in which electrons are shared between (a) a hydrogen atom and lighter (smaller) vs. heavier (larger) atoms in the same periodic group; and (b) two lighter versus two heavier atoms in the same group. Although the absolute amount of shared space increases in both cases on going from a light to a heavy atom, the amount of space *relative to the size of the bonded atom* decreases; that is, the *percentage* of total orbital volume decreases with increasing size. Hence the strength of the bond decreases.
 
@@ -2273,7 +2273,7 @@ If we compare this approximation with the value obtained from measured $\Delta H
 
 The compound RDX (Research Development Explosive) is a more powerful explosive than dynamite and is used by the military. When detonated, it produces gaseous products and heat according to the following reaction. Use the approximate bond energies in [Table 8.6 \"Average Bond Energies (kJ/mol) for Commonly Encountered Bonds at 273 K\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s08-s02-t01) to estimate the Δ*H*<sub>rxn</sub> per mole of RDX.
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/626c7e3487b56b9d603ac82d16814b93.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fe1b16dde95d97f6ec4249a3a373fce4.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/626c7e3487b56b9d603ac82d16814b93.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/fe1b16dde95d97f6ec4249a3a373fce4.avif)
 
 **Given:** chemical reaction, structure of reactant, and [Table 8.6 \"Average Bond Energies (kJ/mol) for Commonly Encountered Bonds at 273 K\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08-s08-s02-t01)
 
@@ -2289,7 +2289,7 @@ The compound RDX (Research Development Explosive) is a more powerful explosive t
 
 We must add together the energies of the bonds in the reactants and compare that quantity with the sum of the energies of the bonds in the products. A nitro group (--NO<sub>2</sub>) can be viewed as having one N--O single bond and one N=O double bond, as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0a9de4bc686677b14500cdfcef5c0963.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0a9de4bc686677b14500cdfcef5c0963.avif)
 
 In fact, however, both N--O distances are usually the same because of the presence of two equivalent resonance structures.
 
@@ -2347,7 +2347,7 @@ Exercise
 
 The molecule HCFC-142b, a hydrochlorofluorocarbon used in place of chlorofluorocarbons (CFCs) such as the Freons, can be prepared by adding HCl to 1,1-difluoroethylene:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/061333f17b99aa7a842dc2a3ec75dc47.jpg) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88fb6a33661b2a8d318b2928c7f0b7c1.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/061333f17b99aa7a842dc2a3ec75dc47.avif) ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/88fb6a33661b2a8d318b2928c7f0b7c1.avif)
 
 Use tabulated bond energies to calculate Δ*H*<sub>rxn</sub>.
 
@@ -2449,7 +2449,7 @@ In [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecu
 
 Figure 8.12 The Electron Distribution in a Nonpolar Covalent Bond, a Polar Covalent Bond, and an Ionic Bond Using Lewis Electron Structures
 
-![Figure 8.12 The Electron Distribution in a Nonpolar Covalent Bond, a Polar Covalent Bond, and an Ionic Bond Using Lewis Electron Structures](/images/section_12/679fdbbd60e31f9fd4067f5f482a8f2c.jpg)
+![Figure 8.12 The Electron Distribution in a Nonpolar Covalent Bond, a Polar Covalent Bond, and an Ionic Bond Using Lewis Electron Structures](/images/section_12/679fdbbd60e31f9fd4067f5f482a8f2c.avif)
 
 In a purely covalent bond (a), the bonding electrons are shared equally between the atoms. In a purely ionic bond (c), an electron has been transferred completely from one atom to the other. A polar covalent bond (b) is intermediate between the two extremes: the bonding electrons are shared unequally between the two atoms, and the electron distribution is asymmetrical with the electron density being greater around the more electronegative atom. Electron-rich (negatively charged) regions are shown in blue; electron-poor (positively charged) regions are shown in red.
 
@@ -2497,7 +2497,7 @@ When a molecule with a dipole moment is placed in an electric field, it tends to
 
 Figure 8.13 Molecules That Possess a Dipole Moment Partially Align Themselves with an Applied Electric Field
 
-![Figure 8.13 Molecules That Possess a Dipole Moment Partially Align Themselves with an Applied Electric Field](/images/section_12/03a57d057652402545c1e8b4fd91332b.jpg)
+![Figure 8.13 Molecules That Possess a Dipole Moment Partially Align Themselves with an Applied Electric Field](/images/section_12/03a57d057652402545c1e8b4fd91332b.avif)
 
 In the absence of a field (a), the HCl molecules are randomly oriented. When an electric field is applied (b), the molecules tend to align themselves with the field, such that the positive end of the molecular dipole points toward the negative terminal and vice versa.
 
@@ -2521,7 +2521,7 @@ $$\overset{\text{0}\text{.18}\delta^{+}}{\text{H}}\text{-}\overset{\text{0}\text
 
 Our calculated results are in agreement with the electronegativity difference between hydrogen and chlorine χ<sub>H</sub> = 2.20; χ<sub>Cl</sub> = 3.16, χ<sub>Cl</sub> − χ<sub>H</sub> = 0.96), a value well within the range for polar covalent bonds. We indicate the dipole moment by writing an arrow above the molecule.[^chem-30] In HCl, for example, the dipole moment is indicated as follows:
 
-![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5307996e099ce81f1a5e3967e4cb325c.jpg)
+![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5307996e099ce81f1a5e3967e4cb325c.avif)
 
 The arrow shows the direction of electron flow by pointing toward the more electronegative atom.
 
@@ -2531,7 +2531,7 @@ The charge on the atoms of many substances in the gas phase can be calculated us
 
 Figure 8.14 A Plot of the Percent Ionic Character of a Bond as Determined from Measured Dipole Moments versus the Difference in Electronegativity of the Bonded Atoms
 
-![Figure 8.14 A Plot of the Percent Ionic Character of a Bond as Determined from Measured Dipole Moments versus the Difference in Electronegativity of the Bonded Atoms](/images/section_12/42e63b98e4886d2ca226f8fd0852e59d.jpg)
+![Figure 8.14 A Plot of the Percent Ionic Character of a Bond as Determined from Measured Dipole Moments versus the Difference in Electronegativity of the Bonded Atoms](/images/section_12/42e63b98e4886d2ca226f8fd0852e59d.avif)
 
 In the gas phase, even CsF, which has the largest possible difference in electronegativity between atoms, is not 100% ionic. Solid CsF, however, is best viewed as 100% ionic because of the additional electrostatic interactions in the lattice.
 
@@ -2651,7 +2651,7 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
 1.  Until recently, benzidine was used in forensic medicine to detect the presence of human blood: when mixed with human blood, benzidine turns a characteristic blue color. Because benzidine has recently been identified as a carcinogen, other indicators have replaced it. Draw the complete Lewis dot structure for benzidine. Would you expect this compound to behave as a Lewis acid or a Lewis base?
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7c55ce0d8c99213cfc92656a03d85961.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7c55ce0d8c99213cfc92656a03d85961.avif)
 
 2.  There are three possible ways to connect carbon, nitrogen, and oxygen to form a monoanion: CNO<sup>−</sup>, CON<sup>−</sup>, and OCN<sup>−</sup>. One is the cyanate ion, a common and stable species; one is the fulminate ion, salts of which are used as explosive detonators; and one is so unstable that it has never been isolated. Use Lewis electron structures and the concept of formal charge to determine which isomer is cyanate, which is the fulminate, and which is the least stable.
 
@@ -2659,7 +2659,7 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
 4.  Naphthalene is an organic compound that is commonly used in veterinary medicine as the active ingredient in dusting powders; it is also used internally as an intestinal antiseptic. From its chemical structure and the Δ*H*<sub>f</sub> of CO<sub>2</sub> and H<sub>2</sub>O, estimate the molar enthalpy of combustion and the enthalpy of formation of naphthalene.
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0b1f1a635fe912d96e6c66621ed04cfd.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/0b1f1a635fe912d96e6c66621ed04cfd.avif)
 
 5.  ♦ Compare the combustion of hydrazine (N<sub>2</sub>H<sub>4</sub>), which produces nitrogen and water, with the combustion of methanol. Use the chemical structures to estimate which has a higher heat of combustion. Given equal volumes of hydrazine (*d* = 1.004 g/mL) and methanol (*d* = 0.791 g/mL), which is the better fuel (i.e., which provides more energy per unit volume during combustion)? Can you think of a reason why hydrazine is not used in internal combustion engines?
 
@@ -2683,7 +2683,7 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
     2.  The --NH<sub>2</sub> bound to the ring contains a lone pair of electrons that can participate in resonance in the following way:
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a7b9e5c9d36776d7ae237755ef4b1d99.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/a7b9e5c9d36776d7ae237755ef4b1d99.avif)
 
         Draw a second Lewis structure for aniline that takes this interaction into account.
 
@@ -2695,13 +2695,13 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
 1.   
 
-    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/185c3e0e4b207beaf65ba439659a311c.jpg)
+    ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/185c3e0e4b207beaf65ba439659a311c.avif)
 
     This molecule is likely to serve as a Lewis base because of the lone pair of electrons on each nitrogen atom.
 
 2.  
 
-3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5502f72988e24019da127cc690defe19.jpg)
+3.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/5502f72988e24019da127cc690defe19.avif)
 
 4.  
 
@@ -2723,13 +2723,13 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 
 7.  1.  ClO + NO<sub>2</sub> → ClONO<sub>2</sub>
 
-    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7917434b5b7ce970bb3af5713c053838.jpg)
+    2.  ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/7917434b5b7ce970bb3af5713c053838.avif)
 
         Both reactants have one unpaired electron, which makes them more reactive than might otherwise be expected.
 
     3.  ClONO<sub>2</sub> + H<sub>2</sub>O → HClO + HONO<sub>2</sub>
 
-        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/e54f0ca023b06c8518d7daeac5acce2f.jpg)
+        ![Chemical illustration from Chapter 8: Ionic versus Covalent Bonding](/images/section_12/e54f0ca023b06c8518d7daeac5acce2f.avif)
 
     4.  Water is acting as a Lewis base, as well as a Brønsted--Lowry acid. A lone pair on oxygen is used to attack the N atom of chlorine nitrate, and an H<sup>+</sup> of water is transferred to the ClO<sup>−</sup>. Chlorine nitrate acts as a Lewis acid, and OH<sup>−</sup> is transferred to NO<sub>2</sub><sup>+</sup>, which acts as both a Lewis and a Brønsted--Lowry acid.
 

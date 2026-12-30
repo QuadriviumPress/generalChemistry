@@ -8,7 +8,7 @@ In oxidation--reduction (redox) reactions, electrons are transferred from one sp
 
 In the first three sections, we review redox reactions; describe how they can be used to generate an electrical potential, or *voltage*; and discuss factors that affect the magnitude of the potential. We then explore the relationships among the electrical potential, the change in free energy, and the equilibrium constant for a redox reaction, which are all measures of the thermodynamic driving force for a reaction. Finally, we examine two kinds of applications of electrochemical principles: (1) those in which a spontaneous reaction is used to provide electricity and (2) those in which electrical energy is used to drive a thermodynamically nonspontaneous reaction. By the end of this chapter, you will understand why different kinds of batteries are used in cars, flashlights, cameras, and portable computers; how rechargeable batteries operate; and why corrosion occurs and how to slow---if not prevent---it. You will also discover how metal objects can be plated with silver or chromium for protection; how silver polish removes tarnish; and how to calculate the amount of electricity needed to produce aluminum, chlorine, copper, and sodium on an industrial scale.
 
-![A view from the top of the Statue of Liberty, showing the green patina coating the statue. The patina is formed by corrosion of the copper skin of the statue, which forms a thin layer of an insoluble compound that contains copper(II), sulfate, and hydroxide ions.](/images/section_23/ae04f36c0ee23bf0beb5f1069d60783b.jpg)
+![A view from the top of the Statue of Liberty, showing the green patina coating the statue. The patina is formed by corrosion of the copper skin of the statue, which forms a thin layer of an insoluble compound that contains copper(II), sulfate, and hydroxide ions.](/images/section_23/ae04f36c0ee23bf0beb5f1069d60783b.avif)
 
 **A view from the top of the Statue of Liberty, showing the green patina coating the statue.** The patina is formed by corrosion of the copper skin of the statue, which forms a thin layer of an insoluble compound that contains copper(II), sulfate, and hydroxide ions.
 
@@ -56,7 +56,7 @@ There are two types of electrochemical cells: galvanic cells and electrolytic ce
 
 Figure 19.1 Electrochemical Cells
 
-![Figure 19.1 Electrochemical Cells](/images/section_23/6e3746e90855da01a5790e5f329b359c.jpg)
+![Figure 19.1 Electrochemical Cells](/images/section_23/6e3746e90855da01a5790e5f329b359c.avif)
 
 A galvanic cell (left) transforms the energy released by a spontaneous redox reaction into electrical energy that can be used to perform work. The oxidative and reductive half-reactions usually occur in separate compartments that are connected by an external electrical circuit; in addition, a second connection that allows ions to flow between the compartments (shown here as a vertical dashed line to represent a porous barrier) is necessary to maintain electrical neutrality. The potential difference between the electrodes (voltage) causes electrons to flow from the reductant to the oxidant through the external circuit, generating an electric current. In an electrolytic cell (right), an external source of electrical energy is used to generate a potential difference between the electrodes that forces electrons to flow, driving a nonspontaneous redox reaction; only a single compartment is employed in most applications. In both kinds of electrochemical cells, the anode is the electrode at which the oxidation half-reaction occurs, and the cathode is the electrode at which the reduction half-reaction occurs.
 
@@ -88,7 +88,7 @@ This same reaction can be carried out using the galvanic cell illustrated in par
 
 Figure 19.3 The Reaction of Metallic Zinc with Aqueous Copper(II) Ions in a Galvanic Cell
 
-![Figure 19.3 The Reaction of Metallic Zinc with Aqueous Copper(II) Ions in a Galvanic Cell](/images/section_23/b45fb1f467be4a8e28df94c7d3af4503.jpg)
+![Figure 19.3 The Reaction of Metallic Zinc with Aqueous Copper(II) Ions in a Galvanic Cell](/images/section_23/b45fb1f467be4a8e28df94c7d3af4503.avif)
 
 \(a\) A galvanic cell can be constructed by inserting a copper strip into a beaker that contains an aqueous 1 M solution of Cu<sup>2+</sup> ions and a zinc strip into a different beaker that contains an aqueous 1 M solution of Zn<sup>2+</sup> ions. The two metal strips are connected by a wire that allows electricity to flow, and the beakers are connected by a salt bridge. When the switch is closed to complete the circuit, the zinc electrode (the anode) is spontaneously oxidized to Zn<sup>2+</sup> ions in the left compartment, while Cu<sup>2+</sup> ions are simultaneously reduced to copper metal at the copper electrode (the cathode). (b) As the reaction progresses, the Zn anode loses mass as it dissolves to give Zn<sup>2+</sup>(aq) ions, while the Cu cathode gains mass as Cu<sup>2+</sup>(aq) ions are reduced to copper metal that is deposited on the cathode.
 
@@ -375,7 +375,7 @@ In a galvanic cell, current is produced when electrons flow externally through t
 
 Figure 19.5 Potential Energy Difference in the Zn/Cu System
 
-![Figure 19.5 Potential Energy Difference in the Zn/Cu System](/images/section_23/cb91471e7dff8e2c77249fb7a859291a.jpg)
+![Figure 19.5 Potential Energy Difference in the Zn/Cu System](/images/section_23/cb91471e7dff8e2c77249fb7a859291a.avif)
 
 The potential energy of a system consisting of metallic Zn and aqueous Cu<sup>2+</sup> ions is greater than the potential energy of a system consisting of metallic Cu and aqueous Zn<sup>2+\ ions</sup>. Much of this potential energy difference is because the valence electrons of metallic Zn are higher in energy than the valence electrons of metallic Cu. Because the Zn(s) + Cu<sup>2+</sup>(aq) system is higher in energy by 1.10 V than the Cu(s) + Zn<sup>2+</sup>(aq) system, energy is released when electrons are transferred from Zn to Cu<sup>2+</sup> to form Cu and Zn<sup>2+</sup>.
 
@@ -427,7 +427,7 @@ One especially attractive feature of the SHE is that the Pt metal electrode is n
 
 Figure 19.6 The Standard Hydrogen Electrode
 
-![Figure 19.6 The Standard Hydrogen Electrode](/images/section_23/af6801ed39947e4483186d5add6f3e62.jpg)
+![Figure 19.6 The Standard Hydrogen Electrode](/images/section_23/af6801ed39947e4483186d5add6f3e62.avif)
 
 The SHE consists of platinum wire that is connected to a Pt surface in contact with an aqueous solution containing 1 M H<sup>+</sup> in equilibrium with H<sub>2</sub> gas at a pressure of 1 atm. In the molecular view, the Pt surface catalyzes the oxidation of hydrogen molecules to protons or the reduction of protons to hydrogen gas. (Water is omitted for clarity.) The standard potential of the SHE is arbitrarily assigned a value of 0 V.
 
@@ -458,7 +458,7 @@ $$\begin{array}{r}
 
 Figure 19.7 Determining a Standard Electrode Potential Using a Standard Hydrogen Electrode
 
-![Figure 19.7 Determining a Standard Electrode Potential Using a Standard Hydrogen Electrode](/images/section_23/cd25120da9ca8d305139003206878a7c.jpg)
+![Figure 19.7 Determining a Standard Electrode Potential Using a Standard Hydrogen Electrode](/images/section_23/cd25120da9ca8d305139003206878a7c.avif)
 
 The voltmeter shows that the standard cell potential of a galvanic cell consisting of a SHE and a Zn/Zn<sup>2+</sup> couple is *E*°<sub>cell</sub> = 0.76 V. Because the zinc electrode in this cell dissolves spontaneously to form Zn<sup>2+</sup>(aq) ions while H<sup>+</sup>(aq) ions are reduced to H<sub>2</sub> at the platinum surface, the standard electrode potential of the Zn<sup>2+</sup>/Zn couple is −0.76 V.
 
@@ -859,7 +859,7 @@ Hg<sub>2</sub>Cl<sub>2</sub>(s) + 2e<sup>−</sup> → 2Hg(l) + 2Cl<sup>−</sup
 
 Figure 19.9 Three Common Types of Electrodes
 
-![Figure 19.9 Three Common Types of Electrodes](/images/section_23/502acee270b6333872101f77e2093437.jpg)
+![Figure 19.9 Three Common Types of Electrodes](/images/section_23/502acee270b6333872101f77e2093437.avif)
 
 \(a\) The SCE is a reference electrode that consists of a platinum wire inserted into a moist paste of liquid mercury (calomel; Hg<sub>2</sub>Cl<sub>2</sub>) and KCl. The interior cell is surrounded by an aqueous KCl solution, which acts as a salt bridge between the interior cell and the exterior solution. (b) In a glass electrode, an internal Ag/AgCl electrode is immersed in a 1 M HCl solution that is separated from the sample solution by a very thin glass membrane. The potential of the electrode depends on the H<sup>+</sup> ion concentration of the sample. (c) The potential of an ion-selective electrode depends on the concentration of only a single ionic species in solution.
 
@@ -1188,7 +1188,7 @@ Species in [Table 19.2 \"Standard Potentials for Selected Reduction Half-Reactio
 
 Because the half-reactions shown in [Table 19.2 \"Standard Potentials for Selected Reduction Half-Reactions at 25°C\"](/chapters/ch-19-electrochemistry.md#src-averill-1-0-ch19-s03-t01) are arranged in order of their *E*° values, we can use the table to quickly predict the relative strengths of various oxidants and reductants. Any species on the left side of a half-reaction will spontaneously oxidize any species on the right side of another half-reaction that lies *below* it in the table. Conversely, any species on the right side of a half-reaction will spontaneously reduce any species on the left side of another half-reaction that lies *above* it in the table. We can use these generalizations to predict the spontaneity of a wide variety of redox reactions (*E*°<sub>cell</sub> \> 0), as illustrated in Example 5.
 
-![Chemical illustration from Chapter 19: Electrochemistry](/images/section_23/ba414bd42846ac0a34aab2643b08b859.jpg)
+![Chemical illustration from Chapter 19: Electrochemistry](/images/section_23/ba414bd42846ac0a34aab2643b08b859.avif)
 
 ### Example 5
 
@@ -1574,7 +1574,7 @@ $$\left. 2\text{Sn}^{2 +}\text{(aq)} + \text{O}_{2}\text{(g)} + 4\text{H}^{+}\te
 
 Figure 19.10 The Relationships among Criteria for Thermodynamic Spontaneity
 
-![Figure 19.10 The Relationships among Criteria for Thermodynamic Spontaneity](/images/section_23/a4aacd07d282552c4098dbfebc4314ec.jpg)
+![Figure 19.10 The Relationships among Criteria for Thermodynamic Spontaneity](/images/section_23/a4aacd07d282552c4098dbfebc4314ec.avif)
 
 The three properties of a system that can be used to predict the spontaneity of a redox reaction under standard conditions are *K*, Δ*G*°, and *E*°<sub>cell</sub>. If we know the value of one of these quantities, then these relationships enable us to calculate the value of the other two. The signs of Δ*G*° and *E*°<sub>cell</sub> and the magnitude of *K* determine the direction of spontaneous reaction under standard conditions.
 
@@ -1696,7 +1696,7 @@ Q & {= 10^{37.23} = 1.7 \times 10^{37}}
 
 Figure 19.11 The Variation of *E*<sub>cell</sub> with Log *Q* for a Zn/Cu Cell
 
-![Figure 19.11 The Variation of E cell with Log Q for a Zn/Cu Cell](/images/section_23/d5ecb74a29e2c5f208defc391be185e0.jpg)
+![Figure 19.11 The Variation of E cell with Log Q for a Zn/Cu Cell](/images/section_23/d5ecb74a29e2c5f208defc391be185e0.avif)
 
 Initially, log *Q* \< 0, and the voltage of the cell is greater than *E*°<sub>cell</sub>. As the reaction progresses, log *Q* increases, and *E*<sub>cell</sub> decreases. When \[Zn<sup>2+</sup>\] = \[Cu<sup>2+</sup>\], log *Q* = 0 and *E*<sub>cell</sub> = *E*°<sub>cell</sub> = 1.10 V. As long as the electrical circuit remains intact, the reaction will continue, and log *Q* will increase until *Q* = *K* and the cell voltage reaches zero. At this point, the system will have reached equilibrium.
 
@@ -1780,7 +1780,7 @@ $$E_{\text{cell}} = 0\text{~V} - \left( \frac{0.0591\text{~V}}{1} \right)\log\le
 
 Figure 19.12 A Galvanic Cell for Measuring the Solubility Product of AgCl
 
-![Figure 19.12 A Galvanic Cell for Measuring the Solubility Product of AgCl](/images/section_23/6b00017f10bbc22f61ecadb2f59aa3b9.jpg)
+![Figure 19.12 A Galvanic Cell for Measuring the Solubility Product of AgCl](/images/section_23/6b00017f10bbc22f61ecadb2f59aa3b9.avif)
 
 One compartment contains a silver wire inserted into a 1.0 M solution of Ag<sup>+</sup>, and the other compartment contains a silver wire inserted into a 1.0 M Cl<sup>−</sup> solution saturated with AgCl. The potential due to the difference in \[Ag<sup>+</sup>\] between the two cells can be used to determine *K*<sub>sp</sub>.
 
@@ -2284,7 +2284,7 @@ anode: 2Li(s) → 2Li<sup>+</sup>(LiI) + 2e<sup>−</sup>
 
 Equation 19.86
 
-$$\text{overall:~}\left. \text{2Li(s)~} + \text{~I}_{2}\text{(s)}\rightarrow 2\text{LiI(s)} \right.\quad E_{\text{cell}} = 3.5\text{~V}$$ ![Cardiac pacemaker. An x-ray of a patient showing the location and size of a pacemaker powered by a lithium--iodine battery.](/images/section_23/ad96c6b58f46a41eb574d4b699b2c5a5.jpg)
+$$\text{overall:~}\left. \text{2Li(s)~} + \text{~I}_{2}\text{(s)}\rightarrow 2\text{LiI(s)} \right.\quad E_{\text{cell}} = 3.5\text{~V}$$ ![Cardiac pacemaker. An x-ray of a patient showing the location and size of a pacemaker powered by a lithium--iodine battery.](/images/section_23/ad96c6b58f46a41eb574d4b699b2c5a5.avif)
 
 **Cardiac pacemaker.** An x-ray of a patient showing the location and size of a pacemaker powered by a lithium--iodine battery.
 
@@ -2294,7 +2294,7 @@ As shown in part (c) in [Figure 19.13 \"Three Kinds of Primary (Nonrechargeable)
 
 Figure 19.13 Three Kinds of Primary (Nonrechargeable) Batteries
 
-![Figure 19.13 Three Kinds of Primary (Nonrechargeable) Batteries](/images/section_23/efb88aaf5493e18d3fd9bf19fe69bb22.jpg)
+![Figure 19.13 Three Kinds of Primary (Nonrechargeable) Batteries](/images/section_23/efb88aaf5493e18d3fd9bf19fe69bb22.avif)
 
 \(a\) A Leclanché dry cell is actually a "wet cell," in which the electrolyte is an acidic water-based paste containing MnO<sub>2</sub>, NH<sub>4</sub>Cl, ZnCl<sub>2</sub>, graphite, and starch. Though inexpensive to manufacture, the cell is not very efficient in producing electrical energy and has a limited shelf life. (b) In a button battery, the anode is a zinc--mercury amalgam, and the cathode can be either HgO (shown here) or Ag<sub>2</sub>O as the oxidant. Button batteries are reliable and have a high output-to-mass ratio, which allows them to be used in applications such as calculators and watches, where their small size is crucial. (c) A lithium--iodine battery consists of two cells separated by a metallic nickel mesh that collects charge from the anodes. The anode is lithium metal, and the cathode is a solid complex of I<sub>2</sub>. The electrolyte is a layer of solid LiI that allows Li<sup>+</sup> ions to diffuse from the cathode to the anode. Although this type of battery produces only a relatively small current, it is highly reliable and long-lived.
 
@@ -2308,7 +2308,7 @@ The nickel--cadmium[^chem-35], or *NiCad*, battery is used in small electrical a
 
 Figure 19.14 The Nickel--Cadmium (NiCad) Battery, a Rechargeable Battery
 
-![Figure 19.14 The Nickel--Cadmium (NiCad) Battery, a Rechargeable Battery](/images/section_23/9027e68b61af042c56f8215265c08a09.jpg)
+![Figure 19.14 The Nickel--Cadmium (NiCad) Battery, a Rechargeable Battery](/images/section_23/9027e68b61af042c56f8215265c08a09.avif)
 
 NiCad batteries contain a cadmium anode and a highly oxidized nickel cathode. This design maximizes the surface area of the electrodes and minimizes the distance between them, which gives the battery both a high discharge current and a high capacity.
 
@@ -2354,13 +2354,13 @@ $$\text{overall:~}\left. \text{Pb(s)~} + \text{~PbO}_{2}\text{(s)} + 2\text{HSO}
 
 Figure 19.15 One Cell of a Lead--Acid Battery
 
-![Figure 19.15 One Cell of a Lead--Acid Battery](/images/section_23/78aa3b26627849dbff802309a826d49a.jpg)
+![Figure 19.15 One Cell of a Lead--Acid Battery](/images/section_23/78aa3b26627849dbff802309a826d49a.avif)
 
 The anodes in each cell of a rechargeable battery are plates or grids of lead containing spongy lead metal, while the cathodes are similar grids containing powdered lead dioxide (PbO<sub>2</sub>). The electrolyte is an aqueous solution of sulfuric acid. The value of *E*° for such a cell is about 2 V. Connecting three such cells in series produces a 6 V battery, whereas a typical 12 V car battery contains six cells in series. When treated properly, this type of high-capacity battery can be discharged and recharged many times over.
 
 As the cell is discharged, a powder of PbSO<sub>4</sub> forms on the electrodes. Moreover, sulfuric acid is consumed and water is produced, decreasing the density of the electrolyte and providing a convenient way of monitoring the status of a battery by simply measuring the density of the electrolyte.
 
-![A hand holds a used AA alkaline battery with white, crusty deposits around one end.](/images/section_23/17a1d3b4e4120c76f0e59d8673a48fe0.jpg)
+![A hand holds a used AA alkaline battery with white, crusty deposits around one end.](/images/section_23/17a1d3b4e4120c76f0e59d8673a48fe0.avif)
 
 Source: Photo courtesy of Mitchclanky2008, <http://www.flickr.com/photos/25597837@N05/2422765479/>.
 
@@ -2388,7 +2388,7 @@ $$\text{overall:~}\left. \text{2H}_{\text{2}}\text{(g)} + \text{O}_{\text{2}}\te
 
 Figure 19.16 A Hydrogen Fuel Cell Produces Electrical Energy Directly from a Chemical Reaction
 
-![Figure 19.16 A Hydrogen Fuel Cell Produces Electrical Energy Directly from a Chemical Reaction](/images/section_23/e26f9d07bec9214ec1f9209bf81bc1d0.jpg)
+![Figure 19.16 A Hydrogen Fuel Cell Produces Electrical Energy Directly from a Chemical Reaction](/images/section_23/e26f9d07bec9214ec1f9209bf81bc1d0.avif)
 
 Hydrogen is oxidized to protons at the anode, and the electrons are transferred through an external circuit to the cathode, where oxygen is reduced and combines with H<sup>+</sup> to form water. A solid electrolyte allows the protons to diffuse from the anode to the cathode. Although fuel cells are an essentially pollution-free means of obtaining electrical energy, their expense and technological complexity have thus far limited their applications.
 
@@ -2467,7 +2467,7 @@ In contrast to these metals, when iron corrodes, it forms a red-brown hydrated m
 
 Figure 19.17 Rust, the Result of Corrosion of Metallic Iron
 
-![Figure 19.17 Rust, the Result of Corrosion of Metallic Iron](/images/section_23/28f7e127eabcc9de2916eefc451f6e03.jpg)
+![Figure 19.17 Rust, the Result of Corrosion of Metallic Iron](/images/section_23/28f7e127eabcc9de2916eefc451f6e03.avif)
 
 Iron is oxidized to Fe<sup>2+</sup>(aq) at an anodic site on the surface of the iron, which is often an impurity or a lattice defect. Oxygen is reduced to water at a different site on the surface of the iron, which acts as the cathode. Electrons are transferred from the anode to the cathode through the electrically conductive metal. Water is a solvent for the Fe<sup>2+</sup> that is produced initially and acts as a salt bridge. Rust (Fe<sub>2</sub>O<sub>3</sub>·*x*H<sub>2</sub>O) is formed by the subsequent oxidation of Fe<sup>2+</sup> by atmospheric oxygen.
 
@@ -2499,7 +2499,7 @@ The sign and magnitude of *E*° for the corrosion process ([Equation 19.98](/cha
 
 Figure 19.18 Small Scratches in a Protective Paint Coating Can Lead to the Rapid Corrosion of Iron
 
-![Figure 19.18 Small Scratches in a Protective Paint Coating Can Lead to the Rapid Corrosion of Iron](/images/section_23/8e4c195ffca81016ecf39f948642121c.jpg)
+![Figure 19.18 Small Scratches in a Protective Paint Coating Can Lead to the Rapid Corrosion of Iron](/images/section_23/8e4c195ffca81016ecf39f948642121c.avif)
 
 Holes in a protective coating allow oxygen to be reduced at the surface with the greater exposure to air (the cathode), while metallic iron is oxidized to Fe<sup>2+</sup>(aq) at the less exposed site (the anode). Rust is formed when Fe<sup>2+</sup>(aq) diffuses to a location where it can react with atmospheric oxygen, which is often remote from the anode. The electrochemical interaction between cathodic and anodic sites can cause a large pit to form *under* a painted surface, eventually resulting in sudden failure with little visible warning that corrosion has occurred.
 
@@ -2511,7 +2511,7 @@ As with a protective paint, scratching a protective metal coating will allow cor
 
 Figure 19.19 Galvanic Corrosion
 
-![Figure 19.19 Galvanic Corrosion](/images/section_23/ce5bafdab1d1e4e0c8df22870f153136.jpg)
+![Figure 19.19 Galvanic Corrosion](/images/section_23/ce5bafdab1d1e4e0c8df22870f153136.avif)
 
 If iron is in contact with a more corrosion-resistant metal such as tin, copper, or lead, the other metal can act as a large cathode that greatly increases the rate of reduction of oxygen. Because the reduction of oxygen is coupled to the oxidation of iron, this can result in a dramatic increase in the rate at which iron is oxidized at the anode. Galvanic corrosion is likely to occur whenever two dissimilar metals are connected directly, allowing electrons to be transferred from one to the other.
 
@@ -2537,7 +2537,7 @@ The more reactive metal reacts with oxygen and will eventually dissolve, "sacrif
 
 Figure 19.20 The Use of a Sacrificial Electrode to Protect Against Corrosion
 
-![Figure 19.20 The Use of a Sacrificial Electrode to Protect Against Corrosion](/images/section_23/06ebc176ac158067a2c4b8fdf423381a.jpg)
+![Figure 19.20 The Use of a Sacrificial Electrode to Protect Against Corrosion](/images/section_23/06ebc176ac158067a2c4b8fdf423381a.avif)
 
 Connecting a magnesium rod to an underground steel pipeline protects the pipeline from corrosion. Because magnesium (*E*° = −2.37 V) is much more easily oxidized than iron (*E*° = −0.45 V), the Mg rod acts as the anode in a galvanic cell. The pipeline is therefore forced to act as the cathode at which oxygen is reduced. The soil between the anode and the cathode acts as a salt bridge that completes the electrical circuit and maintains electrical neutrality. As Mg(s) is oxidized to Mg<sup>2+</sup> at the anode, anions in the soil, such as nitrate, diffuse toward the anode to neutralize the positive charge. Simultaneously, cations in the soil, such as H<sup>+</sup> or NH<sub>4</sub><sup>+</sup>, diffuse toward the cathode, where they replenish the protons that are consumed as oxygen is reduced. A similar strategy uses many miles of somewhat less reactive zinc wire to protect the Alaska oil pipeline.
 
@@ -2652,7 +2652,7 @@ In this direction, the system is acting as a galvanic cell.
 
 Figure 19.21 An Applied Voltage Can Reverse the Flow of Electrons in a Galvanic Cd/Cu Cell
 
-![Figure 19.21 An Applied Voltage Can Reverse the Flow of Electrons in a Galvanic Cd/Cu Cell](/images/section_23/21422283a5bcc2908009993f6bbce8d1.jpg)
+![Figure 19.21 An Applied Voltage Can Reverse the Flow of Electrons in a Galvanic Cd/Cu Cell](/images/section_23/21422283a5bcc2908009993f6bbce8d1.avif)
 
 \(a\) When compartments that contain a Cd electrode immersed in 1 M Cd<sup>2+</sup>(aq) and a Cu electrode immersed in 1 M Cu<sup>2+</sup>(aq) are connected to create a galvanic cell, Cd(s) is spontaneously oxidized to Cd<sup>2+</sup>(aq) at the anode, and Cu<sup>2+</sup>(aq) is spontaneously reduced to Cu(s) at the cathode. The potential of the galvanic cell is 0.74 V. (b) Applying an external potential greater than 0.74 V in the reverse direction forces electrons to flow from the Cu electrode \[which is now the anode, at which metallic Cu(s) is oxidized to Cu<sup>2+</sup>(aq)\] and into the Cd electrode \[which is now the cathode, at which Cd<sup>2+</sup>(aq) is reduced to Cd(s)\]. The anode in an electrolytic cell is *positive* because electrons are flowing from it, whereas the cathode is *negative* because electrons are flowing into it.
 
@@ -2725,7 +2725,7 @@ This is the reverse of the formation of NaCl from its elements. The product of t
 
 Figure 19.22 A Downs Cell for the Electrolysis of Molten NaCl
 
-![Figure 19.22 A Downs Cell for the Electrolysis of Molten NaCl](/images/section_23/b26ae4bda6a924adbb1d4b6bcba78cb1.jpg)
+![Figure 19.22 A Downs Cell for the Electrolysis of Molten NaCl](/images/section_23/b26ae4bda6a924adbb1d4b6bcba78cb1.avif)
 
 The electrolysis of a molten mixture of NaCl and CaCl<sub>2</sub> results in the formation of elemental sodium and chlorine gas. Because sodium is a liquid under these conditions and liquid sodium is less dense than molten sodium chloride, the sodium floats to the top of the melt and is collected in concentric capped iron cylinders surrounding the cathode. Gaseous chlorine collects in the inverted cone over the anode. An iron screen separating the cathode and anode compartments ensures that the molten sodium and gaseous chlorine do not come into contact.
 
@@ -2788,7 +2788,7 @@ $$\text{overall:~}\left. \text{2H}_{2}\text{O(l)}\rightarrow\text{O}_{2}\text{(g
 
 Figure 19.23 The Electrolysis of Water
 
-![Figure 19.23 The Electrolysis of Water](/images/section_23/04cf6955d71f99d7e7b614709971d10c.jpg)
+![Figure 19.23 The Electrolysis of Water](/images/section_23/04cf6955d71f99d7e7b614709971d10c.avif)
 
 Applying an external potential of about 1.7--1.9 V to two inert electrodes immersed in an aqueous solution of an electrolyte such as H<sub>2</sub>SO<sub>4</sub> or Na<sub>2</sub>SO<sub>4</sub> drives the thermodynamically nonspontaneous decomposition of water into H<sub>2</sub> at the cathode and O<sub>2</sub> at the anode.
 
@@ -2821,7 +2821,7 @@ In a process called electroplating[^chem-41], a layer of a second metal is depos
 
 Figure 19.24 Electroplating
 
-![Figure 19.24 Electroplating](/images/section_23/d6e7e7e35c7e541f54085d36d5a075e5.jpg)
+![Figure 19.24 Electroplating](/images/section_23/d6e7e7e35c7e541f54085d36d5a075e5.avif)
 
 \(a\) Electroplating uses an electrolytic cell in which the object to be plated, such as a fork, is immersed in a solution of the metal to be deposited. The object being plated acts as the cathode, on which the desired metal is deposited in a thin layer, while the anode usually consists of the metal that is being deposited (in this case, silver) that maintains the solution concentration as it dissolves. (b) In this commercial electroplating apparatus, a large number of objects can be plated simultaneously by lowering the rack into the Ag<sup>+</sup> solution and applying the correct potential.
 

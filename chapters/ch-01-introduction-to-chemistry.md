@@ -6,7 +6,7 @@
 
 As you begin your study of college chemistry, those of you who do not intend to become professional chemists may well wonder why you need to study chemistry. You will soon discover that a basic understanding of chemistry is useful in a wide range of disciplines and career paths. You will also discover that an understanding of chemistry helps you make informed decisions about many issues that affect you, your community, and your world. A major goal of this text is to demonstrate the importance of chemistry in your daily life and in our collective understanding of both the physical world we occupy and the biological realm of which we are a part. The objectives of this chapter are twofold: (1) to introduce the breadth, the importance, and some of the challenges of modern chemistry and (2) to present some of the fundamental concepts and definitions you will need to understand how chemists think and work.
 
-![An atomic corral for electrons. A corral of 48 iron atoms (yellow-orange) on a smooth copper surface (cyan-purple) confines the electrons on the surface of the copper, producing a pattern of "ripples" in the distribution of the electrons. Scientists assembled the 713-picometer-diameter corral by individually positioning iron atoms with the tip of a](/images/section_05/d3d485378a41f65576293a139b3901a5.jpg)
+![An atomic corral for electrons. A corral of 48 iron atoms (yellow-orange) on a smooth copper surface (cyan-purple) confines the electrons on the surface of the copper, producing a pattern of "ripples" in the distribution of the electrons. Scientists assembled the 713-picometer-diameter corral by individually positioning iron atoms with the tip of a](/images/section_05/d3d485378a41f65576293a139b3901a5.avif)
 
 **An atomic corral for electrons.** A corral of 48 iron atoms (yellow-orange) on a smooth copper surface (cyan-purple) confines the electrons on the surface of the copper, producing a pattern of "ripples" in the distribution of the electrons. Scientists assembled the 713-picometer-diameter corral by individually positioning iron atoms with the tip of a scanning tunneling microscope. (Note that 1 picometer is equivalent to 1 × 10<sup>-12</sup> meters.)
 
@@ -28,7 +28,7 @@ Examples of the practical applications of chemistry are everywhere ([Figure 1.1 
 
 Figure 1.1 Chemistry in Everyday Life
 
-![Figure 1.1 Chemistry in Everyday Life](/images/section_05/25a5803bcc839c477a5771ddfccc1d2c.jpg)
+![Figure 1.1 Chemistry in Everyday Life](/images/section_05/25a5803bcc839c477a5771ddfccc1d2c.avif)
 
 Although most people do not recognize it, chemistry and chemical compounds are crucial ingredients in almost everything we eat, wear, and use.
 
@@ -38,7 +38,7 @@ By this point, it shouldn't surprise you to learn that chemistry was essential i
 
 Figure 1.2 Evidence for the Asteroid Impact That May Have Caused the Extinction of the Dinosaurs
 
-![Figure 1.2 Evidence for the Asteroid Impact That May Have Caused the Extinction of the Dinosaurs](/images/section_05/51990384ecae2c10a0f2a3475524b53e.jpg)
+![Figure 1.2 Evidence for the Asteroid Impact That May Have Caused the Extinction of the Dinosaurs](/images/section_05/51990384ecae2c10a0f2a3475524b53e.avif)
 
 \(a\) Luis and Walter Alvarez are standing in front of a rock formation in Italy that shows the thin white layer of iridium-rich clay deposited at the time the dinosaurs became extinct. The concentration of iridium is 30 times higher in this layer than in the rocks immediately above and below it. There are no significant differences between the clay layer and the surrounding rocks in the concentrations of any of the 28 other elements examined. (b) Microphotographs of an unshocked quartz grain (left) and a quartz grain from the iridium-rich layer exhibiting microscopic cracks resulting from shock (right).
 
@@ -48,7 +48,7 @@ Scientists calculate that a collision of Earth with a stony asteroid about 10 ki
 
 Figure 1.3 Asteroid Impact
 
-![Figure 1.3 Asteroid Impact](/images/section_05/8b816a75ce316c4889d331a8ba4cfcc6.jpg)
+![Figure 1.3 Asteroid Impact](/images/section_05/8b816a75ce316c4889d331a8ba4cfcc6.avif)
 
 The location of the asteroid impact crater near what is now the tip of the Yucatan Peninsula in Mexico.
 
@@ -82,7 +82,7 @@ Scientists search for answers to questions and solutions to problems by using a 
 
 Figure 1.4 The Scientific Method
 
-![Figure 1.4 The Scientific Method](/images/section_05/4100bb1759822739546b1e01c77733a3.jpg)
+![Figure 1.4 The Scientific Method](/images/section_05/4100bb1759822739546b1e01c77733a3.avif)
 
 As depicted in this flowchart, the scientific method consists of making observations, formulating hypotheses, and designing experiments. A scientist may enter the cycle at any point.
 
@@ -98,7 +98,7 @@ Whereas a law states only *what* happens, a theory[^chem-9] attempts to explain 
 
 Figure 1.5 A Summary of How the Scientific Method Was Used in Developing the Asteroid Impact Theory to Explain the Disappearance of the Dinosaurs from Earth
 
-![Figure 1.5 A Summary of How the Scientific Method Was Used in Developing the Asteroid Impact Theory to Explain the Disappearance of the Dinosaurs from Earth](/images/section_05/3abe0ffc72166510375b7bfa381de106.jpg)
+![Figure 1.5 A Summary of How the Scientific Method Was Used in Developing the Asteroid Impact Theory to Explain the Disappearance of the Dinosaurs from Earth](/images/section_05/3abe0ffc72166510375b7bfa381de106.avif)
 
 ### Example 1
 
@@ -287,7 +287,7 @@ In general, a reverse chemical process breaks down compounds into their elements
 
 Figure 1.10 The Decomposition of Water to Hydrogen and Oxygen by Electrolysis
 
-![Figure 1.10 The Decomposition of Water to Hydrogen and Oxygen by Electrolysis](/images/section_05/c92b9b774864dc6027e8c637e97c60bf.jpg)
+![Figure 1.10 The Decomposition of Water to Hydrogen and Oxygen by Electrolysis](/images/section_05/c92b9b774864dc6027e8c637e97c60bf.avif)
 
 Water is a chemical compound; hydrogen and oxygen are elements.
 
@@ -297,7 +297,7 @@ The overall organization of matter and the methods used to separate mixtures are
 
 Figure 1.11 Relationships between the Types of Matter and the Methods Used to Separate Mixtures
 
-![Figure 1.11 Relationships between the Types of Matter and the Methods Used to Separate Mixtures](/images/section_05/2220b7b25a4fb98b698a8b3e4bfe2a14.jpg)
+![Figure 1.11 Relationships between the Types of Matter and the Methods Used to Separate Mixtures](/images/section_05/2220b7b25a4fb98b698a8b3e4bfe2a14.avif)
 
 ### Example 2
 
@@ -353,7 +353,7 @@ Physical properties can be extensive or intensive. Extensive properties[^chem-29
 
 Figure 1.12 The Difference between Extensive and Intensive Properties of Matter
 
-![Figure 1.12 The Difference between Extensive and Intensive Properties of Matter](/images/section_05/9cf6103f5cd6957246a7af0dc852613c.jpg)
+![Figure 1.12 The Difference between Extensive and Intensive Properties of Matter](/images/section_05/9cf6103f5cd6957246a7af0dc852613c.avif)
 
 Because they differ in size, the two samples of sulfur have different extensive properties, such as mass and volume. In contrast, their intensive properties, including color, melting point, and electrical conductivity, are identical.
 
@@ -600,7 +600,7 @@ Given the volumes and masses of five samples of compounds used in blending gasol
 
 14. The following figures illustrate the arrangement of atoms in some samples of matter. Which figures are related by a physical change? By a chemical change?
 
-    ![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/2dbccb5120e905bdb5913e1329600ef2.jpg)
+    ![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/2dbccb5120e905bdb5913e1329600ef2.avif)
 
 15. Classify each statement as an extensive property or an intensive property.
 
@@ -734,7 +734,7 @@ Over the next two millennia, *alchemists*, who engaged in a form of chemistry an
 
 Figure 1.13 An Alchemist at Work
 
-![Figure 1.13 An Alchemist at Work](/images/section_05/19bf56f6cce2ea53987a1d50a535f351.jpg)
+![Figure 1.13 An Alchemist at Work](/images/section_05/19bf56f6cce2ea53987a1d50a535f351.avif)
 
 Alchemy was a form of chemistry that flourished during the Middle Ages and Renaissance. Although some alchemists were frauds, others made major contributions, including the discovery of several elements and the preparation of strong acids.
 
@@ -866,7 +866,7 @@ In a further attempt to establish the formulas of chemical compounds, the French
 
 Figure 1.14 Gay-Lussac's Experiments with Chlorine Gas and Hydrogen Gas
 
-![Figure 1.14 Gay-Lussac's Experiments with Chlorine Gas and Hydrogen Gas](/images/section_05/db752b7630d9a3cf16db2c0ddcff55fd.jpg)
+![Figure 1.14 Gay-Lussac's Experiments with Chlorine Gas and Hydrogen Gas](/images/section_05/db752b7630d9a3cf16db2c0ddcff55fd.avif)
 
 \(a\) One volume of chlorine gas reacted with one volume of hydrogen gas to produce two volumes of hydrogen chloride gas, and one volume of oxygen gas reacted with two volumes of hydrogen gas to produce two volumes of water vapor. (b) A summary of Avogadro's hypothesis, which interpreted Gay-Lussac's results in terms of atoms. Note that the simplest way for two molecules of hydrogen chloride to be produced is if hydrogen and chlorine each consist of molecules that contain two atoms of the element.
 
@@ -892,7 +892,7 @@ If Dalton's theory of atoms was correct, then each particle of hydrogen or chlor
 
 Figure 1.15 A Summary of the Historical Development of the Concept of the Atom
 
-![Figure 1.15 A Summary of the Historical Development of the Concept of the Atom](/images/section_05/d58d76e6fa19bfaceef786f86b0a7a58.jpg)
+![Figure 1.15 A Summary of the Historical Development of the Concept of the Atom](/images/section_05/d58d76e6fa19bfaceef786f86b0a7a58.avif)
 
 ````````````{important} Summary
 
@@ -1043,7 +1043,7 @@ Long before the end of the 19th century, it was well known that applying a high 
 
 Figure 1.17 Deflection of Cathode Rays by an Electric Field
 
-![Figure 1.17 Deflection of Cathode Rays by an Electric Field](/images/section_05/7f494fbdcf4b8451293bf244e6a4c09f.jpg)
+![Figure 1.17 Deflection of Cathode Rays by an Electric Field](/images/section_05/7f494fbdcf4b8451293bf244e6a4c09f.avif)
 
 As the cathode rays travel toward the right, they are deflected toward the positive electrode (+), demonstrating that they are negatively charged.
 
@@ -1059,7 +1059,7 @@ It was at this point that two separate lines of investigation began to converge,
 
 The second line of investigation began in 1896, when the French physicist Henri Becquerel (1852--1908) discovered that certain minerals, such as uranium salts, emitted a new form of energy. Becquerel's work was greatly extended by Marie Curie (1867--1934) and her husband, Pierre (1854--1906); all three shared the Nobel Prize in Physics in 1903. Marie Curie coined the term radioactivity[^chem-42] (from the Latin *radius*, meaning "ray") to describe the emission of energy rays by matter. She found that one particular uranium ore, pitchblende, was substantially more radioactive than most, which suggested that it contained one or more highly radioactive impurities. Starting with several tons of pitchblende, the Curies isolated two new radioactive elements after months of work: polonium, which was named for Marie's native Poland, and radium, which was named for its intense radioactivity. Pierre Curie carried a vial of radium in his coat pocket to demonstrate its greenish glow, a habit that caused him to become ill from radiation poisoning well before he was run over by a horse-drawn wagon and killed instantly in 1906. Marie Curie, in turn, died of what was almost certainly radiation poisoning.
 
-![Radium bromide illuminated by its own radioactive glow. This 1922 photo was taken in the dark in the Curie laboratory.](/images/section_05/cde9eaf39723f6e8ca80ed8baabd2264.jpg)
+![Radium bromide illuminated by its own radioactive glow. This 1922 photo was taken in the dark in the Curie laboratory.](/images/section_05/cde9eaf39723f6e8ca80ed8baabd2264.avif)
 
 **Radium bromide illuminated by its own radioactive glow.** This 1922 photo was taken in the dark in the Curie laboratory.
 
@@ -1071,7 +1071,7 @@ These three kinds of radiation---α particles, β particles, and γ rays---are r
 
 Figure 1.18 Effect of an Electric Field on α Particles, β Particles, and γ Rays
 
-![Figure 1.18 Effect of an Electric Field on α Particles, β Particles, and γ Rays](/images/section_05/f580b29375b4d50f7eedc8c38236cd87.jpg)
+![Figure 1.18 Effect of an Electric Field on α Particles, β Particles, and γ Rays](/images/section_05/f580b29375b4d50f7eedc8c38236cd87.avif)
 
 A negative electrode deflects negatively charged β particles, whereas a positive electrode deflects positively charged α particles. Uncharged γ rays are unaffected by an electric field. (Relative deflections are not shown to scale.)
 
@@ -1079,7 +1079,7 @@ A negative electrode deflects negatively charged β particles, whereas a positiv
 
 Figure 1.19 Relative Penetrating Power of the Three Types of Radiation
 
-![Figure 1.19 Relative Penetrating Power of the Three Types of Radiation](/images/section_05/7a1af062781f215fc2bc5b90ccd6535d.jpg)
+![Figure 1.19 Relative Penetrating Power of the Three Types of Radiation](/images/section_05/7a1af062781f215fc2bc5b90ccd6535d.avif)
 
 A sheet of paper stops comparatively massive α particles, whereas β particles easily penetrate paper but are stopped by a thin piece of lead foil. Uncharged γ rays penetrate the paper and lead foil; a much thicker piece of lead or concrete is needed to absorb them.
 
@@ -1091,7 +1091,7 @@ Once scientists concluded that all matter contains negatively charged electrons,
 
 Figure 1.20 Thomson's Plum Pudding or Chocolate Chip Cookie Model of the Atom
 
-![Figure 1.20 Thomson's Plum Pudding or Chocolate Chip Cookie Model of the Atom](/images/section_05/e8a8b70bcf44592f012b972d23cde518.jpg)
+![Figure 1.20 Thomson's Plum Pudding or Chocolate Chip Cookie Model of the Atom](/images/section_05/e8a8b70bcf44592f012b972d23cde518.avif)
 
 In this model, the electrons are embedded in a uniform sphere of positive charge.
 
@@ -1101,7 +1101,7 @@ In a single famous experiment, however, Rutherford showed unambiguously that Tho
 
 Figure 1.21 A Summary of Rutherford's Experiments
 
-![Figure 1.21 A Summary of Rutherford's Experiments](/images/section_05/d41b33cc1e9467db4e0ee8aedbbd7335.jpg)
+![Figure 1.21 A Summary of Rutherford's Experiments](/images/section_05/d41b33cc1e9467db4e0ee8aedbbd7335.avif)
 
 \(a\) A representation of the apparatus Rutherford used to detect deflections in a stream of α particles aimed at a thin gold foil target. The particles were produced by a sample of radium. (b) If Thomson's model of the atom were correct, the α particles should have passed straight through the gold foil. (c) But a small number of α particles were deflected in various directions, including right back at the source. This could be true only if the positive charge were much more massive than the α particle. It suggested that the mass of the gold atom is concentrated in a very small region of space, which he called the nucleus.
 
@@ -1117,7 +1117,7 @@ The historical development of the different models of the atom's structure is su
 
 Figure 1.22 A Summary of the Historical Development of Models of the Components and Structure of the Atom
 
-![Figure 1.22 A Summary of the Historical Development of Models of the Components and Structure of the Atom](/images/section_05/5897af36068cc1e34fbe869c20bf2de5.jpg)
+![Figure 1.22 A Summary of the Historical Development of Models of the Components and Structure of the Atom](/images/section_05/5897af36068cc1e34fbe869c20bf2de5.avif)
 
 The dates in parentheses are the years in which the key experiments were performed.
 
@@ -1125,7 +1125,7 @@ The dates in parentheses are the years in which the key experiments were perform
 
 Figure 1.23 The Evolution of Atomic Theory, as Illustrated by Models of the Oxygen Atom
 
-![Figure 1.23 The Evolution of Atomic Theory, as Illustrated by Models of the Oxygen Atom](/images/section_05/532700d8679fec54562875cd072977a1.jpg)
+![Figure 1.23 The Evolution of Atomic Theory, as Illustrated by Models of the Oxygen Atom](/images/section_05/532700d8679fec54562875cd072977a1.avif)
 
 Bohr's model and the current model are described in [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06).
 
@@ -1259,7 +1259,7 @@ Recall from [Section 1.5 \"The Atom\"](/chapters/ch-01-introduction-to-chemistry
 
 The element carbon (C) has an atomic number of 6, which means that all neutral carbon atoms contain 6 protons and 6 electrons. In a typical sample of carbon-containing material, 98.89% of the carbon atoms also contain 6 neutrons, so each has a mass number of 12. An isotope of any element can be uniquely represented as ${{}_{Z}^{A}\text{X}}\text{,}$ where X is the atomic symbol of the element. The isotope of carbon that has 6 neutrons is therefore ${{}_{6}^{\text{12}}\text{C}}\text{.}$ The subscript indicating the atomic number is actually redundant because the atomic symbol already uniquely specifies *Z*. Consequently, ${}_{6}^{\text{12}}\text{C}$ is more often written as <sup>12</sup>C, which is read as "carbon-12." Nevertheless, the value of *Z* is commonly included in the notation for *nuclear* reactions because these reactions involve changes in *Z*, as described in [Chapter 20 \"Nuclear Chemistry\"](/chapters/ch-20-nuclear-chemistry.md#src-averill-1-0-ch20).
 
-![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/6fe205bcf099e852cab6a591415a8350.jpg)
+![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/6fe205bcf099e852cab6a591415a8350.avif)
 
 In addition to <sup>12</sup>C, a typical sample of carbon contains 1.11% ${}_{6}^{\text{13}}\text{C}$ (<sup>13</sup>C), with 7 neutrons and 6 protons, and a trace of ${}_{6}^{\text{14}}\text{C}$ (<sup>14</sup>C), with 8 neutrons and 6 protons. The nucleus of <sup>14</sup>C is not stable, however, but undergoes a slow radioactive decay that is the basis of the carbon-14 dating technique used in archaeology (see [Chapter 14 \"Chemical Kinetics\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14)). Many elements other than carbon have more than one stable isotope; tin, for example, has 10 isotopes. The properties of some common isotopes are in [Table 1.5 \"Properties of Selected Isotopes\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01-s06-t02).
 
@@ -1413,7 +1413,7 @@ Because atoms are much too small to measure individually and do not have a charg
 
 Figure 1.25 Determining Relative Atomic Masses Using a Mass Spectrometer
 
-![Figure 1.25 Determining Relative Atomic Masses Using a Mass Spectrometer](/images/section_05/ce4e100228e41595807a2be40259746f.jpg)
+![Figure 1.25 Determining Relative Atomic Masses Using a Mass Spectrometer](/images/section_05/ce4e100228e41595807a2be40259746f.avif)
 
 Chlorine consists of two isotopes, <sup>35</sup>Cl and <sup>37</sup>Cl, in approximately a 3:1 ratio. (a) When a sample of elemental chlorine is injected into the mass spectrometer, electrical energy is used to dissociate the Cl<sub>2</sub> molecules into chlorine atoms and convert the chlorine atoms to Cl<sup>+</sup> ions. The ions are then accelerated into a magnetic field. The extent to which the ions are deflected by the magnetic field depends on their relative mass-to-charge ratios. Note that the lighter <sup>35</sup>Cl<sup>+</sup> ions are deflected more than the heavier <sup>37</sup>Cl<sup>+</sup> ions. By measuring the relative deflections of the ions, chemists can determine their mass-to-charge ratios and thus their masses. (b) Each peak in the mass spectrum corresponds to an ion with a particular mass-to-charge ratio. The abundance of the two isotopes can be determined from the heights of the peaks.
 
@@ -1925,7 +1925,7 @@ The periodic table is an arrangement of the elements in order of increasing atom
 
 9.  Which of the elements indicated in color in the periodic table shown below is most likely to exist as a monoatomic gas? As a diatomic gas? Which is most likely to be a semimetal? A reactive metal?
 
-    ![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/fbfd23954c529629a941805d2307b7f1.jpg)
+    ![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/fbfd23954c529629a941805d2307b7f1.avif)
 
 10. Based on their locations in the periodic table, would you expect these elements to be malleable? Why or why not?
 
@@ -2013,7 +2013,7 @@ Of the 118 elements known, only the 19 highlighted in purple in [Figure 1.26 \"T
 
 Figure 1.26 The Essential Elements in the Periodic Table
 
-![Figure 1.26 The Essential Elements in the Periodic Table](/images/section_05/cbf5f82bfbcff9bc36dc8b3beadf647b.jpg)
+![Figure 1.26 The Essential Elements in the Periodic Table](/images/section_05/cbf5f82bfbcff9bc36dc8b3beadf647b.avif)
 
 Elements that are known to be essential for human life are shown in purple; elements that are suggested to be essential are shown in green. Elements not known to be essential are shown in gray.
 
@@ -2119,7 +2119,7 @@ Many compounds of trace elements, such as arsenic, selenium, and chromium, are t
 
 Figure 1.27 Possible Concentrations of an Essential Element in the Diet
 
-![Figure 1.27 Possible Concentrations of an Essential Element in the Diet](/images/section_05/fccb090b21b8e8952876471916f3470a.jpg)
+![Figure 1.27 Possible Concentrations of an Essential Element in the Diet](/images/section_05/fccb090b21b8e8952876471916f3470a.avif)
 
 The deficient, optimum, and toxic concentrations are different for different elements.
 
@@ -2158,15 +2158,15 @@ This section describes some of the fundamental mathematical skills you will need
 
 #### Instruments of Measurement
 
-![Graduated glassware is used to deliver variable volumes of liquid.](/images/section_05/f9beef56465a95446fcd37c3ce3e30c0.jpg)
+![Graduated glassware is used to deliver variable volumes of liquid.](/images/section_05/f9beef56465a95446fcd37c3ce3e30c0.avif)
 
 **Graduated glassware** is used to deliver variable volumes of liquid.
 
-![Volumetric glassware is used to deliver (pipette) or contain (volumetric flask) a single volume accurately when filled to the calibration mark.](/images/section_05/861a693e86b67d5cf7c1b8bbeb10d225.jpg)
+![Volumetric glassware is used to deliver (pipette) or contain (volumetric flask) a single volume accurately when filled to the calibration mark.](/images/section_05/861a693e86b67d5cf7c1b8bbeb10d225.avif)
 
 **Volumetric glassware** is used to deliver (pipette) or contain (volumetric flask) a single volume accurately when filled to the calibration mark.
 
-![A balance is used to measure mass.](/images/section_05/db8cb035d869d6a9ab18c2eac465d65a.jpg)
+![A balance is used to measure mass.](/images/section_05/db8cb035d869d6a9ab18c2eac465d65a.avif)
 
 A **balance** is used to measure mass.
 
@@ -2446,7 +2446,7 @@ Solution
 
 Which measuring apparatus would you use to deliver 9.7 mL of water as accurately as possible? To how many significant figures can you measure that volume of water with the apparatus you selected?
 
-![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/420d533f15e030cc280f0514f8b8addc.jpg)
+![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/420d533f15e030cc280f0514f8b8addc.avif)
 
 Solution
 
@@ -2565,7 +2565,7 @@ The following archery targets show marks that represent the results of four sets
 3.  a set of measurements that is both precise and accurate?
 4.  a set of measurements that is neither precise nor accurate?
 
-![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/b0a66d1d7dcb942d563e76395e7ac0e4.jpg)
+![Chemical illustration from Chapter 1: Introduction to Chemistry](/images/section_05/b0a66d1d7dcb942d563e76395e7ac0e4.avif)
 
 Solution
 
