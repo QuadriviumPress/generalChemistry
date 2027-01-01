@@ -34,7 +34,7 @@ npm run build:docx
 - Converted chapters live in `chapters/ch-NN-*.md`, with `front/` and `appendices/` for other source pages.
 - `source/` retains original combined HTML pages and a revision, checksum, asset, and conversion manifest.
 - `scripts/import_source.py` uses Python, Beautiful Soup, PyYAML, and pandoc only for source conversion. Normal builds and verification need Node and Python's standard library.
-- `verify` runs `myst-tools structure`, then `check:project` (`scripts/verify_book.py`) for full source coverage, checksums and figure replacements. Converted Markdown may be edited without rerunning the import; generated checksums provide provenance, not an editing restriction.
+- `verify` runs `myst-tools structure`, then `python3 scripts/verify_book.py` for full source coverage, checksums and figure replacements. Converted Markdown may be edited without rerunning the import; generated checksums provide provenance, not an editing restriction.
 - Source numbering is preserved literally, so MyST automatic numbering is disabled.
 - The npm license describes content. Template code retains its MIT notice in `LICENSE-CODE`.
 - `myst-tools rendered` runs after builds and checks table, figure, and math coverage, including detection of prose accidentally parsed as code. It then runs `scripts/verify_rendered.py`, which checks only the paired photographs in Figure 11.18.
