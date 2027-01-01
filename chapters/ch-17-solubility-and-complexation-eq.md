@@ -4,6 +4,12 @@
 
 [Application Problems](#review-17-practice)
 
+```{admonition} Why can a common ion reduce the solubility of a salt?
+:class: dropdown qp-review qp-chapter
+
+The added ion increases the ion product. Precipitation can then restore equilibrium at a lower dissolved salt concentration.
+```
+
 Although [Chapter 16 \"Aqueous Acid--Base Equilibriums\"](/chapters/ch-16-aqueous-acid-base-equilibriums.md#src-averill-1-0-ch16) focused exclusively on acid--base equilibriums in aqueous solutions, equilibrium concepts can also be applied to many other kinds of reactions that occur in aqueous solution. In this chapter, we describe the equilibriums involved in the solubility of ionic compounds and the formation of complex ions.
 
 Solubility equilibriums involving ionic compounds are important in fields as diverse as medicine, biology, geology, and industrial chemistry. Carefully controlled precipitation reactions of calcium salts, for example, are used by many organisms to produce structural materials, such as bone and the shells that surround mollusks and bird eggs. In contrast, uncontrolled precipitation reactions of calcium salts are partially or wholly responsible for the formation of scale in coffee makers and boilers, "bathtub rings," and kidney stones, which can be excruciatingly painful. The principles discussed in this chapter will enable you to understand how these apparently diverse phenomena are related. Solubility equilibriums are also responsible for the formation of caves and their striking features, such as stalactites and stalagmites, through a long process involving the repeated dissolution and precipitation of calcium carbonate. In addition to all of these phenomena, by the end of this chapter you will understand why barium sulfate is ideally suited for x-ray imaging of the digestive tract, and why soluble complexes of gadolinium can be used for imaging soft tissue and blood vessels using magnetic resonance imaging (MRI), even though most simple salts of both metals are toxic to humans.

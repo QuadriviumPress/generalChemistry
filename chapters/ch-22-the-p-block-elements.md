@@ -4,6 +4,12 @@
 
 [Application Problems](#review-22-practice)
 
+```{admonition} Why can carbon form four bonds in methane?
+:class: dropdown qp-review qp-chapter
+
+Four valence electrons from carbon share four pairs with hydrogen, completing carbon’s octet.
+```
+
 We continue our discussion of the chemistry of the main group elements with the *p* block of the periodic table. We will use the systematic approach developed in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), which is based on valence electron configurations and periodic trends in atomic properties, while applying the unifying principles of chemical bonding, thermodynamics, and kinetics. The line that divides metals from nonmetals in the periodic table crosses the *p* block diagonally. As a result, the differences between metallic and nonmetallic properties are evident within each group, even though all members of each group have the same valence electron configuration. The *p* block is the only portion of the periodic table where we encounter the inert-pair effect. Moreover, as with the *s*-block elements, the chemistry of the lightest member of each group in the *p* block differs sharply from that of its heavier congeners but is similar to that of the element immediately below and to the right of it in the next group. Thus diagonal similarities in chemistry are seen across the *p* block.
 
 ![An artist's sketch of tetragonal boron, showing the linked B 12 icosahedra. The artist, Roger Hayward, served as Linus Pauling's illustrator for several decades, most notably in The Architecture of Molecules , which was published by W. H. Freeman in 1964.](/images/section_26/b66f666e7dbe5b61189c511a21621fb6.avif)

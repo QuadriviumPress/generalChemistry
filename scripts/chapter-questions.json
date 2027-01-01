@@ -1,0 +1,98 @@
+{
+  "ch-01-introduction-to-chemistry.md": [
+    "Is melting ice a chemical change?",
+    "No. The molecules remain water as their arrangement changes."
+  ],
+  "ch-02-molecules-ions-and-chemical-fo.md": [
+    "How many oxygen atoms are in one formula unit of calcium nitrate?",
+    "Two nitrate ions contribute three each, giving six."
+  ],
+  "ch-03-chemical-reactions.md": [
+    "Can the more massive reactant run out first?",
+    "Yes. Compare available moles divided by each stoichiometric coefficient. The smaller ratio limits the reaction."
+  ],
+  "ch-04-reactions-in-aqueous-solution.md": [
+    "Which ions disappear from a net ionic equation?",
+    "Spectator ions occur unchanged on both sides and cancel."
+  ],
+  "ch-05-energy-changes-in-chemical-rea.md": [
+    "What sign does the reaction enthalpy have when the surroundings warm at constant pressure?",
+    "It is negative if the reaction supplies the heat. Energy leaves the reacting system."
+  ],
+  "ch-06-the-structure-of-atoms.md": [
+    "Can two electrons share one atomic orbital?",
+    "Yes, if their spin projections along the same axis are opposite."
+  ],
+  "ch-07-the-periodic-table-and-periodi.md": [
+    "Why does atomic radius generally decrease across a period?",
+    "The increasing nuclear charge draws electrons in the same shell closer despite partial shielding."
+  ],
+  "ch-08-ionic-versus-covalent-bonding.md": [
+    "Which end of a hydrogen chloride bond is partially negative?",
+    "Chlorine attracts the shared electrons more strongly than hydrogen does."
+  ],
+  "ch-09-molecular-geometry-and-covalen.md": [
+    "Why is ammonia pyramidal rather than planar?",
+    "Three bonds and one lone pair surround nitrogen. Their roughly tetrahedral arrangement leaves the three hydrogens in a pyramid with nitrogen at its apex."
+  ],
+  "ch-10-gases.md": [
+    "What happens to ideal gas pressure if volume triples at fixed temperature and amount?",
+    "It falls to one third because pressure times volume stays constant."
+  ],
+  "ch-11-liquids.md": [
+    "Why can water boil below 100 °C at high altitude?",
+    "Lower atmospheric pressure lets the vapor pressure match it at a lower temperature."
+  ],
+  "ch-12-solids.md": [
+    "How many atoms belong to a simple cubic unit cell with atoms only at its corners?",
+    "Eight corners each contribute one eighth of an atom, giving one atom per cell."
+  ],
+  "ch-13-solutions.md": [
+    "Does dilution change the amount of dissolved solute?",
+    "Adding pure solvent leaves the solute amount unchanged while increasing solution volume."
+  ],
+  "ch-14-chemical-kinetics.md": [
+    "What does doubling concentration do to a rate that is second order in that reactant?",
+    "With other conditions fixed, the rate quadruples because it depends on concentration squared."
+  ],
+  "ch-15-chemical-equilibrium.md": [
+    "Does a catalyst change the equilibrium composition?",
+    "No. It speeds up both directions and shortens the time needed to reach equilibrium."
+  ],
+  "ch-16-aqueous-acid-base-equilibriums.md": [
+    "How does a tenfold increase in hydrogen ion activity affect pH?",
+    "The pH decreases by one because it is the negative base-ten logarithm of that activity."
+  ],
+  "ch-17-solubility-and-complexation-eq.md": [
+    "Why can a common ion reduce the solubility of a salt?",
+    "The added ion increases the ion product. Precipitation can then restore equilibrium at a lower dissolved salt concentration."
+  ],
+  "ch-18-chemical-thermodynamics.md": [
+    "Can an endothermic process be spontaneous?",
+    "Yes. At constant temperature and pressure a sufficiently large positive entropy change can make the Gibbs energy change negative."
+  ],
+  "ch-19-electrochemistry.md": [
+    "Where do electrons enter the external wire of a discharging galvanic cell?",
+    "Oxidation releases electrons at the anode. They travel through the wire toward the cathode."
+  ],
+  "ch-20-nuclear-chemistry.md": [
+    "What fraction of a radioactive sample remains after three half-lives?",
+    "Three successive halvings leave one eighth of the original radioactive nuclei."
+  ],
+  "ch-21-periodic-trends-and-the-s-bloc.md": [
+    "Why do alkali metals commonly form singly charged positive ions?",
+    "Removing the single outer electron leaves a closed shell. Removing another requires substantially more energy."
+  ],
+  "ch-22-the-p-block-elements.md": [
+    "Why can carbon form four bonds in methane?",
+    "Four valence electrons from carbon share four pairs with hydrogen, completing carbon’s octet."
+  ],
+  "ch-23-the-d-block-elements.md": [
+    "Must every transition metal ion have unpaired electrons?",
+    "No. A filled d subshell, for example, has all its electrons paired."
+  ],
+  "ch-24-organic-compounds.md": [
+    "Can an alcohol and an ether have the same molecular formula?",
+    "Yes. Ethanol and dimethyl ether both contain two carbons, six hydrogens and one oxygen, connected differently."
+  ]
+}

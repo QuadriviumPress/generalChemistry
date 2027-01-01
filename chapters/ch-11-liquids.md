@@ -4,6 +4,12 @@
 
 [Application Problems](#review-11-practice)
 
+```{admonition} Why can water boil below 100 °C at high altitude?
+:class: dropdown qp-review qp-chapter
+
+Lower atmospheric pressure lets the vapor pressure match it at a lower temperature.
+```
+
 In [Chapter 10 \"Gases\"](/chapters/ch-10-gases.md#src-averill-1-0-ch10), you learned that attractive intermolecular forces cause most gases to condense to liquids at high pressure, low temperature, or both. Substances that normally are liquids are held together by exactly the same forces that are responsible for the liquefaction of gases. One such substance is water, the solvent in which all biochemical reactions take place. Because of its thermal properties, water also modulates Earth's temperature, maintaining a temperature range suitable for life. Other liquids are used to manufacture objects that we use every day---for example, a solid material is converted to a liquid, the liquid is injected into a mold, and it is then solidified into complex shapes under conditions that are carefully controlled. To understand such processes, our study of the macroscopic properties of matter must include an understanding of the properties of liquids and the interconversion of the three states of matter: gases, liquids, and solids.
 
 ![Water beading up on the surface of a freshly waxed car. The waxed, nonpolar surface does not interact strongly with the polar water molecules. The absence of attractive interactions causes the water to form round beads.](/images/section_15/1eff30add2f003aeff42d07632e98fb9.avif)

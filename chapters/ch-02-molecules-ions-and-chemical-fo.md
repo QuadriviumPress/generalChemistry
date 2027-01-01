@@ -4,6 +4,12 @@
 
 [Application Problems](#review-02-practice)
 
+```{admonition} How many oxygen atoms are in one formula unit of calcium nitrate?
+:class: dropdown qp-review qp-chapter
+
+Two nitrate ions contribute three each, giving six.
+```
+
 [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01) introduced some of the fundamental concepts of chemistry, with particular attention to the basic properties of atoms and elements. These entities are the building blocks of all substances we encounter, yet most common substances do not consist of only pure elements or individual atoms. Instead, nearly all substances are chemical compounds or mixtures of chemical compounds. Although there are only 118 elements (of which about 90 occur naturally), millions of chemical compounds are known, with a tremendous range of physical and chemical properties. Consequently, the emphasis of modern chemistry (and this text) is on understanding the relationship between the structures and properties of chemical compounds.
 
 ![Petroleum refining. Using chemicals, catalysts, heat, and pressure, a petroleum refinery will separate, combine, and rearrange the structure and bonding patterns of the basic carbon-hydrogen molecules found in crude oil. The final products include gasoline, paraffin, diesel fuel, lubricants, and bitumen.](/images/section_06/d69fda703387c778ca7425c9334038fd.avif)

@@ -9,6 +9,7 @@ from web_images import use_web_images
 import shutil
 from pathlib import Path
 from indexed_html import (
+    chapter_question,
     clean_math, convert_tables, discover_pages, label, pandoc, rewrite_links,
 )
 
@@ -30,7 +31,8 @@ def add_review_links(text, path):
     if text.count('\n' + heading + '\n') != 1:
         raise ValueError(f'Check the chapter-end exercises in {path}')
     text = text.replace('\n' + heading + '\n', f'\n({target})=\n{heading}\n')
-    return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n[Application Problems](#{target})', text, count=1, flags=re.M)
+    nav = f'[Application Problems](#{target})' + chapter_question(path)
+    return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n{nav}', text, count=1, flags=re.M)
 
 
 def main():

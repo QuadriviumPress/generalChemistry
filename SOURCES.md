@@ -1,5 +1,11 @@
 # Sources and attribution
 
+## Study questions in this edition
+
+QuadriviumPress added the three Quick review questions on the starting page
+and the opening question and explanation in each chapter. These additions
+leave the source exercises and their numbering unchanged.
+
 ## Primary source
 
 **General Chemistry: Principles, Patterns, and Applications**, version 1.0, published by **Saylor Academy, 2012**.

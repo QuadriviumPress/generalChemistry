@@ -4,6 +4,12 @@
 
 [Application Problems](#review-10-practice)
 
+```{admonition} What happens to ideal gas pressure if volume triples at fixed temperature and amount?
+:class: dropdown qp-review qp-chapter
+
+It falls to one third because pressure times volume stays constant.
+```
+
 In [Chapter 6 \"The Structure of Atoms\"](/chapters/ch-06-the-structure-of-atoms.md#src-averill-1-0-ch06) through [Chapter 9 \"Molecular Geometry and Covalent Bonding Models\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09) we focused on the *microscopic* properties of matter---the properties of individual atoms, ions, and molecules---and how the electronic structures of atoms and ions determine the stoichiometry and three-dimensional geometry of the compounds they form. We will now focus on *macroscopic* properties---the behavior of aggregates with large numbers of atoms, ions, or molecules. An understanding of macroscopic properties is central to an understanding of chemistry. Why, for example, are many substances gases under normal pressures and temperatures (1.0 atm, 25°C), whereas others are liquids or solids? We will examine each form of matter---gases, liquids, and solids---as well as the nature of the forces, such as hydrogen bonding and electrostatic interactions, that hold molecular and ionic compounds together in these three states.
 
 ![Hot-air balloons being prepared for flight. As the air inside each balloon is heated, the volume of the air increases, filling the balloon. The lower density of air in the balloons allows the balloons to ascend through a substance with higher density---the cooler air.](/images/section_14/f1612980ab80be121c826dc2a4d201ed.avif)

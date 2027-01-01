@@ -4,6 +4,12 @@
 
 [Application Problems](#review-20-practice)
 
+```{admonition} What fraction of a radioactive sample remains after three half-lives?
+:class: dropdown qp-review qp-chapter
+
+Three successive halvings leave one eighth of the original radioactive nuclei.
+```
+
 Until now, you have studied chemical processes in which atoms share or transfer electrons to form new compounds, leaving the atomic nuclei largely unaffected. In this chapter, we examine some properties of the atomic nucleus and the changes that can occur in atomic nuclei.
 
 Nuclear reactions differ from other chemical processes in one critical way: in a nuclear reaction, the identities of the elements change. In addition, nuclear reactions are often accompanied by the release of enormous amounts of energy, as much as a *billion* times more than the energy released by chemical reactions. Moreover, the yields and rates of a nuclear reaction are generally unaffected by changes in temperature, pressure, or the presence of a catalyst.

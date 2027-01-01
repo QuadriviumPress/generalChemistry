@@ -8,6 +8,34 @@ Begin with [Introduction to Chemistry](chapters/ch-01-introduction-to-chemistry.
 
 [Energy Changes in Chemical Reactions](chapters/ch-05-energy-changes-in-chemical-rea.md) covers energy and work, enthalpy, calorimetry, nutrition, and energy sources.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Why balance an equation by changing coefficients instead of subscripts?
+:class: dropdown qp-review
+
+A coefficient changes the number of molecules. Changing a subscript can change the substance itself, as when water becomes hydrogen peroxide.
+
+[Review chemical reactions](chapters/ch-03-chemical-reactions.md)
+```
+
+```{admonition} What changes when a neutral atom loses one electron?
+:class: dropdown qp-review
+
+The proton count stays fixed while the electron count falls by one. The same element now carries one positive elementary charge.
+
+[Review atomic structure](chapters/ch-06-the-structure-of-atoms.md)
+```
+
+```{admonition} Why does carbon dioxide have no permanent dipole despite its polar bonds?
+:class: dropdown qp-review
+
+The two identical bond dipoles point in opposite directions along a straight line. Their vector sum is zero.
+
+[Review molecular geometry](chapters/ch-09-molecular-geometry-and-covalen.md)
+```
+
 ```{note} About this edition
 Adapted by QuadriviumPress from Saylor Academy's 2012 HTML edition, version 1.0. Original text, equations, figures, tables, problems, and selected answers are preserved. Glossary definitions and source notes appear as footnotes.
 ```

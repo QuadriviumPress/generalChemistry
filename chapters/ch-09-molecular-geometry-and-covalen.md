@@ -4,6 +4,12 @@
 
 [Application Problems](#review-09-practice)
 
+```{admonition} Why is ammonia pyramidal rather than planar?
+:class: dropdown qp-review qp-chapter
+
+Three bonds and one lone pair surround nitrogen. Their roughly tetrahedral arrangement leaves the three hydrogens in a pyramid with nitrogen at its apex.
+```
+
 In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), we described the interactions that hold atoms together in chemical substances, focusing on the lattice energy of ionic compounds and the bond energy of covalent compounds. In the process, we introduced Lewis electron structures, which provide a simple method for predicting the number of bonds in common substances. As you learned in [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), the dots in Lewis structures represent the valence electrons of the constituent atoms and are paired according to the octet rule. As you will soon discover, however, the bonding in more complex molecules, such as those with multiple bonds or an odd number of electrons, cannot be explained with this simple approach. The purpose of this chapter is to introduce you to conceptual models used by chemists to describe the bonding in more complex compounds.
 
 ![An experimental image of a covalent bond. This image shows that the bonding electrons on the copper atom in Cu 2 O occupy d z 2 orbitals that point toward the oxygen atoms located at the center and corners of a cube.](/images/section_13/3ef0cf78706efc4d96f808f3365fd524.avif)

@@ -4,6 +4,12 @@
 
 [Application Problems](#review-04-practice)
 
+```{admonition} Which ions disappear from a net ionic equation?
+:class: dropdown qp-review qp-chapter
+
+Spectator ions occur unchanged on both sides and cancel.
+```
+
 In [Chapter 3 \"Chemical Reactions\"](/chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03), we described chemical reactions in general and introduced some techniques that are used to characterize them quantitatively. For the sake of simplicity, we discussed situations in which the reactants and the products of a given reaction were the only chemical species present. In reality, however, virtually every chemical reaction that takes place within and around us, such as the oxidation of foods to generate energy or the treatment of an upset stomach with an antacid tablet, occur *in solution*. In fact, many reactions must be carried out in solution and do not take place at all if the solid reactants are simply mixed.
 
 ![A vial containing bright red solid mercury(II) iodide](/images/replacements/mercury-iodide.avif)

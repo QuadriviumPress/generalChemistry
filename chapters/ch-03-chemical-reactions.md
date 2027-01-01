@@ -4,6 +4,12 @@
 
 [Application Problems](#review-03-practice)
 
+```{admonition} Can the more massive reactant run out first?
+:class: dropdown qp-review qp-chapter
+
+Yes. Compare available moles divided by each stoichiometric coefficient. The smaller ratio limits the reaction.
+```
+
 [Chapter 2 \"Molecules, Ions, and Chemical Formulas\"](/chapters/ch-02-molecules-ions-and-chemical-fo.md#src-averill-1-0-ch02) introduced you to a wide variety of chemical compounds, many of which have interesting applications. For example, nitrous oxide, a mild anesthetic, is also used as the propellant in cans of whipped cream, while copper(I) oxide is used as both a red glaze for ceramics and in antifouling bottom paints for boats. In addition to the physical properties of substances, chemists are also interested in their chemical reactions[^chem-1], processes in which a substance is converted to one or more other substances with different compositions and properties. Our very existence depends on chemical reactions, such as those between oxygen in the air we breathe and nutrient molecules in the foods we eat. Other reactions cook those foods, heat our homes, and provide the energy to run our cars. Many of the materials and pharmaceuticals that we take for granted today, such as silicon nitride for the sharp edge of cutting tools and antibiotics such as amoxicillin, were unknown only a few years ago. Their development required that chemists understand how substances combine in certain ratios and under specific conditions to produce a new substance with particular properties.
 
 ![Sodium metal on a watch glass with a shiny freshly cut surface](/images/replacements/sodium-metal.avif)

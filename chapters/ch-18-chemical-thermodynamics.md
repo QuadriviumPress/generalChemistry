@@ -4,6 +4,12 @@
 
 [Application Problems](#review-18-practice)
 
+```{admonition} Can an endothermic process be spontaneous?
+:class: dropdown qp-review qp-chapter
+
+Yes. At constant temperature and pressure a sufficiently large positive entropy change can make the Gibbs energy change negative.
+```
+
 Chemical reactions obey two fundamental laws. The first of these, the **law of conservation of mass**, states that matter can be neither created nor destroyed. (For more information on matter, see [Chapter 1 \"Introduction to Chemistry\"](/chapters/ch-01-introduction-to-chemistry.md#src-averill-1-0-ch01).) The law of conservation of mass is the basis for all the stoichiometry and equilibrium calculations you have learned thus far in chemistry. The second, the **law of conservation of energy**, states that energy can be neither created nor destroyed. (For more information on energy, see [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05).) Instead, energy takes various forms that can be converted from one form to another. For example, the energy stored in chemical bonds can be released as heat during a chemical reaction.
 
 In [Chapter 5 \"Energy Changes in Chemical Reactions\"](/chapters/ch-05-energy-changes-in-chemical-rea.md#src-averill-1-0-ch05), you also learned about *thermochemistry*, the study of energy changes that occur during chemical reactions. Our goal in this chapter is to extend the concepts of thermochemistry to an exploration of thermodynamics[^chem-1] (from the Greek *thermo* and *dynamic*, meaning "heat" and "power," respectively), the study of the interrelationships among heat, work, and the energy content of a system at equilibrium. Thermodynamics tells chemists whether a particular reaction is energetically possible in the direction in which it is written, and it gives the composition of the reaction system at equilibrium. It does not, however, say anything about whether an energetically feasible reaction will *actually* occur as written, and it tells us nothing about the reaction rate or the pathway by which it will occur. The rate of a reaction and its pathway are described by chemical kinetics. (For more information on reaction rates and kinetics, see [Chapter 14 \"Chemical Kinetics\"](/chapters/ch-14-chemical-kinetics.md#src-averill-1-0-ch14).)

@@ -4,6 +4,12 @@
 
 [Application Problems](#review-16-practice)
 
+```{admonition} How does a tenfold increase in hydrogen ion activity affect pH?
+:class: dropdown qp-review qp-chapter
+
+The pH decreases by one because it is the negative base-ten logarithm of that activity.
+```
+
 Many vital chemical and physical processes take place exclusively in aqueous solution, including the complex biochemical reactions that occur in living organisms and the reactions that rust and corrode steel objects, such as bridges, ships, and automobiles. Among the most important reactions in aqueous solution are those that can be categorized as acid--base, precipitation, and complexation reactions. So far, our discussions of these reactions have been largely qualitative. In this chapter and [Chapter 17 \"Solubility and Complexation Equilibriums\"](/chapters/ch-17-solubility-and-complexation-eq.md#src-averill-1-0-ch17), however, we take a more quantitative approach to understanding such reactions, using the concept of chemical equilibrium that we developed in [Chapter 15 \"Chemical Equilibrium\"](/chapters/ch-15-chemical-equilibrium.md#src-averill-1-0-ch15) for simple gas-phase reactions. We will begin by revisiting acid--base reactions in a qualitative fashion and then develop quantitative methods to describe acid--base equilibriums. In [Chapter 17 \"Solubility and Complexation Equilibriums\"](/chapters/ch-17-solubility-and-complexation-eq.md#src-averill-1-0-ch17), we will use the same approach to describe the equilibriums involved in the dissolution of sparingly soluble solids and the formation of metal complexes.
 
 ![Seven color bars across pH 1 to 10. Thymol blue changes red to yellow near pH 1.2 to 2.8 and yellow to blue near 8.0 to 9.6. Bromophenol blue goes yellow to blue, methyl red red to yellow, bromocresol purple yellow to purple, bromothymol blue yellow to blue, phenol red yellow to red, and phenolphthalein colorless to pink, each over its own range.](/images/replacements/fig-16-opener-indicators.svg)

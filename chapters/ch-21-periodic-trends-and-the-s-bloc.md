@@ -4,6 +4,12 @@
 
 [Application Problems](#review-21-practice)
 
+```{admonition} Why do alkali metals commonly form singly charged positive ions?
+:class: dropdown qp-review qp-chapter
+
+Removing the single outer electron leaves a closed shell. Removing another requires substantially more energy.
+```
+
 In previous chapters, we used the principles of chemical bonding, thermodynamics, and kinetics to provide a conceptual framework for understanding the chemistry of the elements. Beginning in [Chapter 21 \"Periodic Trends and the \"](/chapters/ch-21-periodic-trends-and-the-s-bloc.md#src-averill-1-0-ch21), we use the periodic table to guide our discussion of the properties and reactions of the elements and the synthesis and uses of some of their commercially important compounds. We begin this chapter with a review of periodic trends as an introduction, and then we describe the chemistry of hydrogen and the other *s*-block elements. In [Chapter 22 \"The \"](/chapters/ch-22-the-p-block-elements.md#src-averill-1-0-ch22), we consider the chemistry of the *p*-block elements; [Chapter 23 \"The \"](/chapters/ch-23-the-d-block-elements.md#src-averill-1-0-ch23) presents the transition metals, in which the *d*-subshell is being filled. In this chapter, you will learn why potassium chloride is used as a substitute for sodium chloride in a low-sodium diet, why cesium is used as a photosensor, why the heating elements in electric ranges are coated with magnesium oxide, and why exposure to a radioactive isotope of strontium is more dangerous for children than for adults.
 
 ![Flame tests. Heating a compound in a very hot flame results in the formation of its component atoms in electronically excited states. When an excited atom decays to the ground state, it emits light ( Chapter 6 \"The Structure of Atoms\" ). Each element emits light at characteristic frequencies. Flame tests are used to identify many elements based on ](/images/section_25/2f94c3e18090b204f060469bad09f799.avif)
