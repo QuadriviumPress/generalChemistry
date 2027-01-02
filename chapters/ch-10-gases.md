@@ -2,7 +2,7 @@
 
 # Chapter 10 Gases
 
-[Application Problems](#review-10-practice)
+[Application Problems](#review-10-practice) · [Before you move on](#check-10)
 
 ```{admonition} What happens to ideal gas pressure if volume triples at fixed temperature and amount?
 :class: dropdown qp-review qp-chapter
@@ -3171,3 +3171,10 @@ Thus at a pH of 0.0, log\[HA\] = 4.8 and \[HA\] = 6.31 × 10<sup>4</sup> M
 [^chem-31]: The condensation of gases into a liquid form.
 
 [^chem-32]: An ultracold liquid formed from the liquefaction of gases.
+
+(check-10)=
+## Before you move on
+
+How does the pressure of a fixed amount of ideal gas change when its volume halves at constant temperature?
+
+Next · [Chapter 11 Liquids](ch-11-liquids.md)

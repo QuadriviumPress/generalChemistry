@@ -2,7 +2,7 @@
 
 # Chapter 22 The *p*-Block Elements
 
-[Application Problems](#review-22-practice)
+[Application Problems](#review-22-practice) · [Before you move on](#check-22)
 
 ```{admonition} Why can carbon form four bonds in methane?
 :class: dropdown qp-review qp-chapter
@@ -3112,3 +3112,10 @@ The noble gases have a closed-shell valence electron configuration. The ionizati
 20. 
 
 [^chem-1]: Because of the strength of the P=O bond, phosphorous acid (H<sub>3</sub>PO<sub>3</sub>) is actually HP(O)(OH)<sub>2</sub>, which contains a P=O bond and a P--H bond.
+
+(check-22)=
+## Before you move on
+
+Compare the bonding of two elements from the same group of the p block.
+
+Next · [Chapter 23 The *d*-Block Elements](ch-23-the-d-block-elements.md)

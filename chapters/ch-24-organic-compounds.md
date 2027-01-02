@@ -2,7 +2,7 @@
 
 # Chapter 24 Organic Compounds
 
-[Application Problems](#review-24-practice)
+[Application Problems](#review-24-practice) · [Before you move on](#check-24)
 
 ```{admonition} Can an alcohol and an ether have the same molecular formula?
 :class: dropdown qp-review qp-chapter
@@ -1990,3 +1990,8 @@ The four major classes of organic compounds found in biology are proteins, carbo
 [^chem-21]: A family of compounds that includes fats, waxes, some vitamins, and steroids and characterized by their insolubility in water.
 
 [^chem-22]: A linear polymer of nucleotides that is the basic structural component of DNA and RNA.
+
+(check-24)=
+## Before you move on
+
+Draw two compounds with the same molecular formula and different functional groups.

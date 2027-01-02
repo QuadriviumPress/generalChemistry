@@ -2,7 +2,7 @@
 
 # Chapter 8 Ionic versus Covalent Bonding
 
-[Application Problems](#review-08-practice)
+[Application Problems](#review-08-practice) · [Before you move on](#check-08)
 
 ```{admonition} Which end of a hydrogen chloride bond is partially negative?
 :class: dropdown qp-review qp-chapter
@@ -2800,3 +2800,10 @@ Compounds with **polar covalent bonds** have electrons that are shared unequally
 [^chem-29]: The product of the partial charge $Q$ on the bonded atoms and the distance $r$ between the partial charges: $\mu  = Qr$, where $Q$ is measured in coulombs (C) and $r$ in meters (m).
 
 [^chem-30]: Mathematically, dipole moments are vectors, and they possess both a magnitude and a direction. The dipole moment of a molecule is the vector sum of the dipoles of the individual bonds.
+
+(check-08)=
+## Before you move on
+
+How would you distinguish an ionic solid from a molecular solid experimentally?
+
+Next · [Chapter 9 Molecular Geometry and Covalent Bonding Models](ch-09-molecular-geometry-and-covalen.md)

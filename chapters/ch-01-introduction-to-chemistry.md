@@ -2,7 +2,7 @@
 
 # Chapter 1 Introduction to Chemistry
 
-[Application Problems](#review-01-practice)
+[Application Problems](#review-01-practice) · [Before you move on](#check-01)
 
 ```{admonition} Is melting ice a chemical change?
 :class: dropdown qp-review qp-chapter
@@ -2868,3 +2868,10 @@ Solution
 [^chem-74]: The measured value is the same as the true value.
 
 [^chem-75]: Multiple measurements give nearly identical values.
+
+(check-01)=
+## Before you move on
+
+Classify a change of state and a change of composition using examples from a kitchen.
+
+Next · [Chapter 2 Molecules, Ions, and Chemical Formulas](ch-02-molecules-ions-and-chemical-fo.md)

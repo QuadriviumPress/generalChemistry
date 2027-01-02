@@ -151,3 +151,7 @@ quality 60). The original JPEGs, their checksums and the source links are
 preserved in the repository and documented in figure-replacements.json (FR037).
 
 The web edition adds internal navigation links to existing chapter-end practice material. The importer preserves these links without changing the questions or answers.
+
+## Study aids
+
+QuadriviumPress added the audience guide, review links, and closing prompts. The importer reads the prompts, onward links, and additional section anchors from `scripts/chapter-closings.json`. Edit that file alongside the chapter Markdown when updating these study aids.

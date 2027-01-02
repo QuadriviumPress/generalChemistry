@@ -2,7 +2,7 @@
 
 # Chapter 4 Reactions in Aqueous Solution
 
-[Application Problems](#review-04-practice)
+[Application Problems](#review-04-practice) · [Before you move on](#check-04)
 
 ```{admonition} Which ions disappear from a net ionic equation?
 :class: dropdown qp-review qp-chapter
@@ -3666,3 +3666,10 @@ Solution
 [^chem-55]: A solution whose concentration is precisely known.
 
 [^chem-56]: The point in a titration at which an indicator changes color.
+
+(check-04)=
+## Before you move on
+
+Which ions disappear when you write a net ionic equation, and why?
+
+Next · [Chapter 5 Energy Changes in Chemical Reactions](ch-05-energy-changes-in-chemical-rea.md)

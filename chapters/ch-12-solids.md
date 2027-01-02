@@ -2,7 +2,7 @@
 
 # Chapter 12 Solids
 
-[Application Problems](#review-12-practice)
+[Application Problems](#review-12-practice) · [Before you move on](#check-12)
 
 ```{admonition} How many atoms belong to a simple cubic unit cell with atoms only at its corners?
 :class: dropdown qp-review qp-chapter
@@ -2225,3 +2225,10 @@ In designing a new generation of space shuttle, National Aeronautics and Space A
 [^chem-83]: A composite that consists of reinforcing fibers embedded in a metal or a metal alloy matrix.
 
 [^chem-84]: A composite consisting of reinforcing fibers embedded in a ceramic matrix.
+
+(check-12)=
+## Before you move on
+
+How does sharing atoms between unit cells affect the atom count per cell?
+
+Next · [Chapter 13 Solutions](ch-13-solutions.md)

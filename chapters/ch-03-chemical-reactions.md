@@ -2,7 +2,7 @@
 
 # Chapter 3 Chemical Reactions
 
-[Application Problems](#review-03-practice)
+[Application Problems](#review-03-practice) · [Before you move on](#check-03)
 
 ```{admonition} Can the more massive reactant run out first?
 :class: dropdown qp-review qp-chapter
@@ -4185,3 +4185,10 @@ Solution
 [^chem-45]: Radiation that the human eye can detect.
 
 [^chem-46]: High-energy radiation that cannot be detected by the human eye but can cause a wide variety of chemical reactions that are harmful to organisms.
+
+(check-03)=
+## Before you move on
+
+How can you check a balanced equation without repeating the balancing steps?
+
+Next · [Chapter 4 Reactions in Aqueous Solution](ch-04-reactions-in-aqueous-solution.md)

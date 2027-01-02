@@ -2,7 +2,7 @@
 
 # Chapter 2 Molecules, Ions, and Chemical Formulas
 
-[Application Problems](#review-02-practice)
+[Application Problems](#review-02-practice) · [Before you move on](#check-02)
 
 ```{admonition} How many oxygen atoms are in one formula unit of calcium nitrate?
 :class: dropdown qp-review qp-chapter
@@ -218,6 +218,7 @@ Write the molecular formula for each molecule.
 2.  N<sub>2</sub>H<sub>4</sub>
 3.  C<sub>4</sub>H<sub>12</sub>N<sub>2</sub>
 
+(quick-review-2)=
 ### Ionic Compounds
 
 The substances described in the preceding discussion are composed of molecules that are electrically neutral; that is, the number of positively charged protons in the nucleus is equal to the number of negatively charged electrons. In contrast, *ions* are atoms or assemblies of atoms that have a net electrical charge. Ions that contain fewer electrons than protons have a net positive charge and are called cations[^chem-17]. Conversely, ions that contain more electrons than protons have a net negative charge and are called anions[^chem-18]. *Ionic compounds* contain both cations and anions in a ratio that results in no net electrical charge.
@@ -2800,3 +2801,10 @@ Sulfuric acid is the compound produced in the largest quantity in the industrial
 [^chem-43]: The second process used in petroleum refining, which is the chemical conversion of straight-chain alkanes to either branched-chain alkanes or mixtures of aromatic hydrocarbons.
 
 [^chem-44]: A measure of a fuel's ability to burn in a combustion engine without knocking or pinging (indications of premature combustion). The higher the octane rating, the higher quality the fuel.
+
+(check-02)=
+## Before you move on
+
+How does an ionic formula record charge balance?
+
+Next · [Chapter 3 Chemical Reactions](ch-03-chemical-reactions.md)

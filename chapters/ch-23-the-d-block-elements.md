@@ -2,7 +2,7 @@
 
 # Chapter 23 The *d*-Block Elements
 
-[Application Problems](#review-23-practice)
+[Application Problems](#review-23-practice) · [Before you move on](#check-23)
 
 ```{admonition} Must every transition metal ion have unpaired electrons?
 :class: dropdown qp-review qp-chapter
@@ -2868,3 +2868,10 @@ Proteins that contain one or more tightly bound metal ions are called **metallop
 [^chem-26]: A protein that contains one or more tightly bound metal ions and catalyzes a biochemical reaction.
 
 [^chem-27]: Reactions involving the transfer of a group, catalyzed by metal ions that do not change their oxidation states during the reaction.
+
+(check-23)=
+## Before you move on
+
+How would you determine the oxidation state of a metal in a complex ion?
+
+Next · [Chapter 24 Organic Compounds](ch-24-organic-compounds.md)

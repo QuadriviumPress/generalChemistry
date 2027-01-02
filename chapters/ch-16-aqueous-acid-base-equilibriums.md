@@ -2,7 +2,7 @@
 
 # Chapter 16 Aqueous Acid--Base Equilibriums
 
-[Application Problems](#review-16-practice)
+[Application Problems](#review-16-practice) · [Before you move on](#check-16)
 
 ```{admonition} How does a tenfold increase in hydrogen ion activity affect pH?
 :class: dropdown qp-review qp-chapter
@@ -4026,3 +4026,10 @@ If a passenger steps out of an airplane in Denver, Colorado, for example, the lo
 [^chem-17]: The amount of strong acid or strong base that a buffer solution can absorb before the pH changes dramatically.
 
 [^chem-18]: A rearranged version of the equilibrium constant expression that provides a direct way to calculate the pH of a buffer solution: pH = $\text{p}K_{\text{a}}$ + log(\[base\]/\[acid\]).
+
+(check-16)=
+## Before you move on
+
+Which species in a buffer consumes added acid?
+
+Next · [Chapter 17 Solubility and Complexation Equilibriums](ch-17-solubility-and-complexation-eq.md)

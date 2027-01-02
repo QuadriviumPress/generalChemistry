@@ -2,7 +2,7 @@
 
 # Chapter 20 Nuclear Chemistry
 
-[Application Problems](#review-20-practice)
+[Application Problems](#review-20-practice) · [Before you move on](#check-20)
 
 ```{admonition} What fraction of a radioactive sample remains after three half-lives?
 :class: dropdown qp-review qp-chapter
@@ -2434,3 +2434,10 @@ By far the most abundant element in the universe is hydrogen. The fusion of hydr
 [^chem-30]: The combining of two light nuclei to produce a heavier, more stable nucleus.
 
 [^chem-31]: A nuclear reaction that requires a great deal of thermal energy to initiate the reaction.
+
+(check-20)=
+## Before you move on
+
+How do mass number and atomic number change in alpha decay?
+
+Next · [Chapter 21 Periodic Trends and the *s*-Block Elements](ch-21-periodic-trends-and-the-s-bloc.md)

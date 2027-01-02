@@ -2,7 +2,7 @@
 
 # Chapter 19 Electrochemistry
 
-[Application Problems](#review-19-practice)
+[Application Problems](#review-19-practice) · [Before you move on](#check-19)
 
 ```{admonition} Where do electrons enter the external wire of a discharging galvanic cell?
 :class: dropdown qp-review qp-chapter
@@ -3251,3 +3251,10 @@ In **electrolysis**, an external voltage is applied to drive a nonspontaneous re
 [^chem-40]: The voltage that must be applied in electrolysis in addition to the calculated (theoretical) value to overcome factors such as a high activation energy and the formation of bubbles on a surface.
 
 [^chem-41]: A process in which a layer of a second metal is deposited on the metal electrode that acts as the cathode during electrolysis.
+
+(check-19)=
+## Before you move on
+
+Trace electrons and ions through a galvanic cell.
+
+Next · [Chapter 20 Nuclear Chemistry](ch-20-nuclear-chemistry.md)

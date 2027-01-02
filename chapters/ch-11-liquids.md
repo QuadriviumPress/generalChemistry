@@ -2,7 +2,7 @@
 
 # Chapter 11 Liquids
 
-[Application Problems](#review-11-practice)
+[Application Problems](#review-11-practice) · [Before you move on](#check-11)
 
 ```{admonition} Why can water boil below 100 °C at high altitude?
 :class: dropdown qp-review qp-chapter
@@ -2413,3 +2413,10 @@ Calculate the natural logarithm of each number.
 [^chem-50]: One of three different ways that most liquid crystals can orient themselves. The molecules are arranged in planes (similar to the smectic phase), but each layer is rotated by a certain amount with respect to those above and below it, giving it a helical structure.
 
 [^chem-51]: On some calculators, pressing \[INV\] and then \[ln *x*\] is equivalent to pressing \[*e*x\].
+
+(check-11)=
+## Before you move on
+
+How do intermolecular forces affect vapor pressure at a given temperature?
+
+Next · [Chapter 12 Solids](ch-12-solids.md)

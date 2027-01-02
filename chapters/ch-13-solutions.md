@@ -2,7 +2,7 @@
 
 # Chapter 13 Solutions
 
-[Application Problems](#review-13-practice)
+[Application Problems](#review-13-practice) · [Before you move on](#check-13)
 
 ```{admonition} Does dilution change the amount of dissolved solute?
 :class: dropdown qp-review qp-chapter
@@ -2604,3 +2604,10 @@ A **suspension** is a heterogeneous mixture of particles of one substance distri
 [^chem-50]: A mixture of phospholipids that form a phospholipid bilayer around the cell.
 
 [^chem-51]: A collection of molecules, capable of reproducing itself, that is surrounded by a phospholipid bilayer.
+
+(check-13)=
+## Before you move on
+
+Which concentration measure would you use if the temperature changes, and why?
+
+Next · [Chapter 14 Chemical Kinetics](ch-14-chemical-kinetics.md)

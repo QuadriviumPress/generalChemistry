@@ -2,7 +2,7 @@
 
 # Chapter 21 Periodic Trends and the *s*-Block Elements
 
-[Application Problems](#review-21-practice)
+[Application Problems](#review-21-practice) · [Before you move on](#check-21)
 
 ```{admonition} Why do alkali metals commonly form singly charged positive ions?
 :class: dropdown qp-review qp-chapter
@@ -1960,3 +1960,10 @@ Covalent hydrides in which hydrogen is bonded to oxygen, nitrogen, or sulfur are
 [^chem-14]: A complex assembly of proteins that selectively transport ions across cell membranes by their high affinity for ions of a certain charge and radius.
 
 [^chem-15]: A molecule that facilitates the transport of metal ions across membranes.
+
+(check-21)=
+## Before you move on
+
+Relate one trend in reactivity to the arrangement of valence electrons.
+
+Next · [Chapter 22 The *p*-Block Elements](ch-22-the-p-block-elements.md)

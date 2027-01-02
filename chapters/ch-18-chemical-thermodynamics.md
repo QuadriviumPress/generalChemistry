@@ -2,7 +2,7 @@
 
 # Chapter 18 Chemical Thermodynamics
 
-[Application Problems](#review-18-practice)
+[Application Problems](#review-18-practice) · [Before you move on](#check-18)
 
 ```{admonition} Can an endothermic process be spontaneous?
 :class: dropdown qp-review qp-chapter
@@ -2992,3 +2992,10 @@ A living cell is a system that is not in equilibrium with its surroundings; it r
 [^chem-20]: A process by which chemotrophs obtain energy from their environment; the overall reaction of respiration is the reverse of photosynthesis. Respiration is the combustion of a carbon compound such as glucose to $\text{CO}_{2}$ and water.
 
 [^chem-21]: A process used by some chemotrophs to obtain energy from their environment; a chemical reaction in which both the oxidant and the reductant are organic compounds.
+
+(check-18)=
+## Before you move on
+
+Can an endothermic change be spontaneous? Explain the role of temperature.
+
+Next · [Chapter 19 Electrochemistry](ch-19-electrochemistry.md)

@@ -2,7 +2,7 @@
 
 # Chapter 15 Chemical Equilibrium
 
-[Application Problems](#review-15-practice)
+[Application Problems](#review-15-practice) · [Before you move on](#check-15)
 
 ```{admonition} Does a catalyst change the equilibrium composition?
 :class: dropdown qp-review qp-chapter
@@ -3186,3 +3186,10 @@ Use the quadratic formula to solve for *x* in each equation. Report your answers
 [^chem-16]: The altering of reaction conditions so that a single desired product or set of products is present in significant quantities at equilibrium.
 
 [^chem-17]: Karl Bosch (1874--1940) was a German chemical engineer who was responsible for designing the process that took advantage of Fritz Haber's discoveries regarding the N<sub>2</sub> + H<sub>2</sub>/NH<sub>3</sub> equilibrium to make ammonia synthesis via this route cost-effective. He received the Nobel Prize in Chemistry in 1931 for his work. The industrial process is called either the Haber process or the Haber-Bosch process.
+
+(check-15)=
+## Before you move on
+
+How can the reaction quotient tell you which way a mixture will react?
+
+Next · [Chapter 16 Aqueous Acid--Base Equilibriums](ch-16-aqueous-acid-base-equilibriums.md)

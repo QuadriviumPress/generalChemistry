@@ -2,7 +2,7 @@
 
 # Chapter 17 Solubility and Complexation Equilibriums
 
-[Application Problems](#review-17-practice)
+[Application Problems](#review-17-practice) · [Before you move on](#check-17)
 
 ```{admonition} Why can a common ion reduce the solubility of a salt?
 :class: dropdown qp-review qp-chapter
@@ -1896,3 +1896,10 @@ In **qualitative analysis**, the identity, not the amount, of metal ions present
 [^chem-12]: An oxide that can dissolve in acid to produce water and dissolve in base to produce a soluble complex.
 
 [^chem-13]: A procedure for determining the identity of metal ions present in a mixture that does not include information about their amounts.
+
+(check-17)=
+## Before you move on
+
+How can you predict whether mixing two solutions will form a precipitate?
+
+Next · [Chapter 18 Chemical Thermodynamics](ch-18-chemical-thermodynamics.md)

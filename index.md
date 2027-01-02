@@ -2,6 +2,10 @@
 
 This textbook develops the principles of chemistry through patterns in chemical behavior and applications to everyday life. The complete edition contains 24 chapters, worked examples, conceptual and numerical problems, selected answers, and nine reference appendices.
 
+## Who this book is for
+
+This college chemistry course builds from measurements and atomic structure to equilibrium and reactions. You will use algebra, scientific notation, and logarithms to connect laboratory quantities with molecular models.
+
 ## Start reading
 
 Begin with [Introduction to Chemistry](chapters/ch-01-introduction-to-chemistry.md), or read the [Preface](front/preface.md). Try the conceptual and numerical problems as you go. The application problems at the end of each chapter draw on several sections.
@@ -17,7 +21,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 A coefficient changes the number of molecules. Changing a subscript can change the substance itself, as when water becomes hydrogen peroxide.
 
-[Review chemical reactions](chapters/ch-03-chemical-reactions.md)
+[Review balancing chemical equations](chapters/ch-03-chemical-reactions.md#src-averill-1-0-ch03-s03-s02)
 ```
 
 ```{admonition} What changes when a neutral atom loses one electron?
@@ -25,7 +29,7 @@ A coefficient changes the number of molecules. Changing a subscript can change t
 
 The proton count stays fixed while the electron count falls by one. The same element now carries one positive elementary charge.
 
-[Review atomic structure](chapters/ch-06-the-structure-of-atoms.md)
+[Review electron transfer in ionic compounds](chapters/ch-02-molecules-ions-and-chemical-fo.md#quick-review-2)
 ```
 
 ```{admonition} Why does carbon dioxide have no permanent dipole despite its polar bonds?
@@ -33,7 +37,7 @@ The proton count stays fixed while the electron count falls by one. The same ele
 
 The two identical bond dipoles point in opposite directions along a straight line. Their vector sum is zero.
 
-[Review molecular geometry](chapters/ch-09-molecular-geometry-and-covalen.md)
+[Review molecular dipole moments](chapters/ch-09-molecular-geometry-and-covalen.md#quick-review-3)
 ```
 
 ```{note} About this edition

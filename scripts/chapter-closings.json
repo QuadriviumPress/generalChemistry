@@ -1,0 +1,103 @@
+{
+  "ch-01-introduction-to-chemistry.md": {
+    "prompt": "Classify a change of state and a change of composition using examples from a kitchen.",
+    "next": "[Chapter 2 Molecules, Ions, and Chemical Formulas](ch-02-molecules-ions-and-chemical-fo.md)"
+  },
+  "ch-02-molecules-ions-and-chemical-fo.md": {
+    "prompt": "How does an ionic formula record charge balance?",
+    "next": "[Chapter 3 Chemical Reactions](ch-03-chemical-reactions.md)",
+    "anchors": {
+      "### Ionic Compounds": "quick-review-2"
+    }
+  },
+  "ch-03-chemical-reactions.md": {
+    "prompt": "How can you check a balanced equation without repeating the balancing steps?",
+    "next": "[Chapter 4 Reactions in Aqueous Solution](ch-04-reactions-in-aqueous-solution.md)"
+  },
+  "ch-04-reactions-in-aqueous-solution.md": {
+    "prompt": "Which ions disappear when you write a net ionic equation, and why?",
+    "next": "[Chapter 5 Energy Changes in Chemical Reactions](ch-05-energy-changes-in-chemical-rea.md)"
+  },
+  "ch-05-energy-changes-in-chemical-rea.md": {
+    "prompt": "What sign does the enthalpy change have when a reaction warms its surroundings at constant pressure?",
+    "next": "[Chapter 6 The Structure of Atoms](ch-06-the-structure-of-atoms.md)"
+  },
+  "ch-06-the-structure-of-atoms.md": {
+    "prompt": "How does a line spectrum constrain possible electron energies?",
+    "next": "[Chapter 7 The Periodic Table and Periodic Trends](ch-07-the-periodic-table-and-periodi.md)"
+  },
+  "ch-07-the-periodic-table-and-periodi.md": {
+    "prompt": "Use electron configurations to explain a trend across one period.",
+    "next": "[Chapter 8 Ionic versus Covalent Bonding](ch-08-ionic-versus-covalent-bonding.md)"
+  },
+  "ch-08-ionic-versus-covalent-bonding.md": {
+    "prompt": "How would you distinguish an ionic solid from a molecular solid experimentally?",
+    "next": "[Chapter 9 Molecular Geometry and Covalent Bonding Models](ch-09-molecular-geometry-and-covalen.md)"
+  },
+  "ch-09-molecular-geometry-and-covalen.md": {
+    "prompt": "Sketch a molecule with polar bonds whose dipoles cancel.",
+    "next": "[Chapter 10 Gases](ch-10-gases.md)",
+    "anchors": {
+      "### Molecular Dipole Moments": "quick-review-3"
+    }
+  },
+  "ch-10-gases.md": {
+    "prompt": "How does the pressure of a fixed amount of ideal gas change when its volume halves at constant temperature?",
+    "next": "[Chapter 11 Liquids](ch-11-liquids.md)"
+  },
+  "ch-11-liquids.md": {
+    "prompt": "How do intermolecular forces affect vapor pressure at a given temperature?",
+    "next": "[Chapter 12 Solids](ch-12-solids.md)"
+  },
+  "ch-12-solids.md": {
+    "prompt": "How does sharing atoms between unit cells affect the atom count per cell?",
+    "next": "[Chapter 13 Solutions](ch-13-solutions.md)"
+  },
+  "ch-13-solutions.md": {
+    "prompt": "Which concentration measure would you use if the temperature changes, and why?",
+    "next": "[Chapter 14 Chemical Kinetics](ch-14-chemical-kinetics.md)"
+  },
+  "ch-14-chemical-kinetics.md": {
+    "prompt": "How would you use initial rates to find the order in one reactant?",
+    "next": "[Chapter 15 Chemical Equilibrium](ch-15-chemical-equilibrium.md)"
+  },
+  "ch-15-chemical-equilibrium.md": {
+    "prompt": "How can the reaction quotient tell you which way a mixture will react?",
+    "next": "[Chapter 16 Aqueous Acid--Base Equilibriums](ch-16-aqueous-acid-base-equilibriums.md)"
+  },
+  "ch-16-aqueous-acid-base-equilibriums.md": {
+    "prompt": "Which species in a buffer consumes added acid?",
+    "next": "[Chapter 17 Solubility and Complexation Equilibriums](ch-17-solubility-and-complexation-eq.md)"
+  },
+  "ch-17-solubility-and-complexation-eq.md": {
+    "prompt": "How can you predict whether mixing two solutions will form a precipitate?",
+    "next": "[Chapter 18 Chemical Thermodynamics](ch-18-chemical-thermodynamics.md)"
+  },
+  "ch-18-chemical-thermodynamics.md": {
+    "prompt": "Can an endothermic change be spontaneous? Explain the role of temperature.",
+    "next": "[Chapter 19 Electrochemistry](ch-19-electrochemistry.md)"
+  },
+  "ch-19-electrochemistry.md": {
+    "prompt": "Trace electrons and ions through a galvanic cell.",
+    "next": "[Chapter 20 Nuclear Chemistry](ch-20-nuclear-chemistry.md)"
+  },
+  "ch-20-nuclear-chemistry.md": {
+    "prompt": "How do mass number and atomic number change in alpha decay?",
+    "next": "[Chapter 21 Periodic Trends and the *s*-Block Elements](ch-21-periodic-trends-and-the-s-bloc.md)"
+  },
+  "ch-21-periodic-trends-and-the-s-bloc.md": {
+    "prompt": "Relate one trend in reactivity to the arrangement of valence electrons.",
+    "next": "[Chapter 22 The *p*-Block Elements](ch-22-the-p-block-elements.md)"
+  },
+  "ch-22-the-p-block-elements.md": {
+    "prompt": "Compare the bonding of two elements from the same group of the p block.",
+    "next": "[Chapter 23 The *d*-Block Elements](ch-23-the-d-block-elements.md)"
+  },
+  "ch-23-the-d-block-elements.md": {
+    "prompt": "How would you determine the oxidation state of a metal in a complex ion?",
+    "next": "[Chapter 24 Organic Compounds](ch-24-organic-compounds.md)"
+  },
+  "ch-24-organic-compounds.md": {
+    "prompt": "Draw two compounds with the same molecular formula and different functional groups."
+  }
+}

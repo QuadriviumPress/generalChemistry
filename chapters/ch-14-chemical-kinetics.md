@@ -2,7 +2,7 @@
 
 # Chapter 14 Chemical Kinetics
 
-[Application Problems](#review-14-practice)
+[Application Problems](#review-14-practice) · [Before you move on](#check-14)
 
 ```{admonition} What does doubling concentration do to a rate that is second order in that reactant?
 :class: dropdown qp-review qp-chapter
@@ -3474,3 +3474,10 @@ The scalding, foul-smelling spray emitted by this bombardier beetle is produced 
 [^chem-40]: The reactant in an enzyme-catalyzed reaction.
 
 [^chem-41]: Substances that decrease the reaction rate of an enzyme-catalyzed reaction by binding to a specific portion of the enzyme, thus slowing or preventing a reaction from occurring.
+
+(check-14)=
+## Before you move on
+
+How would you use initial rates to find the order in one reactant?
+
+Next · [Chapter 15 Chemical Equilibrium](ch-15-chemical-equilibrium.md)

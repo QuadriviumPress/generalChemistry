@@ -2,7 +2,7 @@
 
 # Chapter 6 The Structure of Atoms
 
-[Application Problems](#review-06-practice)
+[Application Problems](#review-06-practice) · [Before you move on](#check-06)
 
 ```{admonition} Can two electrons share one atomic orbital?
 :class: dropdown qp-review qp-chapter
@@ -2460,3 +2460,10 @@ In addition to the three quantum numbers (*n*, *l*, *m*<sub>*l*</sub>) dictated 
 [^chem-53]: The elements in the periodic table in which the (*n* − 1)*d* orbitals are being filled.
 
 [^chem-54]: The elements in the periodic table in which the (*n* − 2)*f* orbitals are being filled.
+
+(check-06)=
+## Before you move on
+
+How does a line spectrum constrain possible electron energies?
+
+Next · [Chapter 7 The Periodic Table and Periodic Trends](ch-07-the-periodic-table-and-periodi.md)

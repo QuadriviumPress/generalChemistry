@@ -2,7 +2,7 @@
 
 # Chapter 7 The Periodic Table and Periodic Trends
 
-[Application Problems](#review-07-practice)
+[Application Problems](#review-07-practice) · [Before you move on](#check-07)
 
 ```{admonition} Why does atomic radius generally decrease across a period?
 :class: dropdown qp-review qp-chapter
@@ -2212,3 +2212,10 @@ Many of the elements in the periodic table are **essential trace elements** that
 [^chem-28]: A complex assembly of proteins that selectively transports ions across cell membranes toward the side with the higher concentration.
 
 [^chem-29]: A reaction in which a recognizable functional group is transferred from one molecule to another.
+
+(check-07)=
+## Before you move on
+
+Use electron configurations to explain a trend across one period.
+
+Next · [Chapter 8 Ionic versus Covalent Bonding](ch-08-ionic-versus-covalent-bonding.md)

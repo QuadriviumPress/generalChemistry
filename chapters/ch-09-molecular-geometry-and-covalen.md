@@ -2,7 +2,7 @@
 
 # Chapter 9 Molecular Geometry and Covalent Bonding Models
 
-[Application Problems](#review-09-practice)
+[Application Problems](#review-09-practice) · [Before you move on](#check-09)
 
 ```{admonition} Why is ammonia pyramidal rather than planar?
 :class: dropdown qp-review qp-chapter
@@ -508,6 +508,7 @@ Predict the geometry of allene (H<sub>2</sub>C=C=CH<sub>2</sub>), a compound wit
 
 **Answer:** The terminal carbon atoms are trigonal planar, the central carbon is linear, and the C--C--C angle is 180°.
 
+(quick-review-3)=
 ### Molecular Dipole Moments
 
 In [Chapter 8 \"Ionic versus Covalent Bonding\"](/chapters/ch-08-ionic-versus-covalent-bonding.md#src-averill-1-0-ch08), you learned how to calculate the **dipole moments** of simple diatomic molecules. In more complex molecules with polar covalent bonds, the three-dimensional geometry and the compound's symmetry determine whether there is a net dipole moment. Mathematically, dipole moments are *vectors*; they possess both a *magnitude* and a *direction*. The dipole moment of a molecule is therefore the *vector sum* of the dipole moments of the individual bonds in the molecule. If the individual bond dipole moments cancel one another, there is no net dipole moment. Such is the case for CO<sub>2</sub>, a linear molecule (part (a) in [Figure 9.8 \"How Individual Bond Dipole Moments Are Added Together to Give an Overall Molecular Dipole Moment for Two Triatomic Molecules with Different Structures\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s02-f01)). Each C--O bond in CO<sub>2</sub> is polar, yet experiments show that the CO<sub>2</sub> molecule has no dipole moment. Because the two C--O bond dipoles in CO<sub>2</sub> are equal in magnitude and oriented at 180° to each other, they cancel. As a result, the CO<sub>2</sub> molecule has no *net* dipole moment even though it has a substantial separation of charge. In contrast, the H<sub>2</sub>O molecule is not linear (part (b) in [Figure 9.8 \"How Individual Bond Dipole Moments Are Added Together to Give an Overall Molecular Dipole Moment for Two Triatomic Molecules with Different Structures\"](/chapters/ch-09-molecular-geometry-and-covalen.md#src-averill-1-0-ch09-s01-s02-f01)); it is bent in three-dimensional space, so the dipole moments do not cancel each other. Thus a molecule such as H<sub>2</sub>O has a net dipole moment. We expect the concentration of negative charge to be on the oxygen, the more electronegative atom, and positive charge on the two hydrogens. This charge polarization allows H<sub>2</sub>O to hydrogen-bond to other polarized or charged species, including other water molecules. (For more information on polar bonds, see [Chapter 4 \"Reactions in Aqueous Solution\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04), [Section 4.1 \"Aqueous Solutions\"](/chapters/ch-04-reactions-in-aqueous-solution.md#src-averill-1-0-ch04-s01).)
@@ -2301,3 +2302,10 @@ To describe the bonding in more complex molecules with multiple bonds, we can us
 [^chem-29]: A molecule that consists of two atoms of different elements.
 
 [^chem-30]: A molecular orbital that forms when atomic orbitals or orbital lobes interact only very weakly, creating essentially no change in the electron probability density between the nuclei.
+
+(check-09)=
+## Before you move on
+
+Sketch a molecule with polar bonds whose dipoles cancel.
+
+Next · [Chapter 10 Gases](ch-10-gases.md)

@@ -2,7 +2,7 @@
 
 # Chapter 5 Energy Changes in Chemical Reactions
 
-[Application Problems](#review-05-practice)
+[Application Problems](#review-05-practice) · [Before you move on](#check-05)
 
 ```{admonition} What sign does the reaction enthalpy have when the surroundings warm at constant pressure?
 :class: dropdown qp-review qp-chapter
@@ -3072,3 +3072,10 @@ The discrepancy between the two answers is attributable to rounding to the corre
 [^chem-55]: The distribution and flow of carbon throughout the planet.
 
 [^chem-56]: A substance that absorbs thermal energy radiated by Earth, thus trapping thermal energy in the atmosphere.
+
+(check-05)=
+## Before you move on
+
+What sign does the enthalpy change have when a reaction warms its surroundings at constant pressure?
+
+Next · [Chapter 6 The Structure of Atoms](ch-06-the-structure-of-atoms.md)
