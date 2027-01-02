@@ -2,7 +2,7 @@
 
 # Chapter 16 Aqueous Acid--Base Equilibriums
 
-[Application Problems](#review-16-practice) · [Before you move on](#check-16)
+[Application Problems](#review-16-practice) · [Comparing acidities](#worked-16) · [Before you move on](#check-16)
 
 ```{admonition} How does a tenfold increase in hydrogen ion activity affect pH?
 :class: dropdown qp-review qp-chapter
@@ -4026,6 +4026,27 @@ If a passenger steps out of an airplane in Denver, Colorado, for example, the lo
 [^chem-17]: The amount of strong acid or strong base that a buffer solution can absorb before the pH changes dramatically.
 
 [^chem-18]: A rearranged version of the equilibrium constant expression that provides a direct way to calculate the pH of a buffer solution: pH = $\text{p}K_{\text{a}}$ + log(\[base\]/\[acid\]).
+
+(worked-16)=
+## Comparing acidities
+
+**Quick reference** — In dilute aqueous solutions, $\mathrm{pH}\approx-\log_{10}([\mathrm{H_3O^+}]/1\,\mathrm{M})$.
+
+```{admonition} Worked example
+**Problem** — How do hydronium concentrations compare at pH 3 and pH 5?
+
+**Strategy** — Convert each pH to a power of ten before taking the ratio.
+
+**Solution** — The ratio is $10^{-3}/10^{-5}=100$. The pH 3 solution has the greater concentration.
+
+**Check** — Two one-unit decreases each multiply concentration by ten.
+```
+
+```{warning} Common mistake
+The pH scale runs in the opposite direction from hydronium concentration. A lower pH means more hydronium.
+```
+
+**Explore further** — See [acids and bases](https://quadriviumpress.com/generalOrganicBiologicalChemistry/ch-10-acids-and-bases/) in *Introduction to Chemistry: General, Organic, and Biological*.
 
 (check-16)=
 ## Before you move on

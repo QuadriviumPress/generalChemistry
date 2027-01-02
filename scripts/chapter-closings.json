@@ -12,7 +12,11 @@
   },
   "ch-03-chemical-reactions.md": {
     "prompt": "How can you check a balanced equation without repeating the balancing steps?",
-    "next": "[Chapter 4 Reactions in Aqueous Solution](ch-04-reactions-in-aqueous-solution.md)"
+    "next": "[Chapter 4 Reactions in Aqueous Solution](ch-04-reactions-in-aqueous-solution.md)",
+    "example": {
+      "title": "Finding the limiting reactant",
+      "markdown": "(worked-03)=\n## Finding the limiting reactant\n\n**Quick reference** — For a single reaction, compare available moles divided by each reactant’s stoichiometric coefficient.\n\n```{admonition} Worked example\n**Problem** — For $2\\mathrm{H_2}+\\mathrm{O_2}\\rightarrow2\\mathrm{H_2O}$, what can 5 mol of hydrogen and 3 mol of oxygen produce?\n\n**Strategy** — Compare how many times each supply can support the balanced reaction.\n\n**Solution** — Hydrogen allows $5/2=2.5$ mol of reaction and oxygen allows 3. Hydrogen limits production to 5 mol of water.\n\n**Check** — Oxygen consumption is 2.5 mol, leaving 0.5 mol unused.\n```\n\n```{warning} Common mistake\nThe smaller mole amount need not run out first. Account for the coefficients before comparing supplies.\n```\n\n**Explore further** — See [stoichiometry and the mole](https://quadriviumpress.com/introductoryChemistry/ch-05-s03-the-mole-in-chemical-reactions/) in *Introductory Chemistry*."
+    }
   },
   "ch-04-reactions-in-aqueous-solution.md": {
     "prompt": "Which ions disappear when you write a net ionic equation, and why?",
@@ -43,7 +47,11 @@
   },
   "ch-10-gases.md": {
     "prompt": "How does the pressure of a fixed amount of ideal gas change when its volume halves at constant temperature?",
-    "next": "[Chapter 11 Liquids](ch-11-liquids.md)"
+    "next": "[Chapter 11 Liquids](ch-11-liquids.md)",
+    "example": {
+      "title": "Pressure in a sealed vessel",
+      "markdown": "(worked-10)=\n## Pressure in a sealed vessel\n\n**Quick reference** — For a fixed amount of ideal gas at constant volume, $P/T$ is constant with absolute pressure and temperature.\n\n```{admonition} Worked example\n**Problem** — A gas at 100 kPa absolute warms from 300 K to 360 K. What is its final pressure?\n\n**Strategy** — Multiply the initial pressure by the absolute temperature ratio.\n\n**Solution** — The ratio is $360/300=1.20$, giving 120 kPa.\n\n**Check** — A 20% increase in absolute temperature gives a 20% pressure rise.\n```\n\n```{warning} Common mistake\nCelsius ratios depend on the arbitrary location of zero. Convert both temperatures to kelvins first.\n```\n\n**Explore further** — See [ideal gas models and their limits](https://quadriviumpress.com/thermodynamics/ch-04-the-ideal-gas/) in *Engineering Thermodynamics*."
+    }
   },
   "ch-11-liquids.md": {
     "prompt": "How do intermolecular forces affect vapor pressure at a given temperature?",
@@ -67,7 +75,11 @@
   },
   "ch-16-aqueous-acid-base-equilibriums.md": {
     "prompt": "Which species in a buffer consumes added acid?",
-    "next": "[Chapter 17 Solubility and Complexation Equilibriums](ch-17-solubility-and-complexation-eq.md)"
+    "next": "[Chapter 17 Solubility and Complexation Equilibriums](ch-17-solubility-and-complexation-eq.md)",
+    "example": {
+      "title": "Comparing acidities",
+      "markdown": "(worked-16)=\n## Comparing acidities\n\n**Quick reference** — In dilute aqueous solutions, $\\mathrm{pH}\\approx-\\log_{10}([\\mathrm{H_3O^+}]/1\\,\\mathrm{M})$.\n\n```{admonition} Worked example\n**Problem** — How do hydronium concentrations compare at pH 3 and pH 5?\n\n**Strategy** — Convert each pH to a power of ten before taking the ratio.\n\n**Solution** — The ratio is $10^{-3}/10^{-5}=100$. The pH 3 solution has the greater concentration.\n\n**Check** — Two one-unit decreases each multiply concentration by ten.\n```\n\n```{warning} Common mistake\nThe pH scale runs in the opposite direction from hydronium concentration. A lower pH means more hydronium.\n```\n\n**Explore further** — See [acids and bases](https://quadriviumpress.com/generalOrganicBiologicalChemistry/ch-10-acids-and-bases/) in *Introduction to Chemistry: General, Organic, and Biological*."
+    }
   },
   "ch-17-solubility-and-complexation-eq.md": {
     "prompt": "How can you predict whether mixing two solutions will form a precipitate?",

@@ -2,7 +2,7 @@
 
 # Chapter 10 Gases
 
-[Application Problems](#review-10-practice) · [Before you move on](#check-10)
+[Application Problems](#review-10-practice) · [Pressure in a sealed vessel](#worked-10) · [Before you move on](#check-10)
 
 ```{admonition} What happens to ideal gas pressure if volume triples at fixed temperature and amount?
 :class: dropdown qp-review qp-chapter
@@ -3171,6 +3171,27 @@ Thus at a pH of 0.0, log\[HA\] = 4.8 and \[HA\] = 6.31 × 10<sup>4</sup> M
 [^chem-31]: The condensation of gases into a liquid form.
 
 [^chem-32]: An ultracold liquid formed from the liquefaction of gases.
+
+(worked-10)=
+## Pressure in a sealed vessel
+
+**Quick reference** — For a fixed amount of ideal gas at constant volume, $P/T$ is constant with absolute pressure and temperature.
+
+```{admonition} Worked example
+**Problem** — A gas at 100 kPa absolute warms from 300 K to 360 K. What is its final pressure?
+
+**Strategy** — Multiply the initial pressure by the absolute temperature ratio.
+
+**Solution** — The ratio is $360/300=1.20$, giving 120 kPa.
+
+**Check** — A 20% increase in absolute temperature gives a 20% pressure rise.
+```
+
+```{warning} Common mistake
+Celsius ratios depend on the arbitrary location of zero. Convert both temperatures to kelvins first.
+```
+
+**Explore further** — See [ideal gas models and their limits](https://quadriviumpress.com/thermodynamics/ch-04-the-ideal-gas/) in *Engineering Thermodynamics*.
 
 (check-10)=
 ## Before you move on

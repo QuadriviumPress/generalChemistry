@@ -2,7 +2,7 @@
 
 # Chapter 3 Chemical Reactions
 
-[Application Problems](#review-03-practice) · [Before you move on](#check-03)
+[Application Problems](#review-03-practice) · [Finding the limiting reactant](#worked-03) · [Before you move on](#check-03)
 
 ```{admonition} Can the more massive reactant run out first?
 :class: dropdown qp-review qp-chapter
@@ -4185,6 +4185,27 @@ Solution
 [^chem-45]: Radiation that the human eye can detect.
 
 [^chem-46]: High-energy radiation that cannot be detected by the human eye but can cause a wide variety of chemical reactions that are harmful to organisms.
+
+(worked-03)=
+## Finding the limiting reactant
+
+**Quick reference** — For a single reaction, compare available moles divided by each reactant’s stoichiometric coefficient.
+
+```{admonition} Worked example
+**Problem** — For $2\mathrm{H_2}+\mathrm{O_2}\rightarrow2\mathrm{H_2O}$, what can 5 mol of hydrogen and 3 mol of oxygen produce?
+
+**Strategy** — Compare how many times each supply can support the balanced reaction.
+
+**Solution** — Hydrogen allows $5/2=2.5$ mol of reaction and oxygen allows 3. Hydrogen limits production to 5 mol of water.
+
+**Check** — Oxygen consumption is 2.5 mol, leaving 0.5 mol unused.
+```
+
+```{warning} Common mistake
+The smaller mole amount need not run out first. Account for the coefficients before comparing supplies.
+```
+
+**Explore further** — See [stoichiometry and the mole](https://quadriviumpress.com/introductoryChemistry/ch-05-s03-the-mole-in-chemical-reactions/) in *Introductory Chemistry*.
 
 (check-03)=
 ## Before you move on

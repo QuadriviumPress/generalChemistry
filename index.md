@@ -12,6 +12,8 @@ Begin with [Introduction to Chemistry](chapters/ch-01-introduction-to-chemistry.
 
 [Energy Changes in Chemical Reactions](chapters/ch-05-energy-changes-in-chemical-rea.md) covers energy and work, enthalpy, calorimetry, nutrition, and energy sources.
 
+**Worked examples** · [Finding the limiting reactant](chapters/ch-03-chemical-reactions.md#worked-03) · [Pressure in a sealed vessel](chapters/ch-10-gases.md#worked-10) · [Comparing acidities](chapters/ch-16-aqueous-acid-base-equilibriums.md#worked-16)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.
