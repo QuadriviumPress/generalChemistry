@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-12-solids.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch12)=
 
 # Chapter 12 Solids

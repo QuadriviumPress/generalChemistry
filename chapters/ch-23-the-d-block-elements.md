@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-23-the-d-block-elements.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch23)=
 
 # Chapter 23 The *d*-Block Elements

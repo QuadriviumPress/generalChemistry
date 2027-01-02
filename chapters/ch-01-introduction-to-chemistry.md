@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-01-introduction-to-chemistry.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch01)=
 
 # Chapter 1 Introduction to Chemistry

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-04-reactions-in-aqueous-solution.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch04)=
 
 # Chapter 4 Reactions in Aqueous Solution

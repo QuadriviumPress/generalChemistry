@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-22-the-p-block-elements.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch22)=
 
 # Chapter 22 The *p*-Block Elements

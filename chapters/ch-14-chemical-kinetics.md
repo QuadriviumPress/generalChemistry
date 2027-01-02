@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-14-chemical-kinetics.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch14)=
 
 # Chapter 14 Chemical Kinetics

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-07-the-periodic-table-and-periodi.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch07)=
 
 # Chapter 7 The Periodic Table and Periodic Trends

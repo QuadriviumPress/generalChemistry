@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-21-periodic-trends-and-the-s-bloc.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch21)=
 
 # Chapter 21 Periodic Trends and the *s*-Block Elements

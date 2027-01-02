@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-02-molecules-ions-and-chemical-fo.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch02)=
 
 # Chapter 2 Molecules, Ions, and Chemical Formulas

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-05-energy-changes-in-chemical-rea.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch05)=
 
 # Chapter 5 Energy Changes in Chemical Reactions

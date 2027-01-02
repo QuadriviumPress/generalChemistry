@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-06-the-structure-of-atoms.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch06)=
 
 # Chapter 6 The Structure of Atoms

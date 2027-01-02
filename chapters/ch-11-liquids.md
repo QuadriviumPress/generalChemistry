@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-11-liquids.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch11)=
 
 # Chapter 11 Liquids

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-24-organic-compounds.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch24)=
 
 # Chapter 24 Organic Compounds

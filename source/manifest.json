@@ -36,7 +36,7 @@
       "questions": 98,
       "answers": 27,
       "source_sha256": "70eabf8ade56ba1c05403211fefa9b207f12d2c0d1cbe7770a39e73b803ca41b",
-      "markdown_sha256": "e48c252aecf372e5335b02aa7e7586f193107b9d170979cc1c657ca43e6d4e5c"
+      "markdown_sha256": "c137f5a70677494ef78507c86902507b6f097884c6fa1e047b3902e388e52289"
     },
     {
       "source": "s06-molecules-ions-and-chemical-fo.html",
@@ -48,7 +48,7 @@
       "questions": 98,
       "answers": 75,
       "source_sha256": "ac2cab6f4148b2153fd37e36ea981b488e13044a20263032ac5ae3e211af1605",
-      "markdown_sha256": "65055ee9fcf9905a07eea7cbc2b78f750ecc48131b76843ba8d589cb5c70cb37"
+      "markdown_sha256": "56ec1714b5b6fb3d0fb2249cc7c8d25b273de2ae1bb3572b643015acb05da93d"
     },
     {
       "source": "s07-chemical-reactions.html",
@@ -60,7 +60,7 @@
       "questions": 165,
       "answers": 124,
       "source_sha256": "95792a5daad20e17c9e4c4f3419492be7c6ee770746fbefc96fa3ad86458d7f6",
-      "markdown_sha256": "ee51b5ed5f56f4f54ff825914246cb266b2638136fe140d534a07f70b1fa546d"
+      "markdown_sha256": "a5ffd87ab473bb3a53d778d858d1977ad8b65bcfcc1b563bcca0fe4d6197f692"
     },
     {
       "source": "s08-reactions-in-aqueous-solution.html",
@@ -72,7 +72,7 @@
       "questions": 129,
       "answers": 97,
       "source_sha256": "877ff8a6417f77f23b84ace6ad7e2afab101843507bf8dd6f150f2fd5746b223",
-      "markdown_sha256": "7f23d4785ef744843727b98af3bb6c6b0b09274cf3fca317dcf85c33569ef082"
+      "markdown_sha256": "e9c3a6bd9b9f5b353c10fb1fb77e95b8d8909fea6e08630394d62771d09c9e71"
     },
     {
       "source": "s09-energy-changes-in-chemical-rea.html",
@@ -84,7 +84,7 @@
       "questions": 96,
       "answers": 39,
       "source_sha256": "fa4cdc53832ce0fab79dbc074b49e65079aac5ec2aed116a4d7a483cd358ec10",
-      "markdown_sha256": "c060c688fe40f0b933b23222d426bb5ec388a96d38a39a34ee344adedb313183"
+      "markdown_sha256": "4f982ba9609377bea74341fb71b4349a0b46c0dd199a16fc0ead7ecc86c38496"
     },
     {
       "source": "s10-the-structure-of-atoms.html",
@@ -96,7 +96,7 @@
       "questions": 121,
       "answers": 65,
       "source_sha256": "c3959448a812bf7470da777fb43f117f14e081fa6523a4d050b475ca5b2fceec",
-      "markdown_sha256": "5cb122fd28107123c78324898fe3e11e7bde18cc24b322ca132eba03b7269d92"
+      "markdown_sha256": "a71178637e2995f31c029f735dfb1f6c7d49bd6624616992d781d42504e1c55d"
     },
     {
       "source": "s11-the-periodic-table-and-periodi.html",
@@ -108,7 +108,7 @@
       "questions": 92,
       "answers": 83,
       "source_sha256": "f39d3402730c9ae848c202820b4a4bc1953365a94ae1629ebbd49df221b07c2d",
-      "markdown_sha256": "670079ce42ca3e350e8d41300756062f9b8b188d7c01c65f8f8f479b42b2dcc0"
+      "markdown_sha256": "b73aa2acb9449ddb078be68bc90ec856cf040349bfd60b9cca1ecbf07a413c77"
     },
     {
       "source": "s12-ionic-versus-covalent-bonding.html",
@@ -120,7 +120,7 @@
       "questions": 120,
       "answers": 73,
       "source_sha256": "9f4b2cba040334624a7cdaf6f8ba44d992364bc69170a90d8d641bf7e9560848",
-      "markdown_sha256": "102473a9ab51ab6c049fde94833c734faf5f8e5dc050d8b8a16a128a4ecd9067"
+      "markdown_sha256": "5347f77a2e1e029039b388ee80e23774415b41eeff9ae1f95458652fc5d41098"
     },
     {
       "source": "s13-molecular-geometry-and-covalen.html",
@@ -132,7 +132,7 @@
       "questions": 109,
       "answers": 93,
       "source_sha256": "d0c15f1797f4d3f88d90fb120fb16bfd7927d01d11ea5442d5cbae0adce486a5",
-      "markdown_sha256": "5caa571c88ea5bf7b7bd151f2fe8be9a57e7dd270e20e53a2170f8988cf1a686"
+      "markdown_sha256": "e1281b3b2a19ba0abdd306c9a3a08d59fe612d9af0ea6dff2641d91dc038e1c0"
     },
     {
       "source": "s14-gases.html",
@@ -144,7 +144,7 @@
       "questions": 119,
       "answers": 90,
       "source_sha256": "fcaf202a3bd31832d31278ff711821b9bd86d6dc8339ce476407eb4a3e48f57b",
-      "markdown_sha256": "91e53f4d56ae086d4197c57a7a975d704aa1141e0971412189beedc2ea545e5e"
+      "markdown_sha256": "2fde3db57949d39cad9b8b087bb83292f6dcc1d45289c65cb788fa1872bd2c5e"
     },
     {
       "source": "s15-liquids.html",
@@ -156,7 +156,7 @@
       "questions": 100,
       "answers": 75,
       "source_sha256": "1516a4565a4d2a0e73f59319135bcbba7353a09f0908d156fc565fb96f1167af",
-      "markdown_sha256": "01bd3b54b433241abbfbc8d97a84f5c20bc65155cbbec7d75944514a845ac4cf"
+      "markdown_sha256": "883b8af9ed68d27bc278238f2294df5adbdaa283742e82cc0d077a8e5237724f"
     },
     {
       "source": "s16-solids.html",
@@ -168,7 +168,7 @@
       "questions": 102,
       "answers": 65,
       "source_sha256": "a64ab073c9a893cd8a42691fda912581b9703404d68011caefde08529061f1e9",
-      "markdown_sha256": "79d3ef1f7903762fcb0d02f0e31ec518526b65d233cf584f2adb915890a73871"
+      "markdown_sha256": "db6feda6cc078fe529fdaa00057d8fc9395bff114a52cda481f96b018f3d5f30"
     },
     {
       "source": "s17-solutions.html",
@@ -180,7 +180,7 @@
       "questions": 118,
       "answers": 96,
       "source_sha256": "29bce9ced1578251713a25e28cce3b0898b5850b9d2bd60a1c20218a616e7796",
-      "markdown_sha256": "b408fa443d35d27582fb883dc3bed82ff47b81aa6dcc39dcc4ca0e3cfb78e18f"
+      "markdown_sha256": "2ff78cf186325f5bf0960290e95123da93c40831212244f75f3a745fafa036f3"
     },
     {
       "source": "s18-chemical-kinetics.html",
@@ -192,7 +192,7 @@
       "questions": 95,
       "answers": 73,
       "source_sha256": "901e3691c8cb3797584bd319815cbc738087d03e6033a3d89c4adb48b5f94c62",
-      "markdown_sha256": "42659b71d634f9e1ccace2b2e7137f6ab2fe331fe8b68b06555fd33d90f8982c"
+      "markdown_sha256": "70e8642135aa666a9a25c08b46611ba2a42914e6c84dcbadea450215fa40b047"
     },
     {
       "source": "s19-chemical-equilibrium.html",
@@ -204,7 +204,7 @@
       "questions": 103,
       "answers": 73,
       "source_sha256": "e070c978d2487dd8e0fb4d8a97ab40dc287b82c42d4661d4c25c22dc2fde342c",
-      "markdown_sha256": "802b39f9c2984f545cc19fe9202b16e52fa265ec0c76aa788961f3f01cd57a84"
+      "markdown_sha256": "2ae7605d7f4c461c46ef712a03a2dae0d04b38aa016b571016081c9a592eb2bd"
     },
     {
       "source": "s20-aqueous-acid-base-equilibriums.html",
@@ -216,7 +216,7 @@
       "questions": 118,
       "answers": 112,
       "source_sha256": "a9edcb530c63a04a39b55785e5b7dfa11ff18cf98eb16dca8efeabadc8f40b5b",
-      "markdown_sha256": "ceb3276e89030e962519190cc1dad39ecaabec34b1aedebb6b1b74fbc3ff33ad"
+      "markdown_sha256": "bbb484876d5d9747250bc0c3bdc79dbc9a9770a8426186669448cdd37b68f01a"
     },
     {
       "source": "s21-solubility-and-complexation-eq.html",
@@ -228,7 +228,7 @@
       "questions": 60,
       "answers": 45,
       "source_sha256": "31a922715d5b4adfa275423e7627f3c0c4c202e47a4998769a5ad2f05baf1f83",
-      "markdown_sha256": "edb9627706111c666f20e6ad79201ae34b34acc88a4aeac4cb94c00b5ad680f3"
+      "markdown_sha256": "cd8d181006e9406fe061aab8bc8965c663dd9fede8a73a40b6724b1f04b0c320"
     },
     {
       "source": "s22-chemical-thermodynamics.html",
@@ -240,7 +240,7 @@
       "questions": 105,
       "answers": 90,
       "source_sha256": "180f2aea82dfdb314accf094ed3f182c11cc70c3b4f5a442e73f2f827562d6ae",
-      "markdown_sha256": "40ae6cc832dc456bdb61cd307bd2f18dc84a8bc31508d2f4ed92b15863d3da4f"
+      "markdown_sha256": "6eeb0eabfcd30f0a00b1311ee015f0087526ed875832fd14b3d61b0e3761b984"
     },
     {
       "source": "s23-electrochemistry.html",
@@ -252,7 +252,7 @@
       "questions": 115,
       "answers": 111,
       "source_sha256": "7944d67aaa88428ab39fdff054cde13e0fd9a54c8ba2ed3e56952739737af55e",
-      "markdown_sha256": "8529225aa72a1c957c5b3e73bd94da317ead4a277299554afe2933505ab27189"
+      "markdown_sha256": "dc0ea790349f8b612958f79cb46f0b5d967ebf0921b1b1ccdc6774d8893c1402"
     },
     {
       "source": "s24-nuclear-chemistry.html",
@@ -264,7 +264,7 @@
       "questions": 116,
       "answers": 100,
       "source_sha256": "2c1ac3a237fc2a60dce8ece2e706a846b84007ba67b0618d2be9664f3371c369",
-      "markdown_sha256": "8b553284bf4880ae8d3ea389a5a9e72b53cbb45dd100405f1ecf8b63a8423dc6"
+      "markdown_sha256": "ff6029d3e55859aaca39d515e7cc0c2d80f6b09e515de79274b41b49e823e2d3"
     },
     {
       "source": "s25-periodic-trends-and-the-s-bloc.html",
@@ -276,7 +276,7 @@
       "questions": 106,
       "answers": 69,
       "source_sha256": "0a45640e5cdedfefac3b3af85738cba1b0892fddff862b5fe47ddaaaae34cfe7",
-      "markdown_sha256": "607a6d5a3a52258a022a8d3331f60c9dce08d000ff9419a49eec5b22dc4985f4"
+      "markdown_sha256": "43ac55c59450f3046c4d09af795f3b856db04cc8bc623f84f5c954b7da577878"
     },
     {
       "source": "s26-the-p-block-elements.html",
@@ -288,7 +288,7 @@
       "questions": 112,
       "answers": 91,
       "source_sha256": "0c312ee2c0c3fcbdc9c91a874d241d9b83de04b2fc0f16a060437d4cb10e3e4d",
-      "markdown_sha256": "977e2f2c512a43ee607c36292ffdc74f6f4fd98277ac2b5ebcefa047204f7aa2"
+      "markdown_sha256": "fc1eeb17082368b4883ec6d564da025e33eab08cacad3fd1182c63367d7cf9fd"
     },
     {
       "source": "s27-the-d-block-elements.html",
@@ -300,7 +300,7 @@
       "questions": 100,
       "answers": 71,
       "source_sha256": "4c125eecf9e34d9b09cb85a56d7644889c0c341e321808c7fbf4907a5bd5aa32",
-      "markdown_sha256": "cbfeb3459523863d52f1a777c174d7cd744b9b0cb3b35853155992bffbcc4e2c"
+      "markdown_sha256": "e82a7c222db72c614774bb474ea22fe473afafd821e41de7795d45dbc82eb669"
     },
     {
       "source": "s28-organic-compounds.html",
@@ -312,7 +312,7 @@
       "questions": 88,
       "answers": 81,
       "source_sha256": "62c0ad37d306abaf86b3e73d71d9c65f23c70b0fa041c4e1c8720a89386ea7ca",
-      "markdown_sha256": "1c2179b00c5d83ded62f075fa15fdc4712172d7a46c72dbae9a1bfee3651be78"
+      "markdown_sha256": "fbc64f16e8757aaae8df16e61e6d8c156700a47ee78fac5e8e011259db7cebcd"
     },
     {
       "source": "s29-appendix-a-standard-thermodyna.html",

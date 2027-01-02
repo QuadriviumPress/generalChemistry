@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-13-solutions.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch13)=
 
 # Chapter 13 Solutions

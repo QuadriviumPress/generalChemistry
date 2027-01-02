@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-09-molecular-geometry-and-covalen.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch09)=
 
 # Chapter 9 Molecular Geometry and Covalent Bonding Models

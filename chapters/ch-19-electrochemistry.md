@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-19-electrochemistry.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch19)=
 
 # Chapter 19 Electrochemistry

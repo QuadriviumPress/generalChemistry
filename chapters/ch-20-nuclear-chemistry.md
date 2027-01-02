@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-20-nuclear-chemistry.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch20)=
 
 # Chapter 20 Nuclear Chemistry

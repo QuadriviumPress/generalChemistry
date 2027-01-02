@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-18-chemical-thermodynamics.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch18)=
 
 # Chapter 18 Chemical Thermodynamics

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-15-chemical-equilibrium.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch15)=
 
 # Chapter 15 Chemical Equilibrium

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-03-chemical-reactions.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch03)=
 
 # Chapter 3 Chemical Reactions

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-08-ionic-versus-covalent-bonding.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch08)=
 
 # Chapter 8 Ionic versus Covalent Bonding

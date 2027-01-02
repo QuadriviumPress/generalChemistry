@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-10-gases.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch10)=
 
 # Chapter 10 Gases

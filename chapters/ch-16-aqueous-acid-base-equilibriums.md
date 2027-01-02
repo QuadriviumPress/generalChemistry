@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-16-aqueous-acid-base-equilibriums.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch16)=
 
 # Chapter 16 Aqueous Acid--Base Equilibriums

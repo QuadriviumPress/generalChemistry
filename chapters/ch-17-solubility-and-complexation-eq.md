@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-17-solubility-and-complexation-eq.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-averill-1-0-ch17)=
 
 # Chapter 17 Solubility and Complexation Equilibriums
